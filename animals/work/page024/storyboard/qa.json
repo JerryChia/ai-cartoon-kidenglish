@@ -1,0 +1,432 @@
+{
+  "brief": "pages/page024/brief.json",
+  "shots": {
+    "shot03": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-15 20:37:41"
+    },
+    "shot01": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "画面中缺少剧本要求的泥坑（muddy puddle）和低矮池塘（low pond）。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 20:37:41"
+    },
+    "shot02": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-15 20:37:42"
+    },
+    "shot05": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "画面内容要求特写（Close-up）且头部充满画面，实际为中景（Medium Shot），可见全身。",
+        "背景左侧应为模糊的食槽和菜地，实际为清晰的食槽。",
+        "背景右侧应为模糊的谷仓，实际为模糊的木栅栏。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 20:37:42"
+    },
+    "shot04": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "画面中缺少剧本要求的左侧水槽（trough）和右侧木栅栏（wooden fence）。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 20:37:43"
+    },
+    "shot07": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-15 20:37:43"
+    },
+    "shot09": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-15 20:37:44"
+    },
+    "shot08": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角朝向错误，剧本要求朝画面左侧，实际为正面朝向镜头。",
+        "构图与剧本不符，剧本要求低角度特写且主角身体大部分在画框外，实际为中景全身镜头。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 20:37:44"
+    },
+    "shot10": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-15 20:37:45"
+    },
+    "shot11": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-15 20:37:45"
+    },
+    "shot12": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角朝向错误，剧本要求朝画面左侧，实际为正面朝向镜头。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 20:37:46"
+    },
+    "shot13": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角位于画面中央，未按要求坐在画面左侧的泥坑中。",
+        "背景中缺少剧本要求的红色谷仓、木栅栏和干草堆。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 20:37:46"
+    },
+    "shot14": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角眼睛睁大，与剧本要求的“半闭”不符。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 20:37:47"
+    },
+    "shot15": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "画面构图为中景而非剧本要求的广角全景，导致左侧的菜地、池塘、水槽及右侧的围栏等关键元素缺失或显示不全。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 20:37:47"
+    },
+    "shot16": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-15 20:37:47"
+    },
+    "shot17": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角朝向错误，剧本要求朝画面左侧，实际朝画面右侧。",
+        "背景元素缺失，画面右侧缺少白色谷仓墙壁，左侧缺少明显的深色耕地。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 20:37:48"
+    },
+    "shot06": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "画面内容为特写（Close-up），但实际画面为中景，未填满画面。",
+        "剧本要求耳朵竖起（standing up），实际画面中耳朵下垂。",
+        "背景元素位置与剧本描述相反：剧本要求菜地在左、干草堆在右，实际画面中菜地在左、干草堆在右（注：此处需仔细核对，剧本说菜地在左，干草在右。图2中左侧是绿色植物，右侧是干草堆。位置是对的。但我需要再次确认剧本描述：'vegetable patch lies on the LEFT... hay bales... on the RIGHT'。图2左侧确实是绿色植物，右侧是干草。所以背景位置是对的。",
+        "修正issues：主要问题是构图景别不对（应为特写），以及耳朵形态不对（应竖起）。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 20:37:48"
+    },
+    "shot18": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角朝向与剧本要求不符，剧本要求朝画面左侧，实际朝向为画面右侧。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 20:37:49"
+    },
+    "shot20": {
+      "ok": true,
+      "expected_facing": "right",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-15 20:37:49"
+    },
+    "shot21": {
+      "ok": true,
+      "expected_facing": "right",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-15 20:37:49"
+    },
+    "shot19": {
+      "ok": true,
+      "expected_facing": "right",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角全身露出水面，未按要求只露出头部、耳朵和背部。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 20:37:49"
+    }
+  },
+  "summary": {
+    "total": 21,
+    "pass": 21,
+    "fail": 0,
+    "unknown": 0,
+    "failed": [],
+    "unknown_shots": [],
+    "accepted": []
+  },
+  "model": "qwen3-5-397b",
+  "checked_at": "2026-10-15 20:37:41"
+}

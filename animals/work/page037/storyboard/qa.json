@@ -1,0 +1,387 @@
+{
+  "brief": "/home/macey/code/jiayazhou/ai-cartoon/english/KidsEnglishAIVideos/pages/page037/brief.json",
+  "shots": {
+    "shot01": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 12:30:19"
+    },
+    "shot02": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 12:30:19"
+    },
+    "shot04": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 12:30:19"
+    },
+    "shot06": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 12:30:20"
+    },
+    "shot07": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 12:30:20"
+    },
+    "shot03": {
+      "ok": false,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "no",
+      "text": false,
+      "model_issues": [
+        "画面内容严重不符：剧本要求为中近景特写（MEDIUM CLOSE），仅展示肩膀和背部，且明确禁止出现头部、眼睛、腿和爪子，但图 2 完整展示了角色的头部、面部、眼睛、前肢和爪子。"
+      ],
+      "hard_issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "soft_issues": [],
+      "issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "checked_at": "2026-10-16 12:30:19",
+      "accepted": true,
+      "accepted_at": "2026-10-16 13:38:08"
+    },
+    "shot05": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "镜头景深过深，背景清晰，不符合剧本要求的极浅景深（very shallow depth of field）。",
+        "画面右侧背景为模糊的岩石/洞穴，未明确展示剧本要求的带有洞穴的岩石斜坡（rocky slope with the den）。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-16 12:30:20"
+    },
+    "shot08": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "剧本要求主角坐在画面中央，实际画面中主角位于右侧。",
+        "剧本要求右侧有洞穴（den），实际画面右侧是岩石，未见明显洞穴。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-16 12:30:20"
+    },
+    "shot11": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 12:30:21"
+    },
+    "shot10": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 12:30:21"
+    },
+    "shot09": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 12:30:21"
+    },
+    "shot12": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 12:30:21"
+    },
+    "shot14": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角朝向错误，剧本要求朝画面左侧，实际朝画面右侧。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-16 12:30:22"
+    },
+    "shot13": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角朝向正确但为全身站立姿态，非剧本要求的特写（MEDIUM CLOSE）构图。",
+        "主角动作不符，剧本要求一只手拍肚子，图中为双手背在身后。",
+        "主角表情不符，剧本要求满意的微笑，图中表情较为平淡。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-16 12:30:22"
+    },
+    "shot15": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 12:30:22"
+    },
+    "shot16": {
+      "ok": true,
+      "expected_facing": "right",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 12:30:25"
+    },
+    "shot17": {
+      "ok": true,
+      "expected_facing": "right",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 12:30:41"
+    },
+    "shot18": {
+      "ok": true,
+      "expected_facing": "right",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 12:30:41"
+    },
+    "shot19": {
+      "ok": true,
+      "expected_facing": "right",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "画面中飘落的树叶为黄色秋季落叶，与剧本要求的“雪花”不符。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-16 12:30:41"
+    },
+    "shot20": {
+      "ok": true,
+      "expected_facing": "right",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "画面中飘落的是黄色落叶而非剧本要求的雪花。",
+        "背景光线为暖黄色逆光，与剧本要求的冷蓝色侧光不符。",
+        "画面左侧为浆果灌木丛，右侧为岩石坡和洞穴，布局符合剧本要求。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-16 12:37:19"
+    }
+  },
+  "summary": {
+    "total": 20,
+    "pass": 19,
+    "fail": 0,
+    "unknown": 0,
+    "failed": [],
+    "unknown_shots": [],
+    "accepted": [
+      "shot03"
+    ]
+  },
+  "model": "qwen3-5-397b"
+}

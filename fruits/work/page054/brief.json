@@ -1,0 +1,190 @@
+{
+  "title": "蓝莓 / Blueberry",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "blueberry garden and fruit plants on LEFT; outdoor preparation table on RIGHT; child stays RIGHT and faces LEFT.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural sunlight, natural child-friendly colors, cinematic 16:9 frame. No text, no subtitles, no watermark.",
+  "character": "Exactly one recurring child from the reference image: about six years old, short dark brown bob haircut, round brown eyes, light yellow short-sleeve shirt, blue denim overalls, red canvas shoes. Consistent face, clothing and proportions. Fruit is realistic and never anthropomorphic.",
+  "shots": [
+    {
+      "id": "shot01",
+      "label": "开场",
+      "sub_en": "Today, let me tell you something about the blueberry.",
+      "sub_cn": "今天让我来给你们讲讲蓝莓。",
+      "scene": "Wide shot in the SAME blueberry garden, near the same outdoor wooden table when fruit is prepared. 蓝莓灌木丛。画面主体：一串串深蓝色的蓝莓挂在枝头。 No people, hands, faces or animals visible.",
+      "motion": "一串串深蓝色的蓝莓挂在枝头。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot02",
+      "label": "出场",
+      "sub_en": "This is a blueberry.",
+      "sub_cn": "这是一个蓝莓。",
+      "scene": "Close-up in the SAME blueberry garden, near the same outdoor wooden table when fruit is prepared. 蓝莓灌木丛。画面主体：镜头靠近，一颗深蓝色的蓝莓清晰可见。 No people, hands, faces or animals visible.",
+      "motion": "镜头靠近，一颗深蓝色的蓝莓清晰可见。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot03",
+      "label": "小圆球",
+      "sub_en": "Blueberries are small, round fruits.",
+      "sub_cn": "蓝莓是小小的、圆圆的水果。",
+      "scene": "Macro shot in the SAME blueberry garden, near the same outdoor wooden table when fruit is prepared. 蓝莓灌木丛。画面主体：特写蓝莓，小小的、圆圆的。 No people, hands, faces or animals visible.",
+      "motion": "特写蓝莓，小小的、圆圆的。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot04",
+      "label": "深蓝色",
+      "sub_en": "They have a deep blue color.",
+      "sub_cn": "它们有着深蓝色的颜色。",
+      "scene": "Macro shot in the SAME blueberry garden, near the same outdoor wooden table when fruit is prepared. 蓝莓灌木丛。画面主体：特写蓝莓深蓝色的外皮，泛着果霜的光泽。 No people, hands, faces or animals visible.",
+      "motion": "特写蓝莓深蓝色的外皮，泛着果霜的光泽。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot05",
+      "label": "挂在灌木上",
+      "sub_en": "They grow on the bushes.",
+      "sub_cn": "它们长在灌木丛上。",
+      "scene": "Medium shot in the SAME blueberry garden, near the same outdoor wooden table when fruit is prepared. 蓝莓灌木丛。画面主体：镜头拉高，展示一串串蓝莓挂在灌木丛上。 No people, hands, faces or animals visible.",
+      "motion": "镜头拉高，展示一串串蓝莓挂在灌木丛上。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot06",
+      "label": "摘蓝莓",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up in the SAME blueberry garden, near the same outdoor wooden table when fruit is prepared. 蓝莓灌木丛。画面主体：一双手轻轻摘下几颗蓝莓，放进小篮子。 Only the same child from reference is visible, on the RIGHT and facing LEFT; no other people or animals.",
+      "motion": "一双手轻轻摘下几颗蓝莓，放进小篮子。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 2
+    },
+    {
+      "id": "shot07",
+      "label": "薄皮",
+      "sub_en": "The skin is thin, and the flesh is juicy and sweet.",
+      "sub_cn": "果皮很薄，果肉多汁且甜美。",
+      "scene": "Macro shot of a blueberry cut in half on the garden table, thin dark-blue skin and pale greenish-white juicy flesh visible. No people or animals.",
+      "motion": "特写蓝莓很薄的皮，轻轻一捏就破。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot08",
+      "label": "多汁果肉",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Macro shot of the same halved blueberry with pale juicy flesh and dark blue skin, a tiny juice droplet on the garden table. No people or animals.",
+      "motion": "捏开一颗蓝莓，深紫色的果肉汁水流出来。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot09",
+      "label": "尝一颗",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up in the SAME blueberry garden, near the same outdoor wooden table when fruit is prepared. 木桌。画面主体：拿起一颗蓝莓放进嘴里，嚼一嚼。 Only the same child from reference is visible, on the RIGHT and facing LEFT; no other people or animals.",
+      "motion": "拿起一颗蓝莓放进嘴里，嚼一嚼。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 2
+    },
+    {
+      "id": "shot10",
+      "label": "有时酸",
+      "sub_en": "They sometimes taste sour.",
+      "sub_cn": "它们有时尝起来有点酸。",
+      "scene": "Close-up in the SAME blueberry garden, near the same outdoor wooden table when fruit is prepared. 木桌。画面主体：这一颗有点酸，微微眯起眼睛（画面Q版）。 Only the same child from reference is visible, on the RIGHT and facing LEFT; no other people or animals.",
+      "motion": "这一颗有点酸，微微眯起眼睛（画面Q版）。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 3
+    },
+    {
+      "id": "shot11",
+      "label": "当零食",
+      "sub_en": "They can be eaten fresh as a snack.",
+      "sub_cn": "它们可以作为零食新鲜食用。",
+      "scene": "Close-up in the SAME blueberry garden, near the same outdoor wooden table when fruit is prepared. 木桌。画面主体：又拿几颗蓝莓，一颗一颗地当零食吃，很享受。 Only the same child from reference is visible, on the RIGHT and facing LEFT; no other people or animals.",
+      "motion": "又拿几颗蓝莓，一颗一颗地当零食吃，很享受。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 5
+    },
+    {
+      "id": "shot12",
+      "label": "护眼",
+      "sub_en": "Blueberries contain nutrients that help keep us healthy.",
+      "sub_cn": "蓝莓含有帮助我们保持健康的营养。",
+      "scene": "Medium close shot of the same child happily examining a bowl of fresh blueberries; no eyes-as-stars, medical symbols or text.",
+      "motion": "画面Q版展示，蓝莓变成小星星，眼睛变得亮晶晶（表示对眼睛好）。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 5
+    },
+    {
+      "id": "shot13",
+      "label": "做松饼",
+      "sub_en": "You can make muffins and cakes with blueberries.",
+      "sub_cn": "你可以用蓝莓制作松饼和蛋糕。",
+      "scene": "Close-up of blueberry muffin batter and a finished muffin side by side on the SAME outdoor table; no stove, hands or people.",
+      "motion": "把蓝莓拌进面糊里，倒入平底锅煎松饼。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 4
+    },
+    {
+      "id": "shot14",
+      "label": "松饼完成",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up of finished golden blueberry muffins on the SAME outdoor table. No people or animals.",
+      "motion": "展示蓝莓松饼，一颗颗蓝莓点缀在金黄的松饼上。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot15",
+      "label": "做蛋糕",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up of a plain cream cake beside fresh blueberries on the SAME outdoor table. No people or animals.",
+      "motion": "把蓝莓摆在奶油蛋糕上。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot16",
+      "label": "蛋糕完成",
+      "sub_en": "This is a blueberry cake.",
+      "sub_cn": "这是一个蓝莓蛋糕。",
+      "scene": "Close-up in the SAME blueberry garden, near the same outdoor wooden table when fruit is prepared. 厨房。画面主体：展示一个蓝莓蛋糕，蓝莓点缀在白色奶油上。 No people, hands, faces or animals visible.",
+      "motion": "展示一个蓝莓蛋糕，蓝莓点缀在白色奶油上。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot17",
+      "label": "小朋友吃",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up in the SAME blueberry garden, near the same outdoor wooden table when fruit is prepared. 厨房/果园。画面主体：小朋友拿起一颗蓝莓放进嘴里，开心地笑着。 Only the same child from reference is visible, on the RIGHT and facing LEFT; no other people or animals.",
+      "motion": "小朋友拿起一颗蓝莓放进嘴里，开心地笑着。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 2
+    },
+    {
+      "id": "shot18",
+      "label": "温馨结尾",
+      "sub_en": "What color are blueberries?",
+      "sub_cn": "蓝莓是什么颜色的？",
+      "scene": "Wide golden-hour shot in the SAME blueberry garden, the same child at RIGHT facing LEFT, fruit plants at LEFT. No other people or animals.",
+      "motion": "镜头拉远，夕阳下的蓝莓灌木丛，蓝莓挂满枝头。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 3
+    }
+  ]
+}

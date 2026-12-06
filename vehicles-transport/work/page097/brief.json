@@ -1,0 +1,197 @@
+{
+  "title": "高铁 (high-speed train)",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "高铁 and work area LEFT; safe observer area RIGHT; boy stays RIGHT and faces LEFT.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural light, child-friendly colors, cinematic 16:9. No generated text, subtitles, labels or watermark in the image.",
+  "character": "Exactly one recurring six-year-old boy with short dark brown hair, round brown eyes, light yellow T-shirt, blue denim overalls and red canvas shoes. Keep his face, clothing and proportions consistent. He observes from a safe visitor or pedestrian area, never drives or operates equipment. Adults perform all professional work. No little girl.",
+  "character_refs": [
+    "character/ref.png"
+  ],
+  "refs": [
+    "vehicle/ref.png"
+  ],
+  "shots": [
+    {
+      "id": "shot01",
+      "label": "开场",
+      "sub_en": "Dear kids, let me tell you about high-speed trains",
+      "sub_cn": "亲爱的孩子们，让我给你们讲讲高铁。",
+      "scene": "Wide shot. SAME A white high-speed bullet train with a sleek aerodynamic nose, a continuous blue stripe running horizontally along its side, dark-tinted rectangular passenger windows, visible undercarriage wheels beneath each car, and a streamlined rear end tapering smoothly without any text or logos. Visual subject: Opening scene. Visible action or detail: A white high-speed train slowly pulls into the station. Exactly one six-year-old HUMAN boy in yellow shirt, blue overalls and red shoes, on the RIGHT in a safe visitor area; three-quarter front view, head turned LEFT toward the vehicle. Normal human nose and mouth, no beak. No other child. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. All doors stay fully closed while the vehicle is moving and no person climbs on board.",
+      "motion": "A white high-speed train glides slowly into the station. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": true,
+      "duration": 3.75
+    },
+    {
+      "id": "shot02",
+      "label": "出场",
+      "sub_en": "This is a high-speed train",
+      "sub_cn": "这是一列高铁。",
+      "scene": "Medium shot. SAME A white high-speed bullet train with a sleek aerodynamic nose, a continuous blue stripe running horizontally along its side, dark-tinted rectangular passenger windows, visible undercarriage wheels beneath each car, and a streamlined rear end tapering smoothly without any text or logos. Visual subject: Entering the scene. Visible action or detail: Camera zooms in on a sleek white high-speed train with a streamlined nose. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. All doors stay fully closed while the vehicle is moving and no person climbs on board.",
+      "motion": "The camera moves closer: one white high-speed train is clearly visible with a streamlined nose. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot03",
+      "label": "非常快很酷",
+      "sub_en": "A high-speed train is a very fast and cool vehicle",
+      "sub_cn": "高铁是一种速度非常快而且很酷的交通工具。",
+      "scene": "Medium shot. SAME A white high-speed bullet train with a sleek aerodynamic nose, a continuous blue stripe running horizontally along its side, dark-tinted rectangular passenger windows, visible undercarriage wheels beneath each car, and a streamlined rear end tapering smoothly without any text or logos. Visual subject: Very fast and cool. Visible action or detail: Chibi style, a high-speed train moving as fast as lightning, looking cool. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. All doors stay fully closed while the vehicle is moving and no person climbs on board.",
+      "motion": "In a cute cartoon way, the high-speed train is as fast as lightning and looks really cool. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": false,
+      "duration": 4.4
+    },
+    {
+      "id": "shot04",
+      "label": "像长蛇",
+      "sub_en": "It looks like a long snake",
+      "sub_cn": "它看起来像一条长长的蛇。",
+      "scene": "Medium shot. SAME A white high-speed bullet train with a sleek aerodynamic nose, a continuous blue stripe running horizontally along its side, dark-tinted rectangular passenger windows, visible undercarriage wheels beneath each car, and a streamlined rear end tapering smoothly without any text or logos. Visual subject: Like a long snake. Visible action or detail: Chibi style, a high-speed train with a long body resembling a long snake. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. All doors stay fully closed while the vehicle is moving and no person climbs on board.",
+      "motion": "In a cute cartoon way, the long body of the high-speed train looks like a long snake. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot05",
+      "label": "特殊轨道",
+      "sub_en": "It can run very quickly on special tracks",
+      "sub_cn": "它能在特殊的轨道上跑得非常快。",
+      "scene": "Medium shot. SAME A white high-speed bullet train with a sleek aerodynamic nose, a continuous blue stripe running horizontally along its side, dark-tinted rectangular passenger windows, visible undercarriage wheels beneath each car, and a streamlined rear end tapering smoothly without any text or logos. Visual subject: Special track. Visible action or detail: Close-up of high-speed train moving on special tracks. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. All doors stay fully closed while the vehicle is moving and no person climbs on board.",
+      "motion": "Close-up on the high-speed train running on its special track. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": false,
+      "duration": 3.04
+    },
+    {
+      "id": "shot06",
+      "label": "快速奔跑",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Wide side shot of the SAME white high-speed train traveling quickly on its dedicated tracks OUTSIDE the station. Motion blur along track and countryside. No people anywhere near train or tracks; no one running on platform. All doors stay fully closed while the vehicle is moving and no person climbs on board.",
+      "motion": "The high-speed train speeds up and races along the track. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": false,
+      "duration": 1.2
+    },
+    {
+      "id": "shot07",
+      "label": "漂亮舒适",
+      "sub_en": "The inside of a high-speed train is nice and comfortable",
+      "sub_cn": "高铁内部漂亮又舒适。",
+      "scene": "Medium shot. SAME A white high-speed bullet train with a sleek aerodynamic nose, a continuous blue stripe running horizontally along its side, dark-tinted rectangular passenger windows, visible undercarriage wheels beneath each car, and a streamlined rear end tapering smoothly without any text or logos. Visual subject: Beautiful and comfortable. Visible action or detail: Scene shifts to the interior of a high-speed train, beautiful and comfortable. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. All doors stay fully closed while the vehicle is moving and no person climbs on board.",
+      "motion": "The view moves inside the high-speed train, which is pretty and comfortable. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": false,
+      "duration": 4.13
+    },
+    {
+      "id": "shot08",
+      "label": "很多座位",
+      "sub_en": "There are many seats for people to sit",
+      "sub_cn": "有很多座位供人们乘坐。",
+      "scene": "INTERIOR view inside the train carriage: rows of neat BLUE passenger seats fill the frame, with the aisle in the middle and the windows on both sides; the seat cushions and backrests are blue, the same blue seats as the rest of the train. The camera is inside the carriage; the train exterior is outside the frame. Vehicle, equipment and environment are the focus. No letters, labels or captions in image.",
+      "motion": "The camera moves slowly down the aisle between the rows of blue seats; the seats fill the frame. Very slow camera push-in or slight pan, keeping the seats clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot09",
+      "label": "大窗户",
+      "sub_en": "There are also big windows",
+      "sub_cn": "还有大窗户。",
+      "scene": "Close-up. SAME A white high-speed bullet train with a sleek aerodynamic nose, a continuous blue stripe running horizontally along its side, dark-tinted rectangular passenger windows, visible undercarriage wheels beneath each car, and a streamlined rear end tapering smoothly without any text or logos. Visual subject: Large window. Visible action or detail: The carriage's large windows. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The big windows of the carriage are shown. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot10",
+      "label": "美丽风景",
+      "sub_en": "You can see the beautiful views outside",
+      "sub_cn": "你们能看到外面美丽的景色。",
+      "scene": "Medium shot. SAME A white high-speed bullet train with a sleek aerodynamic nose, a continuous blue stripe running horizontally along its side, dark-tinted rectangular passenger windows, visible undercarriage wheels beneath each car, and a streamlined rear end tapering smoothly without any text or logos. Visual subject: Beautiful scenery. Visible action or detail: Beautiful mountains and fields passing by outside the window. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "Beautiful mountains and fields flash past outside the window. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot11",
+      "label": "去不同城市",
+      "sub_en": "High-speed trains can take us to different cities",
+      "sub_cn": "高铁能把我们带到不同的城市。",
+      "scene": "Medium shot. SAME A white high-speed bullet train with a sleek aerodynamic nose, a continuous blue stripe running horizontally along its side, dark-tinted rectangular passenger windows, visible undercarriage wheels beneath each car, and a streamlined rear end tapering smoothly without any text or logos. Visual subject: Traveling to different cities. Visible action or detail: Chibi style, a high-speed train taking people to different cities. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. All doors stay fully closed while the vehicle is moving and no person climbs on board.",
+      "motion": "In a cute cartoon way, the high-speed train takes everyone to different cities. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot12",
+      "label": "短时间",
+      "sub_en": "It can take us to different cities in a short time",
+      "sub_cn": "高铁能在短时间内把我们带到不同的城市。",
+      "scene": "Medium shot. SAME A white high-speed bullet train with a sleek aerodynamic nose, a continuous blue stripe running horizontally along its side, dark-tinted rectangular passenger windows, visible undercarriage wheels beneath each car, and a streamlined rear end tapering smoothly without any text or logos. Visual subject: Short time. Visible action or detail: Chibi style, a clock spinning rapidly to show time passing quickly. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "In a cute cartoon way, the clock spins fast and they arrive in no time. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 4.44
+    },
+    {
+      "id": "shot13",
+      "label": "旅行更有趣",
+      "sub_en": "It makes our trips more fun",
+      "sub_cn": "它让我们的旅行更有趣。",
+      "scene": "Medium side shot of the SAME white high-speed train STANDING STILL at a station platform: the train does not move, the wheels do not turn, the background platform and pillars are sharp and completely still with no motion blur and no speed lines. Its long body and large dark windows are visible; behind the closed windows only a few blurred ADULT silhouettes are seated. Absolutely no children anywhere in the image: no child behind a window, no child on the platform, no child at a door. The platform is orderly with adults behind the yellow safety line. All train doors are CLOSED: no door is open and no person stands in a doorway or on a step.",
+      "motion": "In a cute cartoon way, everyone chats happily and enjoys the view on the stopped train. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The train does not move and no person boards or leaves.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot14",
+      "label": "更轻松",
+      "sub_en": "It makes our trips easier",
+      "sub_cn": "它让我们的旅行更轻松。",
+      "scene": "Medium shot of the SAME white high-speed train stopped at the station. One ADULT passenger stands safely on the platform behind the yellow safety line, carrying a small bag. Train doors closed. No person clinging to train exterior or leaning out of windows. The train is STOPPED and completely still at the platform. All train doors are closed and no one steps in or out of the train. The adult passenger stays on the platform behind the yellow safety line, at a clear distance from the train.",
+      "motion": "In a cute cartoon way, the adult passenger waits on the platform as the high-speed train stands still at the station. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. No one steps in or out of the train. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot15",
+      "label": "神奇吗",
+      "sub_en": "Isn't it amazing?",
+      "sub_cn": "难道不神奇吗？",
+      "scene": "Medium shot. SAME A white high-speed bullet train with a sleek aerodynamic nose, a continuous blue stripe running horizontally along its side, dark-tinted rectangular passenger windows, visible undercarriage wheels beneath each car, and a streamlined rear end tapering smoothly without any text or logos. Visual subject: Magical scene. Visible action or detail: Chibi style, a high-speed train sparkling as everyone exclaims 'amazing'. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. All doors stay fully closed while the vehicle is moving and no person climbs on board.",
+      "motion": "In a cute cartoon way, the high-speed train gleams and everyone gasps 'amazing'. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot16",
+      "label": "高铁出发",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot. SAME A white high-speed bullet train with a sleek aerodynamic nose, a continuous blue stripe running horizontally along its side, dark-tinted rectangular passenger windows, visible undercarriage wheels beneath each car, and a streamlined rear end tapering smoothly without any text or logos. The train is clearly in frame and slowly starts to pull out of the station. Exactly one six-year-old boy in yellow shirt, blue overalls and red shoes is SEATED INSIDE the train at a window seat, seen through the side window glass; he stays inside the cabin and is NEVER on the platform, NEVER on the track and NEVER standing outside the train. No other child. No people on the platform. Consistent vehicle color and body shape. No letters, labels or captions in image. All doors stay fully closed while the train is moving.",
+      "motion": "The high-speed train starts up gently and pulls out of the platform. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": true,
+      "duration": 1.2
+    },
+    {
+      "id": "shot17",
+      "label": "小朋友坐",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot. SAME A white high-speed bullet train with a sleek aerodynamic nose, a continuous blue stripe running horizontally along its side, dark-tinted rectangular passenger windows and visible undercarriage wheels. The train is in frame and moving gently out of the station. Exactly one six-year-old boy in yellow shirt, blue overalls and red shoes is SEATED INSIDE the train at a window seat, looking out through the window glass and smiling. He stays inside the cabin: he is NEVER on the platform, NEVER on the track, NEVER standing outside the train. No other child. No letters, labels or captions in image. All doors stay fully closed while the train is moving.",
+      "motion": "The little boy sits on the high-speed train, looking out of the window and smiling happily. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": true,
+      "duration": 1.2
+    },
+    {
+      "id": "shot18",
+      "label": "温馨结尾",
+      "sub_en": "Where would you like to go by high-speed train?",
+      "sub_cn": "你想坐高铁去哪里？",
+      "scene": "Wide golden-hour shot on the same station platform. The SAME six-year-old HUMAN boy in yellow shirt, blue overalls and red shoes stands WELL BEHIND the clearly visible yellow safety line on RIGHT, in three-quarter front view, looking LEFT at the white high-speed train parked on the far track. No one near platform edge. All doors stay fully closed while the vehicle is moving and no person climbs on board.",
+      "motion": "The camera pulls back on the rails at sunset as the high-speed train drives off into the distance. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": true,
+      "duration": 3.04
+    }
+  ],
+  "qa_mode": "vehicle_storyboard"
+}

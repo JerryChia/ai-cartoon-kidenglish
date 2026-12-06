@@ -1,0 +1,193 @@
+{
+  "title": "双峰驼 Cami / Cami the Camel",
+  "page": "page042",
+  "source_poster": "pages/page042/page042.png",
+  "script": "pages/page042/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片轴线：远处的一小片绿洲（几株棕榈 + 一方水潭）与低垂的太阳恒在画面 LEFT，开阔的金色沙丘与沙丘脊恒在画面 RIGHT。S01–S12 全片朝左（出场 → 庞大身躯 → 长腿 → 双驼峰 → 独自站在沙丘上 → 驼峰微距 → 厚皮毛 → 烈日 → 宽平脚掌 → 轻松走过沙地 → 长途不喝水 → 低头喝水）；S13 是全片唯一一次反向，用『喝完水站起来后原地转身』明确交代，之后朝右；S14–S20 承接 S13 的朝右方向（背草捆走远 → 沙丘脊上停下 → 眨眼 → 回头望绿洲 → 屈腿卧下 → 卧着歇息 → 夕阳拉远），不再反向。绿洲与太阳始终在画面 LEFT，跨镜不漂移。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm golden desert sunlight with a soft amber glow on the sand, gentle rim light along the shaggy coat, fine dust motes drifting in the warm air.",
+  "character": "Cami, a young Bactrian camel: a big sturdy barrel-shaped body, two rounded humps on her back each topped with a tuft of longer pale fur, a long curved neck, a small head with large dark eyes framed by long eyelashes, a soft pale snout with small nostrils and a gentle closed mouth, a thick shaggy sandy-golden coat with warm tan shadows and a lighter belly, four long slender legs with knobbly knees, and four wide flat padded feet with two broad toes. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.2,
+      "label": "金色沙漠出场 / 大远景平视缓慢推近",
+      "sub_en": "Today, let's talk about the camel.",
+      "sub_cn": "今天，让我们聊一聊骆驼。",
+      "scene": "WIDE LANDSCAPE SHOT of a golden desert in warm morning light: rolling sand dunes with soft wind-carved ridges fill the frame, a small green oasis with a few tall palm trees and a pale pool of water sits far away on the LEFT side of the frame, and the low sun glows just above the dune line on the LEFT. Cami the camel stands small on the crest of a dune in the centre of the frame in profile with her body FACING LEFT, her two rounded humps and her shaggy sandy-golden coat catching the low sun. She is the only animal in the frame. Warm golden sunlight from the LEFT, fine dust motes drifting in the air, long soft shadows stretching to the right.",
+      "motion": "Dust drifts across the dune ridge, Cami stands still on the crest and turns her head a little towards the LEFT, then the desert settles quiet. Very slow camera push-in. No other animal enters the frame at any moment."
+    },
+    {
+      "id": "shot02",
+      "duration": 3.0,
+      "label": "庞大的身躯 / 中景平视",
+      "sub_en": "Camels have a big body",
+      "sub_cn": "骆驼有庞大的身躯，",
+      "scene": "MEDIUM SHOT of Cami the camel standing on golden sand in the centre of the frame with her body FACING LEFT: her big sturdy barrel-shaped body fills the middle of the frame, her two rounded humps rise above her back, her long curved neck reaches forward and up, her thick shaggy sandy-golden coat glows in the warm light, her four long legs are planted on the sand and her small head is carried high. She is the only animal in the frame. The dunes rise on the LEFT side of the frame, the low sun is on the LEFT, warm golden light with soft shadows under her belly.",
+      "motion": "Cami plants her feet and lifts her chest as she breathes in, her thick coat rippling in the warm wind, then she stands tall and still in profile. Only Cami moves."
+    },
+    {
+      "id": "shot03",
+      "duration": 2.6,
+      "label": "长长的腿 / 低机位仰拍（仅腿与沙地入画）",
+      "sub_en": "and long legs.",
+      "sub_cn": "和长长的腿。",
+      "scene": "LOW-ANGLE SHOT looking up along four long slender sandy-golden legs striding across the golden sand, filling the frame: knobbly knees, one front leg lifted mid-step, wide flat padded feet pressing into the sand, a shaggy fringe of pale belly fur hanging just above the legs, and a long shadow stretching to the right. Only the legs and the sand are in the frame - no head, no humps, no tail. Dunes on the LEFT side of the frame, warm golden light from the LEFT, fine sand kicked up around the feet.",
+      "motion": "Cami lifts one long front leg and sets it down ahead of her, sand puffing out from under the wide flat foot, then she stops with all four legs planted. Only her legs move."
+    },
+    {
+      "id": "shot04",
+      "duration": 2.8,
+      "label": "背上两个驼峰 / 中近景平视",
+      "sub_en": "Camels have two humps on their backs",
+      "sub_cn": "骆驼的背上有两个驼峰，",
+      "scene": "MEDIUM CLOSE of Cami's two rounded humps on her back in the centre of the frame with her body FACING LEFT: the two soft dome-shaped humps rise side by side, each topped with a tuft of longer pale fur, thick shaggy sandy-golden coat covering the slopes, her long neck sloping down towards the LEFT edge of the frame and the curve of her hindquarters on the RIGHT. The sunlit dunes are on the LEFT side of the frame. Warm golden light from the LEFT, gentle rim light along the tops of both humps.",
+      "motion": "The two humps sway gently as Cami takes one step, the pale tufts on top wobbling, then her body steadies and the humps settle still. Only her back and humps move."
+    },
+    {
+      "id": "shot05",
+      "duration": 2.8,
+      "label": "只有这一只骆驼 / 中景平视",
+      "sub_en": "or just one, depending on the type.",
+      "sub_cn": "或者一个，这取决于种类。",
+      "scene": "MEDIUM SHOT of Cami the camel standing alone on golden sand in the centre of the frame with her body FACING LEFT and her head turned a little towards the camera so both large dark eyes with their long eyelashes are visible: her two rounded humps rise clearly above her back and her thick sandy-golden coat glows in the sun. She is the only camel and the only animal in the frame - no second camel, no single-humped camel, no humans and no other animal appears anywhere. The dunes and the distant oasis are on the LEFT side of the frame. Warm golden light from the LEFT, soft shadows under her belly.",
+      "motion": "Cami turns her head a little towards the camera, blinks once with her long lashes, then holds still in profile. Only her head moves."
+    },
+    {
+      "id": "shot06",
+      "duration": 2.6,
+      "label": "驼峰里满是脂肪 / 微距（仅驼峰与厚毛入画）",
+      "sub_en": "These humps are full of fat.",
+      "sub_cn": "这些驼峰充满了脂肪。",
+      "scene": "MEDIUM SHOT from a three-quarter REAR angle of Cami's back, her hindquarters turned towards the camera and her head out of the frame beyond the LEFT edge: the two plump shaggy sandy-golden humps rise one behind the other along the top of her back and fill the upper centre of the frame, thick layers of fur lifting in the warm wind, the long pale tuft at the crest of the nearer hump standing up, and the smooth slope of her back and rump falling away below them. Deep shadow in the dip between the two humps. Warm golden light from the LEFT, very shallow depth of field, blurred dunes behind. No eyes, no muzzle, no ears and no face are anywhere in the frame, and the fur never forms a face.",
+      "motion": "The thick fur on the two humps lifts and settles in the warm wind, the long pale tuft swaying, then the plump domes hold still. The camera stays locked on the humps the whole time and never pulls back or widens - no head, no neck, no eyes, no ears and no face ever come into the frame, and the fur never forms a face. Only the fur moves."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.8,
+      "label": "厚厚的皮毛 / 微距（仅皮毛入画）",
+      "sub_en": "Camels have thick fur",
+      "sub_cn": "骆驼有厚厚的皮毛，",
+      "scene": "MACRO CLOSE-UP of thick shaggy sandy-golden fur filling the frame: dense layers of long guard hairs over soft pale underfur, every strand catching the warm sun with tiny bright highlights and deep gentle shadows between them, and one tuft lifted by the hot breeze. The frame holds only this fur, nothing else at all. Warm golden light from the LEFT, very shallow depth of field.",
+      "motion": "The shaggy strands lift and part in a warm breeze, a few loose hairs drifting away, then the coat settles thick and even. Only the fur moves."
+    },
+    {
+      "id": "shot08",
+      "duration": 7.74,
+      "label": "厚毛保暖并挡住烈日 / 中景平视",
+      "sub_en": "to keep them warm and protect them from the hot sun during the day.",
+      "sub_cn": "来保暖，在白天还能保护它们免受烈日的暴晒。",
+      "scene": "MEDIUM SHOT of Cami the camel standing on a dune ridge in the centre of the frame with her body FACING LEFT while the midday sun beats down: her thick shaggy sandy-golden coat glistens in the harsh light, the long pale tufts on both humps lifting in the hot wind, her long eyelashes shading her eyes, and a thin ring of heat shimmer rising off the sand around her feet. She is the only animal in the frame. The dunes and the small oasis far away are on the LEFT side of the frame. Strong warm sunlight from high on the LEFT, heat haze and fine blowing sand.",
+      "motion": "The hot wind lifts Cami's shaggy coat and the tufts on her humps, heat shimmer rippling above the sand, then she half closes her eyes and holds still. Only Cami and the drifting sand move."
+    },
+    {
+      "id": "shot09",
+      "duration": 2.6,
+      "label": "又宽又平的脚掌 / 极微距（仅脚掌与沙地入画）",
+      "sub_en": "Their feet are wide and flat,",
+      "sub_cn": "它们的脚又宽又平，",
+      "scene": "EXTREME MACRO CLOSE-UP of one broad flat two-toed foot pressing into golden sand, filling the frame: the soft wide pad spreading out like a cushion, thick sandy-golden fur ending in a shaggy fringe just above the ankle, grains of sand packed around the edges, and a broad round imprint already left in the sand behind it. Only the foot and the sand are in the frame - no head, no legs, no tail. Warm golden light from the LEFT, very shallow depth of field.",
+      "motion": "Cami's wide flat pad presses down and spreads out on the sand, a small puff of sand rising from under it, then the foot lifts away and leaves a broad round print. Only the foot moves."
+    },
+    {
+      "id": "shot10",
+      "duration": 3.0,
+      "label": "在沙地上轻松行走 / 全身侧面跟移",
+      "sub_en": "which helps them walk easily on the sand.",
+      "sub_cn": "这有助于它们在沙地上轻松行走。",
+      "scene": "FULL-BODY SIDE VIEW of Cami walking easily across the golden sand in the centre of the frame with her body FACING LEFT: her four wide flat feet floating over the soft sand without sinking in, her long legs swinging in an easy rolling stride, her two humps rocking gently, her head up and her long lashes catching the light, and a neat line of broad round footprints trailing away behind her towards the RIGHT of the frame. She is the only animal in the frame. The dunes rise on the LEFT side of the frame and the small oasis is far away on the LEFT. Warm golden light from the LEFT, fine sand drifting off her footprints.",
+      "motion": "Cami strides forward towards the LEFT with an easy rolling gait, her flat feet floating over the soft sand, then she walks on out of the frame on the left. Camera tracks alongside her."
+    },
+    {
+      "id": "shot11",
+      "duration": 7.29,
+      "label": "长时间不喝水 / 大远景缓慢左移",
+      "sub_en": "Camels are known for being able to go without water for a long time.",
+      "sub_cn": "骆驼以能够长时间不喝水而闻名。",
+      "scene": "WIDE LANDSCAPE SHOT of a vast stretch of golden desert under a high pale sun: long rolling dunes run right across the frame, a small oasis with a few tall palms and a pale pool sits far away on the LEFT side of the frame, and Cami the camel walks steadily along the ridge in the middle distance with her body FACING LEFT, her two humps and shaggy sandy-golden coat small against the huge sand. She is the only animal in the frame. Hot golden light from high on the LEFT, thin heat haze along the horizon, her long shadow trailing to the right.",
+      "motion": "Cami keeps walking steadily towards the LEFT along the dune ridge, the sun glinting on her humps, then she walks on without stopping. Very slow camera drift to the left. No other movement."
+    },
+    {
+      "id": "shot12",
+      "duration": 3.0,
+      "label": "在水潭边低头喝水 / 中景平视",
+      "sub_en": "They can drink a lot of water at once.",
+      "sub_cn": "它们能够一次性喝很多水。",
+      "scene": "MEDIUM SHOT of Cami standing at the edge of a small clear pool in the oasis in the centre of the frame with her body FACING LEFT: her long neck curved down and her soft snout just above the water surface, a few tall palm trunks standing on the LEFT side of the frame and open golden sand on the RIGHT, her wide flat front feet planted on the damp sand, and small rings spreading out across the water as she drinks. She is the only animal in the frame - no humans, no other animal. Warm golden light from the LEFT, soft reflections on the water, palm fronds moving above.",
+      "motion": "Cami lowers her long neck and drinks in long steady swallows, rings spreading across the water, then she lifts her head just clear of the surface and holds. Only her neck and head move."
+    },
+    {
+      "id": "shot13",
+      "duration": 3.04,
+      "label": "背起货物（唯一反向）/ 中景机位固定",
+      "sub_en": "Camels are very useful for carrying heavy things",
+      "sub_cn": "骆驼在搬运重物",
+      "scene": "MEDIUM SHOT of Cami in the centre of the frame just after she lifts her head from the pool, her body turned and now FACING RIGHT with her short tail towards the LEFT: two bundles of dried grass and a rolled reed mat sit tied across her two humps with a simple rope, her thick sandy-golden coat dusted with sand, her long neck straightening up and her large dark eyes calm. She is the only animal in the frame - no humans, no other camel, no second animal. The pool and the palms are on the LEFT side of the frame. Warm golden light from the LEFT, water still dripping from her snout, fine dust in the air.",
+      "motion": "Cami lifts her head from the water, turns on the spot so her head swings from left to right, settles the grass bundles across her humps, then she stands facing right. Camera holds steady."
+    },
+    {
+      "id": "shot14",
+      "duration": 3.0,
+      "label": "背着草捆长途走远 / 全身侧面跟移",
+      "sub_en": "and help people travel long distances.",
+      "sub_cn": "和帮助人们长途旅行方面非常有用。",
+      "scene": "FULL-BODY SIDE VIEW of Cami walking steadily along the crest of a long dune in the centre of the frame with her body FACING RIGHT, carrying the two bundles of dried grass and the rolled reed mat tied across her humps: her long legs striding, her wide flat feet pressing into the sand, her head carried level, and the small oasis with its palms now far behind on the LEFT side of the frame. She is the only animal in the frame - no humans, no second camel, no other animal. Warm golden light from the LEFT, a long line of broad footprints behind her on the right, fine sand drifting off the ridge.",
+      "motion": "Cami strides forward towards the RIGHT along the dune crest with her load steady on her humps, the bundles rocking gently, then she walks on out of the frame on the right. Camera tracks alongside her."
+    },
+    {
+      "id": "shot15",
+      "duration": 1.65,
+      "label": "沙丘脊上停下 / 全身侧面",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "FULL-BODY SIDE VIEW of Cami standing still on the crest of a dune in the centre of the frame with her body FACING RIGHT, her load of grass bundles settled across her humps: her long neck curved forward, her head high, her thick sandy-golden coat glowing in the low sun, the dunes rolling away on the RIGHT and the small oasis with its palms far away on the LEFT side of the frame. She is the only animal in the frame. Warm golden light from the LEFT, her long shadow falling across the sand to the right, fine dust drifting.",
+      "motion": "Cami comes to a stop on the crest, lowers her head slowly and takes one long breath, then she stands quiet and still. Only Cami moves."
+    },
+    {
+      "id": "shot16",
+      "duration": 1.65,
+      "label": "长睫毛慢慢眨一次 / 特写",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "CLOSE-UP of Cami's head in the centre of the frame with her body FACING RIGHT: her large dark eye fills the left part of the frame with very long curved eyelashes fanned out all around it, a bright amber catch-light in the dark pupil, soft sandy-golden fur around the eye and a fold of her pale snout below. Only her head is inside the frame; no legs, no humps, no tail. The sunlit dunes are on the LEFT side of the frame. Warm golden light from the LEFT, very shallow depth of field.",
+      "motion": "Cami's long lashes blink slowly once, her pupil widening a little in the low light, then her gaze holds steady ahead to the RIGHT. Only her eye moves."
+    },
+    {
+      "id": "shot17",
+      "duration": 1.65,
+      "label": "回头望一眼绿洲 / 中近景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM CLOSE of Cami's head and neck in the centre of the frame with her body still FACING RIGHT while she looks back over her shoulder towards the LEFT: her long curved neck twisted back, her large dark eyes calm under long lashes, her soft pale snout just visible, the grass bundles on her humps rising behind her head, and the dunes beyond. The small oasis with its palms is far away on the LEFT side of the frame. Warm golden light from the LEFT, soft rim light along her neck.",
+      "motion": "Cami turns her head slowly back over her shoulder towards the LEFT, her long lashes blinking once, then she holds the look and lets her head drift back to the front. Only her neck and head move."
+    },
+    {
+      "id": "shot18",
+      "duration": 1.65,
+      "label": "屈腿卧下 / 全身侧面",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "FULL-BODY SIDE VIEW of Cami folding her long legs and settling down on the warm sand in the centre of the frame with her body FACING RIGHT: her front knees bending first while her hindquarters lower, her two humps with the grass bundles still tied on, her wide flat feet tucking under her chest, and a soft cloud of sand puffing up around her. She is the only animal in the frame. The dunes and the far oasis are on the LEFT side of the frame. Warm golden light from the LEFT, her long shadow folding under her.",
+      "motion": "Cami bends her front legs first and lowers her hindquarters, her wide flat feet sliding under her chest, then she settles down flat on the sand with her load resting on her humps. Only Cami moves."
+    },
+    {
+      "id": "shot19",
+      "duration": 1.65,
+      "label": "卧在暖沙上歇息 / 中近景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM CLOSE of Cami resting on the warm sand in the centre of the frame with her body FACING RIGHT: her head held low and calm, her large dark eyes half closed under long lashes, her thick sandy-golden coat fluffed up soft, her two humps with the grass bundles rising behind her, and her wide flat front feet tucked under her chest. She is the only animal in the frame. The dunes and the small oasis far away are on the LEFT side of the frame. Deep golden light from the LEFT, soft rim light along her neck, dust settling.",
+      "motion": "Cami breathes slowly on the sand, her shaggy coat rising and falling, then her lashes settle half closed and she holds still. No other movement."
+    },
+    {
+      "id": "shot20",
+      "duration": 1.65,
+      "label": "夕阳拉远收束 / 大远景拉远",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "WIDE LANDSCAPE SHOT of the whole golden desert at sunset: long dunes with warm sunlit ridges fill the frame, the low sun and the small oasis with its tall palms sit on the LEFT side of the frame, and Cami rests as a small calm shape on the crest of the dune on the RIGHT side of the frame with her body FACING RIGHT, her two humps and the grass bundles just visible. She is the only animal in the frame. Deep golden sunset light from the LEFT, long shadows, fine dust drifting in the warm air.",
+      "motion": "Cami lies still on the dune and breathes slowly while the camera pulls back and up to show the whole desert at sunset, then everything settles quiet. No other movement."
+    }
+  ]
+}

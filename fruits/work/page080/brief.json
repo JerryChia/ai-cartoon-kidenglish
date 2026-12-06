@@ -1,0 +1,190 @@
+{
+  "title": "青柠 / Lime",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "lime orchard and growing plants on LEFT; outdoor preparation table on RIGHT; child stays RIGHT and faces LEFT.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural sunlight, natural child-friendly colors, cinematic 16:9 frame. No text, no subtitles, no watermark.",
+  "character": "Exactly one recurring child from the reference image: about six years old, short dark brown bob haircut, round brown eyes, light yellow short-sleeve shirt, blue denim overalls, red canvas shoes. Consistent face, clothing and proportions. Fruit is realistic and never anthropomorphic.",
+  "shots": [
+    {
+      "id": "shot01",
+      "label": "开场",
+      "sub_en": "Today, let's talk about the lime.",
+      "sub_cn": "今天，让我们来谈谈青柠。",
+      "scene": "Wide shot in the SAME lime orchard: small green limes growing on a leafy tree. No people, hands, faces or animals visible.",
+      "motion": "Small green limes hang on the leafy tree and sway very slightly in the breeze. Very slow camera push-in, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot02",
+      "label": "出场",
+      "sub_en": "The lime is a small and green fruit.",
+      "sub_cn": "青柠是一种小且绿色的水果。",
+      "scene": "Close-up in the SAME lime orchard: one round green lime on a branch. No people, hands, faces or animals visible.",
+      "motion": "One round green lime sits on the branch, catching the morning light. Very slow camera push-in, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot03",
+      "label": "小且绿色",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up in the SAME lime orchard at the same outdoor wooden table: small green lime beside a larger orange for scale. No people, hands, faces or animals visible.",
+      "motion": "A small green lime rests beside a larger orange; both hold still for scale. Very slow camera push-in, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot04",
+      "label": "茎stem",
+      "sub_en": "stem",
+      "sub_cn": "茎",
+      "scene": "Macro shot in the SAME lime orchard at the same outdoor wooden table: close-up of stem on green lime. No people, hands, faces or animals visible.",
+      "motion": "Close-up on the stem where it meets the green lime while the leaf sways gently. Very slow camera push-in, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot05",
+      "label": "叶子leaf",
+      "sub_en": "leaf",
+      "sub_cn": "叶子",
+      "scene": "Close-up in the SAME lime orchard: close-up of lime leaf beside fruit. No people, hands, faces or animals visible.",
+      "motion": "A lime leaf beside the fruit trembles slightly in the breeze. Very slow camera push-in, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot06",
+      "label": "闻一闻",
+      "sub_en": "If you smell it, it has a very fresh and strong smell.",
+      "sub_cn": "如果你闻它，它有非常清新且强烈的气味。",
+      "scene": "Medium shot in the SAME lime orchard: child smelling a whole washed lime. Exactly one recurring child from the reference, on RIGHT facing LEFT; no other people or animals.",
+      "motion": "The child raises a whole washed lime to her nose and sniffs it. The same child stays fully visible on the RIGHT side of the frame, facing LEFT. Very slow camera push-in, finishing on a clear readable frame.",
+      "guard": true,
+      "duration": 5
+    },
+    {
+      "id": "shot07",
+      "label": "清新强烈",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Macro shot in the SAME lime orchard at the same outdoor wooden table: whole lime beside subtle scent wisps, no face on fruit. No people, hands, faces or animals visible.",
+      "motion": "The whole lime sits still while faint scent wisps drift around it. Very slow camera push-in, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot08",
+      "label": "皮skin",
+      "sub_en": "skin",
+      "sub_cn": "皮",
+      "scene": "Close-up in the SAME lime orchard at the same outdoor wooden table: macro of green lime peel. No people, hands, faces or animals visible.",
+      "motion": "Close-up on the green lime peel as the camera creeps closer over the textured surface. Very slow camera push-in, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot09",
+      "label": "非常酸",
+      "sub_en": "The lime is very sour.",
+      "sub_cn": "青柠非常酸。",
+      "scene": "Macro shot in the SAME lime orchard at the same outdoor wooden table: lime wedges on a plate, child observing rather than biting. No people, hands, faces or animals visible.",
+      "motion": "Lime wedges rest on the plate, glistening; nothing else enters the frame. Very slow camera push-in, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot10",
+      "label": "挤青柠汁",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Macro shot in the SAME lime orchard at the same outdoor wooden table: lime already cut and squeezed by adult, no knife. No people, hands, faces or animals visible.",
+      "motion": "The already-cut lime rests on the table with its juice glistening; no knife is present. Very slow camera push-in, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot11",
+      "label": "青柠水",
+      "sub_en": "Add a little lime juice to water to make lime water.",
+      "sub_cn": "在水里加一点青柠汁，做成青柠水。",
+      "scene": "Close-up in the SAME lime orchard at the same outdoor wooden table: clear lime juice mixed with water in a glass. No people, hands, faces or animals visible.",
+      "motion": "Clear lime juice mixes with water in the glass, the liquid swirling gently. Very slow camera push-in, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot12",
+      "label": "青柠水",
+      "sub_en": "This is a glass of lime water.",
+      "sub_cn": "这是一杯青柠水。",
+      "scene": "Close-up in the SAME lime orchard at the same outdoor wooden table: a glass of lime water with a lime slice. No people, hands, faces or animals visible.",
+      "motion": "A glass of lime water with a lime slice sits on the table and the slice bobs slightly. Very slow camera push-in, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot13",
+      "label": "炎热天",
+      "sub_en": "It's very refreshing on a hot day.",
+      "sub_cn": "在炎热的日子里它非常清爽。",
+      "scene": "Close-up in the SAME lime orchard at the same outdoor wooden table: lime water on a shaded outdoor table in warm weather. No people, hands, faces or animals visible.",
+      "motion": "The glass of lime water stands on the shaded table as condensation forms on the glass. Very slow camera push-in, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot14",
+      "label": "非常清爽",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot in the SAME lime orchard at the same outdoor wooden table: child drinking diluted lime water from a glass. Exactly one recurring child from the reference, on RIGHT facing LEFT; no other people or animals.",
+      "motion": "The child drinks the diluted lime water and lowers the glass with a smile. The same child stays fully visible on the RIGHT side of the frame, facing LEFT. Very slow camera push-in, finishing on a clear readable frame.",
+      "guard": true,
+      "duration": 2
+    },
+    {
+      "id": "shot15",
+      "label": "做鱼用",
+      "sub_en": "We can also use lime juice when we cook fish or make salad.",
+      "sub_cn": "我们在做鱼或者做沙拉时也可以用青柠汁。",
+      "scene": "Close-up in the SAME lime orchard at the same outdoor wooden table: finished cooked fish with lime wedge on the side. No people, hands, faces or animals visible.",
+      "motion": "The finished cooked fish rests on the plate with a lime wedge at its side. Very slow camera push-in, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot16",
+      "label": "沙拉用",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up in the SAME lime orchard at the same outdoor wooden table: fresh salad with a little lime juice dressing. No people, hands, faces or animals visible.",
+      "motion": "The fresh salad sits in the bowl with a little lime dressing on top. Very slow camera push-in, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot17",
+      "label": "小朋友喝",
+      "sub_en": "The child enjoys diluted lime water.",
+      "sub_cn": "小朋友喝调淡的青柠水。",
+      "scene": "Medium shot in the SAME lime orchard at the same outdoor wooden table: child sipping diluted lime water. Exactly one recurring child from the reference, on RIGHT facing LEFT; no other people or animals.",
+      "motion": "The child sips the diluted lime water, then sets the glass down happily. The same child stays fully visible on the RIGHT side of the frame, facing LEFT. Very slow camera push-in, finishing on a clear readable frame.",
+      "guard": true,
+      "duration": 3
+    },
+    {
+      "id": "shot18",
+      "label": "温馨结尾",
+      "sub_en": "Is a lime sweet or very sour?",
+      "sub_cn": "青柠是甜的还是很酸的？",
+      "scene": "Wide shot in the SAME lime orchard: sunset lime orchard and child. Exactly one recurring child from the reference, on RIGHT facing LEFT; no other people or animals.",
+      "motion": "The camera pulls back over the lime orchard at sunset as the child stands quietly. The same child stays fully visible on the RIGHT side of the frame, facing LEFT. Very slow camera push-in, finishing on a clear readable frame.",
+      "guard": true,
+      "duration": 3
+    }
+  ]
+}

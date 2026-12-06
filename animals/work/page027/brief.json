@@ -1,0 +1,193 @@
+{
+  "title": "小狮子 Leo / Leo the Little Lion",
+  "page": "page027",
+  "source_poster": "pages/page027/page027.png",
+  "script": "pages/page027/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片轴线：草原深处（金合欢树 · 远山 · 水塘）恒在画面 LEFT，Leo 出发的那块大灰岩与灌木丛恒在画面 RIGHT。S01–S15 全片朝左运动（出场 → 展示身体 → 走草原 → 压低潜行 → 站上岩石吼叫）；S16 是全片唯一一次反向，用『原地转身』明确交代，之后朝右走回岩石下的树荫；S17–S20 承接 S16 的朝右方向（走进树荫 → 趴下 → 打盹 → 镜头拉远），不再反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm golden savanna sunlight, soft volumetric sunbeams, gentle rim light on the fur.",
+  "character": "Leo, a young lion cub: soft golden-brown fur with a paler cream belly, a small fluffy golden mane just beginning to grow around his head and neck, two small rounded ears, two big amber eyes with bright highlights, a cream muzzle with a small dark nose, four sturdy paws, and a long tail with a dark tuft at the tip. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.0,
+      "label": "非洲草原日出空镜 / 大远景平视",
+      "sub_en": "Today, let's talk about the lion.",
+      "sub_cn": "今天，让我们聊一聊狮子。",
+      "scene": "WIDE LANDSCAPE SHOT of the African savanna at golden sunrise: endless golden grassland fills the frame, a lone flat-topped acacia tree and low purple hills stand on the LEFT side of the frame, and a big smooth grey rock with dry bushes sits on the RIGHT side of the frame. Leo the little lion cub stands small in the centre of the frame in profile with his body FACING LEFT, his fluffy mane and the dark tuft of his tail ruffling in the warm morning wind. He is the only animal in the frame. Warm golden sunrise light from the LEFT, long soft shadows across the grass, clear warm sky.",
+      "motion": "The tall grass sways gently in the morning breeze, dust motes drift through the golden sunbeam, then the whole landscape settles still. Very slow smooth camera push-in over the empty grass. No animal enters the frame at any moment."
+    },
+    {
+      "id": "shot02",
+      "duration": 2.6,
+      "label": "Leo 出场站在岩石上 / 中景平视",
+      "sub_en": "This is a lion.",
+      "sub_cn": "这是一只狮子。",
+      "scene": "MEDIUM SHOT of Leo the young lion cub standing on top of the big smooth grey rock on the RIGHT side of the frame, his whole body in view and facing LEFT, small fluffy golden mane just growing around his head and neck, chest lifted, four sturdy paws planted on the stone, long tail hanging down the rock with its dark tuft. The wide golden savanna with the acacia tree stretches away on the LEFT side of the frame. Warm golden morning light from the LEFT, soft rim light on his fur.",
+      "motion": "Leo plants his four paws on the rock and holds still, lifts his head and turns it slowly towards the LEFT, then blinks once and settles into the pose. Only Leo moves."
+    },
+    {
+      "id": "shot03",
+      "duration": 3.82,
+      "label": "狮子宝宝自我介绍 / 面部特写",
+      "sub_en": "Look, there is a baby lion, we call it cub.",
+      "sub_cn": "看，那里有一只狮子宝宝，我们称它为狮子幼崽。",
+      "scene": "CLOSE-UP of Leo's head filling the centre of the frame, facing LEFT and turned slightly towards the camera: a small fluffy golden mane just growing around his head and neck, two small rounded ears pricked up, two big amber eyes with bright highlights, a cream muzzle with a small dark nose, whiskers catching the light. The blurred grey rock and dry bushes are on the RIGHT side of the frame, the golden savanna on the LEFT is out of focus. Warm golden rim light from the LEFT, shallow depth of field.",
+      "motion": "Leo tilts his head to one side, opens his mouth in a small happy cub sound, then closes it and blinks slowly. Only his head moves."
+    },
+    {
+      "id": "shot04",
+      "duration": 3.05,
+      "label": "两只耳朵两只眼睛 / 中近景平视",
+      "sub_en": "The lion has two ears, two eyes,",
+      "sub_cn": "狮子有两只耳朵、两只眼睛、",
+      "scene": "MEDIUM CLOSE of Leo's head and shoulders in the centre of the frame facing LEFT: two small rounded ears pricked forward with pale inner fur, two big amber eyes with bright highlights looking towards the LEFT, the small fluffy golden mane fluffing around his cheeks. The grey rock and dry bushes are on the RIGHT side of the frame, the golden savanna on the LEFT is softly blurred. Warm golden side light from the LEFT, shallow depth of field.",
+      "motion": "Leo swivels both ears forward one after the other, flicks his eyes towards the LEFT, then holds still and blinks. Only his ears, eyes and head move."
+    },
+    {
+      "id": "shot05",
+      "duration": 3.0,
+      "label": "鬃毛随风 / 中近景侧后方",
+      "sub_en": "a mane,",
+      "sub_cn": "鬃毛、",
+      "scene": "MEDIUM CLOSE from behind and to the side of Leo's head in the centre of the frame, his body facing LEFT: the small fluffy golden mane around his head and neck is lifted and parted by the wind, single golden strands catching the sunlight, the rest of his sturdy body soft and blurred below. The grey rock and bushes sit on the RIGHT side of the frame, the golden savanna on the LEFT is out of focus. Warm backlight from the LEFT, bright rim light through the mane.",
+      "motion": "A warm gust lifts the golden mane so the strands ripple and fall, Leo shakes his head once, then the mane settles back into place. Only the mane and his head move."
+    },
+    {
+      "id": "shot06",
+      "duration": 2.8,
+      "label": "四只强壮爪子 / 贴地近景",
+      "sub_en": "four strong paws",
+      "sub_cn": "四个强壮的爪子",
+      "scene": "GROUND-LEVEL SHOT low in the tall grass: Leo the little lion cub stands in the centre of the frame with his body FACING LEFT, his four sturdy rounded golden paws with dark claws planted wide on the sunlit grass in the lower half of the frame, his fluffy mane and head up in the upper left and his tail with its dark tuft curving out towards the RIGHT. Dry grass blades and a small grey stone are on the LEFT side of the frame, the blurred grey rock on the RIGHT. Warm golden light from the LEFT, very shallow depth of field.",
+      "motion": "Leo's front paws step forward once onto the grass and press down, his back paws shift to follow, then all four paws come to rest. Only the paws and legs move."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.6,
+      "label": "长尾巴 / 侧面近景",
+      "sub_en": "and a long tail.",
+      "sub_cn": "和一条长长的尾巴。",
+      "scene": "GROUND-LEVEL SIDE SHOT of Leo the little lion cub in the centre of the frame with his body FACING LEFT: his long golden tail with the dark tuft at its tip curves out low towards the RIGHT side of the frame and hangs over the tall grass, his round rump and two hind legs clearly in view at the left of the frame. The grey rock and bushes are on the RIGHT side of the frame, the golden savanna on the LEFT is blurred. Warm golden light from the LEFT, soft rim light along the fur.",
+      "motion": "The long tail lifts a little and swings slowly from side to side with the dark tuft trailing, then comes to rest and hangs still. Only the tail moves."
+    },
+    {
+      "id": "shot08",
+      "duration": 3.0,
+      "label": "棕色皮毛全身走 / 全身侧面",
+      "sub_en": "Lions are usually brown.",
+      "sub_cn": "狮子通常是棕色的。",
+      "scene": "FULL-BODY SIDE VIEW of Leo walking towards the LEFT across the sunlit grass in the centre of the frame, body facing LEFT: his golden-brown coat and paler cream belly glowing in the sun, the small fluffy mane lifting, four sturdy paws mid-step, long tail out behind him with the dark tuft. The big grey rock and dry bushes are on the RIGHT side of the frame, the wide savanna with the acacia tree on the LEFT. Warm golden light from the LEFT, soft shadow under his body.",
+      "motion": "Leo walks two easy steps towards the LEFT with his head level and his coat rippling in the light, then slows and stops with one paw still lifted. Camera holds steady."
+    },
+    {
+      "id": "shot09",
+      "duration": 2.4,
+      "label": "又大又强壮 / 低机位仰拍",
+      "sub_en": "They are big and strong animals.",
+      "sub_cn": "它们是体型庞大且强壮的动物。",
+      "scene": "LOW-ANGLE SHOT looking up at Leo standing on a low mound in the centre of the frame facing LEFT: chest puffed out, front legs straight and strong, small fluffy mane lifted, head high, long tail held out level behind him. The golden savanna with the acacia tree is on the LEFT side of the frame, the grey rock on the RIGHT. Warm golden sunlight from the LEFT, dramatic rim light along his chest and legs.",
+      "motion": "Leo pushes himself up as tall as he can on his front legs, lifts his head and holds the powerful pose, then breathes out once and stays still. No walking."
+    },
+    {
+      "id": "shot10",
+      "duration": 3.04,
+      "label": "猫科式伸懒腰 / 中景平视",
+      "sub_en": "Lions are one of the biggest cat-like animals.",
+      "sub_cn": "狮子是最大的类似猫科动物之一。",
+      "scene": "MEDIUM SHOT of Leo in the middle of a big cat stretch in the centre of the frame facing LEFT: front paws pushed far forward on the grass, chest low, back arched high, long tail lifted straight up, mouth open in a wide yawn, the small fluffy mane sticking up. The grey rock and bushes are on the RIGHT side of the frame, the savanna with the acacia tree on the LEFT. Warm golden light from the LEFT, soft shadow beneath him.",
+      "motion": "Leo stretches his front paws forward and arches his back high like a big cat, yawns with his mouth wide open, then pulls his paws back and sits up. Only his body moves."
+    },
+    {
+      "id": "shot11",
+      "duration": 2.81,
+      "label": "非洲草原大远景 / 大远景",
+      "sub_en": "They mainly live in the grasslands in Africa.",
+      "sub_cn": "它们主要生活在非洲的草原上。",
+      "scene": "WIDE LANDSCAPE SHOT of the African savanna in golden light: endless golden grassland with a lone flat-topped acacia tree and low purple hills on the LEFT side of the frame, a big smooth grey rock and dry bushes on the RIGHT side of the frame, and Leo standing small on the grass in the middle distance facing LEFT. Warm golden sunlight from the LEFT, long soft shadows and drifting dust in the light.",
+      "motion": "Leo stands still on the wide grassland with only his small fluffy mane lifting in the breeze while the grass sways in slow waves. Very slow camera drift to the left. Only the grass and his mane move."
+    },
+    {
+      "id": "shot12",
+      "duration": 4.49,
+      "label": "压低身体潜行 / 中景低机位",
+      "sub_en": "They eat wild boars, deer, cows and sheep.",
+      "sub_cn": "他们吃野猪、鹿、牛和羊。",
+      "scene": "MEDIUM SHOT from low in the tall grass of Leo crouched flat and stalking in the centre of the frame facing LEFT: belly almost touching the ground, shoulders hunched, hind legs drawn up ready, eyes locked forward towards the LEFT, ears flat, long tail held out low and straight behind him. Tall grass blades cross the foreground, the grey rock and bushes are on the RIGHT side of the frame, the savanna with the acacia tree on the LEFT. Warm golden light from the LEFT, sharp shallow focus on his face.",
+      "motion": "Leo sinks lower into the grass, slides one front paw forward and freezes with his eyes fixed ahead, then a single muscle twitch rolls through his shoulder. Camera creeps forward slowly."
+    },
+    {
+      "id": "shot13",
+      "duration": 3.05,
+      "label": "站上岩石王者姿态 / 低机位仰拍",
+      "sub_en": "Lions are one of the kings of the animal world.",
+      "sub_cn": "狮子是动物世界的王者之一。",
+      "scene": "LOW-ANGLE SHOT looking up at Leo standing tall on the flat grey rock on the RIGHT side of the frame facing LEFT: head high, chest out, the small fluffy mane glowing gold in the light, long tail hanging straight down the stone, his body rimmed with warm light. The golden savanna with the acacia tree is on the LEFT side of the frame, warm golden sunbeams from the LEFT flaring past his head.",
+      "motion": "Leo steps up onto the highest point of the rock, lifts his head and holds the regal pose while the wind moves his mane, then blinks once. Only Leo and the mane move."
+    },
+    {
+      "id": "shot14",
+      "duration": 2.82,
+      "label": "吼叫 / 面部特写",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "CLOSE-UP of Leo's head in the centre of the frame facing LEFT, mouth wide open mid-roar with small white teeth and a pink tongue showing, eyes narrowed, whiskers fanned forward, the small fluffy mane shaken up around his cheeks. The blurred grey rock is on the RIGHT side of the frame, the golden savanna on the LEFT. Warm golden backlight from the LEFT, dust sparkles in the air.",
+      "motion": "Leo opens his mouth wide and roars with his whole head pushing forward, the mane shaking, then closes his mouth and breathes out hard. Only his head and mane move."
+    },
+    {
+      "id": "shot15",
+      "duration": 2.8,
+      "label": "草原小跑 / 全身侧面跟移",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "FULL-BODY SIDE VIEW of Leo trotting towards the LEFT through the sunlit grass in the centre of the frame, body facing LEFT: head level and forward, four sturdy paws mid-run with a little motion blur, long tail bouncing behind him with the dark tuft up. The grey rock and bushes are far on the RIGHT side of the frame, the wide savanna with the acacia tree on the LEFT. Warm golden light from the LEFT, dust kicked up behind his paws.",
+      "motion": "Leo trots three light quick steps towards the LEFT with his tail bouncing, then slows to a walk. Camera tracks alongside him a little."
+    },
+    {
+      "id": "shot16",
+      "duration": 2.82,
+      "label": "转身往回走（唯一反向）/ 全身侧面",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "FULL-BODY SIDE VIEW of Leo in the centre of the frame just after turning around, his body now facing RIGHT with his long tail pointing towards the LEFT, one front paw lifted mid-step towards the grey rock on the RIGHT side of the frame, head up, small fluffy mane lifted. The golden savanna with the acacia tree is on the LEFT side of the frame. Warm late-afternoon light from the LEFT, his shadow stretching away to the left.",
+      "motion": "Leo turns on the spot so his head swings from left to right, then walks a few easy steps towards the rock on the right. Camera holds steady as the rock grows nearer."
+    },
+    {
+      "id": "shot17",
+      "duration": 2.82,
+      "label": "走进岩石下的树荫 / 中景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT of Leo arriving in the shade beside the big grey rock on the RIGHT side of the frame, his body facing RIGHT and his head turned a little back over his shoulder, small fluffy mane lifted, long tail relaxed. The rock and dry bushes fill the RIGHT side of the frame, the golden savanna with the acacia tree on the LEFT. Warm late-afternoon sunlight from the LEFT with long shadows across the grass.",
+      "motion": "Leo pads into the shade under the rock, stops and turns his head to glance back, then lowers his head towards the grass. Only Leo moves."
+    },
+    {
+      "id": "shot18",
+      "duration": 2.82,
+      "label": "趴下歇息 / 中近景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM CLOSE of Leo lying down in the shade on the grass beside the grey rock on the RIGHT side of the frame, body facing RIGHT, front paws stretched out in front of him, chin lowered onto his paws, eyes half closed, long tail curled loosely around his side, small fluffy mane fluffed out. The savanna on the LEFT side of the frame is blurred in golden light. Warm rim light from the LEFT on his mane.",
+      "motion": "Leo sinks down onto the grass, folds his front paws under his chin and lets out one long breath, then his eyes close halfway. Only his body moves."
+    },
+    {
+      "id": "shot19",
+      "duration": 2.82,
+      "label": "打盹 / 面部特写",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "CLOSE-UP of Leo's face resting on his paws in the shade in the centre of the frame facing RIGHT, both amber eyes fully closed, whiskers relaxed, small fluffy mane spread out on the grass, a single slow breath lifting his cheek fur. The grey rock is on the RIGHT side of the frame, the golden savanna on the LEFT is out of focus. Warm low sun from the LEFT, soft rim light along his fur.",
+      "motion": "Leo sleeps with only a slow rise and fall of his cheek fur and one tiny contented shuffle of his chin deeper onto his paws. No other movement."
+    },
+    {
+      "id": "shot20",
+      "duration": 2.82,
+      "label": "夕阳拉远收束 / 大远景拉远",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM CLOSE SHOT of the savanna at sunset: Leo the little lion cub lies curled asleep in the centre of the frame right beside the big grey rock with its dry bushes, his body FACING RIGHT, his head resting on his front paws and his tail curled over his nose, his golden fur glowing in the low orange light. Exactly one lion is in the frame - no second lion anywhere. The wide golden grassland and the lone acacia tree stretch away behind him on the LEFT side of the frame. Warm golden sunset light from the LEFT, long shadows across the grass.",
+      "motion": "Leo sleeps curled beside the rock with only a slow rise and fall of his back, then the camera drifts back a little and settles still. No other movement."
+    }
+  ]
+}

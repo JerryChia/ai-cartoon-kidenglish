@@ -1,0 +1,18 @@
+{
+ "subject": "excavator",
+ "sampled": [
+  "shot01",
+  "shot04",
+  "shot07",
+  "shot09",
+  "shot12",
+  "shot15",
+  "shot18"
+ ],
+ "same_vehicle": true,
+ "score": 9,
+ "issues": [
+  "图4中车身侧面的检修盖板被打开，露出了内部复杂的发动机结构，而其他图中该部位均为封闭的黄色外壳，属于状态差异而非车型差异。"
+ ],
+ "ok": true
+}

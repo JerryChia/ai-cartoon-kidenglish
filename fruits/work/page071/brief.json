@@ -1,0 +1,190 @@
+{
+  "title": "荔枝 / Lychee",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "lychee orchard and growing plants on LEFT; outdoor preparation table on RIGHT; child stays RIGHT and faces LEFT.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural sunlight, natural child-friendly colors, cinematic 16:9 frame. No text, no subtitles, no watermark.",
+  "character": "Exactly one recurring child from the reference image: about six years old, short dark brown bob haircut, round brown eyes, light yellow short-sleeve shirt, blue denim overalls, red canvas shoes. Consistent face, clothing and proportions. Fruit is realistic and never anthropomorphic.",
+  "shots": [
+    {
+      "id": "shot01",
+      "label": "开场",
+      "sub_en": "Today, let's talk about the lychee.",
+      "sub_cn": "今天，让我们来谈谈荔枝。",
+      "scene": "Wide shot in the SAME lychee orchard: red lychee clusters hanging from leafy branches. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot02",
+      "label": "出场",
+      "sub_en": "This is a lychee.",
+      "sub_cn": "这是一个荔枝。",
+      "scene": "Close-up in the SAME lychee orchard: one ripe red lychee on a branch. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot03",
+      "label": "红色外壳",
+      "sub_en": "Lychee has a red and bumpy shell.",
+      "sub_cn": "荔枝有一个红色且凹凸不平的外壳。",
+      "scene": "Close-up in the SAME lychee orchard at the same outdoor wooden table: close texture of red bumpy lychee shell. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot04",
+      "label": "凹凸不平",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Macro shot in the SAME lychee orchard at the same outdoor wooden table: macro detail of bumpy red lychee skin. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot05",
+      "label": "非常可爱",
+      "sub_en": "They look very cute.",
+      "sub_cn": "它们看起来非常可爱。",
+      "scene": "Close-up in the SAME lychee orchard: round lychee cluster beside leaves. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot06",
+      "label": "挂在树上",
+      "sub_en": "These are some lychees hanging on the tree. Lychees grow on the tree.",
+      "sub_cn": "这些是一些挂在树上的荔枝。荔枝长在树上。",
+      "scene": "Macro shot in the SAME lychee orchard: lychee-laden tree in the orchard. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot07",
+      "label": "摘荔枝",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Macro shot in the SAME lychee orchard at the same outdoor wooden table: one harvested lychee in a basket below the tree. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot08",
+      "label": "剥壳",
+      "sub_en": "Peel off the shell, you will see a white flesh inside.",
+      "sub_cn": "剥开壳，你会看到里面白色的果肉。",
+      "scene": "Close-up in the SAME lychee orchard at the same outdoor wooden table: already peeled lychee on a plate, shell beside it. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot09",
+      "label": "白色果肉",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Macro shot in the SAME lychee orchard at the same outdoor wooden table: translucent white lychee flesh on the plate. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot10",
+      "label": "咬一口",
+      "sub_en": "Enjoy the lychee flesh without the pit.",
+      "sub_cn": "去掉果核后享用荔枝果肉。",
+      "scene": "Macro shot in the SAME lychee orchard at the same outdoor wooden table: prepared pitted lychee pieces ready to taste. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot11",
+      "label": "甜又多汁",
+      "sub_en": "Take a bite, it is very sweet and juicy.",
+      "sub_cn": "咬一口，它非常甜且多汁。",
+      "scene": "Medium shot in the SAME lychee orchard at the same outdoor wooden table: child tasting one pitted lychee piece. Exactly one recurring child from the reference, on RIGHT facing LEFT; no other people or animals.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": true,
+      "duration": 5
+    },
+    {
+      "id": "shot12",
+      "label": "里面有核",
+      "sub_en": "Lychee has a pit inside.",
+      "sub_cn": "荔枝里面有一个核。",
+      "scene": "Close-up in the SAME lychee orchard at the same outdoor wooden table: lychee half revealing a large glossy brown pit, away from flesh. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot13",
+      "label": "吐出来",
+      "sub_en": "Put the pit aside before eating.",
+      "sub_cn": "吃之前先把果核放到一边。",
+      "scene": "Close-up in the SAME lychee orchard at the same outdoor wooden table: pit resting separately from edible flesh on two dishes. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot14",
+      "label": "做果汁",
+      "sub_en": "Sometimes, you can make lychee juice to drink.",
+      "sub_cn": "有时候，你可以制作荔枝汁来喝。",
+      "scene": "Close-up in the SAME lychee orchard at the same outdoor wooden table: a cup of prepared lychee juice, no blender or appliance. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 4
+    },
+    {
+      "id": "shot15",
+      "label": "荔枝汁",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up in the SAME lychee orchard at the same outdoor wooden table: clear lychee juice in a small cup. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot16",
+      "label": "小朋友喝",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot in the SAME lychee orchard at the same outdoor wooden table: child sipping prepared lychee juice from the cup. Exactly one recurring child from the reference, on RIGHT facing LEFT; no other people or animals.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": true,
+      "duration": 2
+    },
+    {
+      "id": "shot17",
+      "label": "分享荔枝",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot in the SAME lychee orchard at the same outdoor wooden table: child showing a plate of pitted lychee pieces. Exactly one recurring child from the reference, on RIGHT facing LEFT; no other people or animals.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": true,
+      "duration": 2
+    },
+    {
+      "id": "shot18",
+      "label": "温馨结尾",
+      "sub_en": "Can you find the little pit inside a lychee?",
+      "sub_cn": "你能找到荔枝里面的小核吗？",
+      "scene": "Wide shot in the SAME lychee orchard: sunset orchard with lychee clusters and child safely under clear sky. Exactly one recurring child from the reference, on RIGHT facing LEFT; no other people or animals.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": true,
+      "duration": 5
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "title": "椰子 / Coconut",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "coconut grove and growing plants on LEFT; outdoor preparation table on RIGHT; child stays RIGHT and faces LEFT.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural sunlight, natural child-friendly colors, cinematic 16:9 frame. No text, no subtitles, no watermark.",
+  "character": "Exactly one recurring child from the reference image: about six years old, short dark brown bob haircut, round brown eyes, light yellow short-sleeve shirt, blue denim overalls, red canvas shoes. Consistent face, clothing and proportions. Fruit is realistic and never anthropomorphic.",
+  "shots": [
+    {
+      "id": "shot01",
+      "label": "开场",
+      "sub_en": "Today, let's talk about the coconut.",
+      "sub_cn": "今天，让我们来谈谈椰子。",
+      "scene": "Wide shot in the SAME coconut grove: coconuts high in tall palms above a clear empty ground. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot02",
+      "label": "出场",
+      "sub_en": "A coconut is a big and round fruit.",
+      "sub_cn": "椰子是一种又大又圆的水果。",
+      "scene": "Close-up in the SAME coconut grove: one harvested brown coconut resting safely on a low table. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot03",
+      "label": "又大又圆",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up in the SAME coconut grove at the same outdoor wooden table: round coconut beside an apple for size. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot04",
+      "label": "热带生长",
+      "sub_en": "Coconuts grow on tall coconut trees in tropical regions.",
+      "sub_cn": "椰子生长在热带地区高高的椰子树上。",
+      "scene": "Macro shot in the SAME coconut grove at the same outdoor wooden table: tall coconut palms in a warm tropical grove, no people underneath. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot05",
+      "label": "坚硬棕色壳",
+      "sub_en": "It has a hard, brown shell on the outside.",
+      "sub_cn": "它的外面有一层坚硬的棕色外壳。",
+      "scene": "Close-up in the SAME coconut grove: macro of rough hard brown coconut shell. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot06",
+      "label": "叶子leaf",
+      "sub_en": "leaf",
+      "sub_cn": "叶子",
+      "scene": "Macro shot in the SAME coconut grove: close-up of long green coconut palm leaf. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot07",
+      "label": "摘椰子",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Macro shot in the SAME coconut grove at the same outdoor wooden table: harvested coconut safely in a basket, adult harvest offscreen. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot08",
+      "label": "敲开外壳",
+      "sub_en": "An adult can open the hard shell.",
+      "sub_cn": "大人可以打开坚硬的椰壳。",
+      "scene": "Close-up in the SAME coconut grove at the same outdoor wooden table: coconut already opened by an adult, no hammer or tools. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot09",
+      "label": "白色果肉",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Macro shot in the SAME coconut grove at the same outdoor wooden table: white coconut flesh lining opened shell. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot10",
+      "label": "果肉flesh",
+      "sub_en": "flesh",
+      "sub_cn": "果肉",
+      "scene": "Macro shot in the SAME coconut grove at the same outdoor wooden table: macro detail of white coconut flesh in shell. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot11",
+      "label": "香甜可生吃",
+      "sub_en": "The white coconut flesh has a pleasant taste.",
+      "sub_cn": "白色椰肉味道很好。",
+      "scene": "Close-up in the SAME coconut grove at the same outdoor wooden table: prepared white coconut pieces on a plate. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 4
+    },
+    {
+      "id": "shot12",
+      "label": "椰子水",
+      "sub_en": "There's also a clear liquid inside the coconut called coconut water.",
+      "sub_cn": "椰子里面还有一种清澈的液体，叫做椰子水。",
+      "scene": "Close-up in the SAME coconut grove at the same outdoor wooden table: clear coconut water already poured into a cup. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in on the glass of clear coconut water beside the halved coconut on the table; the liquid stays still and clear; finish on a clear readable view.",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot13",
+      "label": "coconut water",
+      "sub_en": "coconut water",
+      "sub_cn": "椰子水",
+      "scene": "Close-up in the SAME coconut grove at the same outdoor wooden table: cup of clear coconut water on the table. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot14",
+      "label": "喝椰子水",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot in the SAME coconut grove at the same outdoor wooden table: child drinking coconut water from a clean cup. Exactly one recurring child from the reference, on RIGHT facing LEFT; no other people or animals.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": true,
+      "duration": 2
+    },
+    {
+      "id": "shot15",
+      "label": "非常甜",
+      "sub_en": "Coconut water can taste mildly sweet.",
+      "sub_cn": "椰子水可能有淡淡的甜味。",
+      "scene": "Medium shot in the SAME coconut grove at the same outdoor wooden table: child smiling at mildly sweet coconut water. Exactly one recurring child from the reference, on RIGHT facing LEFT; no other people or animals.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": true,
+      "duration": 3
+    },
+    {
+      "id": "shot16",
+      "label": "分享椰子",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up in the SAME coconut grove at the same outdoor wooden table: prepared coconut pieces and cups for sharing. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot17",
+      "label": "小朋友喝",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot in the SAME coconut grove at the same outdoor wooden table: child drinking from a cup under a shaded canopy, far from palms. Exactly one recurring child from the reference, on RIGHT facing LEFT; no other people or animals.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": true,
+      "duration": 2
+    },
+    {
+      "id": "shot18",
+      "label": "温馨结尾",
+      "sub_en": "Where do coconuts grow?",
+      "sub_cn": "椰子长在哪里？",
+      "scene": "Wide shot in the SAME coconut grove: sunset coconut grove, child safely at a distant table. Exactly one recurring child from the reference, on RIGHT facing LEFT; no other people or animals.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": true,
+      "duration": 3
+    }
+  ]
+}

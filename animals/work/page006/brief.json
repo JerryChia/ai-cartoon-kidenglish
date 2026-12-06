@@ -1,0 +1,202 @@
+{
+  "title": "小火烈鸟菲菲 / Fifi the Flamingo",
+  "page": "page006",
+  "source_poster": "pages/page006/page006.png",
+  "script": "pages/page006/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片锁定：开阔浅水湖面 / 远处沙洲与巢丘群 / 落日恒在画面左侧，近岸浅滩、芦苇丛与沙地恒在右侧。Fifi 全片朝左（面向开阔水面与落日）。唯一例外镜是 S13（成群镜）：身体仍朝左，只把头转向右看一眼近岸芦苇，再转回左，用「转头」明确交代，不算身体反向；S14 踩水起飞同样由右向左，与主轴一致。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm golden sunset light over the shallow lagoon, soft volumetric sunbeams, gentle rim light on the feathers.",
+  "character": "Fifi, a graceful flamingo: soft pink-to-coral gradient feathers, a very long S-curved neck, a curved black-tipped beak, big round dark eyes, long elegant wing feathers, and two very long thin pink legs with webbed feet. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.4,
+      "label": "浅湖落日大远景 · 水中孤影 / 大远景低机位缓推",
+      "sub_en": "Today, let's talk about the flamingo.",
+      "sub_cn": "今天，让我们聊一聊火烈鸟。",
+      "scene": "A wide establishing shot of a calm shallow lagoon at sunset: the open water and the low sun fill the LEFT side of the frame with a broad golden reflection, a distant sandbar with a row of low mud nest mounds and tall reeds lies far on the LEFT, and the near shore with pale wet sand, grass tufts and reeds fills the RIGHT side of the frame. Fifi, a single tall flamingo, stands far away in the shallow water in the centre of the frame on one long thin leg, body facing LEFT, seen small against the glow. Warm golden sunset light, still water, soft haze. Wide low-angle composition.",
+      "motion": "Fifi stands perfectly still on one leg in the shallows, then slowly turns its head a little further towards the open water on the left of the frame. The water surface ripples gently and the sun reflection shivers. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot02",
+      "duration": 2.8,
+      "label": "从羽毛里抬起头转向镜头 / 中景平视",
+      "sub_en": "This is a flamingo.",
+      "sub_cn": "这是一只火烈鸟。",
+      "scene": "Shallow lagoon at sunset: open water and the low sun on the LEFT of the frame, the near shore with pale wet sand and reeds on the RIGHT. Medium eye-level shot: Fifi stands on two long thin pink legs in the shallow water in the centre of the frame, its body angled towards the LEFT and its head turned back towards the camera, very long S-curved neck, curved black-tipped beak, soft pink-to-coral gradient feathers, one big round dark eye. Warm golden rim light along the neck, ripples at its feet.",
+      "motion": "Fifi lifts its head out of its shoulder feathers, swings its long neck around towards the camera and blinks, then settles still with its neck held in a loose S. Gentle camera follow on the head."
+    },
+    {
+      "id": "shot03",
+      "duration": 2.4,
+      "label": "仰拍凸显高大 / 低机位仰拍",
+      "sub_en": "It is a big bird.",
+      "sub_cn": "它是一只很大的鸟。",
+      "scene": "Low-angle shot looking up: Fifi stands in the shallow water in the centre of the frame with its body facing LEFT and its very long neck rising almost vertically, the small head high near the top of the frame, so that it towers over the frame. The open water and the low sun are on the LEFT of the frame, the near shore with pale sand and reeds is on the RIGHT. Warm sunset backlight makes the pink feathers glow translucent. Tall vertical composition, full body in frame.",
+      "motion": "Fifi stretches its long neck straight up to its full height and holds it, then lowers its head a fraction and looks down towards the LEFT of the frame. Only the neck and head move."
+    },
+    {
+      "id": "shot04",
+      "duration": 2.6,
+      "label": "浅水没过小腿 / 中景侧视水线机位",
+      "sub_en": "They live near shallow water.",
+      "sub_cn": "它们生活在浅水区附近。",
+      "scene": "Shallow lagoon at sunset: open water on the LEFT of the frame, the near shore with pale sand and reeds on the RIGHT. Medium side shot at water level: Fifi stands in the centre of the frame facing LEFT with its two long thin pink legs deep in the water so the waterline cuts across them about mid-shin, tiny ripples lapping around the legs, its S-curved neck relaxed, its reflection broken in the shallow water and the sandy bottom clearly visible through it. Warm golden light from the LEFT of the frame.",
+      "motion": "Fifi stands still in the shallows, then shifts its weight and lifts one foot slightly so the waterline ripples around the leg, then puts the foot back down. Ripples spread slowly."
+    },
+    {
+      "id": "shot05",
+      "duration": 2.6,
+      "label": "池塘 · 湖泊 · 海洋三层景深 / 大远景横摇",
+      "sub_en": "They like lakes, ponds and oceans.",
+      "sub_cn": "它们喜欢湖泊、池塘和海洋。",
+      "scene": "A layered wide lagoon view: in the foreground of the frame a small reed-fringed pond with lily pads sits on the RIGHT, behind it a broad calm lake stretches across the centre of the frame, and far away on the LEFT the open water runs out to a hazy sea horizon under the setting sun. Fifi stands in the foreground shallow water in the centre of the frame on one long thin leg, body facing LEFT, small against the wide landscape. Warm golden sunset light, layered haze. Wide high-angle composition.",
+      "motion": "Fifi stands still and turns its head slowly from the pond on the right towards the far sea horizon on the left, then holds its gaze out to the left of the frame. The camera pans slowly from the right of the frame towards the left across the layers of water."
+    },
+    {
+      "id": "shot06",
+      "duration": 2.4,
+      "label": "弯喙特写 / 微距侧脸",
+      "sub_en": "The flamingo has one curved bill,",
+      "sub_cn": "火烈鸟有一个弯曲的喙，",
+      "scene": "EXTREME MACRO CLOSE-UP with very shallow depth of field: Fifi's curved beak fills the centre of the frame in side profile, pale pink at the base and dipping sharply down to a glossy black tip, fine ridges along the bill catching the light, a sliver of soft coral-pink face feathers and one big round dark eye at the LEFT edge of the frame. The open water and sunset glow are on the LEFT of the frame, blurred reeds on the RIGHT. No full body, no legs in frame.",
+      "motion": "Fifi opens its curved bill a little, the tip of its dark tongue appears briefly between the mandibles, then the bill closes and the tip settles down. Only the bill moves."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.2,
+      "label": "S 形长颈 / 中近景侧视",
+      "sub_en": "one long neck,",
+      "sub_cn": "一个长脖子，",
+      "scene": "Shallow lagoon at sunset: open water and the low sun on the LEFT of the frame, the near shore with reeds on the RIGHT. Medium close-up side view: Fifi's very long neck fills the centre of the frame in a graceful S curve, rising from the soft coral-pink shoulders at the bottom of the frame and bending forward towards the LEFT of the frame, the small head low at the LEFT of the frame, soft pink-to-coral feathers with a soft sheen along the curve. Warm golden backlight from the LEFT of the frame. Neck and shoulders only.",
+      "motion": "Fifi's long neck uncoils slowly upward, straightens, then bends forward and down into a deeper S curve towards the left of the frame. Only the neck moves."
+    },
+    {
+      "id": "shot08",
+      "duration": 2.4,
+      "label": "双翼半展 / 中景侧后方",
+      "sub_en": "two wings,",
+      "sub_cn": "两个翅膀，",
+      "scene": "Shallow lagoon at sunset: open water and the low sun on the LEFT of the frame, reeds on the RIGHT. Medium shot from behind and to the side: Fifi stands in the shallow water in the centre of the frame facing LEFT with both long elegant wings lifted and half spread, the near wing sweeping up towards the top-RIGHT of the frame and the far wing opening out to the LEFT, deep coral-pink flight feathers with black tips catching the sunset light, long pink legs in the water below. Warm rim light from the LEFT of the frame.",
+      "motion": "Fifi lifts both wings, opens them half way so the deep coral flight feathers fan out, gives them two slow flaps, then folds them back down along its body."
+    },
+    {
+      "id": "shot09",
+      "duration": 2.2,
+      "label": "羽毛质感特写 / 微距侧后方",
+      "sub_en": "pink feathers,",
+      "sub_cn": "粉色的羽毛，",
+      "scene": "Extreme CLOSE-UP with very shallow depth of field: a patch of Fifi's soft pink-to-coral feathers fills the centre of the frame, fine overlapping feather barbs with a soft glossy sheen, a gradient from deep coral at the lower RIGHT of the frame to pale pink at the upper LEFT, a few downy feathers lifting at the edge. The sunset glow comes from the LEFT of the frame, blurred water on the RIGHT. Feathers only - no head, no legs, no full body.",
+      "motion": "Fifi ruffles the feathers along its flank so the barbs separate and lift, the pink sheen shifts across the surface, then the feathers settle back flat and smooth. Only the feather surface moves."
+    },
+    {
+      "id": "shot10",
+      "duration": 2.2,
+      "label": "两条长腿特写 / 低机位侧视水线",
+      "sub_en": "two long legs",
+      "sub_cn": "两条长腿",
+      "scene": "Low side shot at water level: Fifi's two very long thin pink legs stand in the shallow water in the centre of the frame, the knee joints slightly thicker, the waterline cutting across the shins, a second pair of legs mirrored in the reflection below. The open water and the low sun are on the LEFT of the frame, the near shore with pale sand on the RIGHT. Warm sunset light on the wet pink skin. Legs only - no head, no wings.",
+      "motion": "Fifi shifts its weight from one long leg to the other, lifting one thin leg out of the water and setting it down again, ripples spreading, then it stands still. Only the legs move."
+    },
+    {
+      "id": "shot11",
+      "duration": 2.6,
+      "label": "带蹼的脚特写（水下）/ 水下微距",
+      "sub_en": "and two webbed feet.",
+      "sub_cn": "和两个有蹼的脚。",
+      "scene": "UNDERWATER MACRO CLOSE-UP: Fifi's two large webbed pink feet rest on the sandy lagoon bottom in the centre of the frame, the toes joined by broad translucent webbing clearly visible, sand grains and a few small pebbles around them, soft green-blue underwater light. The open water and the sun shaft from above come from the LEFT of the frame, the near-shore shadow on the RIGHT. Warm sunset light filters down. Feet and lower legs only - no body, no head.",
+      "motion": "Fifi's webbed toes spread wide and then close as the foot presses into the sand, a small puff of sand rising, then the second foot shifts and the webbing fans out again. Only the feet move."
+    },
+    {
+      "id": "shot12",
+      "duration": 2.4,
+      "label": "全身侧视 · 比芦苇还高 / 中远景侧视",
+      "sub_en": "Flamingos are pink and tall.",
+      "sub_cn": "火烈鸟是粉色的而且很高。",
+      "scene": "Shallow lagoon at sunset: open water and the low sun on the LEFT of the frame, a stand of tall reeds on the RIGHT of the frame. Medium-wide side shot: Fifi stands upright in the shallow water in the centre of the frame facing LEFT, its whole body in frame and its head clearly above the tops of the tall reeds on the right, soft pink-to-coral feathers glowing in the sunset, very long S-curved neck, long thin legs. Tall vertical framing that makes it tower over the reeds. Warm golden light from the LEFT of the frame.",
+      "motion": "Fifi draws itself up to full height, stretches its long neck straight up and holds it so its head rises clearly above the reeds on the right, then lowers its head slightly and relaxes. Only the neck and stance change."
+    },
+    {
+      "id": "shot13",
+      "duration": 3.0,
+      "label": "空巢丘与脚印暗示成群 / 大远景 —— 唯一例外镜（转头）",
+      "sub_en": "They live together in big groups.",
+      "sub_cn": "它们成群结队地生活在一起。",
+      "scene": "A wide view of the lagoon sandbar at sunset: a long row of low round mud nest mounds sits along the sandbar on the LEFT of the frame, each mound with a shallow bowl on top, and a dense field of thin three-toed footprints covers the wet sand beside them; the near shore with pale sand and reeds is on the RIGHT of the frame. Fifi stands alone on the sandbar in the centre of the frame on two long legs, body facing LEFT, looking towards the row of empty nest mounds. Warm golden sunset light, long shadows. No other animal anywhere in the frame.",
+      "motion": "Fifi turns its head to the left to look along the row of nest mounds, then turns its head to the right towards the reeds on the near shore, then turns its head back to the left and holds still. Only the head turns - the body stays facing left."
+    },
+    {
+      "id": "shot14",
+      "duration": 2.8,
+      "label": "踩水起飞 / 侧面同速跟拍",
+      "sub_en": "They can swim and fly.",
+      "sub_cn": "它们会游泳和飞翔。",
+      "scene": "Shallow lagoon at sunset: open water and the low sun on the LEFT of the frame, the near shore on the RIGHT. Side shot at water level: Fifi is caught in the centre of the frame with its body facing LEFT, both long wings raised high and half spread, its two webbed feet slapping the water surface in a run, a fan of white spray thrown up behind it, its neck stretched forward, water droplets on its pink feathers. Warm backlight from the LEFT of the frame, bright sun flare on the water.",
+      "motion": "Fifi beats both wings down hard, runs across the water surface towards the left of the frame with its webbed feet slapping the surface, lifts off the water into the air, then levels out and glides forward towards the left with its long legs trailing. Camera tracks alongside at the same speed."
+    },
+    {
+      "id": "shot15",
+      "duration": 2.6,
+      "label": "单腿站立休息 / 中景侧视",
+      "sub_en": "They stand on one leg to rest.",
+      "sub_cn": "它们单腿站立休息。",
+      "scene": "Shallow lagoon at sunset: open water and the low sun on the LEFT of the frame, the near shore with reeds on the RIGHT. Medium side shot: Fifi stands in the shallow water in the centre of the frame facing LEFT on ONE long thin leg only, the other leg folded up and tucked into its belly feathers, its very long neck coiled back and its head resting down against its shoulder feathers, big round dark eye half closed and relaxed. Warm golden rim light along the neck, gentle ripples. One leg planted in the water, one leg tucked.",
+      "motion": "Fifi lowers its head down and tucks it back into the shoulder feathers, folds one long leg up into its belly, closes its eyes half way, then settles perfectly still on the single leg with only a slow breathing sway of the body."
+    },
+    {
+      "id": "shot16",
+      "duration": 2.8,
+      "label": "双腿站立 · 低头入水进食 / 中景侧视",
+      "sub_en": "They stand on two legs to eat.",
+      "sub_cn": "它们用两条腿站立进食。",
+      "scene": "Shallow lagoon at sunset: open water and the low sun on the LEFT of the frame, the near shore with reeds on the RIGHT. Medium side shot: Fifi stands in the shallow water in the centre of the frame on BOTH long thin legs planted apart, body facing LEFT, its long neck bent right down and its head upside down in the water so only the top of the neck is above the surface, the curved black-tipped bill down in the water, a small ring of ripples around the neck. Warm golden light from the LEFT of the frame, clear shallow water. Both legs planted.",
+      "motion": "Fifi straightens up from its rest onto both long legs, then bends its neck right down and pushes its head upside down into the water, the surface rippling around the neck, and holds there. Only the neck and head move."
+    },
+    {
+      "id": "shot17",
+      "duration": 3.0,
+      "label": "水中滤食（食物留在画外 / 不可辨）/ 侧面特写",
+      "sub_en": "They love to eat snails, plants, fish and shrimps.",
+      "sub_cn": "它们喜欢吃蜗牛、植物、鱼和虾。",
+      "scene": "Side close-up at water level: Fifi's long neck comes down into the shallow water in the centre of the frame, head upside down below the surface, its curved black-tipped bill sweeping sideways through the soft mud with only a blur of stirred silt and a few waterweed stalks and two empty pale snail shells lying on the sand beside it. The open water and the low sun are on the LEFT of the frame, the near shore on the RIGHT. Warm golden light from the LEFT of the frame, clear shallow water. No fish, no shrimps, no other animal anywhere in the frame.",
+      "motion": "Fifi's bill sweeps from side to side through the silt in a wide arc, stirring up a small cloud of mud, the bill opening and closing as it filters, then the head lifts a little and the neck begins to rise. Only the neck, head and bill move."
+    },
+    {
+      "id": "shot18",
+      "duration": 3.0,
+      "label": "抬头吞咽 · 脖子回到 S 形 / 中近景（无字幕）",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Shallow lagoon at sunset: open water and the low sun on the LEFT of the frame, the near shore with reeds on the RIGHT. Medium close-up: Fifi stands on both long legs in the centre of the frame facing LEFT with its head up and its long neck back in a loose S curve, the curved bill closed with a bead of water dripping from the black tip, throat rippling as it swallows, big round dark eye half closed and content, soft pink feathers beaded with water. Warm golden backlight from the LEFT of the frame.",
+      "motion": "Fifi lifts its head clear of the water, swallows twice with its throat rippling, shakes a few water drops off its bill, then coils its long neck back into a relaxed S and settles."
+    },
+    {
+      "id": "shot19",
+      "duration": 3.0,
+      "label": "浅水中优雅走两步 / 侧面平移跟拍（无字幕）",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Shallow lagoon at sunset: open water and the low sun on the LEFT of the frame, the near shore with pale sand and reeds on the RIGHT. Full-body side view: Fifi walks through the shallow water in the centre of the frame facing LEFT, one long thin leg lifted and swinging forward mid-step with the webbed foot dangling, neck held in a graceful S, body upright, a small V-shaped wake trailing behind it on the water. Warm golden rim light, long reflection. Side panning shot at water level.",
+      "motion": "Fifi takes two slow elegant steps towards the left of the frame through the shallow water with its long legs swinging high, the water rippling into a small V-wake behind it, then it slows down and stops. Camera pans alongside."
+    },
+    {
+      "id": "shot20",
+      "duration": 3.4,
+      "label": "夕阳下舒展双翼 / 中景缓推（无字幕）",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Shallow lagoon in late golden light: open water and the setting sun on the LEFT of the frame, the near shore with reeds on the RIGHT. Medium shot: Fifi stands in the shallow water in the centre of the frame facing LEFT with both long wings lifted and spread wide in a slow stretch, the deep coral-pink flight feathers fanned out and glowing translucent against the sun on the LEFT, neck relaxed in an S, both long legs planted. Warm golden backlight, still water, no other creature anywhere in the frame.",
+      "motion": "Fifi lifts both wings slowly up and spreads them wide in a long stretch, holds the pose with the sunset light shining through the feathers, then folds them back down along its body and settles still. Very slow camera push-in."
+    },
+    {
+      "id": "shot21",
+      "duration": 3.2,
+      "label": "单腿立在夕阳水面 · 镜头拉远 / 缓慢拉远",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "A wide lagoon view at sunset: the open water and the low sun fill the LEFT of the frame with a broad golden reflection, a distant sandbar with a row of low mud nest mounds lies far on the LEFT, and the near shore with pale wet sand and reeds fills the RIGHT of the frame. Fifi stands small in the shallow water in the centre of the frame on ONE long thin leg, neck coiled back and head resting on its shoulder feathers, body facing LEFT, its pink reflection stretched across the still water. Warm amber sunset light, soft haze. Wide low-angle composition.",
+      "motion": "Fifi folds one long leg up, tucks its head back into its shoulder feathers and holds perfectly still, breathing slowly, and the camera slowly pulls back to reveal the whole quiet lagoon. No other movement."
+    }
+  ]
+}

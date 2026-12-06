@@ -1,0 +1,193 @@
+{
+  "title": "小孔雀 Peaky / Peaky the Peacock",
+  "page": "page031",
+  "source_poster": "pages/page031/page031.png",
+  "script": "pages/page031/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片轴线：花园深处的花丛与木栅栏（含谷粒石盆与食物）恒在画面 LEFT，开阔草地上的草窝与落日方向恒在画面 RIGHT。S01–S16 全片朝左（出场 → 逐部位展示 → 长尾斑点 → 抖尾蓄势 → 开屏 → 开屏定住 → 收屏 → 棕色飞羽 → 短距低飞 → 啄食 → 咽下抬头）；S17 是全片唯一一次反向，用『原地转身』明确交代，之后朝右走向草窝；S18–S20 承接 S17 的朝右方向（走到草窝旁 → 卧下歇息 → 夕阳拉远），不再反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm golden morning sunlight in a leafy garden, dappled light through the blossom, soft rim light on the feathers.",
+  "character": "Peaky, a young male peacock (a male peafowl): a slender upright bird with a glossy royal-blue neck and chest, a fan-shaped crest of thin blue-tipped quills on top of his head, a short sharp grey beak, large dark eyes with pale eye-patches, two wings with warm brown finely barred flight feathers under glossy blue-green coverts, two long grey legs with three forward toes and one back toe, and one long sweeping train of green-and-gold feathers covered with blue and green eye-spots. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.0,
+      "label": "花园晨光出场 / 大远景平视缓慢推近",
+      "sub_en": "Today, let's talk about the peacock.",
+      "sub_cn": "今天，让我们聊一聊孔雀。",
+      "scene": "WIDE LANDSCAPE SHOT of a sunny walled garden in warm morning light: a flower bed full of pink and white blossom with a low wooden fence and a shallow stone dish of grain stand on the LEFT side of the frame, and the open lawn with a hollow grass nest and the far garden gate stretch away on the RIGHT side of the frame. Peaky the little peacock stands small in the centre of the frame in profile with his body FACING LEFT, his blue neck and long train catching the first light. He is the only animal in the frame. Warm golden morning sunlight from the LEFT, long soft shadows across the grass.",
+      "motion": "Petals and a few leaves drift down through the light, Peaky stands still with only his crest quills swaying in the breeze, then the garden settles. Very slow camera push-in. No other animal enters the frame at any moment."
+    },
+    {
+      "id": "shot02",
+      "duration": 2.8,
+      "label": "自我介绍 · 抬头挺冠 / 中景平视",
+      "sub_en": "This is a male peafowl; we call it peacock.",
+      "sub_cn": "这是一只雄性的孔雀，我们称之为雄孔雀。",
+      "scene": "MEDIUM SHOT of Peaky the peacock standing on the lawn in the centre of the frame with his body FACING LEFT and his head turned slightly towards the camera: glossy royal-blue neck and chest, a fan-shaped crest of thin blue-tipped quills on his head, large dark eyes with pale patches, a short sharp grey beak, and his long green-and-gold train folded down and trailing behind him to the RIGHT. The flower bed with the wooden fence is on the LEFT side of the frame, the open lawn with the grass nest on the RIGHT. Warm golden morning light from the LEFT, soft rim light along his neck.",
+      "motion": "Peaky lifts his head, straightens up on his two grey legs and fans his crest quills wide, then holds the pose. Only Peaky moves."
+    },
+    {
+      "id": "shot03",
+      "duration": 2.6,
+      "label": "尖锐的喙 / 头部近景",
+      "sub_en": "The peacock has a sharp beak,",
+      "sub_cn": "雄孔雀有一个尖锐的喙、",
+      "scene": "CLOSE-UP of the peacock's head and short sharp grey beak in the centre of the frame FACING LEFT: the whole head and the beak fill the frame, the glossy royal-blue neck feathers below and the thin blue-tipped crest above are in frame, while the body, legs, wings and train are out of the shot. The flower bed is a soft blur on the LEFT side of the frame, the lawn on the RIGHT. Warm golden side light from the LEFT, very shallow depth of field.",
+      "motion": "The head turns a little and the beak opens slightly then snaps shut once, then the head settles and holds still."
+    },
+    {
+      "id": "shot04",
+      "duration": 2.6,
+      "label": "头顶羽冠 / 微距极特写逆光",
+      "sub_en": "a crest,",
+      "sub_cn": "一个羽冠、",
+      "scene": "EXTREME MACRO CLOSE-UP of the peacock's fan-shaped crest in the upper centre of the frame with the head FACING LEFT: the thin blue-tipped quills spread upward, only the crest quills and the top of the blue head are in frame, no eyes, no beak, no body. The blurred flower bed is on the LEFT side of the frame, the blurred lawn on the RIGHT. Warm golden backlight from the LEFT glowing through the thin quills, very shallow depth of field.",
+      "motion": "The crest quills spread a little wider and tremble once in the breeze, then settle. Only the crest moves."
+    },
+    {
+      "id": "shot05",
+      "duration": 2.8,
+      "label": "身上的羽毛（肩与翼） / 中近景",
+      "sub_en": "some feathers",
+      "sub_cn": "一些羽毛",
+      "scene": "MEDIUM CLOSE of the peacock's shoulder and folded wing in the centre of the frame with his body FACING LEFT: only the wing and shoulder are in frame, no head, no eyes, no legs, no tail; rows of glossy blue-green feathers with warm brown barred flight feathers below them catch the light. The flower bed is a soft blur on the LEFT side of the frame, the lawn on the RIGHT. Warm golden light from the LEFT, strong specular highlights along the feather edges.",
+      "motion": "The shoulder feathers lift and ruffle once, the wing half opens and folds shut again, then everything holds still. Only the wing moves."
+    },
+    {
+      "id": "shot06",
+      "duration": 2.8,
+      "label": "长尾巴 / 全身侧面",
+      "sub_en": "and a large tail.",
+      "sub_cn": "和一条长尾巴。",
+      "scene": "FULL-BODY SIDE VIEW of the peacock standing on the lawn in the centre of the frame FACING LEFT with his long train folded and sweeping down along the grass behind him towards the RIGHT side of the frame: the train of green-and-gold feathers with faint blue eye-spots trails over the lawn, his two grey legs planted, his blue neck stretched up. The flower bed with the wooden fence is on the LEFT side of the frame, the open lawn on the RIGHT. Warm golden morning light from the LEFT, soft rim light along the train.",
+      "motion": "The long train sways and settles behind him as he takes two slow steps, then he stops and the train lies still on the grass. Only Peaky and his train move."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.8,
+      "label": "蓝绿斑点 / 微距极特写",
+      "sub_en": "Its large tail is covered with blue and green spots.",
+      "sub_cn": "它长长的尾巴上覆盖着蓝色和绿色的斑点。",
+      "scene": "EXTREME MACRO CLOSE-UP of the peacock's train feathers filling the frame: a cluster of glowing blue and green eye-spots with golden-green fringes lies across the frame with the feather tips pointing towards the RIGHT, no head, no eyes, no beak, no legs, no body in frame. The blurred lawn is on the RIGHT side of the frame, the blurred flower bed on the LEFT. Warm golden sunlight from the LEFT sweeping across the spots, rich saturated colour, very shallow depth of field.",
+      "motion": "The train feathers quiver gently so the blue and green spots shimmer in the light, then they settle and hold still. Only the feathers move."
+    },
+    {
+      "id": "shot08",
+      "duration": 2.8,
+      "label": "尾屏竖起蓄势 / 中景侧后方",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT from slightly behind the peacock as his folded train begins to lift, his body FACING LEFT in the centre of the frame: the long feathers are rising off the grass and fanning upward behind him towards the RIGHT, his blue neck is stretched up and his crest quills stand tall. The flower bed with the wooden fence is on the LEFT side of the frame, the open lawn on the RIGHT. Warm golden light from the LEFT, dust motes and tiny down feathers in the air.",
+      "motion": "The train feathers rustle and rise in a wave off the ground, the quills shiver as the fan starts to open, then the feathers stop half open. Only the tail feathers move."
+    },
+    {
+      "id": "shot09",
+      "duration": 3.2,
+      "label": "开屏像扇子 / 中远景",
+      "sub_en": "It can spread out like a fan.",
+      "sub_cn": "它可以像扇子一样展开。",
+      "scene": "MEDIUM-WIDE SHOT of the peacock with his train fully fanned out into a huge shimmering half-circle that fills the frame behind him, his body FACING LEFT and his blue neck and head upright in the centre of the frame: hundreds of long feathers tipped with blue and green eye-spots spread from the LEFT edge to the RIGHT edge like a fan, his crest quills up. The flower bed on the LEFT side of the frame is hidden behind the fan. Warm golden sunlight from the LEFT shining through the thin feathers, iridescent highlights.",
+      "motion": "The fan opens the last little way with every quill shivering, then the whole display holds and trembles lightly in the breeze. Only the feathers move."
+    },
+    {
+      "id": "shot10",
+      "duration": 3.0,
+      "label": "开屏定住 / 全景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "WIDE SHOT of the peacock standing inside his fully spread fan in the centre of the frame, his head and blue neck FACING LEFT above the shimmering half-circle of feathers that reaches the top of the frame: the eye-spots glow in rows, his two grey legs are planted on the lawn below. The open lawn with the grass nest is on the RIGHT side of the frame. Warm golden late-morning light from the LEFT, the fan casting a soft shadow on the grass.",
+      "motion": "The great fan sways very slowly from side to side while the peacock holds his head high, then everything goes still. Only the feathers and his head move."
+    },
+    {
+      "id": "shot11",
+      "duration": 2.8,
+      "label": "收屏 / 中景侧后方",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT from behind the peacock as the fan folds back down, his body FACING LEFT in the centre of the frame: the long feathers drop in a wave and lie back along the grass behind him towards the RIGHT, his blue neck lowers a little and his crest quills stay up. The flower bed with the wooden fence is on the LEFT side of the frame, the open lawn on the RIGHT. Warm golden light from the LEFT, drifting down feathers in the air.",
+      "motion": "The fan collapses in a rustling wave from the outer edge inward, the train settles along the grass behind him, then he shakes his feathers once. Only the feathers move."
+    },
+    {
+      "id": "shot12",
+      "duration": 2.8,
+      "label": "棕色飞羽（雌孔雀句落点） / 中近景",
+      "sub_en": "This is a female peafowl; we call it peahen.",
+      "sub_cn": "这是一只雌性的孔雀，我们称之为雌孔雀。",
+      "scene": "MEDIUM CLOSE of the peacock's folded wing in the centre of the frame with his body FACING LEFT: only the wing and shoulder are in frame, no head, no eyes, no legs, no train; the folded wing shows rows of warm brown feathers finely barred with pale grey and black, with a few glossy blue-green coverts along the top edge. The flower bed is a soft blur on the LEFT side of the frame, the lawn on the RIGHT. Warm golden light from the LEFT, soft shadows in the feather rows.",
+      "motion": "The folded wing lifts slightly away from the body, the brown feathers spread a little and settle back, then hold still. Only the wing moves."
+    },
+    {
+      "id": "shot13",
+      "duration": 2.6,
+      "label": "棕色羽毛 / 微距极特写",
+      "sub_en": "Peahens are mainly brown.",
+      "sub_cn": "雌孔雀主要是棕色的。",
+      "scene": "EXTREME MACRO CLOSE-UP of warm brown feathers filling the frame: finely barred brown feather rows lie across the whole frame with tiny pale grey bands, no head, no eyes, no beak, no legs, no tail in frame. A few blurred blue-green coverts show along the RIGHT edge of the frame. Warm golden light from the LEFT, very shallow depth of field.",
+      "motion": "The brown feathers ruffle very slightly once in the warm breeze and then lie flat and still. Only the feathers move."
+    },
+    {
+      "id": "shot14",
+      "duration": 3.0,
+      "label": "短距离低飞 / 全身侧面",
+      "sub_en": "Peafowls can fly, but not too far.",
+      "sub_cn": "它们能飞，但飞不远。",
+      "scene": "FULL-BODY SIDE VIEW of the peacock caught in mid-air just above the lawn in the centre of the frame, his body FACING LEFT in a low short glide: both wings spread wide with warm brown barred flight feathers showing, his grey legs trailing, his long train streaming behind him towards the RIGHT, crest quills swept back, a few leaves kicked up below him. The flower bed with the wooden fence is on the LEFT side of the frame, the open lawn on the RIGHT. Warm golden light from the LEFT, motion blur on the wing tips.",
+      "motion": "The peacock springs up, flaps twice with a low heavy beat and glides a short way towards the LEFT, then drops back onto the grass after only a few metres. Camera holds steady."
+    },
+    {
+      "id": "shot15",
+      "duration": 3.0,
+      "label": "啄食谷物·昆虫·水果 / 中景平视",
+      "sub_en": "They eat grains, plants, insects and fruits.",
+      "sub_cn": "它们吃谷物、植物、昆虫和水果。",
+      "scene": "MEDIUM SHOT of the peacock with his head down in the centre of the frame FACING LEFT: his sharp grey beak is lowered to a shallow stone dish of golden grain on the LEFT side of the frame, with green plant leaves, one small crawling insect and two fallen red apples lying on the grass beside the dish; his blue neck arcs down, crest quills forward, train folded behind him. The flower bed with the wooden fence is on the LEFT side of the frame, the open lawn on the RIGHT. Warm golden afternoon light from the LEFT, dust motes in the beam.",
+      "motion": "The peacock pecks three quick mouthfuls of grain, snatches the little insect with a flick of his beak, then bites into a leaf and chews. Only his head and beak move."
+    },
+    {
+      "id": "shot16",
+      "duration": 2.8,
+      "label": "咽下 · 抬头满足 / 中近景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM CLOSE of the peacock's head and neck in the centre of the frame FACING LEFT: his sharp grey beak is closed, his glossy blue neck is stretched up, his dark eye is bright with a soft highlight, his crest quills stand straight, and the folded train is a green blur behind him on the RIGHT. The flower bed is a soft blur on the LEFT side of the frame. Warm golden afternoon light from the LEFT, soft rim light along his neck.",
+      "motion": "The peacock tips his head back to swallow, blinks once and lifts his chin with a content little shake of his crest. Only his head and neck move."
+    },
+    {
+      "id": "shot17",
+      "duration": 2.8,
+      "label": "原地转身（全片唯一反向） / 全身侧面",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "FULL-BODY SIDE VIEW of the peacock in the centre of the frame just after turning around, his body now FACING RIGHT with his long train sweeping around behind him towards the LEFT, one grey leg lifted mid-step towards the hollow grass nest on the RIGHT side of the frame, crest quills up. The flower bed with the wooden fence is on the LEFT side of the frame, the open lawn with the grass nest on the RIGHT. Warm golden late-afternoon light from the LEFT, his long shadow stretching away to the left.",
+      "motion": "The peacock turns on the spot so his head swings from left to right and his train sweeps around behind him, then he takes two slow steps towards the grass nest on the right. Camera holds steady."
+    },
+    {
+      "id": "shot18",
+      "duration": 2.8,
+      "label": "走到草窝旁（雏孔雀句落点） / 中景平视",
+      "sub_en": "This is a baby peafowl; we call it peachick.",
+      "sub_cn": "这是一只小孔雀；我们称它为雏孔雀。",
+      "scene": "MEDIUM SHOT of the peacock standing beside a shallow hollow nest of dry grass and leaves on the RIGHT side of the frame, his body FACING RIGHT and his head lowered to look down into the hollow: the nest is lined with soft dry grass and holds only two smooth pale eggs, no small bird and no second animal anywhere in the frame, and his long train is folded on the grass behind him towards the LEFT. The flower bed with the wooden fence is far on the LEFT side of the frame. Warm golden late-afternoon light from the LEFT, soft rim light along his neck.",
+      "motion": "The peacock steps up to the grass nest, lowers his head and looks down into the hollow, then lifts his head and holds still. Only his head and neck move, and nothing else ever appears in the frame."
+    },
+    {
+      "id": "shot19",
+      "duration": 3.0,
+      "label": "在窝边卧下歇息 / 中景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT of the peacock settling down on the grass beside the hollow nest on the RIGHT side of the frame, his body FACING RIGHT: he sits low with his grey legs folded under him, his long train spread out in a soft green-and-gold arc behind him towards the LEFT, his blue neck relaxed and his crest quills tilted back, eyes half closed. The flower bed with the wooden fence is far on the LEFT side of the frame. Warm golden late-afternoon light from the LEFT with long shadows across the grass.",
+      "motion": "The peacock lowers himself onto the grass, tucks his legs under his body, lets his train settle in an arc behind him and breathes out slowly. Only his body moves."
+    },
+    {
+      "id": "shot20",
+      "duration": 3.0,
+      "label": "夕阳拉远收束 / 大远景拉远",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "WIDE SHOT of the whole garden at sunset: the flower bed with the low wooden fence and the stone grain dish sits on the LEFT side of the frame, and the open lawn with the hollow grass nest sits on the RIGHT side of the frame where the peacock rests quietly, FACING RIGHT, only a small blue-and-green shape beside his long train. Warm golden sunset light from the LEFT, long shadows across the lawn, a few petals drifting in the air.",
+      "motion": "The peacock rests quietly without moving while the camera slowly pulls back and up to reveal the whole golden garden, then everything settles still. No other movement."
+    }
+  ]
+}

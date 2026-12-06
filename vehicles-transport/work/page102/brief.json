@@ -1,0 +1,197 @@
+{
+  "title": "直升机 (helicopter)",
+  "target_duration": 57.0,
+  "max_duration": 90.0,
+  "screen_direction": "直升机 and work area LEFT; safe observer area RIGHT; boy stays RIGHT and faces LEFT.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural light, child-friendly colors, cinematic 16:9. No generated text, subtitles, labels or watermark in the image.",
+  "character": "Exactly one recurring six-year-old boy with short dark brown hair, round brown eyes, light yellow T-shirt, blue denim overalls and red canvas shoes. Keep his face, clothing and proportions consistent. He observes from a safe visitor or pedestrian area, never drives or operates equipment. Adults perform all professional work. No little girl.",
+  "character_refs": [
+    "character/ref.png"
+  ],
+  "refs": [
+    "vehicle/ref.png"
+  ],
+  "shots": [
+    {
+      "id": "shot01",
+      "label": "开场",
+      "sub_en": "Today, let's talk about the helicopter",
+      "sub_cn": "今天，让我们来谈谈直升机。",
+      "scene": "Wide shot. SAME a red helicopter at a station or airport visitor area. Visual subject: Opening scene. Visible action or detail: A helicopter flies in from the distance accompanied by a rhythmic chopping sound. Exactly one six-year-old HUMAN boy in yellow shirt, blue overalls and red shoes, on the RIGHT in a safe visitor area; three-quarter front view, head turned LEFT toward the vehicle. Normal human nose and mouth, no beak. No other child. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The helicopter has small landing skids (no wheels) and carries the water bucket hanging on a cable BELOW the fuselage; nothing is carried inside the cabin.",
+      "motion": "A clattering sound comes from the distance as a helicopter flies in. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": true,
+      "duration": 3.04
+    },
+    {
+      "id": "shot02",
+      "label": "出场",
+      "sub_en": "This is a helicopter",
+      "sub_cn": "这是一架直升机。",
+      "scene": "Medium shot. SAME a red helicopter at a station or airport visitor area. Visual subject: Entering the scene. Visible action or detail: Camera zooms in on a red helicopter with rapidly spinning rotors. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. All doors stay fully closed while the vehicle is moving and no person climbs on board. The helicopter has small landing skids (no wheels) and carries the water bucket hanging on a cable BELOW the fuselage; nothing is carried inside the cabin. Exactly ONE helicopter is in the frame. There is no second helicopter and no other aircraft anywhere in the sky or on the ground. The helicopter keeps exactly the same shape, colours and proportions throughout.",
+      "motion": "The camera moves closer: one red helicopter is clearly visible with its rotor turning fast. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition. Exactly one helicopter stays in the frame and it keeps exactly the same shape and proportions. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot03",
+      "label": "旋翼叶片",
+      "sub_en": "rotor blade",
+      "sub_cn": "旋翼叶片",
+      "scene": "Medium shot. SAME a red helicopter at a station or airport visitor area. Visual subject: Rotor blades. Visible action or detail: Close-up of top rotor blades, highlighting the component. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The helicopter has small landing skids (no wheels) and carries the water bucket hanging on a cable BELOW the fuselage; nothing is carried inside the cabin.",
+      "motion": "Close-up on the rotor blades on top, highlighting the part. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 2.0
+    },
+    {
+      "id": "shot04",
+      "label": "快速旋转",
+      "sub_en": "They spin very fast to make the helicopter fly",
+      "sub_cn": "旋翼叶片快速旋转以使直升机飞行。",
+      "scene": "Medium shot. SAME a red helicopter at a station or airport visitor area. Visual subject: Spinning fast. Visible action or detail: Rotor blades spin rapidly as the helicopter takes off. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The helicopter has small landing skids (no wheels) and carries the water bucket hanging on a cable BELOW the fuselage; nothing is carried inside the cabin.",
+      "motion": "The rotor blades spin fast and the helicopter lifts off. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.04
+    },
+    {
+      "id": "shot05",
+      "label": "驾驶舱",
+      "sub_en": "The pilot sits and controls the helicopter in the cockpit",
+      "sub_cn": "飞行员坐在驾驶舱内控制直升机。cockpit 驾驶舱",
+      "scene": "Tight close-up of RED RESCUE HELICOPTER cockpit windshield and side glass, seen from outside at eye level. Exactly one adult pilot in navy blue uniform visible through glass, sitting safely behind controls. The body and windows stay completely blank: no labels, no letters, no words in the picture. All doors stay fully closed while the vehicle is moving and no person climbs on board. The helicopter has small landing skids (no wheels) and carries the water bucket hanging on a cable BELOW the fuselage; nothing is carried inside the cabin.",
+      "motion": "The cockpit is shown with the pilot inside controlling the helicopter. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": false,
+      "duration": 6.12
+    },
+    {
+      "id": "shot06",
+      "label": "尾桨",
+      "sub_en": "It helps the helicopter to turn and stay balanced",
+      "sub_cn": "尾桨帮助直升机转弯并保持平衡。tail rotor 尾桨",
+      "scene": "Medium shot. SAME a red helicopter at a station or airport visitor area. Visual subject: Tail rotor. Visible action or detail: Close-up of helicopter tail rotor, highlighting the component, helicopter turning. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The helicopter has small landing skids (no wheels) and carries the water bucket hanging on a cable BELOW the fuselage; nothing is carried inside the cabin.",
+      "motion": "Close-up on the small tail rotor at the back, highlighting the part, as the helicopter turns. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 4.56
+    },
+    {
+      "id": "shot07",
+      "label": "轮子滑橇",
+      "sub_en": "They help the helicopter land safely",
+      "sub_cn": "轮子或滑橇帮助直升机安全着陆。wheels or skids 轮子或滑橇",
+      "scene": "Macro close-up of the RED rescue helicopter landing SKIDS: two parallel black curved metal skids and their support struts touch the airport landing pad. Helicopter lower red fuselage just above. No wheels, no text, no labels, no people. The helicopter has small landing skids (no wheels) and carries the water bucket hanging on a cable BELOW the fuselage; nothing is carried inside the cabin.",
+      "motion": "The black landing skids under the helicopter are shown as the helicopter lands steadily on the pad. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot08",
+      "label": "本领多",
+      "sub_en": "Helicopters have many uses",
+      "sub_cn": "直升机有许多用途。",
+      "scene": "Medium shot. SAME a red helicopter at a station or airport visitor area. Visual subject: Many skills. Visible action or detail: Chibi style, the helicopter shows its rescue and firefighting work from the air, hovering with the water bucket below. All doors stay closed and no person climbs in or out. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The helicopter has small landing skids (no wheels) and carries the water bucket hanging on a cable BELOW the fuselage; nothing is carried inside the cabin. The water bucket hanging below the helicopter is completely EMPTY: no person sits in the bucket, no person hangs from the helicopter and the bucket holds nothing but a little water.",
+      "motion": "In a cute cartoon way, the helicopter hovers and shows its rescue and firefighting work from the air. All doors stay closed and nobody climbs on board. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot09",
+      "label": "救援",
+      "sub_en": "They can help rescue people in danger",
+      "sub_cn": "它们可以帮助救援处于危险中的人。",
+      "scene": "Medium shot. EXACTLY ONE red helicopter flying over green mountain ridges. A hiker in an orange jacket waits on a rocky ridge below, waving one arm. The sky contains only this one helicopter. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The helicopter has small landing skids and no wheels.",
+      "motion": "The single red helicopter flies steadily over the green mountains toward the hiker on the ridge; the sky stays clear around it. Very slow camera push-in or slight pan, keeping the helicopter clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot10",
+      "label": "救出",
+      "sub_en": "If someone is lost in a mountain, a helicopter can quickly fly there and save them",
+      "sub_cn": "如果有人在山上迷路，直升机可以迅速飞到那里并拯救他们。",
+      "scene": "Wide rescue scene over a remote mountain slope: ONE red rescue helicopter hovers safely in open sky. ONE fully grown ADULT hiker in a safety harness hangs on a taut winch cable BELOW the helicopter, being lifted up off the ground. ONE professional rescuer in a helmet stands in the OPEN cabin door of the helicopter and pulls the cable in; the rescuer stays on board and is NEVER suspended on the cable. The water bucket hangs on its own cable directly BELOW the fuselage, clear of the hiker and clear of the rescuer. No children, no one standing under the rotor, no airport tarmac, no text. The helicopter has small landing skids (no wheels) and nothing is carried inside the cabin.",
+      "motion": "The helicopter lowers a rope and winches the lost person up. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 8.18
+    },
+    {
+      "id": "shot11",
+      "label": "事故受伤",
+      "sub_en": "If someone is hurt in an accident, a helicopter can save them",
+      "sub_cn": "如果有人在事故中受伤，直升机可以拯救他们。",
+      "scene": "Wide rescue landing scene from a new side angle: ONE red rescue helicopter parked on quiet helipad with rotor blades STOPPED. One adult paramedic in blue uniform attends an injured ADULT patient lying safely on a wheeled stretcher several meters away. No children, no duplicate panels or aircraft, no text. The helicopter has small landing skids (no wheels) and carries the water bucket hanging on a cable BELOW the fuselage; nothing is carried inside the cabin. The water bucket hanging below the helicopter is completely EMPTY and dry: nothing pours out of it and no liquid of any colour is on the ground. There is no red liquid and no blood anywhere in the image.",
+      "motion": "The view switches: there is an accident by the road and someone is hurt. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot12",
+      "label": "迅速飞达",
+      "sub_en": "A helicopter can quickly fly there and save them",
+      "sub_cn": "直升机可以迅速飞到那里并拯救他们。",
+      "scene": "Medium shot. SAME a red helicopter at a station or airport visitor area. Visual subject: Flying quickly to destination. Visible action or detail: A helicopter speeding to the scene. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. All doors stay fully closed while the vehicle is moving and no person climbs on board. The helicopter has small landing skids (no wheels) and carries the water bucket hanging on a cable BELOW the fuselage; nothing is carried inside the cabin.",
+      "motion": "The helicopter races to the scene. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": false,
+      "duration": 4.53
+    },
+    {
+      "id": "shot13",
+      "label": "灭火用途",
+      "sub_en": "Some helicopters help fight wildfires.",
+      "sub_cn": "有些直升机协助扑灭山火。",
+      "scene": "Medium shot. SAME a red helicopter at a station or airport visitor area. Visual subject: Used for firefighting. Visible action or detail: Scene shift, a forest fire as a helicopter arrives. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The helicopter has small landing skids (no wheels) and carries the water bucket hanging on a cable BELOW the fuselage; nothing is carried inside the cabin.",
+      "motion": "The view switches: a forest is on fire and the helicopter hurries over. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.04
+    },
+    {
+      "id": "shot14",
+      "label": "消防员登机",
+      "sub_en": "A firefighting helicopter can carry water to a wildfire.",
+      "sub_cn": "消防直升机可以运水到山火现场。",
+      "scene": "Medium shot of ONE red firefighting rescue helicopter parked on clear helipad with rotor blades STOPPED. One adult firefighter in orange protective suit and yellow helmet safely boards through open side door, feet on ground or low step. No water spray, no fire, no words or letters anywhere. The helicopter has small landing skids (no wheels) and carries the water bucket hanging on a cable BELOW the fuselage; nothing is carried inside the cabin. The water pours straight DOWN out of the bucket that hangs below the helicopter, falling like a waterfall onto the ground; the water never sprays sideways and never comes out of the fuselage. No fire is visible.",
+      "motion": "In a cute cartoon way, the helicopter arrives and the water pours straight down from the bucket hanging under its belly, falling like a waterfall onto the ground. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 5.45
+    },
+    {
+      "id": "shot15",
+      "label": "火被扑灭",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot of the SAME red helicopter hovering above the forest after the fire. The forest is completely fire-free and peaceful: green trees, dark wet ground where the fire was, and a clear sky. No flames, no glowing embers and no smoke anywhere in the image. Vehicle, equipment and environment are the focus. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "In a cute cartoon way, the forest is peaceful and green again after the fire. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. No flames and no smoke anywhere in the image.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot16",
+      "label": "许多用途",
+      "sub_en": "Helicopters have many uses",
+      "sub_cn": "直升机有许多用途。",
+      "scene": "Medium shot. SAME a red helicopter at a station or airport visitor area. Visual subject: Many uses. Visible action or detail: Chibi style, a helicopter sparkling while performing rescue, firefighting, and transport missions. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The helicopter has small landing skids (no wheels) and carries the water bucket hanging on a cable BELOW the fuselage; nothing is carried inside the cabin. The cabin behind the dark glass is completely EMPTY: no person and no child sits inside the helicopter, and all doors stay fully closed.",
+      "motion": "In a cute cartoon way, the helicopter gleams as it rescues, firefights and carries people. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot17",
+      "label": "小朋友看",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot. SAME a red helicopter at a station or airport visitor area. Visual subject: Child watching. Visible action or detail: A little boy on the grass looking up at a helicopter, waving happily. Exactly one six-year-old HUMAN boy in yellow shirt, blue overalls and red shoes, on the RIGHT in a safe visitor area; three-quarter front view, head turned LEFT toward the vehicle. Normal human nose and mouth, no beak. No other child. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The helicopter has small landing skids (no wheels) and carries the water bucket hanging on a cable BELOW the fuselage; nothing is carried inside the cabin.",
+      "motion": "The little boy looks up at the helicopter from the grass and waves happily. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": true,
+      "duration": 2.0
+    },
+    {
+      "id": "shot18",
+      "label": "温馨结尾",
+      "sub_en": "What can a helicopter do to help people?",
+      "sub_cn": "直升机可以怎样帮助人们？",
+      "scene": "Wide shot at sunset. EXACTLY ONE red helicopter parked on the helipad in the foreground, complete and still. The sky above and behind it is empty. Exactly one six-year-old HUMAN boy in yellow shirt, blue overalls and red shoes, on the RIGHT in a safe visitor area; three-quarter front view, head turned LEFT toward the helicopter. Normal human nose and mouth, no beak. No other child. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The helicopter has small landing skids and no wheels.",
+      "motion": "The camera slowly pulls back on the sunset; the single parked helicopter stands still and the boy stays on the RIGHT side of the frame. Very slow camera pull-back.",
+      "guard": true,
+      "duration": 3.0
+    }
+  ],
+  "qa_mode": "vehicle_storyboard"
+}

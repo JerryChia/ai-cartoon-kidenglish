@@ -1,0 +1,197 @@
+{
+  "title": "汽车内部 (car interior)",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "汽车内部 and work area LEFT; safe observer area RIGHT; boy stays RIGHT and faces LEFT.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural light, child-friendly colors, cinematic 16:9. No generated text, subtitles, labels or watermark in the image.",
+  "character": "Exactly one recurring six-year-old boy with short dark brown hair, round brown eyes, light yellow T-shirt, blue denim overalls and red canvas shoes. Keep his face, clothing and proportions consistent. He observes from a safe visitor or pedestrian area, never drives or operates equipment. Adults perform all professional work. No little girl.",
+  "character_refs": [
+    "character/ref.png"
+  ],
+  "refs": [
+    "vehicle/ref.png"
+  ],
+  "shots": [
+    {
+      "id": "shot01",
+      "label": "开场",
+      "sub_en": "Today, let's get to know the car interior",
+      "sub_cn": "今天，让我们来认识汽车内部。",
+      "scene": "Wide street establishing view: the familiar compact red four-door sedan parked safely at curb. One six-year-old boy in yellow shirt and blue overalls stands on sidewalk beside his ADULT parent. Doors closed. The cabin belongs to the SAME compact red FOUR-DOOR SEDAN with a short hood, an enclosed cabin and a SEPARATE rear TRUNK with a flat boot lid (never a hatchback, no sloping rear), and its instrument panel is a simple set of round gauges behind the steering wheel. The car's rear ends in a flat separate boot lid, not a sloping hatchback rear.",
+      "motion": "A car is parked at the roadside with its door open. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": true,
+      "duration": 3
+    },
+    {
+      "id": "shot02",
+      "label": "出场",
+      "sub_en": "This is the inside of a car",
+      "sub_cn": "这是汽车内部。",
+      "scene": "Camera looks INTO the empty passenger cabin of the parked red sedan through the open front passenger door. Two front seats, dashboard, steering wheel and rear bench seat visible. No exterior body view, no people. The cabin belongs to the SAME compact red FOUR-DOOR SEDAN with a short hood, an enclosed cabin and a SEPARATE rear TRUNK with a flat boot lid (never a hatchback, no sloping rear), and its instrument panel is a simple set of round gauges behind the steering wheel. The sedan is parked at the kerb with the engine off and the car itself is completely still.",
+      "motion": "The camera moves inside the car and the whole interior is clearly visible. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition. The car is parked at the kerb with the engine off and stays completely still; nothing outside the windows moves and the view through the glass is fixed. Only the camera moves very slowly. The picture stays sharp and steady, with no ghosting and no motion blur.",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot03",
+      "label": "驾驶座",
+      "sub_en": "driver's seat",
+      "sub_cn": "驾驶座",
+      "scene": "Medium INTERIOR view of the empty driver seat on the LEFT side of a sedan cabin. Steering wheel directly in front of seat, dashboard beyond. No car exterior, no people. All doors stay fully closed while the vehicle is moving and no person climbs on board. The cabin belongs to the SAME compact red FOUR-DOOR SEDAN with a short hood, an enclosed cabin and a SEPARATE rear TRUNK with a flat boot lid (never a hatchback, no sloping rear), and its instrument panel is a simple set of round gauges behind the steering wheel. The sedan is parked at the kerb with the engine off and the car itself is completely still.",
+      "motion": "The camera holds steady on the interior detail; the car stays completely still and nothing else moves. The car is parked at the kerb with the engine off and stays completely still; nothing outside the windows moves and the view through the glass is fixed. Only the camera moves very slowly. The picture stays sharp and steady, with no ghosting and no motion blur.",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot04",
+      "label": "副驾驶座",
+      "sub_en": "passenger seat",
+      "sub_cn": "副驾驶座",
+      "scene": "Medium INTERIOR view of empty front passenger seat on RIGHT side of sedan cabin. Driver seat and dashboard partly visible to left. No car exterior, no people. The cabin belongs to the SAME compact red FOUR-DOOR SEDAN with a short hood, an enclosed cabin and a SEPARATE rear TRUNK with a flat boot lid (never a hatchback, no sloping rear), and its instrument panel is a simple set of round gauges behind the steering wheel. The sedan is parked at the kerb with the engine off and the car itself is completely still.",
+      "motion": "The camera holds steady on the interior detail; the car stays completely still and nothing else moves. The car is parked at the kerb with the engine off and stays completely still; nothing outside the windows moves and the view through the glass is fixed. Only the camera moves very slowly. The picture stays sharp and steady, with no ghosting and no motion blur.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot05",
+      "label": "方向盘",
+      "sub_en": "steering wheel",
+      "sub_cn": "方向盘",
+      "scene": "Macro INTERIOR close-up of a realistic round steering wheel mounted on sedan dashboard, viewed from driver seat. No car exterior, no people. The cabin belongs to the SAME compact red FOUR-DOOR SEDAN with a short hood, an enclosed cabin and a SEPARATE rear TRUNK with a flat boot lid (never a hatchback, no sloping rear), and its instrument panel is a simple set of round gauges behind the steering wheel. The sedan is parked at the kerb with the engine off and the car itself is completely still.",
+      "motion": "The camera holds steady on the interior detail; the car stays completely still and nothing else moves. The car is parked at the kerb with the engine off and stays completely still; nothing outside the windows moves and the view through the glass is fixed. Only the camera moves very slowly. The picture stays sharp and steady, with no ghosting and no motion blur.",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot06",
+      "label": "仪表盘",
+      "sub_en": "dashboard",
+      "sub_cn": "仪表盘",
+      "scene": "Close-up INSIDE sedan of dashboard from driver viewpoint: instrument cluster, vents and controls. No car exterior, no labels or words. The cabin belongs to the SAME compact red FOUR-DOOR SEDAN with a short hood, an enclosed cabin and a SEPARATE rear TRUNK with a flat boot lid (never a hatchback, no sloping rear), and its instrument panel is a simple set of round gauges behind the steering wheel. The sedan is parked at the kerb with the engine off and the car itself is completely still.",
+      "motion": "The camera holds steady on the interior detail; the car stays completely still and nothing else moves. The car is parked at the kerb with the engine off and stays completely still; nothing outside the windows moves and the view through the glass is fixed. Only the camera moves very slowly. The picture stays sharp and steady, with no ghosting and no motion blur.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot07",
+      "label": "车速表转速表燃油表",
+      "sub_en": "speedometer",
+      "sub_cn": "车速表，rev counter 转速表，fuel gauge 燃油表",
+      "scene": "Macro close-up of three round gauges embedded in instrument cluster: speedometer, tachometer, fuel gauge. Camera INSIDE sedan cabin, dashboard fills frame. No labels or words, no exterior. All doors stay fully closed while the vehicle is moving and no person climbs on board. The cabin belongs to the SAME compact red FOUR-DOOR SEDAN with a short hood, an enclosed cabin and a SEPARATE rear TRUNK with a flat boot lid (never a hatchback, no sloping rear), and its instrument panel is a simple set of round gauges behind the steering wheel. The sedan is parked at the kerb with the engine off and the car itself is completely still.",
+      "motion": "The camera holds steady on the interior detail; the car stays completely still and nothing else moves. The car is parked at the kerb with the engine off and stays completely still; nothing outside the windows moves and the view through the glass is fixed. Only the camera moves very slowly. The picture stays sharp and steady, with no ghosting and no motion blur.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot08",
+      "label": "变速杆离合器",
+      "sub_en": "gear lever; clutch pedal on a manual car",
+      "sub_cn": "变速杆；手动挡汽车的离合器踏板",
+      "scene": "Close-up INSIDE parked manual sedan: gear lever on center console in foreground, clutch pedal far below driver footwell. No people, no exterior. The cabin belongs to the SAME compact red FOUR-DOOR SEDAN with a short hood, an enclosed cabin and a SEPARATE rear TRUNK with a flat boot lid (never a hatchback, no sloping rear), and its instrument panel is a simple set of round gauges behind the steering wheel. The sedan is parked at the kerb with the engine off and the car itself is completely still.",
+      "motion": "The camera holds steady on the interior detail; the car stays completely still and nothing else moves. The car is parked at the kerb with the engine off and stays completely still; nothing outside the windows moves and the view through the glass is fixed. Only the camera moves very slowly. The picture stays sharp and steady, with no ghosting and no motion blur.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot09",
+      "label": "刹车油门",
+      "sub_en": "brake",
+      "sub_cn": "刹车，accelerator 油门",
+      "scene": "Extreme close-up INSIDE driver footwell of parked manual sedan: three distinct pedals in correct order left clutch, middle brake, right accelerator. Dark floor mat. No people, no exterior. The cabin belongs to the SAME compact red FOUR-DOOR SEDAN with a short hood, an enclosed cabin and a SEPARATE rear TRUNK with a flat boot lid (never a hatchback, no sloping rear), and its instrument panel is a simple set of round gauges behind the steering wheel. The sedan is parked at the kerb with the engine off and the car itself is completely still.",
+      "motion": "The camera holds steady on the interior detail; the car stays completely still and nothing else moves. The car is parked at the kerb with the engine off and stays completely still; nothing outside the windows moves and the view through the glass is fixed. Only the camera moves very slowly. The picture stays sharp and steady, with no ghosting and no motion blur.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot10",
+      "label": "手刹点火",
+      "sub_en": "parking brake; ignition switch",
+      "sub_cn": "驻车制动；点火装置",
+      "scene": "Close-up INSIDE parked sedan: handbrake lever on center console and ignition switch beside steering column, both visible in same composition. No car exterior, no people, no labels. The cabin belongs to the SAME compact red FOUR-DOOR SEDAN with a short hood, an enclosed cabin and a SEPARATE rear TRUNK with a flat boot lid (never a hatchback, no sloping rear), and its instrument panel is a simple set of round gauges behind the steering wheel. The sedan is parked at the kerb with the engine off and the car itself is completely still.",
+      "motion": "The camera holds steady on the interior detail; the car stays completely still and nothing else moves. The car is parked at the kerb with the engine off and stays completely still; nothing outside the windows moves and the view through the glass is fixed. Only the camera moves very slowly. The picture stays sharp and steady, with no ghosting and no motion blur.",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot11",
+      "label": "安全带头枕",
+      "sub_en": "seat belt",
+      "sub_cn": "安全带，headrest 头枕",
+      "scene": "Close-up INSIDE front passenger cabin: a real seat belt hanging beside an upholstered front seat with headrest. No car exterior, no people, no labels. The cabin belongs to the SAME compact red FOUR-DOOR SEDAN with a short hood, an enclosed cabin and a SEPARATE rear TRUNK with a flat boot lid (never a hatchback, no sloping rear), and its instrument panel is a simple set of round gauges behind the steering wheel. The sedan is parked at the kerb with the engine off and the car itself is completely still.",
+      "motion": "The camera holds steady on the interior detail; the car stays completely still and nothing else moves. The car is parked at the kerb with the engine off and stays completely still; nothing outside the windows moves and the view through the glass is fixed. Only the camera moves very slowly. The picture stays sharp and steady, with no ghosting and no motion blur.",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot12",
+      "label": "后视镜",
+      "sub_en": "rear-view mirror",
+      "sub_cn": "后视镜，side-view mirror 侧后视镜",
+      "scene": "Close-up INSIDE cabin, rear-view mirror mounted high at center of front windshield, reflecting empty rear seat. Side-view mirror glimpsed through side window. No car exterior body, no people. The cabin belongs to the SAME compact red FOUR-DOOR SEDAN with a short hood, an enclosed cabin and a SEPARATE rear TRUNK with a flat boot lid (never a hatchback, no sloping rear), and its instrument panel is a simple set of round gauges behind the steering wheel. The sedan is parked at the kerb with the engine off and the car itself is completely still.",
+      "motion": "The camera holds steady on the interior detail; the car stays completely still and nothing else moves. The car is parked at the kerb with the engine off and stays completely still; nothing outside the windows moves and the view through the glass is fixed. Only the camera moves very slowly. The picture stays sharp and steady, with no ghosting and no motion blur.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot13",
+      "label": "挡风玻璃雨刮器遮阳板",
+      "sub_en": "windshield",
+      "sub_cn": "挡风玻璃，wiper 雨刮器，visor 遮阳板",
+      "scene": "Close-up FROM INSIDE the parked red sedan cabin, looking FORWARD through the windshield. The windshield glass fills frame, a black wiper blade rests horizontally along its bottom edge, a folded beige sun visor touches its top edge. Dashboard rim visible at bottom. Empty quiet street beyond, no people, no exterior vehicle body, no text. The cabin belongs to the SAME compact red FOUR-DOOR SEDAN with a short hood, an enclosed cabin and a SEPARATE rear TRUNK with a flat boot lid (never a hatchback, no sloping rear), and its instrument panel is a simple set of round gauges behind the steering wheel. The sedan is parked at the kerb with the engine off and the car itself is completely still.",
+      "motion": "The camera holds steady on the interior detail; the car stays completely still and nothing else moves. The car is parked at the kerb with the engine off and stays completely still; nothing outside the windows moves and the view through the glass is fixed. Only the camera moves very slowly. The picture stays sharp and steady, with no ghosting and no motion blur.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot14",
+      "label": "出风口导航",
+      "sub_en": "air vent",
+      "sub_cn": "出风口，satnav 卫星导航",
+      "scene": "Close-up INSIDE dashboard: air vent with horizontal slats beside a small blank navigation screen in center console. No car exterior, no people, no labels. The cabin belongs to the SAME compact red FOUR-DOOR SEDAN with a short hood, an enclosed cabin and a SEPARATE rear TRUNK with a flat boot lid (never a hatchback, no sloping rear), and its instrument panel is a simple set of round gauges behind the steering wheel. The sedan is parked at the kerb with the engine off and the car itself is completely still.",
+      "motion": "The camera holds steady on the interior detail; the car stays completely still and nothing else moves. The car is parked at the kerb with the engine off and stays completely still; nothing outside the windows moves and the view through the glass is fixed. Only the camera moves very slowly. The picture stays sharp and steady, with no ghosting and no motion blur.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot15",
+      "label": "门把手杂物箱",
+      "sub_en": "door handle",
+      "sub_cn": "门把手，glove compartment 杂物箱",
+      "scene": "Close-up INSIDE front passenger cabin: interior door handle on side door and glove compartment in dashboard, both clearly visible. No car exterior body, no people, no labels. The cabin belongs to the SAME compact red FOUR-DOOR SEDAN with a short hood, an enclosed cabin and a SEPARATE rear TRUNK with a flat boot lid (never a hatchback, no sloping rear), and its instrument panel is a simple set of round gauges behind the steering wheel. The sedan is parked at the kerb with the engine off and the car itself is completely still.",
+      "motion": "The camera holds steady on the interior detail; the car stays completely still and nothing else moves. The car is parked at the kerb with the engine off and stays completely still; nothing outside the windows moves and the view through the glass is fixed. Only the camera moves very slowly. The picture stays sharp and steady, with no ghosting and no motion blur.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot16",
+      "label": "里程表喇叭",
+      "sub_en": "odometer",
+      "sub_cn": "里程表，horn 喇叭",
+      "scene": "Close-up of steering wheel and round horn button inside parked sedan, instrument gauges visible behind. No people. The cabin belongs to the SAME compact red FOUR-DOOR SEDAN with a short hood, an enclosed cabin and a SEPARATE rear TRUNK with a flat boot lid (never a hatchback, no sloping rear), and its instrument panel is a simple set of round gauges behind the steering wheel. The sedan is parked at the kerb with the engine off and the car itself is completely still.",
+      "motion": "The camera holds steady on the interior detail; the car stays completely still and nothing else moves. The car is parked at the kerb with the engine off and stays completely still; nothing outside the windows moves and the view through the glass is fixed. Only the camera moves very slowly. The picture stays sharp and steady, with no ghosting and no motion blur.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot17",
+      "label": "小朋友坐",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Interior view from the FRONT of the red sedan cabin looking BACK: the two front seats are in the foreground, and exactly one six-year-old boy in a yellow shirt, blue overalls and red shoes sits in the REAR passenger seat behind them, visible between the front seats, with the seat belt across his shoulder and chest. The front passenger seat is EMPTY. The cabin is clean and clear. Exactly one boy and no other child. No letters, labels or captions in image.",
+      "motion": "The boy sits in the REAR passenger seat behind the empty front seats, seat belt on, happily looking out of the side window; the front seats stay empty. Very slow camera push-in or slight pan.",
+      "guard": true,
+      "duration": 2
+    },
+    {
+      "id": "shot18",
+      "label": "温馨结尾",
+      "sub_en": "What keeps us safe in the car?",
+      "sub_cn": "什么让我们在车里更安全？",
+      "scene": "Wide curbside view of familiar compact red four-door sedan parked. Exactly ONE six-year-old boy matching reference stands on SIDEWALK beside car with parent inside driver seat. No child on road, no second child. Warm sunset. The cabin belongs to the SAME compact red FOUR-DOOR SEDAN with a short hood, an enclosed cabin and a SEPARATE rear TRUNK with a flat boot lid (never a hatchback, no sloping rear), and its instrument panel is a simple set of round gauges behind the steering wheel. The car's rear ends in a flat separate boot lid, not a sloping hatchback rear.",
+      "motion": "The camera holds steady on the interior detail; the car stays completely still and nothing else moves.",
+      "guard": true,
+      "duration": 3
+    }
+  ],
+  "qa_mode": "vehicle_storyboard"
+}

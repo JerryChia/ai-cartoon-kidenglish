@@ -1,0 +1,190 @@
+{
+  "title": "葡萄干 / Raisin",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "grape vineyard and drying table and growing plants on LEFT; outdoor preparation table on RIGHT; child stays RIGHT and faces LEFT.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural sunlight, natural child-friendly colors, cinematic 16:9 frame. No text, no subtitles, no watermark.",
+  "character": "Exactly one recurring child from the reference image: about six years old, short dark brown bob haircut, round brown eyes, light yellow short-sleeve shirt, blue denim overalls, red canvas shoes. Consistent face, clothing and proportions. Fruit is realistic and never anthropomorphic.",
+  "shots": [
+    {
+      "id": "shot01",
+      "label": "开场",
+      "sub_en": "Today, let's talk about raisins.",
+      "sub_cn": "今天，让我们谈谈葡萄干。",
+      "scene": "Wide shot in the SAME grape vineyard and drying table: grape clusters growing on vineyard vines. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot02",
+      "label": "出场",
+      "sub_en": "This is a bunch of selected seedless grapes.",
+      "sub_cn": "这是一串精选的无籽葡萄。",
+      "scene": "Close-up in the SAME grape vineyard and drying table: a bunch of grapes harvested from the vine. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot03",
+      "label": "无籽葡萄",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up in the SAME grape vineyard and drying table at the same outdoor wooden table: close-up of seedless grape flesh cut open by adult, no knife. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot04",
+      "label": "晒干计划",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Macro shot in the SAME grape vineyard and drying table at the same outdoor wooden table: fresh grapes and finished raisins side by side. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot05",
+      "label": "铺晾晒盘",
+      "sub_en": "One way to make raisins is to dry grapes in the sun.",
+      "sub_cn": "制作葡萄干的一种方法是在太阳下晒葡萄。",
+      "scene": "Close-up in the SAME grape vineyard and drying table: clean grapes spread on a protected drying tray. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot06",
+      "label": "太阳下晒",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Macro shot in the SAME grape vineyard and drying table: grapes drying in warm sunlight on a clean covered tray. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot07",
+      "label": "挂干燥室",
+      "sub_en": "Grapes can also dry in a ventilated room.",
+      "sub_cn": "葡萄也可以在通风的房间里风干。",
+      "scene": "Macro shot in the SAME grape vineyard and drying table at the same outdoor wooden table: alternative drying method: grape clusters hanging in ventilated drying room. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot08",
+      "label": "通风风干",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up in the SAME grape vineyard and drying table at the same outdoor wooden table: air moving through grapes in shaded drying room. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot09",
+      "label": "干燥时间",
+      "sub_en": "Drying time depends on the method and weather.",
+      "sub_cn": "干燥时间取决于方法和天气。",
+      "scene": "Macro shot in the SAME grape vineyard and drying table at the same outdoor wooden table: grapes at different stages of drying, no numbered calendar. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 4
+    },
+    {
+      "id": "shot10",
+      "label": "清洁保存",
+      "sub_en": "Keep dried grapes in a clean container.",
+      "sub_cn": "把干葡萄放进干净的容器里。",
+      "scene": "Macro shot in the SAME grape vineyard and drying table at the same outdoor wooden table: dried grapes resting in a clean food-safe container. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot11",
+      "label": "密封保存",
+      "sub_en": "Store finished raisins in a closed container.",
+      "sub_cn": "把做好的葡萄干装进密封容器。",
+      "scene": "Close-up in the SAME grape vineyard and drying table at the same outdoor wooden table: finished raisins in an airtight storage jar. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot12",
+      "label": "去茎梗",
+      "sub_en": "Finally remove the stalks, we get the raisins.",
+      "sub_cn": "最后去掉茎梗，我们就得到了葡萄干。",
+      "scene": "Close-up in the SAME grape vineyard and drying table at the same outdoor wooden table: raisins separated from dry stems on a clean tray. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot13",
+      "label": "得到葡萄干",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up in the SAME grape vineyard and drying table at the same outdoor wooden table: small bowl of wrinkled brown raisins. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot14",
+      "label": "当零食",
+      "sub_en": "We can eat raisins as a delicious snack.",
+      "sub_cn": "我们可以把葡萄干当作美味的零食来吃。",
+      "scene": "Medium shot in the SAME grape vineyard and drying table at the same outdoor wooden table: child eating a few ready-to-eat raisins at a table. Exactly one recurring child from the reference, on RIGHT facing LEFT; no other people or animals.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": true,
+      "duration": 3
+    },
+    {
+      "id": "shot15",
+      "label": "甜满风味",
+      "sub_en": "They are sweet and full of flavor.",
+      "sub_cn": "它们很甜且充满风味。",
+      "scene": "Medium shot in the SAME grape vineyard and drying table at the same outdoor wooden table: child smiling at the sweet raisins. Exactly one recurring child from the reference, on RIGHT facing LEFT; no other people or animals.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": true,
+      "duration": 3
+    },
+    {
+      "id": "shot16",
+      "label": "放蛋糕饼干",
+      "sub_en": "We can also put them in cakes, cookies, or even add them to our cereal.",
+      "sub_cn": "我们也可以把它们放到蛋糕、饼干里，甚至加到我们的麦片里。",
+      "scene": "Close-up in the SAME grape vineyard and drying table at the same outdoor wooden table: raisin cookies, cake and breakfast cereal on one table. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot17",
+      "label": "小朋友吃",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot in the SAME grape vineyard and drying table at the same outdoor wooden table: child holding a little bowl of raisins. Exactly one recurring child from the reference, on RIGHT facing LEFT; no other people or animals.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": true,
+      "duration": 2
+    },
+    {
+      "id": "shot18",
+      "label": "温馨结尾",
+      "sub_en": "Can you guess what raisins are made from?",
+      "sub_cn": "你能猜猜葡萄干是用什么做的吗？",
+      "scene": "Wide shot in the SAME grape vineyard and drying table: sunset vineyard with grapes on vines and child. Exactly one recurring child from the reference, on RIGHT facing LEFT; no other people or animals.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": true,
+      "duration": 3
+    }
+  ]
+}

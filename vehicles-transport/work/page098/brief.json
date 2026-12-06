@@ -1,0 +1,197 @@
+{
+  "title": "公交车 (bus)",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "公交车 and work area LEFT; safe observer area RIGHT; boy stays RIGHT and faces LEFT.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural light, child-friendly colors, cinematic 16:9. No generated text, subtitles, labels or watermark in the image.",
+  "character": "Exactly one recurring six-year-old boy with short dark brown hair, round brown eyes, light yellow T-shirt, blue denim overalls and red canvas shoes. Keep his face, clothing and proportions consistent. He observes from a safe visitor or pedestrian area, never drives or operates equipment. Adults perform all professional work. No little girl.",
+  "character_refs": [
+    "character/ref.png"
+  ],
+  "refs": [
+    "vehicle/ref.png"
+  ],
+  "shots": [
+    {
+      "id": "shot01",
+      "label": "开场",
+      "sub_en": "Today, let's talk about the bus",
+      "sub_cn": "今天，让我们来谈谈公交车。",
+      "scene": "Wide shot. SAME A yellow city bus with a solid yellow body, no stripes or decals, featuring a flat front with a large windshield and side mirrors, a rear with two vertical taillights and a license plate area, four wheels (two front, two rear), and multiple side windows along its length. Visual subject: Opening scene. Visible action or detail: A yellow bus driving slowly towards the camera. Exactly one six-year-old HUMAN boy in yellow shirt, blue overalls and red shoes, on the RIGHT in a safe visitor area; three-quarter front view, head turned LEFT toward the vehicle. Normal human nose and mouth, no beak. No other child. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. All doors stay fully closed while the vehicle is moving and no person climbs on board.",
+      "motion": "A yellow bus drives slowly along the street. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": true,
+      "duration": 3.0
+    },
+    {
+      "id": "shot02",
+      "label": "出场",
+      "sub_en": "This is a bus",
+      "sub_cn": "这是一辆公交车。",
+      "scene": "Medium shot. SAME A yellow city bus with a solid yellow body, no stripes or decals, featuring a flat front with a large windshield and side mirrors, a rear with two vertical taillights and a license plate area, four wheels (two front, two rear), and multiple side windows along its length. Visual subject: Entering the scene. Visible action or detail: Camera zooms in on a long yellow bus. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. All doors stay fully closed while the vehicle is moving and no person climbs on board.",
+      "motion": "The camera moves closer: one yellow bus is clearly visible with a long body. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot03",
+      "label": "大型交通工具",
+      "sub_en": "A bus is a big vehicle",
+      "sub_cn": "公交车是一种大型交通工具。",
+      "scene": "Medium shot. SAME A yellow city bus with a solid yellow body, no stripes or decals, featuring a flat front with a large windshield and side mirrors, a rear with two vertical taillights and a license plate area, four wheels (two front, two rear), and multiple side windows along its length. Visual subject: Large vehicle. Visible action or detail: Chibi style scene showing a bus and a car comparing sizes, the bus is much larger. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "In a cute cartoon way, the bus is shown beside a small car and is much bigger. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 2.14
+    },
+    {
+      "id": "shot04",
+      "label": "搭载很多人",
+      "sub_en": "It can carry many people",
+      "sub_cn": "它可以搭载很多人。",
+      "scene": "Medium shot. SAME A yellow city bus with a solid yellow body, no stripes or decals, featuring a flat front with a large windshield and side mirrors, a rear with two vertical taillights and a license plate area, four wheels (two front, two rear), and multiple side windows along its length. Visual subject: Carrying many people. Visible action or detail: Chibi style scene showing many people happily boarding the bus. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "In a cute cartoon way, lots of people happily get on the bus. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot05",
+      "label": "大轮子",
+      "sub_en": "It has big wheels",
+      "sub_cn": "它有大轮子。",
+      "scene": "Close-up. SAME A yellow city bus with a solid yellow body, no stripes or decals, featuring a flat front with a large windshield and side mirrors, a rear with two vertical taillights and a license plate area, four wheels (two front, two rear), and multiple side windows along its length. Visual subject: Large wheel. Visible action or detail: The bus's large wheel. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The big wheels of the bus are shown. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 2.0
+    },
+    {
+      "id": "shot06",
+      "label": "轮子wheel",
+      "sub_en": "wheel",
+      "sub_cn": "轮子",
+      "scene": "Close-up. SAME A yellow city bus with a solid yellow body, no stripes or decals, featuring a flat front with a large windshield and side mirrors, a rear with two vertical taillights and a license plate area, four wheels (two front, two rear), and multiple side windows along its length. Visual subject: Wheel. Visible action or detail: Close-up of a large wheel, highlighting components. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "Close-up on the big wheel, highlighting the part. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot07",
+      "label": "长车身",
+      "sub_en": "It has a long body",
+      "sub_cn": "它有长长的车身。",
+      "scene": "Medium shot. SAME A yellow city bus with a solid yellow body, no stripes or decals, featuring a flat front with a large windshield and side mirrors, a rear with two vertical taillights and a license plate area, four wheels (two front, two rear), and multiple side windows along its length. Visual subject: Long vehicle body. Visible action or detail: The bus's long body. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The long body of the bus is shown. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot08",
+      "label": "驾驶室cab",
+      "sub_en": "cab",
+      "sub_cn": "驾驶室",
+      "scene": "Close-up. SAME A yellow city bus with a solid yellow body, no stripes or decals, featuring a flat front with a large windshield and side mirrors, a rear with two vertical taillights and a license plate area, four wheels (two front, two rear), and multiple side windows along its length. Visual subject: Cabcab. Visible action or detail: The bus cab with highlighted components. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The cab of the bus is shown, highlighting its parts. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot09",
+      "label": "司机控制",
+      "sub_en": "The driver sits in the cab. He controls the bus to keep us safe",
+      "sub_cn": "司机坐在驾驶室里。他控制公交车以保障我们的安全。",
+      "scene": "Medium shot. SAME A yellow city bus with a solid yellow body, no stripes or decals, featuring a flat front with a large windshield and side mirrors, a rear with two vertical taillights and a license plate area, four wheels (two front, two rear), and multiple side windows along its length. Visual subject: Driver controlling. Visible action or detail: Driver sitting in the cab, driving attentively. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. All doors stay fully closed while the vehicle is moving and no person climbs on board.",
+      "motion": "The driver is shown sitting in the cab, driving carefully. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": false,
+      "duration": 5.55
+    },
+    {
+      "id": "shot10",
+      "label": "座位seat",
+      "sub_en": "seat",
+      "sub_cn": "座位",
+      "scene": "Close-up. SAME A yellow city bus with a solid yellow body, no stripes or decals, featuring a flat front with a large windshield and side mirrors, a rear with two vertical taillights and a license plate area, four wheels (two front, two rear), and multiple side windows along its length. Visual subject: seat. Visible action or detail: Seats inside the carriage with highlighted components. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The seats inside the carriage are shown, highlighting the part. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot11",
+      "label": "座位休息",
+      "sub_en": "The seats are for us to sit on. So, we can have a rest during the trip",
+      "sub_cn": "座位是供我们乘坐的。所以，我们在旅途中可以休息。",
+      "scene": "Close-up. SAME A yellow city bus with a solid yellow body, no stripes or decals, featuring a flat front with a large windshield and side mirrors, a rear with two vertical taillights and a license plate area, four wheels (two front, two rear), and multiple side windows along its length. Visual subject: Resting on the seat. Visible action or detail: Passengers sitting in seats, resting comfortably. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "Passengers sit on the seats and rest comfortably. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 5.69
+    },
+    {
+      "id": "shot12",
+      "label": "前门上车",
+      "sub_en": "At this stop, we get on through the front door.",
+      "sub_cn": "在这一站，我们从前门上车。",
+      "scene": "Close-up. SAME A yellow city bus with a solid yellow body, no stripes or decals, featuring a flat front with a large windshield and side mirrors, a rear with two vertical taillights and a license plate area, four wheels (two front, two rear), and multiple side windows along its length. Visual subject: Boarding through the front door. Visible action or detail: Passengers boarding the bus through the front door. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "Passengers get on through the front door of the bus. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.04
+    },
+    {
+      "id": "shot13",
+      "label": "后门下车",
+      "sub_en": "At this stop, we get off through the rear door.",
+      "sub_cn": "在这一站，我们从后门下车。",
+      "scene": "Close-up. SAME A yellow city bus with a solid yellow body, no stripes or decals, featuring a flat front with a large windshield and side mirrors, a rear with two vertical taillights and a license plate area, four wheels (two front, two rear), and multiple side windows along its length. Visual subject: Exiting through the rear door. Visible action or detail: Passengers exiting the bus through the rear door. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "Passengers get off through the back door of the bus. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.44
+    },
+    {
+      "id": "shot14",
+      "label": "窗户透光",
+      "sub_en": "The windows let in light and we can see outside",
+      "sub_cn": "窗户透光，我们可以看到外面。window 窗户",
+      "scene": "Close-up. SAME A yellow city bus with a solid yellow body, no stripes or decals, featuring a flat front with a large windshield and side mirrors, a rear with two vertical taillights and a license plate area, four wheels (two front, two rear), and multiple side windows along its length. Visual subject: Sunlight through window. Visible action or detail: Sunlight streaming through the bus windows. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The windows of the bus are shown with sunlight coming through. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 4.14
+    },
+    {
+      "id": "shot15",
+      "label": "路上常见",
+      "sub_en": "You can often see buses on the road",
+      "sub_cn": "你经常能在路上看到公交车。",
+      "scene": "Medium shot. SAME A yellow city bus with a solid yellow body, no stripes or decals, featuring a flat front with a large windshield and side mirrors, a rear with two vertical taillights and a license plate area, four wheels (two front, two rear), and multiple side windows along its length. Visual subject: Common on the road. Visible action or detail: Chibi style, many buses moving back and forth on the street. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "In a cute cartoon way, many buses come and go along the street. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot16",
+      "label": "公交出发",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Wide shot of the SAME yellow city bus pulling away from a curb on a clear city road. Doors fully CLOSED. Cab and passenger windows are dark reflective glass, occupants not visible. No people on sidewalk or near bus. One bus only.",
+      "motion": "The bus starts up gently and drives on towards the next stop. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": false,
+      "duration": 1.2
+    },
+    {
+      "id": "shot17",
+      "label": "小朋友坐",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium side shot of the SAME yellow city bus with a solid yellow body, no stripes or decals, featuring a flat front with a large windshield and side mirrors, four wheels (two front, two rear) and multiple side windows along its length, driving along a clear city street. Visible action or detail: The bus drives smoothly along the street with all doors closed. No child and no passenger is visible anywhere: no person at the windows, at the doors or outside the bus. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The yellow city bus drives smoothly along the street with all doors closed; no person and no child is visible anywhere in the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 1.2
+    },
+    {
+      "id": "shot18",
+      "label": "温馨结尾",
+      "sub_en": "Which door do we get on the bus from?",
+      "sub_cn": "我们从哪扇门上车？",
+      "scene": "Wide golden-hour city street. The SAME yellow city bus is farther away on LEFT with CLOSED doors and dark reflective windows; no visible people inside or at the wheel. EXACTLY ONE six-year-old HUMAN boy matching reference, yellow shirt, blue overalls and red shoes, stands on RIGHT sidewalk in three-quarter front view, looking LEFT at bus. No other children.",
+      "motion": "The camera pulls back on the city road at sunset as the bus drives off into the distance. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": true,
+      "duration": 3.0
+    }
+  ],
+  "qa_mode": "vehicle_storyboard"
+}

@@ -1,0 +1,336 @@
+{
+  "brief": "pages/page065/brief.json",
+  "shots": {
+    "shot02": {
+      "ok": false,
+      "expected_facing": "",
+      "guard": false,
+      "count": 1,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [
+        "空镜里出现了 1 只角色（应为 0）"
+      ],
+      "soft_issues": [],
+      "issues": [
+        "空镜里出现了 1 只角色（应为 0）"
+      ],
+      "checked_at": "2026-10-17 13:19:12",
+      "accepted": true,
+      "accepted_at": "2026-10-17 13:20:43"
+    },
+    "shot01": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-17 13:19:12"
+    },
+    "shot04": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-17 13:19:12"
+    },
+    "shot03": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-17 13:19:12"
+    },
+    "shot05": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-17 13:19:12"
+    },
+    "shot08": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-17 13:19:12"
+    },
+    "shot06": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-17 13:19:13"
+    },
+    "shot10": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-17 13:19:13"
+    },
+    "shot09": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "画面左侧出现了土豆植株和泥土，与剧本要求的“SAME table”（同一张桌子）场景不符，背景元素过多。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-17 13:19:13"
+    },
+    "shot11": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "画面背景包含土豆植株、泥土、栅栏和房屋，与剧本要求的‘SAME table’（仅展示同一张桌子上的食物）不符，属于背景元素过多。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-17 13:19:14"
+    },
+    "shot13": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-17 13:19:14"
+    },
+    "shot12": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "画面背景为户外农田，与剧本要求的室内或单一桌面环境不符。",
+        "画面中出现了未切的完整土豆和土豆植株，与剧本要求的“仅展示切好的生薯条”不符。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-17 13:19:14"
+    },
+    "shot14": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "画面中出现了剧本未要求的土豆篮子和土豆植株等背景元素。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-17 13:19:15"
+    },
+    "shot17": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-17 13:19:15"
+    },
+    "shot18": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-17 13:19:16"
+    },
+    "shot16": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-17 13:19:53"
+    },
+    "shot15": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-17 13:19:53"
+    },
+    "shot07": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-17 13:19:53"
+    }
+  },
+  "summary": {
+    "total": 18,
+    "pass": 17,
+    "fail": 0,
+    "unknown": 0,
+    "failed": [],
+    "unknown_shots": [],
+    "accepted": [
+      "shot02"
+    ]
+  },
+  "model": "qwen3-5-397b"
+}

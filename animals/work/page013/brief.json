@@ -1,0 +1,193 @@
+{
+  "title": "小鲸鱼的海洋之旅 / Lumi the Little Whale",
+  "page": "page013",
+  "source_poster": "pages/page013/page013.png",
+  "script": "pages/page013/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片单轴线：开阔外海（深蓝海水 / 下沉的丁达尔光柱 / 远处海沟与海平线）恒在画面 LEFT，浅水礁石与海草（暖色珊瑚礁石 + 绿色海草 + 亮色沙底 + 明亮水面）恒在画面 RIGHT。S01–S18 主角与游动方向统一朝左（朝外海）；S19 是全片唯一一次反向，用『水中原地转身（头从左摆到右）』明确交代，之后朝右游向浅水礁石；S20 承接 S19 的朝右方向，不再反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm golden afternoon sunlight, soft volumetric sunbeams and sparkling water reflections, gentle rim light on the smooth wet skin. Every shot of this page happens IN the water: Lumi is always submerged in the ocean with water all around him, the camera is underwater and there is no sky, no horizon line and no air in any shot - only the thin bright water surface line high above him.",
+  "character": "Lumi, a chubby baby whale: a long rounded blue-grey body with a soft pale belly and a lightly mottled back, a huge wide rounded mouth line, two big round dark eyes with bright white highlights, two small round blow holes on top of his head, one small curved back fin, two broad paddle-shaped flippers and one wide flat tail fluke. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.2,
+      "label": "开阔外海全景 / 大远景平视缓推",
+      "sub_en": "They live in the ocean.",
+      "sub_cn": "它们生活在海洋中。",
+      "scene": "UNDERWATER WIDE LANDSCAPE SHOT in the sunlit open ocean in warm golden light: deep blue water with soft sunbeams sinking down from the bright rippling surface high above the frame, the open water falling away into a darker trench on the LEFT side of the frame, while the shallow reef with warm coral rocks, waving green sea grass and a bright sandy bottom lies on the RIGHT side of the frame. Lumi the baby whale swims in the lower-centre of the frame, his chubby blue-grey body FACING LEFT toward the open sea, small flippers held out and his wide tail fluke sweeping slowly. Lumi stays completely submerged below the water surface with water all around him - there is no sky, no horizon line and no air anywhere in the frame.",
+      "motion": "Lumi glides forward with one slow sweep of his wide tail fluke, then keeps a steady cruise while the sunbeams drift over his back. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot02",
+      "duration": 2.8,
+      "label": "回头眨眼自我介绍 / 中景平视",
+      "sub_en": "Today, let's talk about the whale.",
+      "sub_cn": "今天，让我们聊一聊鲸鱼。",
+      "scene": "UNDERWATER MEDIUM SHOT in the sunlit open ocean in warm golden light: deep blue water with drifting sunbeams and the bright surface far above fills the LEFT side of the frame, the shallow reef with warm coral rocks and green sea grass lies on the RIGHT side of the frame. Lumi the baby whale hovers in the centre of the frame with his chubby body angled toward the LEFT and his head turned back toward the camera, two big round dark eyes blinking, two small blow holes on top of his head and his broad flippers fanning the water. Lumi stays completely submerged below the water surface with water all around him - there is no sky, no horizon line and no air anywhere in the frame.",
+      "motion": "Lumi hovers still, turns his head slightly toward the camera and blinks once, his broad flippers fanning the water around him. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot03",
+      "duration": 2.6,
+      "label": "正脸自我介绍 / 中近景平视",
+      "sub_en": "This is a whale.",
+      "sub_cn": "这是一头鲸鱼。",
+      "scene": "UNDERWATER MEDIUM CLOSE-UP in the sunlit open ocean in warm golden light: Lumi the baby whale floats in the centre of the frame with his wide rounded head and two big round dark eyes FACING the camera while his chubby body stays angled toward the LEFT, a friendly half-smile along his broad mouth line and wet blue-grey skin glinting in the sunbeams. Blurred deep blue water and light shafts fill the LEFT side of the frame, blurred warm coral reef bokeh on the RIGHT side. Lumi stays completely submerged below the water surface with water all around him - there is no sky, no horizon line and no air anywhere in the frame.",
+      "motion": "Lumi holds still in the water, blinks slowly once and gives a small friendly nod of his head, water rings spreading out from his flippers. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot04",
+      "duration": 2.6,
+      "label": "一张大嘴巴 / 头部近景",
+      "sub_en": "The Whale has one large mouth,",
+      "sub_cn": "鲸鱼有一张大嘴巴，",
+      "scene": "UNDERWATER CLOSE-UP in the sunlit open ocean in warm golden light: Lumi the baby whale's head fills the frame with his huge wide rounded mouth line curving across the lower part of his face and his two big round dark eyes just above it, wet blue-grey skin shining, his body angled toward the LEFT. Blurred deep blue water and drifting sunbeams on the LEFT side of the frame, blurred warm coral and sea grass bokeh on the RIGHT side. Lumi stays completely submerged below the water surface with water all around him - there is no sky, no horizon line and no air anywhere in the frame.",
+      "motion": "Lumi's huge wide mouth opens a little and stretches into a small contented smile, then closes softly again. Gentle camera follow on the head."
+    },
+    {
+      "id": "shot05",
+      "duration": 3.0,
+      "label": "两只圆眼睛 / 近景正脸偏左",
+      "sub_en": "two eyes,",
+      "sub_cn": "两只眼睛，",
+      "scene": "UNDERWATER CLOSE-UP in the sunlit open ocean in warm golden light: Lumi the baby whale's face is turned three-quarters toward the LEFT so both of his big round dark eyes with bright white highlights sit in the centre of the frame, fine wrinkles around the eyelids and a soft glow on his wet blue-grey skin. Blurred deep blue water and sunbeams on the LEFT side of the frame, warm coral bokeh on the RIGHT side. Lumi stays completely submerged below the water surface with water all around him - there is no sky, no horizon line and no air anywhere in the frame.",
+      "motion": "Lumi's two round eyes blink slowly once, then his pupils widen in the warm light as he looks toward the LEFT. Gentle camera follow on the face."
+    },
+    {
+      "id": "shot06",
+      "duration": 3.0,
+      "label": "一个或两个呼吸孔 / 头部近景",
+      "sub_en": "one or two blow holes,",
+      "sub_cn": "一个或两个呼吸孔，",
+      "scene": "UNDERWATER CLOSE-UP in the sunlit open ocean in warm golden light: Lumi the baby whale's head fills the frame and tilts slightly upward so the two small round blow holes on top of his head sit in the centre of the frame with a thin mist drifting off them, his two big round dark eyes just below and his body angled toward the LEFT. Blurred deep blue water on the LEFT side of the frame, blurred warm coral bokeh on the RIGHT side. Lumi stays completely submerged below the water surface with water all around him - there is no sky, no horizon line and no air anywhere in the frame.",
+      "motion": "The two small blow holes pucker and a small puff of mist rises off them, then Lumi settles and blinks once. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.6,
+      "label": "一个背鳍 / 侧后方中近景",
+      "sub_en": "one back fin,",
+      "sub_cn": "一个背鳍，",
+      "scene": "UNDERWATER MEDIUM CLOSE-UP from a three-quarter rear angle in the sunlit open ocean in warm golden light: Lumi the baby whale's rounded blue-grey back and his one small curved back fin fill the centre of the frame, water sliding off the fin edges, his wide flat tail fluke sweeping below and his body FACING LEFT. Deep blue open water on the LEFT side of the frame, the shallow reef with warm coral rocks and green sea grass on the RIGHT side. Lumi stays completely submerged below the water surface with water all around him - there is no sky, no horizon line and no air anywhere in the frame.",
+      "motion": "Lumi's small back fin slices up through the water once, then settles flat along his back while his wide tail fluke sweeps slowly. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot08",
+      "duration": 2.8,
+      "label": "两个鳍状肢和一条尾巴 / 中景",
+      "sub_en": "two flippers and one tail.",
+      "sub_cn": "两个鳍状肢和一条尾巴。",
+      "scene": "UNDERWATER MEDIUM SHOT in the sunlit open ocean in warm golden light: Lumi the baby whale glides through the centre of the frame with his two broad paddle-shaped flippers spread wide and his one wide flat tail fluke rising behind him, his chubby body FACING LEFT and sunbeams striping his glossy blue-grey back. Deep blue open water on the LEFT side of the frame, the bright shallow reef with coral rocks on the RIGHT side. Lumi stays completely submerged below the water surface with water all around him - there is no sky, no horizon line and no air anywhere in the frame.",
+      "motion": "Lumi spreads his two broad flippers wide, then drives his wide tail fluke down once and glides forward. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot09",
+      "duration": 3.0,
+      "label": "地球上最大的动物 / 低机位大远景",
+      "sub_en": "They are the largest animals on earth.",
+      "sub_cn": "它们是地球上最大的动物。",
+      "scene": "UNDERWATER WIDE LANDSCAPE SHOT from a low angle in the sunlit open ocean in warm golden light: the deep blue water falls away into a dark trench on the LEFT side of the frame, while a line of tiny warm coral rocks and green sea grass sits far away on the RIGHT side of the frame so the open water dwarfs everything around it. Lumi the baby whale swims across the lower-centre of the frame with his huge rounded body FACING LEFT and his wide tail fluke mid-sweep. Lumi stays completely submerged below the water surface with water all around him - there is no sky, no horizon line and no air anywhere in the frame.",
+      "motion": "Lumi glides across the wide water toward the LEFT, his rounded body looking enormous against the tiny distant reef, then he holds the steady cruise. Slow smooth camera pull-back."
+    },
+    {
+      "id": "shot10",
+      "duration": 2.8,
+      "label": "浮出水面换气（海洋哺乳动物）/ 中景",
+      "sub_en": "Whales are large sea mammals.",
+      "sub_cn": "鲸鱼是大型海洋哺乳动物。",
+      "scene": "WATER-LEVEL SHOT at the sunlit ocean surface in warm golden light: Lumi the baby whale rises just under the surface in the centre of the frame so only the top of his rounded blue-grey back and the two small blow holes on top of his head break the waterline with a soft mist puffing from them, his whole chubby body still under the water below the surface line and his flippers hanging still. The bright surface with sunbeams and the deep blue water below fill the LEFT side of the frame, warm coral bokeh on the RIGHT side. Most of his body stays below the water and he never lifts out into the air.",
+      "motion": "Lumi rises slowly and breaks the surface just enough to breathe with a soft mist puff, then sinks back down a little and blinks. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot11",
+      "duration": 3.0,
+      "label": "流线型身体 / 中景侧向跟随",
+      "sub_en": "They have a streamlined body.",
+      "sub_cn": "它们的身体呈流线型。",
+      "scene": "UNDERWATER MEDIUM SHOT in the sunlit open ocean in warm golden light: Lumi the baby whale glides past the camera in a smooth side view, his chubby body rounded and streamlined from nose to tail with his flippers tucked in and his wide tail fluke trailing behind, FACING LEFT with sunbeams striping his glossy back. Deep blue open water on the LEFT side of the frame, the shallow reef with warm coral rocks and green sea grass on the RIGHT side. Lumi stays completely submerged below the water surface with water all around him - there is no sky, no horizon line and no air anywhere in the frame.",
+      "motion": "Lumi tucks his flippers in and stretches into a long smooth glide, then holds the streamlined pose while the light slides along his back. Slow smooth camera tracking alongside."
+    },
+    {
+      "id": "shot12",
+      "duration": 2.8,
+      "label": "穿过光柱滑行（无字幕）/ 大远景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "UNDERWATER WIDE LANDSCAPE SHOT in the sunlit open ocean in warm golden light: tall sunbeams slant down through the deep blue water and drift across the centre of the frame, a darker trench opening away on the LEFT side of the frame and the bright shallow reef with warm coral rocks and green sea grass on the RIGHT side. Lumi the baby whale glides through the sunbeams as a smooth blue-grey shape, FACING LEFT with flippers tucked and his wide tail fluke barely moving. Lumi stays completely submerged below the water surface with water all around him - there is no sky, no horizon line and no air anywhere in the frame.",
+      "motion": "Lumi glides silently through the drifting sunbeams, his wide tail fluke giving one slow sweep, then he sinks a little deeper into the blue. Very slow smooth camera push-in. No other movement."
+    },
+    {
+      "id": "shot13",
+      "duration": 3.0,
+      "label": "快速游动游很远 / 大远景跟随",
+      "sub_en": "They can swim fast and travel a long distance.",
+      "sub_cn": "它们可以快速游动并且能游的很远。",
+      "scene": "UNDERWATER WIDE LANDSCAPE SHOT in the sunlit open ocean in warm golden light: a long trail of bubbles and swirling water streaks streams behind the centre of the frame, the deep blue open water on the LEFT side of the frame and the shallow reef with warm coral rocks on the RIGHT side. Lumi the baby whale races across the frame, his body stretched out and FACING LEFT, flippers swept back and his wide tail fluke whipping fast. Lumi stays completely submerged below the water surface with water all around him - there is no sky, no horizon line and no air anywhere in the frame.",
+      "motion": "Lumi accelerates into a fast dash toward the LEFT, his wide tail fluke whipping and a long line of bubbles trailing behind him, then he keeps up the fast pace. Slow smooth camera tracking alongside."
+    },
+    {
+      "id": "shot14",
+      "duration": 2.6,
+      "label": "冲出水面再入水（无字幕）/ 低机位跟随",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "UNDERWATER LOW-ANGLE SHOT from below the surface in warm golden light: Lumi the baby whale surges up through the water toward the bright rippling surface high above the frame, his rounded body FACING LEFT and his whole body still under the water with a churning swirl of bubbles and a burst of spray just above the surface line, the open deep water on the LEFT side of the frame and the warm coral reef below on the RIGHT side. He stays under the water the whole time - he never leaves the water and never appears in the air. Very slow low-angle camera follow.",
+      "motion": "Lumi surges up through the surface in a fast arc with water spraying off his back, then tips forward and dives back down out of sight. Very slow low-angle camera follow."
+    },
+    {
+      "id": "shot15",
+      "duration": 2.8,
+      "label": "呼吸孔喷水柱 / 中景",
+      "sub_en": "They can spray water from the blowhole.",
+      "sub_cn": "它们可以从呼吸孔喷水。",
+      "scene": "WATER-LEVEL MEDIUM SHOT at the sunlit ocean surface in warm golden light: Lumi the baby whale floats at the surface in the centre of the frame with only the top of his head and a small part of his back above the waterline while his whole body stays under the water, a tall fountain of water shooting up from the two small blow holes on top of his head and falling back as bright droplets, his body FACING LEFT. The open sea and the deep blue water lie on the LEFT side of the frame, the warm shallow reef with coral rocks on the RIGHT side. He never lifts out of the water.",
+      "motion": "Lumi blows a tall fountain of water from his blow holes, holds it for a moment, then the spray falls back as sparkling droplets. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot16",
+      "duration": 3.0,
+      "label": "张口滤食 / 中近景",
+      "sub_en": "They eat small sea creatures,",
+      "sub_cn": "它们吃小型海洋生物，",
+      "scene": "UNDERWATER MEDIUM CLOSE-UP in the sunlit open ocean in warm golden light: Lumi the baby whale's head fills the centre of the frame with his huge wide mouth opening as he lunges forward, a soft cloudy swirl of tiny silvery plankton specks and fine water mist sweeping into his mouth, his body FACING LEFT. Deep blue water and drifting sunbeams on the LEFT side of the frame, blurred warm coral bokeh on the RIGHT side. Lumi stays completely submerged below the water surface with water all around him - there is no sky, no horizon line and no air anywhere in the frame.",
+      "motion": "Lumi lunges forward with his huge wide mouth open and takes in a cloudy swirl of tiny silvery specks and water, then closes his mouth slowly. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot17",
+      "duration": 2.8,
+      "label": "满足咀嚼收尾 / 近景",
+      "sub_en": "such as fish, squid and shrimps.",
+      "sub_cn": "如鱼、鱿鱼和虾。",
+      "scene": "UNDERWATER CLOSE-UP in the sunlit open ocean in warm golden light: Lumi the baby whale's head in the centre of the frame with his huge wide mouth closed in a soft contented smile, a fine cloud of tiny silvery specks and mist drifting away from his lips like fading sparkles, his body angled toward the LEFT. Blurred deep blue water on the LEFT side of the frame, warm coral bokeh on the RIGHT side. Lumi stays completely submerged below the water surface with water all around him - there is no sky, no horizon line and no air anywhere in the frame.",
+      "motion": "Lumi chews once with his mouth closed while the fine cloud of tiny silvery specks drifts away from his lips, then he blinks slowly and settles. Gentle camera follow on the head."
+    },
+    {
+      "id": "shot18",
+      "duration": 2.6,
+      "label": "用声音交流 / 中景",
+      "sub_en": "They communicate through sounds.",
+      "sub_cn": "它们通过声音进行交流。",
+      "scene": "UNDERWATER MEDIUM SHOT in the sunlit open ocean in warm golden light: Lumi the baby whale hovers in the centre of the frame with his head tilted and his wide mouth slightly open as he calls, wide rings of water ripples pulsing outward around him and strings of small bubbles rising, his chubby body FACING LEFT. Deep blue water and drifting sunbeams on the LEFT side of the frame, the shallow reef with warm coral rocks and green sea grass on the RIGHT side. Lumi stays completely submerged below the water surface with water all around him - there is no sky, no horizon line and no air anywhere in the frame.",
+      "motion": "Lumi tilts his head back slightly and calls, wide rings of ripples pulsing outward through the water and strings of bubbles rising around him, then he settles still. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot19",
+      "duration": 3.0,
+      "label": "水中原地转身（唯一反向）/ 中景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "UNDERWATER MEDIUM SHOT in the sunlit open ocean in warm golden light: Lumi the baby whale pivots in place in the water, his heavy blue-grey body swinging from the LEFT round to FACE RIGHT toward the bright shallow reef, the turn caught mid-way with his wide tail fluke swinging outward and rings of ripples spreading around his flippers. Deep blue open water on the LEFT side of the frame, the warm coral reef with green sea grass on the RIGHT side. Lumi stays completely submerged below the water surface with water all around him - there is no sky, no horizon line and no air anywhere in the frame.",
+      "motion": "Lumi pivots in place in the water, his body swinging from facing LEFT to facing RIGHT with water rings spreading around his flippers, then he takes two slow fluke sweeps toward the shallow reef. Gentle camera follow."
+    },
+    {
+      "id": "shot20",
+      "duration": 3.0,
+      "label": "近水面安静收尾 / 中近景缓拉",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "WATER-LEVEL MEDIUM CLOSE-UP at the sunlit water surface in warm golden light: Lumi the baby whale floats half in the light near the surface with most of his body below the waterline and only the top of his back above it, his body FACING RIGHT toward the bright shallow reef, head lowered, eyes half closed and calm, warm rim light on his glossy blue-grey skin and ripples settling around his flippers. Deep blue open water and the bright surface on the LEFT side of the frame. He rests in the water and never lifts out into the air.",
+      "motion": "Lumi floats quietly near the surface, lowers his head and lets his eyes half close, his breathing slow and calm while the ripples settle around him. Very slow smooth camera pull-back."
+    }
+  ]
+}

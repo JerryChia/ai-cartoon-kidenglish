@@ -1,0 +1,336 @@
+{
+  "brief": "pages/page047/brief.json",
+  "shots": {
+    "shot01": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-17 18:13:17"
+    },
+    "shot05": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-17 18:13:18"
+    },
+    "shot06": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-17 18:16:35"
+    },
+    "shot07": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-17 18:13:21"
+    },
+    "shot08": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-17 18:16:37"
+    },
+    "shot09": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-17 18:16:36"
+    },
+    "shot10": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "剧本要求手中拿一块香蕉片，画面中主角手中拿的是一块，但桌上盘子里有多块，且旁边有一整篮香蕉，道具数量与剧本描述略有出入。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-17 18:13:23"
+    },
+    "shot11": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-17 18:13:24"
+    },
+    "shot02": {
+      "ok": false,
+      "expected_facing": "",
+      "guard": false,
+      "count": 1,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [
+        "空镜里出现了 1 只角色（应为 0）"
+      ],
+      "soft_issues": [],
+      "issues": [
+        "空镜里出现了 1 只角色（应为 0）"
+      ],
+      "checked_at": "2026-10-17 18:19:51",
+      "accepted": true,
+      "accepted_at": "2026-10-17 18:20:06"
+    },
+    "shot04": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-17 18:19:08"
+    },
+    "shot13": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-17 18:13:25"
+    },
+    "shot15": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-17 18:13:25"
+    },
+    "shot16": {
+      "ok": false,
+      "expected_facing": "",
+      "guard": false,
+      "count": 1,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [
+        "空镜里出现了 1 只角色（应为 0）"
+      ],
+      "soft_issues": [],
+      "issues": [
+        "空镜里出现了 1 只角色（应为 0）"
+      ],
+      "checked_at": "2026-10-17 18:19:26",
+      "accepted": true,
+      "accepted_at": "2026-10-17 18:20:06"
+    },
+    "shot17": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "剧本要求篮子里只有一根腐烂香蕉，但画面中篮子里有两根。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-17 18:19:08"
+    },
+    "shot18": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-17 18:13:28"
+    },
+    "shot03": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-17 18:13:29"
+    },
+    "shot12": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-17 18:13:29"
+    },
+    "shot14": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "画面中香蕉树上挂的是青香蕉，与剧本要求的“成熟的香蕉”不符。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-17 18:13:29"
+    }
+  },
+  "summary": {
+    "total": 18,
+    "pass": 16,
+    "fail": 0,
+    "unknown": 0,
+    "failed": [],
+    "unknown_shots": [],
+    "accepted": [
+      "shot02",
+      "shot16"
+    ]
+  },
+  "model": "qwen3-5-397b"
+}

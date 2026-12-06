@@ -1,0 +1,233 @@
+{
+  "title": "池塘里的小青蛙瑞比特 / Ribbit the Little Frog Life Cycle",
+  "page": "page025",
+  "source_poster": "pages/page025/page025.png",
+  "script": "pages/page025/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片单轴线：池塘深处（池心反光 / 睡莲叶 / 水中卵团 / 水草）恒在画面 LEFT，浅滩与岸（湿润石岸 + 圆石 + 芦苇 + 草地）恒在画面 RIGHT。S01–S18 主角与视线统一朝左（朝池心），其中 S02 明确『朝向镜头』，S05 / S18 为无角色空镜（卵团特写，无朝向）；S19 是全片唯一一次反向，用『在睡莲叶上原地转身』明确交代，之后朝右（面向岸边）；S20 承接 S19 的朝右方向，不再反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm golden afternoon sunlight, soft volumetric sunbeams and sparkling water reflections, gentle rim light on the wet smooth skin.",
+  "character": "Ribbit, the little baby froglet of the SAME species and SAME character design as the frog Pip: identical smooth glossy bright-green skin, identical pale yellow belly, identical two big bulging round eyes set high on top of the head with white sclera around round dark pupils, identical plump round cheeks and wide friendly mouth, identical thin front legs and thick webbed back legs; because he is the younger stage his body is shorter and rounder in chubby baby proportions and he still has a short stub of a tail behind him. No collar, no accessories.",
+  "stages": {
+    "tadpole": {
+      "character": "Ribbit the tadpole: a tiny round soft green body the size of a marble with a small round head, two big round dark eyes on top of his head, a pale cream belly, one long thin wiggly tail, and no legs and no arms at all; smooth shiny wet green skin with tiny darker speckles.",
+      "ref": "character/ref-tadpole.png"
+    },
+    "tadpole-legs": {
+      "character": "Ribbit the tadpole: a tiny round soft green body with a small round head, two big round dark eyes on top of his head, a pale cream belly, one long thin wiggly tail, and two tiny new back legs just pushing out from the sides of his body, with no front legs and no arms at all; smooth shiny wet green skin with tiny darker speckles.",
+      "ref": "character/ref-tadpole-legs.png"
+    },
+    "froglet": {
+      "character": "Ribbit the froglet: a small round soft green body with a small round head, two big round dark eyes on top of his head, a pale cream belly, four short little legs with tiny webbed feet, and a short stub of tail still left behind him; smooth shiny wet green skin with tiny darker speckles.",
+      "ref": "character/ref-froglet.png"
+    }
+  },
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.0,
+      "label": "池塘全景 · 大远景平视缓推",
+      "sub_en": "Today, let's talk about the frog life cycle.",
+      "sub_cn": "今天，让我们来谈谈青蛙的生命周期。",
+      "scene": "Wide landscape shot of a quiet pond in warm golden light: the deep green pond with lily pads, drifting duckweed and one floating cluster of eggs stretches away on the LEFT side of the frame, while the wet stony bank with round stones, reeds and green grass lies on the RIGHT side of the frame. Ribbit the little frog sits on a lily pad in the lower-centre of the frame with his round green body FACING LEFT toward the middle of the pond, warm sunbeams and sparkling water reflections around him.",
+      "motion": "Ribbit sits still on the lily pad, then lifts his head and puffs his throat out once. The lily pad bobs gently and thin mist drifts over the water. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot02",
+      "duration": 2.7,
+      "label": "正脸自我介绍 · 中景平视",
+      "sub_en": "This is a frog.",
+      "sub_cn": "这是一只青蛙。",
+      "scene": "Medium shot at the pond in warm golden light: the deep green water with lily pads and the floating egg cluster lie on the LEFT side of the frame, the wet stony bank with reeds on the RIGHT side of the frame. Ribbit the little frog sits on a lily pad in the centre of the frame with his round green body turned toward the camera so his face is full-on to the lens, two big round eyes on top of his head and a friendly blink, warm rim light on his smooth wet skin.",
+      "motion": "Ribbit holds still on the lily pad, blinks once at the camera and puffs his throat out in a small friendly croak. Water rings spread from the pad. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot03",
+      "duration": 2.7,
+      "label": "跳到下一片莲叶 · 中景跟随",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot at the pond in warm golden light: the deep green water with lily pads lies on the LEFT side of the frame, the wet stony bank with reeds on the RIGHT side of the frame. Ribbit the little frog springs from one lily pad to the next in the centre of the frame, his round green body FACING LEFT in mid-leap with four little legs stretched out and his short stub tail behind him, water drops flying off his smooth skin.",
+      "motion": "Ribbit springs from one lily pad toward the LEFT, lands on the next pad with a tiny splash, then blinks and settles. Ripples spread across the water. Slow smooth camera follow."
+    },
+    {
+      "id": "shot04",
+      "duration": 3.0,
+      "label": "在水边产下一团卵 · 中景",
+      "sub_en": "The frog can lay hundreds of eggs in ponds.",
+      "sub_cn": "青蛙可以在池塘里产几百个卵。",
+      "scene": "Medium shot at the shallow pond edge in warm golden light: the deep green pond water with a big floating cluster of translucent eggs lies on the LEFT side of the frame, the wet stony bank with reeds and grass on the RIGHT side of the frame. Ribbit the little frog sits half in the shallow water in the centre of the frame with his round green body FACING LEFT toward the water, his back above the waterline, warm rim light on his wet skin.",
+      "motion": "Ribbit sits at the water's edge and lowers his head toward the water, then a big cluster of tiny translucent eggs appears floating on the surface in front of him. Water rings spread outward. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot05",
+      "duration": 3.0,
+      "label": "水中卵团特写（无角色空镜）· 近景",
+      "sub_en": "Look at the tiny eggs in the pond.",
+      "sub_cn": "看，池塘里小小的卵。",
+      "scene": "Close-up at the pond surface in warm golden light: the sunlit water surface with duckweed and reeds lies on the LEFT side of the frame, the blurred wet stony bank on the RIGHT side of the frame. Ribbit the little frog floats in the centre of the frame right beside a big floating cluster of tiny round translucent frog eggs, each egg with a small dark dot inside, jelly-like and shining in the sun, the water surface bending the light around the cluster, his two big eyes turned towards the camera. He is the only animal in the frame.",
+      "motion": "The egg cluster bobs gently on the water surface with the jelly shining in the sun, then a soft ripple passes through and the cluster drifts a little. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot06",
+      "stage": "tadpole",
+      "duration": 2.7,
+      "label": "卵长成小蝌蚪 · 中近景水下",
+      "sub_en": "The eggs can grow into tadpoles.",
+      "sub_cn": "这些卵可以长成小蝌蚪。",
+      "scene": "UNDERWATER MEDIUM CLOSE-UP at the pond in warm golden light: the deep green water with the floating egg cluster and water weed lies on the LEFT side of the frame, the blurred sunlit bank with reeds on the RIGHT side of the frame. Ribbit the tadpole floats just under the surface in the centre of the frame - a tiny round green body with two big round eyes on top and one long thin wiggly tail, no legs at all - his body FACING LEFT beside the egg cluster, sunbeams slanting through the water. He is the only animal in the frame.",
+      "motion": "Ribbit the tadpole floats beside the egg cluster and wiggles his long thin tail twice, then he paddles and drifts toward the LEFT. Tiny bubbles rise past him. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot07",
+      "stage": "tadpole",
+      "duration": 3.0,
+      "label": "摆尾游过水草 · 中景跟随",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "UNDERWATER MEDIUM SHOT at the pond in warm golden light: tall green water weed and the floating egg cluster lie on the LEFT side of the frame, the blurred sunlit bank and round stones on the RIGHT side of the frame. Ribbit the tadpole swims through the water weed in the centre of the frame, his tiny round body FACING LEFT and his long thin tail sweeping side to side, two big round eyes bright, no legs at all, bubbles trailing behind him. He is the only animal in the frame.",
+      "motion": "Ribbit the tadpole swims through the water weed with his long tail sweeping side to side, then he glides out into open water and floats. Tiny bubbles rise past him. Slow smooth camera follow."
+    },
+    {
+      "id": "shot08",
+      "stage": "tadpole-legs",
+      "duration": 2.7,
+      "label": "后腿长出来 · 近景水下",
+      "sub_en": "Then, the tadpole's back legs will come out.",
+      "sub_cn": "然后，小蝌蚪的后腿会长出来。",
+      "scene": "UNDERWATER CLOSE-UP at the pond in warm golden light: the deep green water and water weed lie on the LEFT side of the frame, the blurred stony bank on the RIGHT side of the frame. Ribbit the tadpole floats in the centre of the frame seen from the side with his round green body FACING LEFT, his long thin tail trailing behind him and two tiny new back legs just pushing out from the sides of his body, his two big round eyes above, soft sunbeams through the water. He is the only animal in the frame.",
+      "motion": "Ribbit the tadpole floats sideways and two tiny back legs push out from his round body, then he kicks them once and drifts forward. Tiny bubbles rise. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot09",
+      "stage": "tadpole-legs",
+      "duration": 3.0,
+      "label": "后腿蹬水 · 近景跟随",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "UNDERWATER CLOSE-UP at the pond in warm golden light: the deep green water and water weed lie on the LEFT side of the frame, the blurred sunlit bank on the RIGHT side of the frame. Ribbit the tadpole's round green body, his long thin tail and his two new little back legs fill the centre of the frame, his body FACING LEFT, the small webbed feet kicking through the water, a stream of tiny bubbles rising past him. He is the only animal in the frame.",
+      "motion": "Ribbit's two little back legs kick through the water once, then twice, pushing him forward while his long tail sweeps, and a stream of tiny bubbles rises past him. Very slow smooth camera follow."
+    },
+    {
+      "id": "shot10",
+      "stage": "froglet",
+      "duration": 2.7,
+      "label": "变成幼蛙 · 中近景水下",
+      "sub_en": "The tadpole turns into a froglet,",
+      "sub_cn": "小蝌蚪就变成了幼蛙。",
+      "scene": "UNDERWATER MEDIUM CLOSE-UP at the pond bottom in warm golden light: the green water weed and a smooth round stone lie on the LEFT side of the frame, the blurred sunlit bank on the RIGHT side of the frame. Ribbit the froglet rests on a smooth round stone in the centre of the frame, his small round green body FACING LEFT and plumper than before, his two small front legs braced on the stone, his two little back legs folded behind him and his short stub of tail still there, warm light through the water. He is the only animal in the frame.",
+      "motion": "Ribbit the froglet braces himself on the round stone, then his two small front legs come out and press down, and his body settles rounder on the stone. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot11",
+      "stage": "froglet",
+      "duration": 3.0,
+      "label": "前腿撑住石头 · 近景",
+      "sub_en": "after its front legs come out.",
+      "sub_cn": "小蝌蚪长出前腿后，",
+      "scene": "UNDERWATER CLOSE-UP at the pond edge in warm golden light: Ribbit the froglet sits in the centre of the frame on the smooth round stone with his two small front legs and feet pressed down on it, his small round green body just above them, his two little back legs folded behind him and his short stub of tail still there, his big eyes turned towards the camera and a few small bubbles drifting up on the RIGHT side of the frame. Water weed, moss and more round stones lie on the LEFT side of the frame, the blurred sunlit bank on the RIGHT. He is the only animal in the frame.",
+      "motion": "Ribbit's two small front legs press down onto the stone, the tiny toes spreading once, then they grip and hold. Fine bubbles drift past. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot12",
+      "stage": "froglet",
+      "duration": 2.7,
+      "label": "爬上圆石 · 中景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT at the pond edge in warm golden light: the deep green pond water with lily pads lies on the LEFT side of the frame, the wet stony bank with round stones and reeds on the RIGHT side of the frame. Ribbit the froglet climbs up out of the shallow water onto a round stone in the centre of the frame, his small round green body FACING LEFT, his four little legs spread on the stone and his short stub of tail still behind him, water dripping from his smooth green skin. He is the only animal in the frame.",
+      "motion": "Ribbit climbs up out of the shallow water onto the round stone with his four little legs spread, then he sits up and blinks with water dripping off his skin. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot13",
+      "stage": "froglet",
+      "duration": 3.0,
+      "label": "终于变成青蛙 · 中近景",
+      "sub_en": "It finally becomes a frog,",
+      "sub_cn": "幼蛙最终会变成青蛙。",
+      "scene": "MEDIUM CLOSE-UP at the pond bank in warm golden light: the deep green pond water with lily pads lies on the LEFT side of the frame, the wet stony bank with reeds and grass on the RIGHT side of the frame. Ribbit the froglet sits upright on the round stone in the centre of the frame with his small round green body FACING LEFT and his head lifted, his plump smooth body shining, two big round eyes bright and only a tiny stub of tail left behind him, warm rim light on his wet skin. He is the only animal in the frame.",
+      "motion": "Ribbit sits upright on the stone and lifts his head, then puffs his throat out in a proud little croak and holds the pose. Water drips from the stone. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot14",
+      "duration": 2.7,
+      "label": "尾巴消失 · 侧后方近景",
+      "sub_en": "when its tail disappears.",
+      "sub_cn": "当尾巴消失，",
+      "scene": "CLOSE-UP from a three-quarter rear angle at the pond bank in warm golden light: the deep green pond water lies on the LEFT side of the frame, the sunlit stony bank with reeds on the RIGHT side of the frame. Ribbit the little frog's rounded green back fills the centre of the frame seen from behind, his body FACING LEFT, the last tiny nub of his tail shrinking away to nothing in the warm light, water drops sliding down his smooth skin. He is the only animal in the frame.",
+      "motion": "Ribbit sits still as the last tiny nub of his tail shrinks away to nothing, water drops sliding down his back, then he blinks once and stays still. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot15",
+      "duration": 3.0,
+      "label": "跃出水面落上莲叶 · 中景跟随",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot at the pond in warm golden light: the deep green water with lily pads lies on the LEFT side of the frame, the wet stony bank with reeds on the RIGHT side of the frame. Ribbit the little frog leaps high out of the water in the centre of the frame with his round green body FACING LEFT, four little legs stretched out and no tail at all, water drops spraying off him in the sun, a lily pad waiting below.",
+      "motion": "Ribbit springs up out of the water with his four little legs stretched out in mid-air, then he lands on a lily pad with a tiny splash. Ripples spread across the pond. Slow smooth camera follow."
+    },
+    {
+      "id": "shot16",
+      "duration": 2.7,
+      "label": "再产卵 · 中景",
+      "sub_en": "The frog can lay eggs again.",
+      "sub_cn": "青蛙会再产卵。",
+      "scene": "Medium shot at the pond edge in warm golden light: the deep green water with lily pads and a new floating egg cluster lies on the LEFT side of the frame, the wet stony bank with reeds on the RIGHT side of the frame. Ribbit the little frog sits on a lily pad in the centre of the frame with his round green body FACING LEFT and his head turned toward the water, a fresh cluster of tiny translucent eggs floating on the surface in front of him, warm rim light on his smooth skin.",
+      "motion": "Ribbit turns his head toward the water and a fresh cluster of tiny eggs appears floating on the surface, then he puffs his throat out once and settles. Ripples spread outward. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot17",
+      "duration": 3.0,
+      "label": "整个池塘的生命周期 · 大远景缓拉",
+      "sub_en": "This is called the frog's life cycle.",
+      "sub_cn": "这就是青蛙的生命周期。",
+      "scene": "Wide landscape shot of the quiet pond in warm golden light: the deep green pond with lily pads, water weed and floating egg clusters stretches away on the LEFT side of the frame, while the wet stony bank with round stones, reeds and grass lies on the RIGHT side of the frame. Ribbit the little frog sits on a lily pad in the centre of the frame with his round green body FACING LEFT, tiny ripples and egg clusters ringing the pad around him, warm sunbeams and sparkling reflections on the water.",
+      "motion": "Ribbit sits on the lily pad and looks slowly around the pond, then holds still while the ripples and the egg clusters ring the pad around him. Very slow smooth camera pull-back."
+    },
+    {
+      "id": "shot18",
+      "duration": 2.7,
+      "label": "新卵团轻晃（无角色空镜）· 近景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up at the pond surface at sunset in warm golden light: the sunlit water surface with duckweed lies on the LEFT side of the frame, the blurred wet stony bank and reeds on the RIGHT side of the frame. Ribbit the little frog sits in the centre of the frame beside a fresh cluster of tiny round translucent frog eggs that floats on the water, jelly-like and glowing in the warm light, soft ripples bending the reflections around it, his two big eyes turned towards the camera. He is the only animal in the frame.",
+      "motion": "The fresh egg cluster drifts slowly on the water with the jelly glowing in the warm light, then a soft ripple rocks it and it settles again. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot19",
+      "duration": 3.0,
+      "label": "莲叶上原地转身（唯一反向）· 中近景",
+      "sub_en": "What a wonderful change!",
+      "sub_cn": "多么奇妙的变化！",
+      "scene": "Medium close-up at the pond in warm golden light: the deep green water with lily pads lies on the LEFT side of the frame, the sunlit stony bank with reeds and grass on the RIGHT side of the frame. Ribbit the little frog pivots in place on his lily pad, his round green body swinging from FACING LEFT round to FACE RIGHT toward the stony bank, the turn caught mid-way with water drops flying off his skin and ripples spreading from the pad, two big round eyes bright.",
+      "motion": "Ribbit pivots in place on the lily pad, his body swinging from facing LEFT to facing RIGHT, water drops flying off his skin, then he blinks at the camera and puffs his throat out. Gentle camera follow."
+    },
+    {
+      "id": "shot20",
+      "duration": 2.7,
+      "label": "半浸水中安静收尾 · 中近景缓拉",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close-up at the pond at sunset in warm golden light: the deep green water with lily pads lies on the LEFT side of the frame, the sunlit stony bank with reeds on the RIGHT side of the frame. Ribbit the little frog sits half in the shallow water beside the bank in the centre of the frame with his round green body FACING RIGHT, his back above the waterline, eyes half closed and calm, warm rim light on his wet skin and ripples settling around him.",
+      "motion": "Ribbit sits half in the water with his eyes half closed, his throat puffing slowly with each calm breath, then the ripples settle around him. Very slow smooth camera pull-back."
+    }
+  ],
+  "_note": "海报主图为写实成年青蛙照片，生命周期的卵 / 蝌蚪 / 幼蛙 / 青蛙都是照片级实物图，另带 ①–⑥ 编号、eggs / tadpole / froglet / Frog life cycle 文字标签与箭头。按决策基线全部卡通幼体化：主角固定为一只卡通幼体小青蛙 Ribbit（保留短短尾根），卵用『道具（水中卵团）』承载，蝌蚪 / 幼蛙 / 青蛙三个形态由同一只主角以尾巴渐短表达，全片只有他一只，无第二只动物、无文字与编号。字幕按海报 ①–⑥ 的编号顺序落位；中英文分句顺序不同处（④⑤）按英文分句顺序配对中文字幕，用词逐字不改。 【外观统一（2026-10-16）】与同组页 page005 的青蛙统一为同一只角色：以 p005 的 Pip 定妆为准，配色（亮绿皮 + 浅黄腹）、眼型（大凸眼 + 白色眼白 + 圆黑瞳）、脸型与嘴型、四肢造型全部一致；本页作为其幼体阶段，仅体型更圆胖并保留尾根以承载「尾巴渐短」的生命周期。角色三件套与 20 张分镜已按此重出。",
+  "group": {
+    "id": "frog",
+    "name": "青蛙",
+    "pages": [
+      "page005",
+      "page025"
+    ],
+    "kind": "same-species",
+    "schedule": "adjacent",
+    "note": "p005 青蛙基础（成年体）+ p025 青蛙生命周期（幼体→成体）。同一物种两个版面，**作为一个整体处理**：排产相邻、共用同一套造型语言（**以 p005 的 Pip 定妆为准**，p025 是其幼体阶段——配色/眼型/脸型完全一致，仅体型更圆胖并带尾根，以承载「尾巴渐短」的生命周期），台词互相承接。",
+    "rule": [
+      "G1：写剧本时先读同组所有页的 raw_text，统一角色名、术语与句式口径；同组页之间要有承接句（上一页结尾→本页开头）。",
+      "G2：角色定妆必须共用同一套造型语言（同一物种的同一配色/眼型/体型特征），同组页的 ref 图放在一起对比后再定稿。",
+      "G3：分镜的场景、光线方向、色调与同组页连续；同一场景在不同页出现时，构图与道具保持一致。",
+      "G4/G5：镜头衔接与旁白节奏对齐同组页，必要时在上一页结尾留钩子。"
+    ]
+  }
+}

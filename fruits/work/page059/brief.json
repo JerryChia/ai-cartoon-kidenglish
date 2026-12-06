@@ -1,0 +1,190 @@
+{
+  "title": "橙子 / Orange",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "orange orchard and fruit plants on LEFT; outdoor preparation table on RIGHT; child stays RIGHT and faces LEFT.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural sunlight, natural child-friendly colors, cinematic 16:9 frame. No text, no subtitles, no watermark.",
+  "character": "Exactly one recurring child from the reference image: about six years old, short dark brown bob haircut, round brown eyes, light yellow short-sleeve shirt, blue denim overalls, red canvas shoes. Consistent face, clothing and proportions. Fruit is realistic and never anthropomorphic.",
+  "shots": [
+    {
+      "id": "shot01",
+      "label": "开场",
+      "sub_en": "Today, let me tell you something about the orange.",
+      "sub_cn": "今天让我来给你们讲讲橙子。",
+      "scene": "Wide shot in the SAME orange orchard, near the same outdoor wooden table when fruit is prepared. 橙子树。画面主体：一个橙黄的橙子挂在枝头。 No people, hands, faces or animals visible.",
+      "motion": "一个橙黄的橙子挂在枝头。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 4.0
+    },
+    {
+      "id": "shot02",
+      "label": "出场",
+      "sub_en": "This is an orange.",
+      "sub_cn": "这是一个橙子。",
+      "scene": "Close-up in the SAME orange orchard, near the same outdoor wooden table when fruit is prepared. 橙子树。画面主体：镜头靠近，一个橙黄的橙子清晰可见。 No people, hands, faces or animals visible.",
+      "motion": "镜头靠近，一个橙黄的橙子清晰可见。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot03",
+      "label": "圆形",
+      "sub_en": "They are usually round and have a bright color, like a shiny ball.",
+      "sub_cn": "它们通常是圆形的，有着明亮的颜色，就像一个闪亮的球。",
+      "scene": "Macro shot in the SAME orange orchard, near the same outdoor wooden table when fruit is prepared. 橙子树。画面主体：特写橙子圆圆的轮廓。 No people, hands, faces or animals visible.",
+      "motion": "特写橙子圆圆的轮廓。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 4.46
+    },
+    {
+      "id": "shot04",
+      "label": "明亮颜色",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Macro shot in the SAME orange orchard, near the same outdoor wooden table when fruit is prepared. 橙子树。画面主体：特写橙子明亮的橙黄色外皮，在阳光下闪闪发亮。 No people, hands, faces or animals visible.",
+      "motion": "特写橙子明亮的橙黄色外皮，在阳光下闪闪发亮。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 1.98
+    },
+    {
+      "id": "shot05",
+      "label": "挂在树上",
+      "sub_en": "The oranges look very beautiful hanging on the branches.",
+      "sub_cn": "挂在树枝上的橙子看起来非常漂亮。",
+      "scene": "Wide shot in the SAME orange orchard, near the same outdoor wooden table when fruit is prepared. 橙子树。画面主体：镜头拉远，橙子挂满枝头，橙绿相间，非常漂亮。 No people, hands, faces or animals visible.",
+      "motion": "镜头拉远，橙子挂满枝头，橙绿相间，非常漂亮。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 4.46
+    },
+    {
+      "id": "shot06",
+      "label": "长在树上",
+      "sub_en": "Oranges grow on trees.",
+      "sub_cn": "橙子长在树上。",
+      "scene": "Wide shot in the SAME orange orchard, near the same outdoor wooden table when fruit is prepared. 橙子树。画面主体：展示橙子长在高高的橙子树上。 No people, hands, faces or animals visible.",
+      "motion": "展示橙子长在高高的橙子树上。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot07",
+      "label": "摘橙子",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up in the SAME orange orchard, near the same outdoor wooden table when fruit is prepared. 橙子树。画面主体：一双手把橙子从枝头摘下来。 Only the same child from reference is visible, on the RIGHT and facing LEFT; no other people or animals.",
+      "motion": "一双手把橙子从枝头摘下来。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 1.98
+    },
+    {
+      "id": "shot08",
+      "label": "厚皮好剥",
+      "sub_en": "The skin of an orange is a bit thick, but it's very easy to peel.",
+      "sub_cn": "橙子的外皮有点厚，但很容易剥开。",
+      "scene": "Close-up of an orange partly peeled on the outdoor orchard table, curl of thick orange peel beside it. No people or animals.",
+      "motion": "特写橙子有点厚的外皮，轻轻一剥就开。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 5.17
+    },
+    {
+      "id": "shot09",
+      "label": "打开",
+      "sub_en": "When you open an orange, you can see many pieces inside.",
+      "sub_cn": "剥开橙子，可以看到里面有许多瓣。",
+      "scene": "Close-up of the same peeled orange opened into two halves on the outdoor table, orange segments visible. No people or animals.",
+      "motion": "双手把橙子掰成两半，露出里面的果肉。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 4.46
+    },
+    {
+      "id": "shot10",
+      "label": "很多瓣",
+      "sub_en": "We call them orange segments.",
+      "sub_cn": "我们叫它们橙子瓣。",
+      "scene": "Macro shot of many distinct orange SEGMENTS arranged inside a peeled orange on the outdoor table. No people or animals.",
+      "motion": "展示橙子里面一瓣一瓣的果肉，挤在一起。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot11",
+      "label": "每瓣多汁",
+      "sub_en": "Each piece is full of juice.",
+      "sub_cn": "每一个橘子瓣都充满了汁水。",
+      "scene": "Macro shot in the SAME orange orchard, near the same outdoor wooden table when fruit is prepared. 木桌。画面主体：拿起一瓣橙子，轻轻一捏，汁水涌出来。 No people, hands, faces or animals visible.",
+      "motion": "拿起一瓣橙子，轻轻一捏，汁水涌出来。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot12",
+      "label": "尝一口",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up in the SAME orange orchard, near the same outdoor wooden table when fruit is prepared. 木桌。画面主体：把一瓣橙子放进嘴里，嚼一嚼。 Only the same child from reference is visible, on the RIGHT and facing LEFT; no other people or animals.",
+      "motion": "把一瓣橙子放进嘴里，嚼一嚼。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 1.98
+    },
+    {
+      "id": "shot13",
+      "label": "甜中带酸",
+      "sub_en": "Oranges taste sweet and a little bit sour, but delicious.",
+      "sub_cn": "橙子尝起来甜甜的，有一点酸，但很美味。",
+      "scene": "Close-up in the SAME orange orchard, near the same outdoor wooden table when fruit is prepared. 木桌。画面主体：甜甜的又带一点点酸，表情很有趣。 Only the same child from reference is visible, on the RIGHT and facing LEFT; no other people or animals.",
+      "motion": "甜甜的又带一点点酸，表情很有趣。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 4.46
+    },
+    {
+      "id": "shot14",
+      "label": "直接吃",
+      "sub_en": "We can eat oranges directly or make orange juice to drink.",
+      "sub_cn": "我们可以直接吃橙子或者制作橙汁来喝。",
+      "scene": "Close-up in the SAME orange orchard, near the same outdoor wooden table when fruit is prepared. 木桌。画面主体：又拿一瓣，直接吃，很享受。 Only the same child from reference is visible, on the RIGHT and facing LEFT; no other people or animals.",
+      "motion": "又拿一瓣，直接吃，很享受。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 4.46
+    },
+    {
+      "id": "shot15",
+      "label": "做橙汁",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close shot of peeled orange segments in a clear blender jar on the SAME orchard table. No people or animals.",
+      "motion": "把橙子瓣放进榨汁机，橙色的果汁流出来。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 1.98
+    },
+    {
+      "id": "shot16",
+      "label": "橙汁",
+      "sub_en": "This is a cup of orange juice.",
+      "sub_cn": "这是一杯橙汁。",
+      "scene": "Close-up of one glass of fresh orange juice beside peeled orange segments on the SAME orchard table. No people or animals.",
+      "motion": "一杯橙色的橙汁摆在桌上，插着吸管。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot17",
+      "label": "小朋友喝",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close shot of the same child sipping orange juice from a glass at the SAME orchard table. Only one child is visible.",
+      "motion": "小朋友端起橙汁，吸了一口，开心地笑起来。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 1.98
+    },
+    {
+      "id": "shot18",
+      "label": "温馨结尾",
+      "sub_en": "How many segments does an orange have?",
+      "sub_cn": "一个橙子里面有多少瓣？",
+      "scene": "Wide golden-hour shot in the SAME orange orchard, the same child at RIGHT facing LEFT, fruit plants at LEFT. No other people or animals.",
+      "motion": "镜头拉远，夕阳下的橙子树，橙子挂满枝头。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 3.0
+    }
+  ]
+}

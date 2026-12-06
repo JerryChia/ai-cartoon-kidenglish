@@ -1,0 +1,194 @@
+{
+  "title": "羊驼 Paco / Paco the Alpaca",
+  "page": "page041",
+  "source_poster": "pages/page041/page041.png",
+  "script": "pages/page041/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片轴线：阳光农场的木栅栏、绿色树林线与蒲公英恒在画面 LEFT，圆形草垛恒在画面 RIGHT。S01–S14 全片朝左（出场 → 可爱总览 → 小骆驼体型 → 更可爱的脸 → 蓬松毛 → 吃草 → 性情温和 → 尖耳朵 → 仔细听 → 生气或害怕 → 吐口水 → 长脖子 → 大眼睛 → 平静下来）；S15 是全片唯一一次反向，用『原地转身』明确交代，之后朝右；S16–S20 承接 S15 的朝右方向（走向草垛 → 站在草垛边张望 → 眼睛半闭安顿 → 抖毛 → 金色阳光拉远），不再反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm golden afternoon sunlight on a sunny farm meadow, soft volumetric sunbeams through the tall grass, gentle rim light on the fluffy fleece, tiny dandelion seeds drifting in the air.",
+  "character": "Paco, a young alpaca: a long slender neck carried upright, a small rounded head, two tall pointed ears with soft fur outside and pale pink inside, two big round dark-brown eyes with bright white catch-lights and long dark lashes, a small grey-pink muzzle with a gentle smiling mouth, a thick coat of creamy-white fleece so soft and fluffy that its edges blur into a cloud, four long slim legs ending in neat dark hooves, and a short fluffy upturned tail. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.2,
+      "label": "阳光农场出场 / 大远景平视缓慢推近",
+      "sub_en": "Today, let's talk about the alpaca.",
+      "sub_cn": "今天，让我们聊一聊羊驼。",
+      "scene": "WIDE LANDSCAPE SHOT of a sunny farm meadow: a wooden post-and-rail fence and the line of green trees run across the LEFT side of the frame, a round hay bale sits on the RIGHT side of the frame, and white dandelion puffs dot the tall grass. Paco the alpaca stands small in the centre of the frame in profile with his body FACING LEFT, his creamy-white fleece and two tall pointed ears catching the warm sun. He is the only animal in the frame. Warm golden afternoon sunlight from the LEFT, soft sunbeams through the tall grass, a few dandelion seeds drifting.",
+      "motion": "The tall grass sways in the warm breeze, Paco lifts his head and stands still with only his pointed ears turning in the air, then the meadow settles. Very slow camera push-in. No other animal enters the frame at any moment."
+    },
+    {
+      "id": "shot02",
+      "duration": 2.8,
+      "label": "可爱总览 / 中景平视",
+      "sub_en": "Alpacas are really cute animals.",
+      "sub_cn": "羊驼是非常可爱的动物。",
+      "scene": "MEDIUM SHOT of Paco the alpaca standing on the sunny meadow in the centre of the frame with his body FACING LEFT and his head turned slightly towards the camera: his thick creamy-white fleece puffed out round and soft, both big round dark-brown eyes open and sparkling with bright catch-lights, his two tall pointed ears standing up, and his short fluffy tail lifted. He is the only animal in the frame. The wooden fence and the green tree line are on the LEFT side of the frame, the round hay bale on the RIGHT. Warm golden afternoon sunlight from the LEFT, soft rim light on the fluffy fleece.",
+      "motion": "Paco tips his head to one side with both big eyes wide and bright, his fleece bouncing softly, then he holds the cute pose and blinks once. Only his head and fleece move."
+    },
+    {
+      "id": "shot03",
+      "duration": 3.0,
+      "label": "像小骆驼的体型（无驼峰）/ 全身侧面",
+      "sub_en": "They look a bit like small camels,",
+      "sub_cn": "它们看起来有点像小骆驼，",
+      "scene": "FULL-BODY SIDE VIEW of Paco standing in the centre of the frame with his body FACING LEFT in a clean profile: his long slender neck carried upright, his small rounded head held high, his creamy-white fleece hanging in a thick even coat, his four long slim legs planted straight, and his short fluffy tail up - a neat slim silhouette like a small camel with no hump on his back. He is the only animal in the frame. The wooden fence and the green tree line are on the LEFT side of the frame, the round hay bale on the RIGHT. Warm golden afternoon sunlight from the LEFT, soft shadows under his legs.",
+      "motion": "Paco stands tall in profile, lifts his long neck a little higher and turns his small head slightly, then settles into the slim upright stance. Only his neck and head move."
+    },
+    {
+      "id": "shot04",
+      "duration": 2.6,
+      "label": "可爱得多的小脸 / 中近景",
+      "sub_en": "but are much cuter.",
+      "sub_cn": "但可爱得多。",
+      "scene": "MEDIUM CLOSE of Paco's face and long neck in the centre of the frame with his body FACING LEFT and his head turned towards the camera: both big round dark-brown eyes soft and friendly under long dark lashes, his small grey-pink muzzle closed in a gentle smile, his fleece framing his face in a fluffy white halo, and his two tall pointed ears tipped forward. He is the only animal in the frame. The green tree line on the LEFT side of the frame is blurred, the hay bale on the RIGHT. Warm golden afternoon sunlight from the LEFT, soft rim light around his fluffy cheeks.",
+      "motion": "Paco blinks slowly, his muzzle curling into a small happy smile, both pointed ears flicking forward, then he holds the friendly face towards the camera. Only his face and ears move."
+    },
+    {
+      "id": "shot05",
+      "duration": 2.8,
+      "label": "柔软蓬松的毛 / 微距",
+      "sub_en": "They have soft and fluffy fur.",
+      "sub_cn": "它们有柔软蓬松的毛。",
+      "scene": "MACRO CLOSE-UP of thick creamy-white fleece filling the frame: soft wavy wool fibres blurring together into a warm cloud, a few loose strands lifting in the breeze, and golden sunlight catching the tips of the curls. The frame holds only this fleece, nothing else at all. Warm golden afternoon sunlight from the LEFT, very shallow depth of field.",
+      "motion": "The fluffy fibres lift and settle once in the warm breeze, two stray tufts drift free, then the fleece lies smooth and cloud-soft and still. Only the fleece moves.",
+      "guard": false
+    },
+    {
+      "id": "shot06",
+      "duration": 2.8,
+      "label": "低头吃草 / 中景平视",
+      "sub_en": "Alpacas eat grass and other plants.",
+      "sub_cn": "羊驼吃草和其他植物。",
+      "scene": "MEDIUM SHOT of Paco grazing on the sunny meadow in the centre of the frame with his body FACING LEFT, his long neck bent down and his muzzle reaching into a patch of green grass: his small grey-pink mouth nibbling at the blades, his fleece hanging down around his shoulders, his two pointed ears relaxed and tipped back, and his short fluffy tail up. He is the only animal in the frame - no other animal and no insect appears anywhere. The wooden fence and the tall wildflowers are on the LEFT side of the frame, the hay bale on the RIGHT. Warm golden afternoon sunlight from the LEFT, shallow depth of field on the grass.",
+      "motion": "Paco lowers his long neck, nibbles a mouthful of green grass and chews slowly with his head down, then he swallows and reaches for the next bite. Only his neck, head and jaw move."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.8,
+      "label": "性情温和 / 中景平视",
+      "sub_en": "Alpacas are gentle and not aggressive.",
+      "sub_cn": "羊驼性情温和，没有攻击性。",
+      "scene": "MEDIUM SHOT of Paco standing quietly on the meadow in the centre of the frame with his body FACING LEFT: his head up and calm, both big round dark-brown eyes soft and half-lidded, his two pointed ears relaxed and tipped slightly out to the sides, his muzzle closed in a gentle line, and his fleece resting smooth and still. He is the only animal in the frame. The wooden fence and the green tree line are on the LEFT side of the frame, the round hay bale on the RIGHT. Warm golden afternoon sunlight from the LEFT, gentle rim light along his long neck.",
+      "motion": "Paco stands perfectly calm, breathes slowly so his fleece rises and falls, blinks once, then holds the gentle still pose. No other movement."
+    },
+    {
+      "id": "shot08",
+      "duration": 2.4,
+      "label": "尖尖的耳朵 / 极微距",
+      "sub_en": "Their ears are pointed,",
+      "sub_cn": "它们的耳朵是尖的，",
+      "scene": "EXTREME MACRO CLOSE-UP of Paco's two pointed ears filling the centre of the frame: two tall slender ears standing upright, each softly furred on the outside with smooth pale pink inside, and fine white hairs along the tips catching the light. Only the two ears and the very top of his head are inside the frame; the eyes, the muzzle, the neck, the legs and the body are all out of frame and must not appear. His head is FACING LEFT. The blurred sunlit grass on the LEFT side of the frame is bright, the hay bale on the RIGHT. Warm golden afternoon sunlight from the LEFT, very shallow depth of field.",
+      "motion": "Both pointed ears stand tall, then one ear swivels a little towards the LEFT and the other twitches once, then they hold upright and still. Only the ears move."
+    },
+    {
+      "id": "shot09",
+      "duration": 3.0,
+      "label": "总是仔细地听 / 中近景",
+      "sub_en": "and they are always listening carefully.",
+      "sub_cn": "而且总是仔细地听着。",
+      "scene": "MEDIUM CLOSE of Paco's head and long neck in the centre of the frame with his body FACING LEFT and his head lifted high: both big round dark-brown eyes wide and alert, his two tall pointed ears standing straight up and swivelled towards the LEFT, his muzzle closed and still, and the fine white hairs inside his ears catching the light. He is the only animal in the frame. The green tree line far on the LEFT side of the frame is softly blurred, the hay bale on the RIGHT. Warm golden afternoon sunlight from the LEFT, shallow depth of field.",
+      "motion": "Paco lifts his head high and swivels both pointed ears towards the LEFT, listening hard, then freezes completely still with his eyes wide. Only his ears and eyes move."
+    },
+    {
+      "id": "shot10",
+      "duration": 3.0,
+      "label": "生气或害怕（耳朵后压）/ 中近景",
+      "sub_en": "But when they are angry or scared,",
+      "sub_cn": "但当它们生气或害怕时，",
+      "scene": "MEDIUM CLOSE of Paco's head in the centre of the frame with his body FACING LEFT: his two pointed ears pressed flat back against his neck, both big round dark-brown eyes wide with a startled worried look, his muzzle pulled in tight, and his fleece standing up a little along his neck. He is the only animal in the frame. The green tree line on the LEFT side of the frame is blurred, the hay bale on the RIGHT. Warm golden afternoon sunlight from the LEFT, a gust of wind pushing the tall grass over.",
+      "motion": "A gust of wind bursts the dandelion puff beside him, Paco flinches and claps both pointed ears flat back against his neck with his eyes going wide, then he freezes. Only his ears, eyes and fleece move."
+    },
+    {
+      "id": "shot11",
+      "duration": 3.2,
+      "label": "吐口水（温和化：一小团水雾）/ 中景平视",
+      "sub_en": "they spit.",
+      "sub_cn": "它们会吐口水。",
+      "scene": "MEDIUM SHOT of Paco standing on the meadow in the centre of the frame with his body FACING LEFT and his head up and turned a little away towards the LEFT: his two pointed ears still pressed back, his big round eyes wide, his muzzle just opened, and one small soft puff of fine white mist leaving his mouth and drifting down into the grass - a tiny gentle spray that never points at the camera. He is the only animal in the frame. The wooden fence and the dandelions are on the LEFT side of the frame, the hay bale on the RIGHT. Warm golden afternoon sunlight from the LEFT, soft backlight on the little mist.",
+      "motion": "Paco puffs out one small soft cloud of fine white mist that floats down into the grass, his ears stay pressed back, then he closes his mouth and the mist fades away. Only his muzzle, ears and the mist move."
+    },
+    {
+      "id": "shot12",
+      "duration": 3.0,
+      "label": "长长的脖子 / 全身侧面",
+      "sub_en": "Alpacas have long necks",
+      "sub_cn": "羊驼有长长的脖子",
+      "scene": "FULL-BODY SIDE VIEW of Paco standing in the centre of the frame with his body FACING LEFT in a clean profile: his long slender neck stretched up tall and straight, his small rounded head held high, his thick creamy-white fleece hanging in a soft even coat down his chest and back, his four long slim legs planted, and his short fluffy tail up. He is the only animal in the frame. The wooden fence and the green tree line are on the LEFT side of the frame, the round hay bale on the RIGHT. Warm golden afternoon sunlight from the LEFT, soft rim light running along his long neck.",
+      "motion": "Paco stretches his long neck up and out towards the LEFT, his fleece swinging gently, then he holds the tall profile and blinks once. Only his neck and head move."
+    },
+    {
+      "id": "shot13",
+      "duration": 2.8,
+      "label": "大大的眼睛 / 极微距",
+      "sub_en": "and big eyes that make them look very friendly.",
+      "sub_cn": "和大大的眼睛，这使它们看起来非常友好。",
+      "scene": "EXTREME MACRO CLOSE-UP of Paco's two big round eyes filling the centre of the frame, FACING LEFT: wide dark-brown irises with big black pupils, bright white catch-lights, thick rings of long dark lashes, soft cream fleece around each eye and a little grey-pink skin at the inner corners. Only the eyes are inside the frame; the ears, the muzzle, the neck, the legs and the tail are all out of frame and must not appear. The blurred sunlit grass on the LEFT side of the frame is bright, the hay bale on the RIGHT. Warm golden afternoon sunlight from the LEFT, very shallow depth of field.",
+      "motion": "Paco's pupils widen, both big eyes blink once slowly and then look softly towards the camera with the lashes lowered, then they hold a warm friendly gaze. Only the eyes move."
+    },
+    {
+      "id": "shot14",
+      "duration": 2.6,
+      "label": "耳朵慢慢立回、平静下来 / 中近景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM CLOSE of Paco's head and shoulders in the centre of the frame with his body FACING LEFT: his two pointed ears rising slowly back up from his neck to stand upright, both big round dark-brown eyes softening, his muzzle relaxing into a small calm smile, and his fleece settling smooth again. He is the only animal in the frame. The green tree line on the LEFT side of the frame is softly blurred, the hay bale on the RIGHT. Warm golden afternoon sunlight from the LEFT, gentle rim light around his head.",
+      "motion": "Paco lifts both pointed ears back upright, breathes out slowly so his fleece settles, blinks once and looks ahead to the LEFT, then holds still. Only his ears and eyes move."
+    },
+    {
+      "id": "shot15",
+      "duration": 3.0,
+      "label": "原地转身（唯一反向）/ 全身侧面",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "FULL-BODY SIDE VIEW of Paco in the centre of the frame just after he has turned around on the spot, his body now FACING RIGHT with his short fluffy tail pointing towards the LEFT: his four long slim legs planted in the new direction, his long neck carried level, both big round eyes looking ahead to the RIGHT, both pointed ears up, and a small puff of dust kicked up from the grass. He is the only animal in the frame. The round hay bale is now on the RIGHT side of the frame, and the wooden fence with the green tree line on the LEFT. Warm golden afternoon sunlight from the LEFT, his long shadow falling across the grass to the left.",
+      "motion": "Paco plants his feet and swivels his whole body round on the spot so his head swings from left to right, then he faces right and stands ready. Camera holds steady."
+    },
+    {
+      "id": "shot16",
+      "duration": 2.8,
+      "label": "朝右走向草垛 / 中景跟移",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT of Paco walking on the sunny meadow on the RIGHT half of the frame with his body FACING RIGHT: his long neck carried forward, his four long slim legs stepping in a slow easy walk, both pointed ears up and relaxed, and his fleece swinging gently as he moves. He is the only animal in the frame. The wooden fence and the green tree line are on the LEFT side of the frame, the round hay bale just ahead on the RIGHT. Warm golden afternoon sunlight from the LEFT, soft shadows trailing under his legs.",
+      "motion": "Paco steps forward towards the RIGHT with his head nodding softly to the rhythm of the walk and his fleece swinging, then he slows down and stops beside the hay bale. Camera tracks alongside him."
+    },
+    {
+      "id": "shot17",
+      "duration": 2.8,
+      "label": "站在草垛边张望 / 中景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT of Paco standing beside the round hay bale on the RIGHT side of the frame with his body FACING RIGHT: his long neck stretched up over the dry hay, his muzzle sniffing the hay, both pointed ears up and relaxed, and his thick creamy-white fleece bright in the sun. He is the only animal in the frame. The wooden fence and the green tree line are on the LEFT side of the frame. Warm golden afternoon sunlight from the LEFT, golden light spilling over the hay bale.",
+      "motion": "Paco stretches his neck over the hay bale and sniffs the dry hay, then he lifts his head and looks out to the RIGHT across the meadow. Only his neck and head move."
+    },
+    {
+      "id": "shot18",
+      "duration": 2.8,
+      "label": "眼睛半闭安顿下来 / 中近景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM CLOSE of Paco's head on the RIGHT side of the frame with his body FACING RIGHT: both big round dark-brown eyes half closed and calm, his long dark lashes lowered, his muzzle relaxed, his fleece fluffed up round and soft, and his two pointed ears tipped back and loose. He is the only animal in the frame. The green tree line on the LEFT side of the frame is softly blurred. Warm golden afternoon sunlight from the LEFT, gentle rim light along his head, a few dandelion seeds drifting past.",
+      "motion": "Paco fluffs his fleece up round, breathes slowly with one soft blink, then his eyes close halfway and he holds still. No other movement."
+    },
+    {
+      "id": "shot19",
+      "duration": 2.8,
+      "label": "抖一抖毛 / 中景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT of Paco settled on the meadow on the RIGHT half of the frame with his body FACING RIGHT: his whole body shaking once so his thick fleece puffs out into a soft round cloud, his four slim legs braced, his short fluffy tail up, both pointed ears standing up, and a few loose fibres drifting off into the air. He is the only animal in the frame. The wooden fence and the green tree line are on the LEFT side of the frame, the hay bale on the RIGHT. Warm golden afternoon sunlight from the LEFT, dust and dandelion seeds catching the light.",
+      "motion": "Paco shakes his whole body once from nose to tail so his fleece puffs out and settles, a few loose fibres float away, then he stands easy and still. Only Paco moves."
+    },
+    {
+      "id": "shot20",
+      "duration": 2.8,
+      "label": "金色阳光拉远收束 / 大远景拉远",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "WIDE LANDSCAPE SHOT of the whole sunny farm meadow in the late golden light: the wooden post-and-rail fence and the green tree line sit on the LEFT side of the frame, and the round hay bale with Paco standing beside it, FACING RIGHT, is a small cream-white shape on the RIGHT side of the frame, with white dandelion puffs scattered through the tall grass. He is the only animal in the frame. Warm golden late-afternoon sunlight from the LEFT, long soft shadows across the meadow, a few dandelion seeds drifting in the air.",
+      "motion": "Paco stands quietly beside the hay bale without moving while the camera slowly pulls back and up to show the whole meadow in the warm golden light, then everything settles still. No other movement."
+    }
+  ]
+}

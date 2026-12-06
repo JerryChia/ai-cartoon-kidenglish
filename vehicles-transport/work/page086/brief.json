@@ -1,0 +1,197 @@
+{
+  "title": "挖掘机 (excavator)",
+  "target_duration": 57.0,
+  "max_duration": 90.0,
+  "screen_direction": "挖掘机 and work area LEFT; safe observer area RIGHT; boy stays RIGHT and faces LEFT.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural light, child-friendly colors, cinematic 16:9. No generated text, subtitles, labels or watermark in the image.",
+  "character": "Exactly one recurring six-year-old boy with short dark brown hair, round brown eyes, light yellow T-shirt, blue denim overalls and red canvas shoes. Keep his face, clothing and proportions consistent. He observes from a safe visitor or pedestrian area, never drives or operates equipment. Adults perform all professional work. No little girl.",
+  "character_refs": [
+    "character/ref.png"
+  ],
+  "refs": [
+    "vehicle/ref.png"
+  ],
+  "shots": [
+    {
+      "id": "shot01",
+      "label": "开场",
+      "sub_en": "Today, let's talk about the excavator",
+      "sub_cn": "今天，让我们来谈谈挖掘机。",
+      "scene": "Wide shot. SAME a yellow tracked excavator at a protected construction site. Visual subject: Opening scene. Visible action or detail: A yellow excavator standing in the center of a construction site. Exactly one six-year-old HUMAN boy in yellow shirt, blue overalls and red shoes, on the RIGHT in a safe visitor area; three-quarter front view, head turned LEFT toward the vehicle. Normal human nose and mouth, no beak. No other child. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "A yellow excavator stands in the middle of the construction site. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": true,
+      "duration": 3.02
+    },
+    {
+      "id": "shot02",
+      "label": "出场",
+      "sub_en": "This is an excavator",
+      "sub_cn": "这是一台挖掘机。",
+      "scene": "Medium shot. SAME a yellow tracked excavator at a protected construction site. Visual subject: Entering the scene. Visible action or detail: Camera zooms in on a yellow excavator. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The rear engine cover panel stays shut and locked in place.",
+      "motion": "The camera moves closer: one yellow excavator is clearly visible. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The machine stands still and no panel moves.",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot03",
+      "label": "digger",
+      "sub_en": "This is an excavator, we also call it digger",
+      "sub_cn": "这是一台挖掘机，我们也叫它\"digger\"。",
+      "scene": "Medium shot of the SAME yellow tracked excavator at the protected construction site, in cute chibi proportions, parked with its arm folded in front. The whole vehicle is in frame and the body is completely blank: no labels, no letters, no words, no signs anywhere in the picture.",
+      "motion": "The excavator sits still in the frame with its arm folded; nothing else in the frame moves.",
+      "guard": false,
+      "duration": 3.75
+    },
+    {
+      "id": "shot04",
+      "label": "长臂",
+      "sub_en": "There is a long arm in front of it, we call it boom",
+      "sub_cn": "在它前面有一个长长的臂，我们称它为起重臂。",
+      "scene": "Medium shot. SAME a yellow tracked excavator at a protected construction site. Visual subject: Long arm. Visible action or detail: The excavator's long front arm raised high. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The long boom at the front of the excavator is shown, raised up high. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 4.58
+    },
+    {
+      "id": "shot05",
+      "label": "起重臂boom",
+      "sub_en": "boom",
+      "sub_cn": "起重臂",
+      "scene": "Medium shot. SAME a yellow tracked excavator at a protected construction site. Visual subject: Boom crane arm. Visible action or detail: Close-up of long arm, highlighting the component. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "Close-up on the boom, highlighting the part. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 2.0
+    },
+    {
+      "id": "shot06",
+      "label": "大勺子铲斗",
+      "sub_en": "This part looks like a big spoon and with teeth, it is called a bucket",
+      "sub_cn": "这部分看起来像一个带齿的大勺子，它被叫做铲斗。",
+      "scene": "Close-up. SAME a yellow tracked excavator at a protected construction site. Visual subject: Large spoon bucket. Visible action or detail: Show the bucket, resembling a large toothed spoon. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The bucket hangs at the END of the arm with its teeth pointing DOWN and FORWARD, away from the cab, and its opening facing back towards the machine.",
+      "motion": "The bucket is shown, like a big toothed scoop. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 6.84
+    },
+    {
+      "id": "shot07",
+      "label": "铲斗bucket",
+      "sub_en": "bucket",
+      "sub_cn": "铲斗",
+      "scene": "Close-up. SAME a yellow tracked excavator at a protected construction site. Visual subject: Bucket. Visible action or detail: Close-up of a toothed bucket, highlighting components. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The bucket's teeth point DOWN and FORWARD, away from the cab.",
+      "motion": "Close-up on the toothed bucket, highlighting the part. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot08",
+      "label": "发动机",
+      "sub_en": "This is the engine, it helps to bring power to the excavator",
+      "sub_cn": "这是发动机，它有助于给挖掘机带来动力。",
+      "scene": "Close-up. SAME a yellow tracked excavator at a protected construction site. Visual subject: Engine. Visible action or detail: The excavator's roaring engine. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The engine on the excavator is shown, rumbling loudly. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 5.77
+    },
+    {
+      "id": "shot09",
+      "label": "发动机engine",
+      "sub_en": "engine",
+      "sub_cn": "发动机",
+      "scene": "Close-up. SAME a yellow tracked excavator at a protected construction site. Visual subject: Engineengine. Visible action or detail: Close-up of an engine, highlighting components. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "Close-up on the engine, highlighting the part. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot10",
+      "label": "履带",
+      "sub_en": "The two oval belts at the bottom are called tracks",
+      "sub_cn": "底部的这两条椭圆形的带子被称为履带。",
+      "scene": "Close-up. SAME a yellow tracked excavator at a protected construction site. Visual subject: Tracks. Visible action or detail: The excavator's two oval bottom tracks. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The two oval tracks under the excavator are shown. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot11",
+      "label": "履带track",
+      "sub_en": "track",
+      "sub_cn": "履带",
+      "scene": "Close-up. SAME a yellow tracked excavator at a protected construction site. Visual subject: Trackstrack. Visible action or detail: Close-up of tracks, highlighting components. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "Close-up on the track, highlighting the part. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot12",
+      "label": "驾驶室",
+      "sub_en": "This is called the cab, the workers can sit in it and operate the excavator",
+      "sub_cn": "这被称为驾驶室，工人们可以坐在里面操作挖掘机。",
+      "scene": "Close-up. SAME a yellow tracked excavator at a protected construction site. Visual subject: Cab. Visible action or detail: The excavator cab with a worker operating inside. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The cab of the excavator is shown with a worker operating inside. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 7.43
+    },
+    {
+      "id": "shot13",
+      "label": "驾驶室cab",
+      "sub_en": "cab",
+      "sub_cn": "驾驶室",
+      "scene": "Close-up. SAME a yellow tracked excavator at a protected construction site. Visual subject: Cabcab. Visible action or detail: Close-up of cab, highlighting the component. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "Close-up on the cab, highlighting the part. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot14",
+      "label": "前后移动",
+      "sub_en": "The excavator can move backwards and forwards on its tracks",
+      "sub_cn": "挖掘机可以依靠它的履带前后移动。",
+      "scene": "Medium shot. SAME a yellow tracked excavator at a protected construction site. Visual subject: Moving back and forth. Visible action or detail: The excavator moves slowly forward on its tracks. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The excavator creeps slowly forward on its tracks with its upper body and bucket staying in front; the tracks stay flat on the ground and the machine does not spin.",
+      "guard": false,
+      "duration": 5.74
+    },
+    {
+      "id": "shot15",
+      "label": "铲走泥土",
+      "sub_en": "It can help us shovel away dirt and stones",
+      "sub_cn": "它可以帮助我们铲走泥土和石头。",
+      "scene": "Medium shot. SAME a yellow tracked excavator at a protected construction site. Visual subject: Scooping up dirt. Visible action or detail: The bucket scoops up a pile of dirt. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The bucket scoops up a pile of soil. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot16",
+      "label": "铲走石头",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot. SAME a yellow tracked excavator at a protected construction site. Visual subject: Scooping up stones. Visible action or detail: The bucket scoops up a pile of rocks and moves them away steadily. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The bucket scoops up a pile of rocks and carries it away steadily. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot17",
+      "label": "工地工作",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium-wide shot at a protected construction site. The same yellow excavator works on LEFT behind a sturdy metal fence. EXACTLY ONE six-year-old boy in yellow T-shirt and blue overalls stands alone on RIGHT pedestrian path in three-quarter FRONT view, looking LEFT. EMPTY path behind him, no other children or adults. Human nose and mouth; no beak. Yellow machine panels are blank with no lettering.",
+      "motion": "In a cute cartoon way, the excavator works busily on site, kicking up dust. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": true,
+      "duration": 2.0
+    },
+    {
+      "id": "shot18",
+      "label": "温馨结尾",
+      "sub_en": "What does an excavator dig?",
+      "sub_cn": "挖掘机挖什么？",
+      "scene": "Wide shot. SAME a yellow tracked excavator at a protected construction site. Visual subject: Warm ending. Visible action or detail: Camera pulls back to reveal a construction site at sunset with an excavator parked quietly. Exactly one six-year-old HUMAN boy in yellow shirt, blue overalls and red shoes, on the RIGHT in a safe visitor area; three-quarter front view, head turned LEFT toward the vehicle. Normal human nose and mouth, no beak. No other child. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The camera pulls back on the site at sunset, the excavator standing quietly. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": true,
+      "duration": 3.0
+    }
+  ],
+  "qa_mode": "vehicle_storyboard"
+}

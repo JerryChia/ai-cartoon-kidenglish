@@ -1,0 +1,414 @@
+{
+  "brief": "pages/page043/brief.json",
+  "shots": {
+    "shot01": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 23:10:00"
+    },
+    "shot02": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "画面中出现了角色的身体躯干和尾巴，剧本要求仅出现腿部。",
+        "背景中出现了干草堆，剧本要求背景为铺路石和草茎。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-16 23:30:34"
+    },
+    "shot04": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 23:10:00"
+    },
+    "shot03": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "画面中出现了角色的后腿，违反了剧本中“no legs”的要求。",
+        "画面中出现了角色的臀部，违反了剧本中“no body”的要求。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-16 23:21:07"
+    },
+    "shot05": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "画面内容为肩部特写，但图 2 实际展示的是角色的臀部/背部特写，主体部位不符。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-16 23:21:07"
+    },
+    "shot06": {
+      "ok": false,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "no",
+      "text": false,
+      "model_issues": [
+        "剧本要求拍摄背部和侧腹（MEDIUM CLOSE of back and flank），实际画面为正面全身像。",
+        "剧本要求主角身体朝左，实际画面主角身体朝右。",
+        "剧本要求木栅栏在画面左侧，实际画面木栅栏在画面右侧。"
+      ],
+      "hard_issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "soft_issues": [],
+      "issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "checked_at": "2026-10-16 23:33:14",
+      "accepted": true,
+      "accepted_at": "2026-10-16 23:34:17"
+    },
+    "shot07": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "剧本要求为中近景（MEDIUM CLOSE）且仅展示头部，实际画面为全身镜头（FULL SHOT），景别不符。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-16 23:10:02"
+    },
+    "shot08": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角身体朝向画面右侧，与剧本要求的朝左不符。",
+        "主角耳朵向两侧平伸，未呈现剧本要求的向前旋转并指向左侧的状态。",
+        "主角双眼均可见，与剧本要求的一只眼睛不符。",
+        "画面景深较深，背景清晰，与剧本要求的浅景深不符。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-16 23:10:03"
+    },
+    "shot09": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 23:10:03"
+    },
+    "shot11": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 23:10:04"
+    },
+    "shot10": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角未处于迈步状态，腿部姿态为静止站立。",
+        "画面右侧草堆旁缺少剧本要求的木栅栏。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-16 23:10:04"
+    },
+    "shot13": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 23:10:05"
+    },
+    "shot12": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角头部朝向为正面（front），剧本要求为朝画面左侧（left）。",
+        "画面为全身镜头（Full Shot），剧本要求为中近景（Medium Close）。",
+        "主角身体朝向为画面右侧，剧本要求为朝画面左侧。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-16 23:10:06"
+    },
+    "shot14": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 23:10:06"
+    },
+    "shot16": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 23:10:07"
+    },
+    "shot15": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 23:10:07"
+    },
+    "shot17": {
+      "ok": true,
+      "expected_facing": "right",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 23:10:09"
+    },
+    "shot18": {
+      "ok": true,
+      "expected_facing": "right",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角耳朵竖立而非剧本要求的向前耷拉",
+        "主角前额没有剧本要求的干草茎"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-16 23:10:09"
+    },
+    "shot19": {
+      "ok": true,
+      "expected_facing": "right",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角位于画面左侧，剧本要求位于画面右侧。",
+        "主角为全身站立姿态，剧本要求为中近景（头部和肩部）。",
+        "主角眼睛半睁且神态清醒，剧本要求眼睛半闭且困倦。",
+        "主角耳朵向两侧张开，剧本要求双耳自然下垂。",
+        "主角颈部毛发平顺，剧本要求颈部毛发蓬松竖起。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-16 23:10:10"
+    },
+    "shot20": {
+      "ok": true,
+      "expected_facing": "right",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 23:10:13"
+    }
+  },
+  "summary": {
+    "total": 20,
+    "pass": 19,
+    "fail": 0,
+    "unknown": 0,
+    "failed": [],
+    "unknown_shots": [],
+    "accepted": [
+      "shot06"
+    ]
+  },
+  "model": "qwen3-5-397b"
+}

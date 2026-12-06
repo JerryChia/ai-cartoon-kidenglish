@@ -1,0 +1,193 @@
+{
+  "title": "小豹子 Lulu / Lulu the Little Leopard",
+  "page": "page028",
+  "source_poster": "pages/page028/page028.png",
+  "script": "pages/page028/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片轴线：森林深处（大树 · 光斑 · 藤蔓）恒在画面 LEFT，Lulu 出发的那根倒木与林间空地恒在画面 RIGHT。S01–S17 全片朝左（出场 → 展示身体 → 在草地上飞奔 → 潜行扑击 → 跑到大树下向上爬 → 在高枝上卧下）；S18 是全片唯一一次反向，用『在高枝上原地转身』明确交代，之后朝右蜷起休息；S19–S20 承接 S18 的朝右方向（在高枝上闭眼 → 镜头拉远），不再反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm dappled forest sunlight, soft volumetric sunbeams through the leaves, gentle rim light on the fur.",
+  "character": "Lulu, a young leopard cub: soft golden-tan fur covered in small black rosette spots, a pale cream belly and chest, two small rounded ears, two big amber-green eyes with bright highlights, a small dark nose with long white whiskers, four strong paws, and a long spotted tail with a pale tip. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.0,
+      "label": "晨光森林空镜 / 大远景平视",
+      "sub_en": "Today, let's talk about the leopard.",
+      "sub_cn": "今天，让我们聊一聊豹子。",
+      "scene": "WIDE LANDSCAPE SHOT deep in a sunlit forest in the early morning: tall trees, hanging vines and leafy branches fill the LEFT side of the frame with long golden light shafts between the trunks, and a thick mossy tree trunk with big roots stands on the RIGHT side of the frame. Lulu the little leopard cub stands small in the centre of the frame in profile with her body FACING LEFT, her spotted fur and long pale-tipped tail catching the light. She is the only animal in the frame. Warm golden light shafts from the LEFT, drifting dust and pollen floating in the beams.",
+      "motion": "Leaves and thin vines sway gently, a few leaves drift down through the golden light shafts, then the forest settles still. Very slow camera push-in between the empty trunks. No animal enters the frame at any moment."
+    },
+    {
+      "id": "shot02",
+      "duration": 2.6,
+      "label": "Lulu 出场站在倒木上 / 中景平视",
+      "sub_en": "This is a leopard.",
+      "sub_cn": "这是一只豹子。",
+      "scene": "MEDIUM SHOT of Lulu the young leopard cub standing on a mossy fallen log on the RIGHT side of the frame, her whole body in view and facing LEFT: golden-tan fur covered in small black rosette spots, pale cream chest, two small rounded ears, four strong paws gripping the log, long spotted tail hanging down behind her with a pale tip. The deep forest with tall trees and light shafts stretches away on the LEFT side of the frame. Warm dappled morning light from the LEFT, soft rim light on her fur.",
+      "motion": "Lulu plants her four paws on the log and holds still, lifts her head and turns it slowly towards the LEFT, then blinks once and settles. Only Lulu moves."
+    },
+    {
+      "id": "shot03",
+      "duration": 3.2,
+      "label": "豹子幼崽自我介绍 / 面部特写",
+      "sub_en": "Look, this is a beautiful leopard cub.",
+      "sub_cn": "看，这是一只漂亮的豹子幼崽。",
+      "scene": "CLOSE-UP of Lulu's head filling the centre of the frame, facing LEFT and turned slightly towards the camera: round cub face with small black rosette spots across her forehead and cheeks, two small rounded ears, two big amber-green eyes with bright highlights, a small dark nose, long white whiskers catching the light. The blurred mossy log and forest trunks are on the RIGHT side of the frame, the dappled forest on the LEFT is out of focus. Warm golden rim light from the LEFT, shallow depth of field.",
+      "motion": "Lulu tilts her head to one side, gives a small soft cub chirp with her mouth barely open, then closes it and blinks slowly. Only her head moves."
+    },
+    {
+      "id": "shot04",
+      "duration": 2.68,
+      "label": "两只耳朵两只眼睛 / 中近景平视",
+      "sub_en": "The leopard has two ears, two eyes,",
+      "sub_cn": "豹子有两只耳朵，两只眼睛，",
+      "scene": "MEDIUM CLOSE of Lulu's head and shoulders in the centre of the frame facing LEFT: two small rounded ears pricked forward with pale inner fur, two big amber-green eyes with bright highlights looking towards the LEFT, soft spotted fur on her cheeks. The mossy log and tree trunks are on the RIGHT side of the frame, the dappled forest on the LEFT is softly blurred. Warm dappled light from the LEFT, shallow depth of field.",
+      "motion": "Lulu swivels both ears forward one after the other, flicks her eyes towards the LEFT, then holds still and blinks. Only her ears, eyes and head move."
+    },
+    {
+      "id": "shot05",
+      "duration": 3.0,
+      "label": "四只强壮爪子 / 贴地近景",
+      "sub_en": "four strong paws",
+      "sub_cn": "四只强壮的爪子",
+      "scene": "GROUND-LEVEL SHOT low on the mossy log: Lulu the little leopard cub stands on the mossy log in the centre of the frame with her body FACING LEFT, her four strong spotted paws with pale toes and dark claws gripping the moss clearly in the lower half of the frame, her head and shoulders up in the upper left and her long tail curving out to the RIGHT. Green moss, a few fallen leaves and a small grey stone are on the LEFT side of the frame, the blurred log end on the RIGHT. Warm dappled light from the LEFT, very shallow depth of field.",
+      "motion": "Lulu's front paws step forward once and grip the moss, her back paws shift up to follow, then all four paws settle. Only the paws and legs move."
+    },
+    {
+      "id": "shot06",
+      "duration": 2.8,
+      "label": "长尾巴 / 侧面近景",
+      "sub_en": "and a long tail.",
+      "sub_cn": "和一条长长的尾巴。",
+      "scene": "GROUND-LEVEL SIDE SHOT of Lulu the little leopard cub standing on the mossy log: her whole body is in view in the centre-left of the frame with her head and eyes turned towards the LEFT, her long spotted tail sweeping out low towards the RIGHT side of the frame with its pale tip touching a green fern, all four pale paws with dark claws gripping the moss. The mossy log end and the big tree trunk with hanging leaves are on the RIGHT side of the frame, the sunlit dappled forest on the LEFT is blurred. Warm dappled light from the LEFT, soft rim light along her fur.",
+      "motion": "The long tail lifts a little and swings slowly from side to side with the pale tip trailing, then comes to rest and hangs still. Only the tail moves."
+    },
+    {
+      "id": "shot07",
+      "duration": 3.04,
+      "label": "满身斑点的漂亮皮毛 / 中景平视",
+      "sub_en": "It has a beautiful coat with spots all over it.",
+      "sub_cn": "它有一身带有斑点的漂亮皮毛。",
+      "scene": "MEDIUM SHOT of Lulu standing sideways on the mossy log in the centre of the frame facing LEFT with her head turned slightly towards the camera, so her whole golden-tan coat with its neat black rosette spots is in view, pale cream chest and belly showing, four strong paws on the moss, long spotted tail lifted behind her. The forest trunks and vines are on the RIGHT side of the frame, the dappled forest on the LEFT. Warm golden light from the LEFT, glossy highlights running along her spotted back.",
+      "motion": "Lulu arches her back a little and turns her shoulders so the spotted coat catches the light, then holds the pose and flicks her tail once. Only her body and tail move."
+    },
+    {
+      "id": "shot08",
+      "duration": 3.0,
+      "label": "飞奔 / 全身侧面跟移",
+      "sub_en": "Leopards are very fast runners.",
+      "sub_cn": "豹子是非常快的奔跑者。",
+      "scene": "FULL-BODY SIDE VIEW of Lulu sprinting towards the LEFT across the sunlit forest floor in the centre of the frame, body facing LEFT: body stretched low and long, four strong paws off the ground mid-stride, spotted coat streaked with motion blur, long tail streaming out straight behind her. The mossy log and big tree roots are far on the RIGHT side of the frame, the deep forest with light shafts on the LEFT. Warm dappled light from the LEFT, dust and leaves kicked up behind her.",
+      "motion": "Lulu springs forward in two long strides towards the LEFT with her paws barely touching the ground, then stretches into a full sprint. Camera tracks alongside her fast."
+    },
+    {
+      "id": "shot09",
+      "duration": 6.94,
+      "label": "林间穿梭飞奔 / 中景侧向跟移",
+      "sub_en": "They can run very quickly in the forest to catch their food.",
+      "sub_cn": "它们能在森林里跑得非常快以捕捉它们的食物。",
+      "scene": "MEDIUM SHOT of Lulu weaving between two thick mossy tree trunks in the centre of the frame, her body facing LEFT and twisting mid-stride, spotted coat flashing between the trunks, tail whipping around behind her, leaves flying. The tree trunks and hanging vines are on both sides with the deep forest and light shafts on the LEFT side of the frame, the fallen log far on the RIGHT. Warm dappled light from the LEFT, motion blur on the leaves.",
+      "motion": "Lulu darts between the trunks towards the LEFT with two quick turns of her body, then shoots out of frame past the second trunk. Camera pans with her, the trunks sweeping past."
+    },
+    {
+      "id": "shot10",
+      "duration": 5.0,
+      "label": "压低潜行 / 中景低机位",
+      "sub_en": "Leopards eat deer, goats, hares and also birds.",
+      "sub_cn": "豹子吃鹿、山羊、野兔，也吃鸟类。",
+      "scene": "MEDIUM SHOT from low in the ferns of Lulu crouched flat and stalking in the centre of the frame facing LEFT: belly almost touching the mossy ground, shoulders hunched, hind legs drawn up ready, eyes locked forward towards the LEFT, ears flat, long spotted tail held out low and straight behind her. Ferns and leaves cross the foreground, the mossy log and roots are on the RIGHT side of the frame, the deep forest with light shafts on the LEFT. Warm dappled light from the LEFT, sharp shallow focus on her face.",
+      "motion": "Lulu sinks lower into the ferns, slides one front paw forward and freezes with her eyes fixed ahead, then a single muscle twitch rolls through her shoulder. Camera creeps forward slowly."
+    },
+    {
+      "id": "shot11",
+      "duration": 2.29,
+      "label": "扑击前的一瞬 / 面部特写",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "CLOSE-UP of Lulu's face low in the ferns in the centre of the frame facing LEFT: pupils wide and round, eyes locked hard on something ahead to the LEFT, whiskers fanned forward, ears flattened back, one spotted front paw half hidden in the ferns below her chin. The blurred mossy log is on the RIGHT side of the frame, the deep forest on the LEFT is out of focus. Warm dappled light from the LEFT, very shallow depth of field.",
+      "motion": "Lulu holds absolutely still with her eyes fixed ahead, her pupils widen a little further, then the tips of her whiskers tremble once. Only her eyes and whiskers move."
+    },
+    {
+      "id": "shot12",
+      "duration": 2.29,
+      "label": "腾空跃出 / 中景侧面",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT of Lulu caught in mid-air in the centre of the frame, her body facing LEFT mid-leap and stretched long, both front paws reaching forward with claws spread, hind legs trailing behind, long spotted tail streaming out straight, ferns and leaves flying up below her. The mossy log and roots are on the RIGHT side of the frame, the deep forest with light shafts on the LEFT. Warm dappled light from the LEFT, motion blur on her tail and the ferns.",
+      "motion": "Lulu launches herself forward off her hind legs, stretches out in the air towards the LEFT, then drops out of the top of the frame. Camera holds steady."
+    },
+    {
+      "id": "shot13",
+      "duration": 2.29,
+      "label": "落地收势 / 中景低机位",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT low on the forest floor of Lulu landing in the centre of the frame facing LEFT: front paws down on the moss with a small puff of dust and leaves, shoulders low, hind legs still bunched under her, tail curled up over her back, ears pricked. The mossy log and roots are on the RIGHT side of the frame, the deep forest with light shafts on the LEFT. Warm dappled light from the LEFT, dust drifting in the beam.",
+      "motion": "Lulu lands on her front paws with a puff of dust, gathers her hind legs under her, then straightens up and shakes the leaves off her head. Only her body moves."
+    },
+    {
+      "id": "shot14",
+      "duration": 3.0,
+      "label": "跑到大树下抬头看 / 中景平视",
+      "sub_en": "They are also very good at climbing trees.",
+      "sub_cn": "它们也非常擅长爬树。",
+      "scene": "MEDIUM SHOT of Lulu standing at the foot of a huge mossy tree on the LEFT side of the frame, her body facing LEFT and her head tilted back to look up the trunk, front paws resting on the bark, long spotted tail curling up behind her, spotted coat glowing in the light. The fallen mossy log and the forest clearing lie on the RIGHT side of the frame. Warm golden light from the LEFT, dust motes drifting in the light shaft.",
+      "motion": "Lulu trots up to the big trunk, puts both front paws on the bark and tilts her head back to look up, then stretches her shoulders. Only Lulu moves."
+    },
+    {
+      "id": "shot15",
+      "duration": 2.8,
+      "label": "攀爬树干 / 低机位仰拍",
+      "sub_en": "They can climb up high and rest there.",
+      "sub_cn": "它们能爬到高处并在那里休息。",
+      "scene": "LOW-ANGLE SHOT looking up the mossy trunk of the huge tree on the LEFT side of the frame: Lulu is part way up the bark in the centre of the frame facing LEFT and upwards, all four strong paws gripping the trunk with claws out, body hugging the wood, spotted coat against the moss, long tail hanging down and curling. The forest clearing and the fallen log are far on the RIGHT side of the frame. Warm golden light shafts from the LEFT, bark texture sharp in the foreground.",
+      "motion": "Lulu pulls herself up the trunk with two quick scrambling steps of her front paws, her back legs pushing after her, then she pauses and grips the bark. Camera tilts up slowly with her."
+    },
+    {
+      "id": "shot16",
+      "duration": 2.29,
+      "label": "爬上高枝远望 / 中景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT high in the canopy: Lulu stands on a thick horizontal branch in the centre of the frame facing LEFT with her four paws gripping the bark, her body level and her head lifted, spotted coat lit by dappled light, long tail drooping off the branch behind her. Green leaves and thin branches frame the shot, the forest clearing and the fallen log lie far below on the RIGHT side of the frame. Warm golden light from the LEFT through the leaves.",
+      "motion": "Lulu steps onto the branch, balances with her tail lifting behind her, looks out to the LEFT over the forest, then settles her weight down onto the branch. Only Lulu moves."
+    },
+    {
+      "id": "shot17",
+      "duration": 2.29,
+      "label": "在高枝上卧下 / 中近景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM CLOSE of Lulu lying along the thick branch on the RIGHT side of the frame, body facing LEFT, front paws tucked in front of her chin, spotted coat flattened against the bark, long tail curled around the branch behind her, one amber-green eye half closed. Green leaves and the deep forest are on the LEFT side of the frame, dappled light falling across her back. Warm golden light from the LEFT, soft rim light on her fur.",
+      "motion": "Lulu folds her front paws under her chin and sinks down along the branch, blinks slowly twice, then rests her head on her paws. Only her body moves."
+    },
+    {
+      "id": "shot18",
+      "duration": 2.29,
+      "label": "高枝上转身（唯一反向）/ 中景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT of Lulu on the thick branch in the centre of the frame just after turning around, her body now facing RIGHT with her long spotted tail pointing towards the LEFT, one front paw stepping over the other on the bark, head low and relaxed, leaves brushing her back. The deep forest with light shafts lies on the LEFT side of the frame, the tree trunk and clearing on the RIGHT. Warm golden late light from the LEFT, dappled shadows across the branch.",
+      "motion": "Lulu turns on the spot on the branch so her head swings from left to right, takes one careful step, then lowers herself down again. Camera holds steady."
+    },
+    {
+      "id": "shot19",
+      "duration": 2.29,
+      "label": "高枝上闭眼打盹 / 面部特写",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "CLOSE-UP of Lulu's head resting on the branch in the centre of the frame facing RIGHT, both amber-green eyes fully closed, whiskers relaxed, spotted fur soft against the mossy bark, one ear flicked back, a slow breath lifting her cheek fur. Green leaves are on the LEFT side of the frame, the tree trunk on the RIGHT. Warm golden light from the LEFT through the leaves, soft rim light on her fur.",
+      "motion": "Lulu sleeps on the branch with only a slow rise and fall of her cheek fur and one tiny shuffle of her chin deeper onto the bark. No other movement."
+    },
+    {
+      "id": "shot20",
+      "duration": 2.29,
+      "label": "镜头拉远收束 / 大远景拉远",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "WIDE SHOT of the whole forest tree at sunset: the huge mossy tree with its thick branches fills the RIGHT side of the frame with Lulu curled asleep high up on a branch facing RIGHT, only a small spotted shape, and the deep forest with tall trunks, vines and golden light shafts stretches away on the LEFT side of the frame. Warm golden sunset light from the LEFT, long soft shadows and drifting pollen in the beams.",
+      "motion": "Lulu sleeps curled on the high branch without moving while the camera slowly pulls back and up to reveal the whole golden forest, then everything settles still. No other movement."
+    }
+  ]
+}

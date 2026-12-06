@@ -1,0 +1,122 @@
+{
+  "title": "字母K的蓝天风筝 / Katie's Kite in the Sky",
+  "page": "page010",
+  "source_poster": "work/page010/page010.png",
+  "script": "work/page010/script.md",
+  "target_duration": 49.0,
+  "max_duration": 60.0,
+  "screen_direction": "统一梦幻字母舞台：Kite（风筝）与词1 恒在左，Kangaroo（袋鼠）与词2 恒在右，Key（钥匙）与词3 居中偏前；角色 Katie 始终居中偏右面向镜头，S5 向左指、S6 向右指、S7 向前指均用转头交代（不超过90°）；S9 沿左→中→右依次指认（全片唯一横移段）；结尾回中央挥手。",
+  "style": "Stylised 2.5D cartoon animation frame. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Dreamy pastel letter world tinted in kite gold, soft rounded stage, fluffy white clouds, gentle sparkles, warm cheerful lighting.",
+  "character": "Katie, a personified uppercase letter K: a chubby rounded capital letter K in kite gold (#FFC107), two big round sparkling dark eyes with large white highlights, rosy pink cheeks, a small cheerful smiling mouth, two stubby little arms with round mitten hands, two short stubby legs with round feet, a tiny tail nub. Bouncy, friendly, always cheerful. No accessories, no clothes.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.8,
+      "label": "角色登场 · 中景，平视，轻微推近",
+      "sub_en": "Hi! I'm letter K! I'm Katie!",
+      "sub_cn": "嗨！我是字母 K！我叫 Katie！",
+      "scene": "A dreamy letter world: one soft rounded pastel ground curve, a few fluffy white clouds, gentle floating sparkles, everything softly tinted in kite-gold tones, warm cheerful soft light, clean simple background, cinematic 16:9. Katie, a chubby personified letter K, bounces in from the centre of the frame, one mitten hand raised in a big friendly wave, bright sparkling eyes and rosy cheeks, standing slightly right of centre facing the camera.",
+      "motion": "Katie pops up in the centre of the frame with a springy little bounce, lands with both round feet planted, and raises one mitten hand in a big cheerful wave. No other movement."
+    },
+    {
+      "id": "shot02",
+      "duration": 3.8,
+      "label": "喊字母音 · 中景，正面，缓推",
+      "sub_en": "K says /k/! /k/!",
+      "sub_cn": "字母 K 发 /k/ 的音！/k/！",
+      "scene": "The same dreamy letter world in kite-gold tones. Katie still slightly right of centre facing the camera, leaning forward toward the lens, mouth stretched wide open (back of the mouth open, lips slightly parted) in an exaggerated /k/ mouth shape, two tiny golden sound-sparkles popping out from the mouth. Soft warm light, clean background.",
+      "motion": "Katie leans toward the camera, opens her mouth shaping the /k/ sound (back of the mouth open, lips part), two little sparkles pop out of the mouth, then she giggles and bounces once in place."
+    },
+    {
+      "id": "shot03",
+      "duration": 4.2,
+      "label": "口型特写 · 极近特写，慢速",
+      "sub_en": "Watch my mouth! /k/ —",
+      "sub_cn": "看我的嘴巴！/k/——",
+      "scene": "Extreme close-up on Katie's face in the dreamy letter world: only her big sparkling eyes and her mouth fill the frame, kite-gold tones softly blurred in the background with gentle sparkles. Shallow depth of field, warm soft key light on the face.",
+      "motion": "Extreme close-up: Katie's mouth opens very slowly and exaggeratedly shaping the /k/ sound (back of the mouth open, lips slightly parted), held briefly with a patient smile in the eyes, then closes slightly."
+    },
+    {
+      "id": "shot04",
+      "duration": 4.2,
+      "label": "音素重复 · 中近景，弹跳",
+      "sub_en": "/k/ /k/ /k/! K-k-k-Kite!",
+      "sub_cn": "/k/ /k/ /k/！K-k-k-Kite!",
+      "scene": "Medium close-up in the same kite-gold dreamy letter world. Katie bounces on the soft rounded ground, one bounce per sound, body springing up each time, rosy cheeks puffed, mouth shaping /k/ each bounce, a few sparkles flying up with each jump.",
+      "motion": "Katie bounces three times in place, one springy bounce for each /k/ sound, then lands and giggles, shaking her head happily as she says her catchphrase."
+    },
+    {
+      "id": "shot05",
+      "duration": 3.8,
+      "label": "词1 Kite · 中景，角色指向左",
+      "sub_en": "K is for Kite!",
+      "sub_cn": "K 是 Kite（风筝）！",
+      "scene": "The same dreamy letter world. On the LEFT side of the frame a colorful diamond-shaped kite with a ribbon tail floats down on a soft breeze onto a small round pastel pedestal with a sparkle - a simple non-personified prop. Katie stands slightly right of centre, head turned LEFT pointing at the kite with one mitten hand, delighted smile.",
+      "motion": "The colorful kite floats in on the left with a sparkle; Katie turns her head to the left and points at it with her mitten hand, eyes wide with delight, bouncing once."
+    },
+    {
+      "id": "shot06",
+      "duration": 3.8,
+      "label": "词2 Kangaroo · 中景，角色指向右",
+      "sub_en": "K is for Kangaroo!",
+      "sub_cn": "K 是 Kangaroo（袋鼠）！",
+      "scene": "The same dreamy letter world. On the RIGHT side of the frame a grey kangaroo sits quietly on a small round patch of grass, ears up, calm - a natural animal, no cartoon face, non-personified. Katie stands slightly right of centre, head turned RIGHT pointing at the kangaroo with her other mitten hand, curious smile.",
+      "motion": "The quiet kangaroo on its grass patch pops in on the right with a soft sparkle; Katie turns her head to the right and points at it, tilting her head curiously, one bounce of excitement."
+    },
+    {
+      "id": "shot07",
+      "duration": 3.8,
+      "label": "词3 Key · 中景，角色指向前",
+      "sub_en": "K is for Key!",
+      "sub_cn": "K 是 Key（钥匙）！",
+      "scene": "The same dreamy letter world. In the CENTRE-front of the frame a big golden key pops up on a small round pastel pedestal with a soft sparkle - a simple non-personified prop. Katie stands slightly right of centre, steps one bounce forward and points ahead at the golden key with both mitten hands, surprised happy expression.",
+      "motion": "The golden key pops in at the centre-front; Katie jumps one step forward and points at it with both hands, eyes sparkling."
+    },
+    {
+      "id": "shot08",
+      "duration": 4.2,
+      "label": "chant 词1 · 中景，角色与词1并排",
+      "sub_en": "Kite! /k/ /k/ Kite!",
+      "sub_cn": "Kite！/k/ /k/ Kite！",
+      "scene": "The same dreamy letter world. The Kite prop on its pedestal is on the LEFT; Katie stands beside it on the right, turned slightly toward the Kite, clapping her mitten hands in a chant rhythm, mouth shaping /k/ twice then mouthing 'Kite', sparkles dancing around them.",
+      "motion": "Katie claps twice in chant rhythm with the two /k/ sounds, then points at the Kite saying 'Kite', doing one little dance step, the prop slightly wobbling on its pedestal."
+    },
+    {
+      "id": "shot09",
+      "duration": 4.4,
+      "label": "chant 三词 · 全景，三道具一字排开",
+      "sub_en": "K is for Kite! K is for Kangaroo! K is for Key! /k/ /k/ /k/!",
+      "sub_cn": "K 是 Kite！K 是 Kangaroo！K 是 Key！/k/ /k/ /k/！",
+      "scene": "Wide shot of the whole dreamy letter world: the Kite prop on its pedestal on the LEFT, the Kangaroo in the CENTRE, the Key on the RIGHT - all three word props lined up in one row. Katie runs along the row in front of them, pointing at each in turn.",
+      "motion": "Katie skips along the row from left to centre to right, pointing at the Kite, then the Kangaroo, then the Key as she chants each name, ending with three springy bounces in the middle."
+    },
+    {
+      "id": "shot10",
+      "duration": 4.4,
+      "label": "首音拼读 · 中近景，角色指词1",
+      "sub_en": "K says /k/, and Kite starts with /k/!",
+      "sub_cn": "K 发 /k/ 的音，Kite 以 /k/ 开头！",
+      "scene": "Medium close-up in the same dreamy letter world. Katie stands slightly right of centre; on the LEFT the Kite prop on its pedestal is softly in focus. Katie points first at her own mouth, then at the Kite, connecting the sound to the word, a small glowing arc linking her mouth to the Kite.",
+      "motion": "Katie points at her own mouth saying /k/, then turns to point at the Kite, a little glowing arc appearing between her mouth and the Kite, then she nods proudly."
+    },
+    {
+      "id": "shot11",
+      "duration": 4.2,
+      "label": "跟读预演 · 中景，对镜头",
+      "sub_en": "Now you! /k/ ... /k/ ... Kite! Yay!",
+      "sub_cn": "轮到你了！/k/ …… /k/ …… Kite！耶！",
+      "scene": "The same dreamy letter world, medium shot. Katie faces the camera directly, one mitten hand gesturing invitingly toward the lens, mouth shaping /k/ twice slowly, then mouthing 'Kite' with a big encouraging smile, the Kite softly visible on the left.",
+      "motion": "Katie makes an inviting gesture to the camera, mouths /k/ slowly twice, then mouths 'Kite', and claps her mitten hands together on 'Yay!' with a big happy jump."
+    },
+    {
+      "id": "shot12",
+      "duration": 4.4,
+      "label": "结尾口号 · 全景，角色居中，彩带烟花",
+      "sub_en": "See it, Say it, Sound it out! Bye-bye!",
+      "sub_cn": "看一看，说一说，拼出来！拜拜！",
+      "scene": "Wide shot of the whole dreamy letter world: the three word props (Kite left, Kangaroo centre, Key right) softly present in the background row. Katie stands in the CENTRE of the frame facing the camera, jumping joyfully, colourful confetti ribbons and golden sparkles bursting around her.",
+      "motion": "Katie jumps up joyfully in the centre while confetti ribbons and sparkles burst around her, then lands and waves both mitten hands goodbye to the camera with a huge smile."
+    }
+  ],
+  "_note": "G1 简报：字母系列 6 拍结构（开场钩子/音素强化/代表词/押韵chant/拼读预演/结尾口号），page000=A … page025=Z；统一开场「Hi! I'm letter {X}!」、统一结尾「See it, Say it, Sound it out! Bye-bye!」；每页仅一个拟人字母角色。"
+}

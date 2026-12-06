@@ -1,0 +1,203 @@
+{
+  "title": "小猫咪的午后大冒险 / Momo's Afternoon Adventure",
+  "page": "page001",
+  "source_poster": "pages/page001/page001.png",
+  "script": "pages/page001/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "室内：窗外/花园恒在左，小窝/猫爬架/食盆/门恒在右；花园：花园深处/大树/追逐恒在左，家（落地窗+木门）恒在右；S05–S17 小猫与蝴蝶统一朝左运动；S11 唯一一次朝右（回望屋内）用转头交代，S18 唯一一次反向用转身交代。",
+  "style": "Stylised 2.5D cartoon animation frame. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm golden afternoon sunlight, soft volumetric sunbeams, gentle rim light on the fur.",
+  "character": "Momo, a 4-month-old silver tabby kitten: round face, huge round emerald-green eyes with big white highlights, small pink nose, pink inner ears, long upright white whiskers, soft silver-grey fur with darker grey tabby stripes, white chest, four white paws like socks, long tail with a pale tip. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.4,
+      "label": "Momo 全身 · 中远景，平视，缓慢推近",
+      "sub_en": "Today, let's talk about the cat.",
+      "sub_cn": "今天我们来聊聊猫。",
+      "scene": "Cosy living room interior: a round woven basket bed, a wooden cat tree, a ceramic food bowl, warm wooden floorboards. A tall French window with an OPENED sash and a drifting sheer white curtain is on the LEFT side of the frame; the room interior is on the RIGHT side. Momo is curled into a tight sleeping ball inside the woven basket bed on the left-centre of the frame, eyes closed, tail wrapped around its body, breathing softly. Warm golden sunbeams fall across the floor from the open window on the left. Medium-wide eye-level composition, the kitten in the lower-left third.",
+      "motion": "The kitten sleeps curled up in the woven basket, breathing softly with only tiny gentle movement, warm sunbeams drifting, very slow smooth camera push-in."
+    },
+    {
+      "id": "shot02",
+      "duration": 3.2,
+      "label": "腹部 / 耳 / 尾尖 · 特写，浅景深，固定",
+      "sub_en": "They love to sleep for much of the day.",
+      "sub_cn": "它们一天中大部分时间都在睡觉。",
+      "scene": "Cosy living room interior: a round woven basket bed, a wooden cat tree, a ceramic food bowl, warm wooden floorboards. A tall French window with an OPENED sash and a drifting sheer white curtain is on the LEFT side of the frame; the room interior is on the RIGHT side. Tight close-up on Momo still asleep in the basket: the fluffy belly rising and falling, one ear relaxed, the pale tail tip resting. Shallow depth of field, warm light rimming the silver-grey fur, dreamy soft focus background.",
+      "motion": "Extreme close-up: the fluffy belly rises and falls with slow breathing, one ear twitches once, the pale tail tip sways slightly and then settles."
+    },
+    {
+      "id": "shot03",
+      "duration": 2.8,
+      "label": "头部 / 嘴 · 近景，跟随头部",
+      "sub_en": "This is a cat.",
+      "sub_cn": "这是一只猫。",
+      "scene": "Cosy living room interior: a round woven basket bed, a wooden cat tree, a ceramic food bowl, warm wooden floorboards. A tall French window with an OPENED sash and a drifting sheer white curtain is on the LEFT side of the frame; the room interior is on the RIGHT side. Close-up of Momo's head resting on the edge of the woven basket, eyes just opening, mouth opening wide in a big yawn with a small pink tongue, sleepy half-lidded expression. Warm light from the left on the fur.",
+      "motion": "Close-up: the kitten's eyes slowly open one after the other, then it opens its mouth wide in a big yawn with a small pink tongue, and closes its mouth again."
+    },
+    {
+      "id": "shot04",
+      "duration": 2.8,
+      "label": "全身 · 中景，平视，轻微跟随",
+      "sub_en": "The cat says meow meow.",
+      "sub_cn": "猫会喵喵叫。",
+      "scene": "Cosy living room interior: a round woven basket bed, a wooden cat tree, a ceramic food bowl, warm wooden floorboards. A tall French window with an OPENED sash and a drifting sheer white curtain is on the LEFT side of the frame; the room interior is on the RIGHT side. Momo on the wooden floorboards beside the basket in a full morning stretch: front paws stretched far forward, chest low, back arched down, tail up. Cheerful, energetic. Medium shot, eye level.",
+      "motion": "The kitten stretches its front paws far forward and arches its back down, then sits up straight and opens its mouth to meow at the camera."
+    },
+    {
+      "id": "shot05",
+      "duration": 2.2,
+      "label": "双耳 · 中景（侧后方），窗外在左",
+      "sub_en": "The cat has two ears,",
+      "sub_cn": "猫有两只耳朵，",
+      "scene": "Cosy living room interior: a round woven basket bed, a wooden cat tree, a ceramic food bowl, warm wooden floorboards. A tall French window with an OPENED sash and a drifting sheer white curtain is on the LEFT side of the frame; the room interior is on the RIGHT side. Momo sitting upright on the floor, body facing LEFT toward the open French window, both ears pricked sharply forward-left, head slightly tilted, alert listening pose. Medium shot from a three-quarter rear angle. Open window and drifting curtain on the left.",
+      "motion": "The kitten sits still, then its left ear swivels toward the window on the left, followed by the right ear, both ears pricked and alert."
+    },
+    {
+      "id": "shot06",
+      "duration": 2.2,
+      "label": "眼睛 · 极近特写（正脸偏左）",
+      "sub_en": "two round eyes,",
+      "sub_cn": "两只圆圆的眼睛，",
+      "scene": "Cosy living room interior: a round woven basket bed, a wooden cat tree, a ceramic food bowl, warm wooden floorboards. A tall French window with an OPENED sash and a drifting sheer white curtain is on the LEFT side of the frame; the room interior is on the RIGHT side. Extreme close-up of Momo's face turned to the LEFT toward the window: huge round emerald-green eyes with big white highlights, pupils adjusting, long whiskers catching the light. Indoor background blurred into soft warm bokeh.",
+      "motion": "Extreme close-up: the kitten's head turns to the left, its pupils narrow then widen in the light, then it blinks once slowly."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.2,
+      "label": "口鼻 / 胡须 · 侧面特写，窗外在左",
+      "sub_en": "some long whiskers,",
+      "sub_cn": "一些长长的胡须，",
+      "scene": "Cosy living room interior: a round woven basket bed, a wooden cat tree, a ceramic food bowl, warm wooden floorboards. A tall French window with an OPENED sash and a drifting sheer white curtain is on the LEFT side of the frame; the room interior is on the RIGHT side. Side close-up: Momo pressing its small pink nose and long white whiskers against the window glass on the LEFT. The whiskers bend slightly against the glass, nose twitching. The sunlit garden is blurred beyond the glass. Open window sash visible.",
+      "motion": "The kitten leans toward the window glass on the left, its long whiskers touch the glass first, then it presses its pink nose to the glass and sniffs."
+    },
+    {
+      "id": "shot08",
+      "duration": 2.2,
+      "label": "全身 · 中景，平视，轻微跟随",
+      "sub_en": "soft fur,",
+      "sub_cn": "柔软的毛，",
+      "scene": "Cosy living room interior: a round woven basket bed, a wooden cat tree, a ceramic food bowl, warm wooden floorboards. A tall French window with an OPENED sash and a drifting sheer white curtain is on the LEFT side of the frame; the room interior is on the RIGHT side. Medium shot: Momo standing on the floor caught mid full-body shake, fur fluffed and puffed out, a few loose hairs floating in the sunbeam, ears forward-left, excited bright-eyed expression, weight shifted back onto the hind legs.",
+      "motion": "The kitten steps back half a step, then shakes its whole body from head to tail in one quick ripple so its fur fluffs out, then settles."
+    },
+    {
+      "id": "shot09",
+      "duration": 2.2,
+      "label": "前爪 · 微距低机位（贴地仰拍）",
+      "sub_en": "four sharp paws,",
+      "sub_cn": "四只尖尖的爪子，",
+      "scene": "Cosy living room interior: a round woven basket bed, a wooden cat tree, a ceramic food bowl, warm wooden floorboards. A tall French window with an OPENED sash and a drifting sheer white curtain is on the LEFT side of the frame; the room interior is on the RIGHT side. Low macro shot from floor level: Momo's two front paws gripping the edge of the wooden window sill on the LEFT, claws slightly extended and hooked over the wood, front legs stretched upward, body pulled up, hind legs pushing off the floor.",
+      "motion": "Low angle: the kitten's front paws reach up and grip the edge of the wooden window sill on the left, claws hooking over the wood, hind legs pushing off the floor."
+    },
+    {
+      "id": "shot10",
+      "duration": 2.2,
+      "label": "全身 + 长尾 · 仰拍上升，逆光",
+      "sub_en": "and one long tail.",
+      "sub_cn": "和一条长长的尾巴。",
+      "scene": "Cosy living room interior: a round woven basket bed, a wooden cat tree, a ceramic food bowl, warm wooden floorboards. A tall French window with an OPENED sash and a drifting sheer white curtain is on the LEFT side of the frame; the room interior is on the RIGHT side. Low-angle shot looking up: Momo standing confidently on the wooden window sill on the LEFT, four paws planted, long tail raised high and curved for balance, warm backlight and dust motes in the sunbeam behind it. Heroic upward composition.",
+      "motion": "Low angle up-shot: the kitten pulls itself up onto the wooden window sill, plants all four paws, and raises its long tail high, swaying for balance."
+    },
+    {
+      "id": "shot11",
+      "duration": 3.2,
+      "label": "全身 + 屋内 · 中景，平视，轻微横移",
+      "sub_en": "Many people keep a cat as a pet.",
+      "sub_cn": "很多人把猫当作宠物来养。",
+      "scene": "Cosy living room interior: a round woven basket bed, a wooden cat tree, a ceramic food bowl, warm wooden floorboards. A tall French window with an OPENED sash and a drifting sheer white curtain is on the LEFT side of the frame; the room interior is on the RIGHT side. Medium shot: Momo standing on the wooden window sill, head turned to the RIGHT looking back into the room; on the right side of the frame the cosy interior with the woven basket, cat tree and food bowl; on the left the tall open French window with the drifting sheer curtain. Slight lateral camera drift.",
+      "motion": "The kitten stands on the window sill and turns its head to the right, looking back into the room, ears rotating right, tail swaying gently."
+    },
+    {
+      "id": "shot12",
+      "duration": 2.6,
+      "label": "侧脸 + 眼睛 · 过肩，缓推",
+      "sub_en": "They are very curious.",
+      "sub_cn": "它们非常好奇。",
+      "scene": "Cosy living room interior: a round woven basket bed, a wooden cat tree, a ceramic food bowl, warm wooden floorboards. A tall French window with an OPENED sash and a drifting sheer white curtain is on the LEFT side of the frame; the room interior is on the RIGHT side. Over-the-shoulder shot from behind Momo: nose pressed to the glass, head turned LEFT looking out into the sunlit garden, eyes sparkling and pupils wide. The open window sash and the drifting sheer curtain frame the left side. Garden beyond the glass is bright and inviting.",
+      "motion": "The kitten turns its head back to the left, presses its nose to the glass and stares out at the garden, its eyes widening and sparkling."
+    },
+    {
+      "id": "shot13",
+      "duration": 3.0,
+      "label": "全身 · 跟随下降 → 中景",
+      "sub_en": "They like to explore.",
+      "sub_cn": "它们喜欢探索。",
+      "scene": "Sunny garden: bright green grass, tiny wildflowers, a low stone wall far in the distance on the LEFT, a big leafy tree on the LEFT. The house facade with the open French window and a wooden door is on the RIGHT side of the frame. Medium-wide shot: Momo dropping down out of the open French window on the RIGHT side of the frame onto the green grass, front paws just touching the ground, body in a soft landing crouch, head already lowered to sniff the grass, tail up. Bright sunlit garden.",
+      "motion": "The kitten steps out of the open window on the left, drops down onto the grass, lands softly on all four paws, then lowers its head to sniff and paw at the grass."
+    },
+    {
+      "id": "shot14",
+      "duration": 2.6,
+      "label": "全身 + 蝴蝶 · 侧面低机位特写",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Sunny garden: bright green grass, tiny wildflowers, a low stone wall far in the distance on the LEFT, a big leafy tree on the LEFT. The house facade with the open French window and a wooden door is on the RIGHT side of the frame. Low side close-up on the grass: Momo crouched very low, head up, eyes huge with dilated pupils, hindquarters wiggling ready to pounce. A blue-purple butterfly with motion blur enters the frame from the RIGHT. Blades of grass in the foreground, shallow depth of field.",
+      "motion": "The kitten raises its head as a blue-purple butterfly flutters in from the right, its pupils dilate, it crouches low and wiggles its hindquarters, ready to pounce."
+    },
+    {
+      "id": "shot15",
+      "duration": 2.8,
+      "label": "全身 · 动态跟拍",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Sunny garden: bright green grass, tiny wildflowers, a low stone wall far in the distance on the LEFT, a big leafy tree on the LEFT. The house facade with the open French window and a wooden door is on the RIGHT side of the frame. Dynamic action shot: Momo in mid-air pouncing toward the LEFT, front paws stretched out, mouth open, missing the blue-purple butterfly which flutters just out of reach above. Grass blades flying, slight motion blur, sunny garden background.",
+      "motion": "The kitten springs forward to the left with front paws outstretched, misses the butterfly, tumbles and rolls on the grass, then pushes itself up and shakes its head."
+    },
+    {
+      "id": "shot16",
+      "duration": 3.0,
+      "label": "全身 · 侧面同速跟拍",
+      "sub_en": "They can jump high and run fast.",
+      "sub_cn": "它们能跳得很高、跑得很快。",
+      "scene": "Sunny garden: bright green grass, tiny wildflowers, a low stone wall far in the distance on the LEFT, a big leafy tree on the LEFT. The house facade with the open French window and a wooden door is on the RIGHT side of the frame. Side tracking shot: Momo sprinting at full speed toward the LEFT across the grass, all four paws off the ground in a stretched gallop, ears swept back, strong motion blur on the background, joyful determined expression.",
+      "motion": "The kitten pushes off with its hind legs and sprints to the left across the grass at full speed, all four paws off the ground, ears swept back."
+    },
+    {
+      "id": "shot17",
+      "duration": 3.0,
+      "label": "全身 + 大树 · 仰拍跟随上升",
+      "sub_en": "They love to climb trees.",
+      "sub_cn": "它们喜欢爬树。",
+      "scene": "Sunny garden: bright green grass, tiny wildflowers, a low stone wall far in the distance on the LEFT, a big leafy tree on the LEFT. The house facade with the open French window and a wooden door is on the RIGHT side of the frame. Low angle looking up: a blue-purple butterfly resting on a high branch of the big tree on the LEFT; below, Momo at the base of the trunk with its two front paws gripping the bark and claws hooked in, body stretched upward climbing, hind legs just leaving the ground, tail whipping. Dappled sunlight through the leaves.",
+      "motion": "The kitten slows down, looks up at the branch on the left, takes two quick steps and jumps, gripping the tree trunk with its front paws, climbing upward."
+    },
+    {
+      "id": "shot18",
+      "duration": 2.4,
+      "label": "全身 · 中景，平视，轻微右移",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Sunny garden: bright green grass, tiny wildflowers, a low stone wall far in the distance on the LEFT, a big leafy tree on the LEFT. The house facade with the open French window and a wooden door is on the RIGHT side of the frame. Medium shot: Momo sliding back down the tree trunk, four paws on the grass at the base of the tree, body already turned to the RIGHT facing home, tail up, head raised. On the right side of the frame the house facade with the open French window and the wooden door. Leaves drifting down.",
+      "motion": "The kitten slides back down the tree trunk, lands on all four paws on the grass, turns around to the right facing home, and takes a step."
+    },
+    {
+      "id": "shot19",
+      "duration": 3.0,
+      "label": "头部 + 食盆 · 中近景，室内视角",
+      "sub_en": "They like to eat fish and meat.",
+      "sub_cn": "它们喜欢吃鱼和肉。",
+      "scene": "Cosy living room interior: a round woven basket bed, a wooden cat tree, a ceramic food bowl, warm wooden floorboards. A tall French window with an OPENED sash and a drifting sheer white curtain is on the LEFT side of the frame; the room interior is on the RIGHT side. Medium close-up from inside the room: Momo standing just inside the doorway on the RIGHT side of the frame, head lowered, happily eating a small silver fish from the ceramic bowl on the floorboards, tail gently swaying. The open door behind it shows the sunlit garden. Warm light pooling on the floor.",
+      "motion": "The kitten walks to the doorway, lowers its head and happily eats the small fish from the ceramic bowl, tail swaying gently."
+    },
+    {
+      "id": "shot20",
+      "duration": 3.0,
+      "label": "全身 · 中景，平视，缓推",
+      "sub_en": "Cats are gentle and quiet.",
+      "sub_cn": "猫很温柔也很安静。",
+      "scene": "Cosy living room interior: a round woven basket bed, a wooden cat tree, a ceramic food bowl, warm wooden floorboards. A tall French window with an OPENED sash and a drifting sheer white curtain is on the LEFT side of the frame; the room interior is on the RIGHT side. Medium shot: Momo finished eating, head raised, licking its lips with a contented half-closed eye, then settling down flat on the warm sunlit floorboards just inside the door on the RIGHT. Soft happy mood, gentle push-in.",
+      "motion": "The kitten finishes eating, raises its head and licks its lips, closes its eyes contentedly, then lies down flat on the sunlit floorboards and rubs against the floor."
+    },
+    {
+      "id": "shot21",
+      "duration": 3.0,
+      "label": "全身 + 房间 · 缓慢拉远",
+      "sub_en": "This is a baby cat; we call it kitten.",
+      "sub_cn": "这是一只小猫，我们叫它 kitten。",
+      "scene": "Cosy living room interior: a round woven basket bed, a wooden cat tree, a ceramic food bowl, warm wooden floorboards. A tall French window with an OPENED sash and a drifting sheer white curtain is on the LEFT side of the frame; the room interior is on the RIGHT side. Wide shot of the whole cosy room in the afternoon: Momo curled into a tight sleeping ball on the sunlit floorboards, the woven basket, cat tree and ceramic bowl nearby, the tall open French window with the drifting sheer curtain on the LEFT, warm golden light and dust motes. Calm, warm, gentle wide composition.",
+      "motion": "The kitten curls into a tight ball and falls asleep, breathing slowly, the camera pulls back slowly revealing the whole warm afternoon room."
+    }
+  ],
+  "_note": "回溯整理：page001 是技术验证原型（旧流程，首帧+尾帧双图锚定），无 G1 正式简报产出。本文件由 _archive/tools/{gen_storyboard,gen_clips}.py 的既有 prompt 与 script_v2.md 分镜表还原，口径对齐新流程 brief，仅供 status.py / make_progress.py 统计，未改动任何已有产物。"
+}

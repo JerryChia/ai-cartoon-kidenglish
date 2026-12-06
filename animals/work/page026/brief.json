@@ -1,0 +1,194 @@
+{
+  "title": "森林里的小虎托比 / Toby the Little Tiger Cub",
+  "page": "page026",
+  "source_poster": "pages/page026/page026.png",
+  "script": "pages/page026/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片单轴线：森林深处（大树 + 藤蔓 + 落叶 + 远山山脊）恒在画面 LEFT，开阔草坡 + 灰岩石 + 溪水反光恒在画面 RIGHT。S01–S18 主角与视线统一朝左（朝森林深处），其中 S17 明确『朝向镜头』；S19 是全片唯一一次反向，用『在树根旁原地转身』明确交代，之后朝右（朝开阔草坡）；S20 承接 S19 的朝右方向，不再反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm golden afternoon sunlight, soft volumetric sunbeams and floating dust motes, gentle rim light on the soft striped fur.",
+  "character": "Toby, a chubby baby tiger cub: a round orange body with bold black stripes, a soft white chest and muzzle, two small rounded ears with white spots on the back, two big round dark eyes with bright white highlights, a small black nose, four thick soft paws with pale pads, and a long striped tail with a black tip. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.0,
+      "label": "森林边缘自我介绍 · 大远景缓推",
+      "sub_en": "This is a tiger.",
+      "sub_cn": "这是一只老虎。",
+      "scene": "Wide landscape shot of a sunny forest edge in warm golden light: tall trees, hanging vines and the blue mountain ridge in the far distance stand on the LEFT side of the frame, while the open grassy slope with grey boulders and a glinting stream lies on the RIGHT side of the frame. Toby the baby tiger cub stands on a low rock in the lower-centre of the frame with his chubby striped body FACING LEFT toward the forest, ears perked, warm sunbeams and floating dust motes around him.",
+      "motion": "Toby stands still on the rock, then lifts his head and sniffs the warm air with one small ear flick. Dust motes drift in the sunbeam and the grass sways. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot02",
+      "duration": 2.7,
+      "label": "两只耳朵 · 头部近景",
+      "sub_en": "The tiger has two ears,",
+      "sub_cn": "老虎有两只耳朵，",
+      "scene": "Close-up at the forest edge in warm golden light: the blurred dark forest trees on the LEFT side of the frame, the blurred sunlit grass slope on the RIGHT side of the frame. Toby the baby tiger cub's head fills the frame with his two small rounded ears standing up at the top, white spots on the back of each ear catching the light, his black nose and two big round eyes just below, his body turned three-quarters toward the camera.",
+      "motion": "Toby's two rounded ears prick up, the left ear swivels forward twice, then both ears settle back down. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot03",
+      "duration": 2.7,
+      "label": "两只眼睛 · 近景",
+      "sub_en": "two eyes,",
+      "sub_cn": "两只眼睛，",
+      "scene": "Close-up at the forest edge in warm golden light: blurred dark forest foliage on the LEFT side of the frame, warm sunlit grass bokeh on the RIGHT side of the frame. Toby the baby tiger cub's face is turned three-quarters toward the LEFT so both of his big round dark eyes with bright white highlights sit in the centre of the frame, his body FACING LEFT, a small black nose just below and fine soft fur around them, the black stripes curving over his brow.",
+      "motion": "Toby's big round eyes blink slowly once, then his pupils widen in the warm light as he looks toward the LEFT. Gentle camera follow on the face."
+    },
+    {
+      "id": "shot04",
+      "duration": 3.0,
+      "label": "四个强壮的爪子 · 低机位近景",
+      "sub_en": "four strong paws,",
+      "sub_cn": "四个强壮的爪子，",
+      "scene": "Low-angle close-up on the forest floor in warm golden light: the dark undergrowth and tree roots lie on the LEFT side of the frame, the sunlit grass and boulders on the RIGHT side of the frame. Toby the baby tiger cub's four thick soft paws fill the lower frame as they press into the dry leaves, pale pads visible underneath, small puffs of dust rising, his body FACING LEFT with his striped belly just above the frame line.",
+      "motion": "Toby plants one front paw, then the other, pressing into the dry leaves so small puffs of dust rise, then he stands still. Very slow low-angle camera push-in."
+    },
+    {
+      "id": "shot05",
+      "duration": 2.7,
+      "label": "柔软的皮毛 · 近景",
+      "sub_en": "soft fur",
+      "sub_cn": "柔软的皮毛",
+      "scene": "Close-up at the forest edge in warm golden light: the blurred dark forest on the LEFT side of the frame, the sunlit grass bokeh on the RIGHT side of the frame. Toby the baby tiger cub's rounded shoulder and back fill the centre of the frame with his soft fluffy orange fur catching the light, bold black stripes curving over the fur and his white chest fur just at the lower edge, his body FACING LEFT.",
+      "motion": "Toby arches his back slightly so the soft fur ripples in the sunbeam, then he relaxes and the fur settles back down. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot06",
+      "duration": 3.0,
+      "label": "长长的尾巴 · 侧后方中近景",
+      "sub_en": "and a long tail.",
+      "sub_cn": "和一条长长的尾巴。",
+      "scene": "Medium close-up from a three-quarter rear angle at the forest edge in warm golden light: the dark forest trees lie on the LEFT side of the frame, the sunlit grass slope on the RIGHT side of the frame. Toby the baby tiger cub's rounded rump and long striped tail fill the centre of the frame, the tail hanging down and curving up at its black tip, his body FACING LEFT with four thick paws planted on the leaves.",
+      "motion": "Toby's long striped tail swings up in a slow arc, sways twice from side to side, then settles down with the black tip curling up. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.7,
+      "label": "橙黑相间的条纹 · 中景",
+      "sub_en": "Its body is covered with orange and black stripes.",
+      "sub_cn": "它的身体覆盖着橙黑相间的条纹。",
+      "scene": "Medium shot at the forest edge in warm golden light: the dark forest with tall trunks and vines stands on the LEFT side of the frame, the open sunlit grass slope with grey boulders on the RIGHT side of the frame. Toby the baby tiger cub stands side-on in the centre of the frame with his body FACING LEFT, showing the bold black stripes over his orange back and flanks, his white chest and muzzle bright in the sun, warm rim light along his back.",
+      "motion": "Toby stands side-on and stretches one front leg forward, then turns his head to look along his own striped flank and holds the pose. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot08",
+      "duration": 3.0,
+      "label": "低头闻落叶 · 中景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot on the forest floor in warm golden light: the dark undergrowth and fallen leaves lie on the LEFT side of the frame, the sunlit grass and the stream glint on the RIGHT side of the frame. Toby the baby tiger cub stands with his body FACING LEFT and his head lowered, his nose close to the fallen leaves, his long striped tail sweeping slowly behind him, warm light on his striped back.",
+      "motion": "Toby lowers his nose to the fallen leaves and sniffs along the ground, then sweeps his long tail once and lifts his head. Gentle camera follow on the head."
+    },
+    {
+      "id": "shot09",
+      "duration": 3.0,
+      "label": "森林与山里 · 大远景",
+      "sub_en": "Tigers live in forests and mountains.",
+      "sub_cn": "老虎生活在森林和山里。",
+      "scene": "Wide landscape shot of a mountain forest in warm golden light: tall dark pine trunks, hanging vines and the blue mountain ridge stand on the LEFT side of the frame, while the open grassy slope and a glinting stream lie on the RIGHT side of the frame. Toby the baby tiger cub walks along a narrow forest path in the lower-centre of the frame with his body FACING LEFT, his striped tail low and his paws mid-step, warm sunbeams slanting between the trees.",
+      "motion": "Toby walks slowly along the forest path toward the LEFT, his paws stepping one after another, then he keeps the steady pace. Leaves drift down and the grass sways. Slow smooth camera push-in."
+    },
+    {
+      "id": "shot10",
+      "duration": 2.7,
+      "label": "显得高大 · 低机位仰拍大远景",
+      "sub_en": "They are one of the biggest cat-like animals.",
+      "sub_cn": "老虎是最大的类似猫科动物之一。",
+      "scene": "Low-angle wide shot on the mountain forest edge in warm golden light: the tall forest and the mountain ridge stand on the LEFT side of the frame, the open grass slope on the RIGHT side of the frame. Toby the baby tiger cub stands on top of a big grey boulder seen from below so his chubby striped body looks tall and solid against the bright sky, his body FACING LEFT and his ears perked, warm sunbeams and dust motes behind him.",
+      "motion": "Toby climbs up onto the boulder and stands tall, lifts his head toward the LEFT and holds the proud pose with one slow blink. Dust motes drift in the sunbeam. Very slow low-angle camera push-in."
+    },
+    {
+      "id": "shot11",
+      "duration": 3.0,
+      "label": "跑得非常快 · 中景跟随",
+      "sub_en": "They can run very fast.",
+      "sub_cn": "它们能跑得非常快。",
+      "scene": "Medium shot on the open grass slope in warm golden light: the dark forest edge lies on the LEFT side of the frame, the grey boulders and the glinting stream on the RIGHT side of the frame. Toby the baby tiger cub runs across the grass in the centre of the frame with his body FACING LEFT, four paws stretched out mid-stride and his stripes blurred with speed, dry grass and dust flying up behind him.",
+      "motion": "Toby sprints across the grass toward the LEFT with his four paws stretched out mid-stride, then he stretches out even further with dry grass flying up behind him. Slow smooth camera tracking with him."
+    },
+    {
+      "id": "shot12",
+      "duration": 2.7,
+      "label": "掠过草丛 · 中景跟随",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot on the open grass slope in warm golden light: the dark forest edge lies on the LEFT side of the frame, the stream and boulders on the RIGHT side of the frame. Toby the baby tiger cub dashes through the tall grass in the centre of the frame with his body FACING LEFT, dry leaves and dust flying up from his paws, his long striped tail streaming out straight behind him, warm rim light on his fur.",
+      "motion": "Toby dashes through the tall grass toward the LEFT with dry leaves flying up from his paws, then he slows to a trot and looks ahead. Slow smooth camera tracking with him."
+    },
+    {
+      "id": "shot13",
+      "duration": 3.0,
+      "label": "强壮有力的捕食者 · 低机位中近景",
+      "sub_en": "They are excellent predators, strong and powerful.",
+      "sub_cn": "它们是出色的捕食者，既强壮而有力。",
+      "scene": "Low-angle medium close-up on the grass slope in warm golden light: the dark forest edge lies on the LEFT side of the frame, the boulders and the stream glint on the RIGHT side of the frame. Toby the baby tiger cub crouches low in the grass in the centre of the frame with his body FACING LEFT, front paws braced and shoulders pressed down, his mouth open in a small proud roar, warm sunbeams behind his head.",
+      "motion": "Toby drops into a low crouch, braces his front paws and gives a small proud roar, then he holds the strong low pose. Very slow low-angle camera push-in."
+    },
+    {
+      "id": "shot14",
+      "duration": 2.7,
+      "label": "一跃而起 · 中景跟随",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot on the grass slope in warm golden light: the dark forest edge lies on the LEFT side of the frame, the boulders and the stream glint on the RIGHT side of the frame. Toby the baby tiger cub springs up out of his crouch in the centre of the frame, his body stretched out FACING LEFT in mid-air, front paws reaching forward and his long striped tail trailing behind, dust and grass flying up under him.",
+      "motion": "Toby springs up out of his crouch with his body stretched out in mid-air toward the LEFT, then he lands softly and drops back into a crouch. Slow smooth camera follow."
+    },
+    {
+      "id": "shot15",
+      "duration": 3.0,
+      "label": "盯着草叶与蹄印 · 中近景",
+      "sub_en": "They eat wild boars, deer, cows and sheep.",
+      "sub_cn": "他们吃野猪、鹿、牛和羊。",
+      "scene": "Medium close-up at the grassy forest edge in warm golden light: a patch of soft mud with a row of hoof prints pressed into it lies on the LEFT side of the frame, the sunlit grass slope and boulders on the RIGHT side of the frame. Toby the baby tiger cub crouches low in the grass in the centre of the frame with his body FACING LEFT and his eyes fixed on the LEFT, ears forward and whiskers still, only the tall grass and the row of prints ahead of him, warm rim light on his striped back.",
+      "motion": "Toby crouches very still and stares toward the LEFT, his ears turning forward and the tips of the tall grass swaying ahead of him, then he stays frozen. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot16",
+      "duration": 2.7,
+      "label": "爪子踏过蹄印 · 低机位近景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Low-angle close-up on the muddy forest path in warm golden light: a row of hoof prints pressed into the soft mud runs across the LEFT side of the frame, the sunlit grass and the stream glint on the RIGHT side of the frame. Toby the baby tiger cub's thick soft front paw fills the centre of the frame as it steps gently onto the mud beside the prints, his striped leg above the frame line and his body FACING LEFT.",
+      "motion": "Toby's front paw steps gently down beside the hoof prints, presses once into the soft mud, then lifts again with a little mud on the pale pad. Very slow low-angle camera push-in."
+    },
+    {
+      "id": "shot17",
+      "duration": 3.0,
+      "label": "老虎宝宝正脸 · 中近景",
+      "sub_en": "This is a baby tiger, we call it cub.",
+      "sub_cn": "这是一只老虎宝宝，我们称它为老虎幼崽。",
+      "scene": "Medium close-up at the forest edge in warm golden light: the dark forest trees lie on the LEFT side of the frame, the sunlit grass slope on the RIGHT side of the frame. Toby the baby tiger cub sits on the grass in the centre of the frame with his round striped body turned toward the camera so his face is full-on to the lens, two small rounded ears perked and a friendly blink, his long tail curled around his paws, warm rim light on his soft fur.",
+      "motion": "Toby sits down on the grass, blinks once at the camera and tilts his head to one side, then holds the friendly pose with his tail curled around his paws. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot18",
+      "duration": 2.7,
+      "label": "伸个懒腰打哈欠 · 中近景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close-up at the forest edge in warm golden light: the dark forest trees and roots lie on the LEFT side of the frame, the sunlit grass slope on the RIGHT side of the frame. Toby the baby tiger cub stretches his front paws far forward on the grass in the centre of the frame, his striped back arched and his long tail lifted, his body FACING LEFT, a small yawn opening his mouth.",
+      "motion": "Toby stretches his front paws far forward and arches his back in one long lazy stretch, then he yawns with his mouth wide open and settles down. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot19",
+      "duration": 3.0,
+      "label": "树根旁原地转身（唯一反向）· 中景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot at the big tree roots in warm golden light: the dark forest with a huge gnarled tree trunk and its roots lies on the LEFT side of the frame, the sunlit grass slope and boulders on the RIGHT side of the frame. Toby the baby tiger cub pivots in place on the grass beside the roots, his round striped body swinging from FACING LEFT round to FACE RIGHT toward the open slope, the turn caught mid-way with his long tail sweeping outward and dry leaves skittering around his paws.",
+      "motion": "Toby pivots in place beside the tree roots, his body swinging from facing LEFT to facing RIGHT, dry leaves skittering around his paws, then he takes two slow steps toward the open slope. Gentle camera follow."
+    },
+    {
+      "id": "shot20",
+      "duration": 2.7,
+      "label": "夕阳森林收尾 · 大远景缓拉",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Wide landscape shot of the mountain forest at sunset in warm golden light: the tall dark trees and the blue mountain ridge stand on the LEFT side of the frame, the open grass slope and the glinting stream lie on the RIGHT side of the frame. Toby the baby tiger cub lies down in the grass in the lower-centre of the frame with his body FACING RIGHT, his head resting on his front paws and his long striped tail curled beside him, warm sunbeams and floating dust motes across the whole valley.",
+      "motion": "Toby lies down in the grass with his head on his front paws and blinks slowly, his long striped tail curling beside him, then he settles completely still. Very slow smooth camera pull-back."
+    }
+  ],
+  "_note": "海报主图为写实成年虎照片，带 2 ears / 2 eyes / 4 paws / soft fur / a long tail 等英文标注，配图另有家猫、人类健美者、野猪 / 鹿 / 牛 / 羊等成群猎物与幼崽照片。按决策基线全部卡通幼体化：主角固定为一只卡通幼体小虎 Toby，全片只有他一只，无人、无第二只动物、无文字标注；猎物句用『泥地蹄印 + 晃动的草叶』道具暗示，不加第二只动物。字幕按海报右栏自上而下顺序落位，幼崽句收尾。"
+}

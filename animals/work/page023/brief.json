@@ -1,0 +1,193 @@
+{
+  "title": "小企鹅的南极一天 / Pico the Little Penguin",
+  "page": "page023",
+  "source_poster": "pages/page023/page023.png",
+  "script": "pages/page023/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片单轴线：海面（深蓝海水 / 浮冰 / 远处海平线 / 低垂极地太阳）恒在画面 LEFT，冰原与冰川（雪坡 + 蓝白冰脊 + 冰川墙，内陆方向）恒在画面 RIGHT；水下段为深水与光柱在 LEFT、冰架底面（发光亮边）与上浮气泡在 RIGHT。S01–S16 主角与视线统一朝左（朝海面 / 朝水里），局部特写镜一律『朝向镜头』或『身体朝左』；S17 是全片唯一一次反向，用『水中原地转身』明确交代（身体从左摆到右），之后朝右游向冰架；S18–S20 承接 S17 的朝右方向，不再反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Cool bright Antarctic daylight with a low golden polar sun, soft volumetric light over the ice and gentle rim light on his fluffy down.",
+  "character": "Pico, a chubby baby penguin: a small rounded body with fluffy grey down on his crown, cheeks and back fading into sleek black back feathers, a big rounded white belly, a short stubby orange-yellow bill, two big round dark eyes with bright white highlights, two small flipper wings, and two chunky orange webbed feet. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.0,
+      "label": "冰海边缘开场 / 大远景平视缓推",
+      "sub_en": "Today, let's talk about the penguin.",
+      "sub_cn": "今天，让我们聊一聊企鹅。",
+      "scene": "Wide landscape shot of a frozen Antarctic shore in cool bright daylight: the dark blue sea with drifting white ice floes and a distant sea horizon lies on the LEFT side of the frame, while the blue-white glacier wall with snow ridges and a shelf of packed snow rises on the RIGHT side of the frame. Pico the baby penguin stands on the packed snow at the water's edge in the lower-left third of the frame, his chubby body FACING LEFT toward the sea, both small flipper wings lifted a little and warm rim light on his fluffy down.",
+      "motion": "Pico stands still at the water's edge, then lifts both small flipper wings and paddles the air once, then settles with a slow blink. Ice floes drift and the sea glints. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot02",
+      "duration": 2.8,
+      "label": "回头自我介绍 / 中景平视",
+      "sub_en": "This is a penguin.",
+      "sub_cn": "这是一只企鹅。",
+      "scene": "Medium shot at the frozen shore in cool bright daylight: the dark blue sea with floating ice floes stretches away on the LEFT side of the frame, the blue-white glacier and snow ridges on the RIGHT side of the frame. Pico the baby penguin stands on the packed snow in the centre of the frame, his chubby body angled toward the LEFT, his head turned back toward the camera with a friendly blink, tiny flipper wings relaxed at his sides and a fine edge of down catching the light.",
+      "motion": "Pico stands on the snow, then turns his head toward the camera and blinks once, his flipper wings relaxing, then holds the friendly pose. Snow dust drifts in the light. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot03",
+      "duration": 2.8,
+      "label": "大大的头 / 头部近景",
+      "sub_en": "The penguin has a large head,",
+      "sub_cn": "企鹅有一个大大的头，",
+      "scene": "Close-up at the frozen shore in cool bright daylight: Pico the baby penguin's head fills the centre of the frame, his large rounded head topped with soft grey down, two big round dark eyes with bright white highlights and a short stubby orange bill below, his body turned three-quarters toward the camera. Blurred blue sea with ice floes on the LEFT side of the frame, blurred sunlit glacier and snow on the RIGHT side.",
+      "motion": "Pico's big head turns three-quarters toward the camera, then he blinks slowly once, then holds still while his down ruffles in the breeze. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot04",
+      "duration": 2.6,
+      "label": "短短的脖子 / 中近景",
+      "sub_en": "a short neck,",
+      "sub_cn": "一个短短的脖子，",
+      "scene": "Medium close-up at the frozen shore in cool bright daylight: Pico the baby penguin's head and upper chest fill the centre of the frame, his short neck barely visible between the big rounded head and the white belly as he turns his head, his chubby body FACING LEFT. Blurred blue sea and floating ice on the LEFT side of the frame, blurred glacier and snow slope on the RIGHT side.",
+      "motion": "Pico turns his head slowly from side to side so his short neck shows, then tilts his head a little and holds, his belly feathers lifting in the breeze. Gentle camera follow on the head."
+    },
+    {
+      "id": "shot05",
+      "duration": 2.6,
+      "label": "尖尖的嘴 / 头部近景",
+      "sub_en": "a sharp bill,",
+      "sub_cn": "一个尖尖的嘴，",
+      "scene": "Close-up at the frozen shore in cool bright daylight: Pico the baby penguin's head fills the centre of the frame turned towards the camera, his short pointed orange bill standing out in the middle of the frame, a thin highlight running along the upper bill, two big round dark eyes just above it and soft grey down on his crown. Blurred blue sea on the LEFT side of the frame, blurred snow and glacier on the RIGHT side.",
+      "motion": "Pico opens his short orange bill a little, then snaps it shut with a tiny click, then holds still with the highlight running down the bill. Gentle camera follow on the bill."
+    },
+    {
+      "id": "shot06",
+      "duration": 2.8,
+      "label": "白白的肚子 / 中景正面",
+      "sub_en": "a white belly,",
+      "sub_cn": "一个白白的肚子，",
+      "scene": "Medium shot at the frozen shore in cool bright daylight: Pico the baby penguin faces the camera with his big rounded white belly filling the centre of the frame, the pale feathers catching the light, his small flipper wings held a little away from his sides and his chubby body angled slightly toward the LEFT. Dark blue sea with ice floes on the LEFT side of the frame, the blue-white glacier wall on the RIGHT side.",
+      "motion": "Pico puffs his chest so his white belly rounds out, then rocks back on his heels once, then holds the proud pose with a slow blink. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.8,
+      "label": "两个鳍状肢 / 中景平视",
+      "sub_en": "two flippers",
+      "sub_cn": "两个鳍状肢",
+      "scene": "Medium shot at the frozen shore in cool bright daylight: Pico the baby penguin stands on the packed snow in the centre of the frame with both small flipper wings spread wide and level, his chubby body FACING LEFT, the flippers showing pale undersides and a fine edge of down. Dark blue sea with floating ice on the LEFT side of the frame, the sunlit glacier wall on the RIGHT side.",
+      "motion": "Pico spreads both small flipper wings wide, then flaps them twice slowly, then settles them level at his sides. Sunlight glints along the flipper edges. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot08",
+      "duration": 2.6,
+      "label": "两只带蹼的脚 / 低机位近景",
+      "sub_en": "and two webbed feet.",
+      "sub_cn": "和两只带蹼的脚。",
+      "scene": "Low-angle close-up at the frozen shore in cool bright daylight: Pico the baby penguin's two chunky orange webbed feet fill the lower centre of the frame planted on the packed snow, three toes spread on each foot and tiny snow crystals around them, his white belly just above, his body FACING LEFT. The dark blue sea with ice floes lies on the LEFT side of the frame, the blue-white glacier wall on the RIGHT side.",
+      "motion": "Pico shifts his weight from one orange webbed foot to the other, then spreads the toes of both feet and presses them into the snow, then holds still. Snow crystals puff up around his feet. Very slow low-angle push-in."
+    },
+    {
+      "id": "shot09",
+      "duration": 3.0,
+      "label": "冰冻南极洲大远景 / 远景缓拉",
+      "sub_en": "Penguins live in frozen Antarctica.",
+      "sub_cn": "企鹅生活在冰冻的南极洲。",
+      "scene": "Wide landscape shot of frozen Antarctica in cool bright daylight: a vast white ice field with blue ice ridges and the low golden polar sun on the LEFT side of the frame above the dark blue sea and drifting floes, while the towering blue-white glacier and a long snow ridge run along the RIGHT side of the frame. Pico the baby penguin stands very small in the lower-centre of the frame, his chubby body FACING LEFT, dwarfed by the wide frozen landscape.",
+      "motion": "Pico stands very small on the wide ice field, then turns his head slowly to look toward the LEFT, then holds still while the low sun glints on the ice. Very slow smooth camera pull-back."
+    },
+    {
+      "id": "shot10",
+      "duration": 3.0,
+      "label": "摇摇摆摆走 / 中景跟随",
+      "sub_en": "They waddle across the ice,",
+      "sub_cn": "他们摇摇摆摆地走过冰面，",
+      "scene": "Medium tracking shot at the frozen shore in cool bright daylight: Pico the baby penguin waddles across the packed snow in the centre of the frame, his chubby body rocking side to side with tiny flipper wings held out for balance and his orange feet mid-step, his body FACING LEFT toward the sea. Dark blue sea with ice floes on the LEFT side of the frame, the snow slope and glacier wall on the RIGHT side.",
+      "motion": "Pico waddles forward with his body rocking side to side, one orange foot after the other, then keeps the steady pace with his flipper wings out for balance. Snow puffs at each step. Smooth slow camera tracking alongside."
+    },
+    {
+      "id": "shot11",
+      "duration": 3.2,
+      "label": "肚子滑行 / 低机位侧跟",
+      "sub_en": "or slide on their bellies.",
+      "sub_cn": "或者用肚子滑动。",
+      "scene": "Low side shot on the frozen shore in cool bright daylight: Pico the baby penguin slides flat on his white belly across the smooth packed snow in the centre of the frame, both flipper wings swept back like little paddles and his orange feet trailing, his chubby body pointing LEFT toward the sea with a spray of snow crystals around him. Dark blue sea and ice floes on the LEFT side of the frame, the blue glacier wall on the RIGHT side.",
+      "motion": "Pico drops onto his white belly and pushes off, slides fast across the smooth snow with his flipper wings swept back, then slows to a stop in a spray of snow. Smooth low camera tracking alongside."
+    },
+    {
+      "id": "shot12",
+      "duration": 2.6,
+      "label": "起身抖雪（无字幕）/ 中景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot on the frozen shore in cool bright daylight: Pico the baby penguin pops upright out of his belly slide on the packed snow in the centre of the frame, his chubby body FACING LEFT, chest puffed and both flipper wings out while a cloud of snow dust falls off his down. Dark blue sea with floating ice on the LEFT side of the frame, the blue-white glacier and snow ridge on the RIGHT side.",
+      "motion": "Pico pops upright out of the slide, then shakes his whole body so snow dust flies off his down, then stands still with his chest puffed. Snow dust settles in the light. Gentle camera follow."
+    },
+    {
+      "id": "shot13",
+      "duration": 3.0,
+      "label": "鳍肢特写 / 近景",
+      "sub_en": "Penguins have special wings called flippers.",
+      "sub_cn": "企鹅有一种特殊的翅膀叫做鳍肢。",
+      "scene": "Close-up at the frozen shore in cool bright daylight: one of Pico the baby penguin's small flipper wings is spread out toward the camera in the centre of the frame, the flat paddle shape clearly visible with a fine edge of soft down and glossy feather tips, his white belly and grey down behind it, his body angled toward the LEFT. Blurred blue sea with ice floes on the LEFT side of the frame, blurred glacier on the RIGHT side.",
+      "motion": "The small flipper wing spreads wide toward the camera, then flexes once in a slow paddle motion, then settles flat. Sunlight glints along the glossy feather tips. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot14",
+      "duration": 2.8,
+      "label": "用鳍肢潜水入海 / 中景",
+      "sub_en": "They use them to swim and dive.",
+      "sub_cn": "它们用它们来游泳和潜水。",
+      "scene": "Medium shot at the water's edge in cool bright daylight: Pico the baby penguin stands on the last shelf of packed snow in the centre of the frame, his chubby body FACING LEFT toward the open water, both flipper wings paddling forward as he leans out over the dark blue sea, small water rings already spreading below him. Dark blue water with ice floes on the LEFT side of the frame, the blue-white glacier and snow shelf on the RIGHT side.",
+      "motion": "Pico leans out over the water and paddles both flipper wings forward, then pushes off the snow shelf and tips into the sea, then disappears below the surface with spreading rings. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot15",
+      "duration": 2.8,
+      "label": "水下游泳（无字幕）/ 水下跟拍",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Underwater shot in the cold blue Antarctic sea: Pico the baby penguin glides through clear blue-green water in the centre of the frame, his chubby body stretched out FACING LEFT, both flipper wings stroking and his orange feet tucked back, a trail of small silver bubbles rising behind him. On the LEFT side of the frame the water opens into deeper blue with light shafts, on the RIGHT side the underside of the white ice shelf glows above him.",
+      "motion": "Pico glides through the blue water with both flipper wings stroking, then rolls slightly and kicks with his orange feet, then keeps the smooth forward glide. A trail of bubbles rises behind him. Smooth slow underwater camera follow."
+    },
+    {
+      "id": "shot16",
+      "duration": 3.0,
+      "label": "叼住小鱼 / 水下中近景",
+      "sub_en": "They eat fish, octopuses, krill and squid.",
+      "sub_cn": "它们吃鱼、章鱼、磷虾、鱿鱼。",
+      "scene": "Medium close-up in the cold blue Antarctic water: Pico the baby penguin floats in the centre of the frame with his head tipped up, a single small silver fish held crosswise in his short orange bill as food, water beading on his down and his chubby body angled toward the LEFT. On the LEFT side of the frame the blue water opens into deeper water with light shafts, on the RIGHT side the glowing underside of the ice shelf with rising bubbles.",
+      "motion": "Pico snaps his bill shut around the small fish, then tips his head back and swallows once, then holds still with water beading on his down. Bubbles rise past him. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot17",
+      "duration": 2.8,
+      "label": "水中原地转身（唯一反向，无字幕）/ 中景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot in the cold blue Antarctic water: Pico the baby penguin pivots in place in the water, his chubby body swinging from facing LEFT round to FACE RIGHT toward the white ice shelf, the turn caught mid-way with both flipper wings sweeping and a swirl of bubbles around him. On the LEFT side of the frame the deep blue water and a distant ice floe, on the RIGHT side the sunlit underside of the ice shelf with its bright edge.",
+      "motion": "Pico pivots in place in the water, his body swinging from facing LEFT round to facing RIGHT, both flipper wings sweeping, then he strokes toward the ice shelf in a swirl of bubbles. Smooth slow camera follow."
+    },
+    {
+      "id": "shot18",
+      "duration": 3.0,
+      "label": "爬上冰面被发现 / 中景缓推",
+      "sub_en": "Look, there is a baby penguin,",
+      "sub_cn": "看，那里有一只企鹅宝宝，",
+      "scene": "Medium shot on the frozen shore in cool bright daylight: Pico the baby penguin climbs up onto the packed snow from the water in the centre of the frame, his chubby body FACING RIGHT toward the glacier, water sliding off his down in small drops, both flipper wings braced on the ice and his head turned slightly toward the camera as if just discovered. The dark blue sea with floating ice lies on the LEFT side of the frame, the blue-white glacier wall on the RIGHT side.",
+      "motion": "Pico hauls himself up onto the packed snow, then plants both flipper wings and stands, then lifts his head and looks toward the camera with a small blink. Water drops slide off his down. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot19",
+      "duration": 2.8,
+      "label": "雏鸟的绒毛 / 近景正脸",
+      "sub_en": "we call it chick.",
+      "sub_cn": "我们叫它雏鸟。",
+      "scene": "Close-up on the frozen shore in cool bright daylight: Pico the baby penguin's head fills the centre of the frame, his soft grey down feathers fluffed up on the crown and cheeks in little tufts, two big round dark eyes looking straight into the camera and his short orange bill slightly open, his chubby body angled toward the RIGHT. Blurred blue sea with ice floes on the LEFT side of the frame, blurred glacier and snow on the RIGHT side.",
+      "motion": "Pico fluffs his down feathers up into soft tufts, then blinks twice into the camera, then holds still with his head slightly tilted. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot20",
+      "duration": 3.0,
+      "label": "独自面向夕阳（无字幕）/ 大远景缓拉",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Wide landscape shot of the frozen shore at the low polar sun: Pico the baby penguin stands alone on the packed snow in the lower-centre of the frame, his chubby body FACING RIGHT toward the glacier, head lifted, his fluffy down glowing in the golden light while long blue shadows stretch toward the camera. The dark blue sea with drifting ice floes lies on the LEFT side of the frame, the blue-white glacier wall and the low golden sun on the RIGHT side.",
+      "motion": "Pico stands still and lifts his head, then breathes slowly as his down glows in the golden light, then settles calm while long blue shadows stretch toward the camera. Very slow smooth camera pull-back."
+    }
+  ]
+}

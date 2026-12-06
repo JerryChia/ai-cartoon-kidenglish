@@ -1,0 +1,463 @@
+{
+  "brief": "pages/page007/brief.json",
+  "shots": {
+    "shot02": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角身体朝向左侧，头部也朝向左侧，未按要求回头看向镜头。",
+        "背景中缺少剧本要求的左侧黄色野花。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:38:51"
+    },
+    "shot01": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-15 11:38:51"
+    },
+    "shot03": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "画面内容为特写（Tight close-up），但图 2 展示了角色的胸部和翅膀，景别过宽。",
+        "剧本要求背景左侧为草地、右侧为栅栏，图 2 中草地和栅栏均位于角色身后，方位不符。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:38:51"
+    },
+    "shot04": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "画面内容应为鸡冠特写（Extreme close-up），实际呈现为包含完整头部的近景（Close-up），构图不符。",
+        "背景中草地位于画面左侧，与剧本要求的“左侧草地”方位相反（剧本要求草地模糊在左侧，实际草地在左侧但主体朝向导致视觉重心偏移，且剧本暗示草地应在左侧边缘，实际草地占据了左侧大部分背景）。",
+        "剧本要求“浅景深”，实际背景虚化程度尚可，但主体清晰度与特写要求略有出入。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:38:52"
+    },
+    "shot05": {
+      "ok": false,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "no",
+      "text": false,
+      "model_issues": [
+        "画面内容严重不符：剧本要求是下巴肉垂的特写（Close-up of the lower half），实际画面是包含完整头部的中近景。",
+        "背景元素位置错误：剧本要求草地模糊在左侧、木栅栏模糊在右侧，实际画面中草地在左但清晰，木栅栏在右但位置偏后且构图不符。"
+      ],
+      "hard_issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "soft_issues": [],
+      "issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "checked_at": "2026-10-15 11:52:03",
+      "accepted": true,
+      "accepted_at": "2026-10-15 12:20:35"
+    },
+    "shot06": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "画面内容为 Macro close-up（特写），但实际呈现的是包含头部、身体和腿部的中景镜头，景别不符。",
+        "剧本要求喙的上下半部分 just touching（闭合），但画面中喙部微张。",
+        "剧本要求谷粒位于喙的左下方，但画面中谷粒位于喙的正下方。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:38:53"
+    },
+    "shot07": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角朝向为左前侧（3/4 侧身），而非剧本要求的左侧身（side profile）。",
+        "背景左侧为模糊树林而非剧本要求的绿色草地。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:38:53"
+    },
+    "shot11": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-15 11:38:54"
+    },
+    "shot10": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "背景中右侧的红色建筑是谷仓而非剧本要求的鸡舍（coop）。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:38:54"
+    },
+    "shot08": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "镜头高度不符：剧本要求草平面的低角度特写（Low-angle close-up at grass level），实际画面为平视或微俯视的中景镜头。",
+        "构图不符：剧本要求前景腿部特写且位于画面中央，实际画面为全身像且角色位于画面中央偏左。",
+        "背景元素位置不符：剧本要求模糊鸡舍在右侧，实际画面中鸡舍位于右侧背景但较为清晰且占据较大面积。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:38:54"
+    },
+    "shot09": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "剧本要求从侧后方拍摄（Medium shot from behind and to the side），画面实际为侧面全身像，未体现背部视角。",
+        "剧本要求尾巴位于画面中右侧（centre-right），实际位于画面最右侧边缘。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:38:54"
+    },
+    "shot12": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "画面内容为全身镜头而非剧本要求的头部特写（Extreme close-up）。",
+        "背景左侧为草地右侧为栅栏，与剧本要求的左侧草地右侧栅栏位置相反。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:38:55"
+    },
+    "shot14": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-15 11:38:55"
+    },
+    "shot15": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-15 11:38:55"
+    },
+    "shot13": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "画面背景为纯色/虚化，缺失剧本要求的草地、野花及左侧延伸的空间感。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:38:55"
+    },
+    "shot16": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-15 11:39:21"
+    },
+    "shot19": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角身体朝向右侧，与剧本要求的“身体转向左侧”不符。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:39:21"
+    },
+    "shot18": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角位置在画面右侧，剧本要求位于画面中央。",
+        "背景中缺少剧本要求的红色屋顶鸡舍。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:39:21"
+    },
+    "shot17": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-15 11:39:22"
+    },
+    "shot21": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角朝向错误，剧本要求向左，实际为正面朝向镜头。",
+        "构图不符，剧本要求广角远景（Wide shot）且主角位于画面左侧中景，实际为中近景且主角居中。",
+        "主角动作不符，剧本要求闭眼（eyes half closed），实际为睁眼。",
+        "背景元素缺失，画面右侧缺少低矮木栅栏。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:39:23"
+    },
+    "shot20": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角头部朝向错误，剧本要求向左看，实际画面中向右看。",
+        "背景建筑不符，剧本要求红色屋顶的鸡舍（coop），实际画面为红色谷仓（barn）。",
+        "主角位置与剧本描述相反，剧本要求主角在画面左侧且身体朝左，实际画面中主角在左侧但身体朝右。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:39:26"
+    }
+  },
+  "summary": {
+    "total": 21,
+    "pass": 20,
+    "fail": 0,
+    "unknown": 0,
+    "failed": [],
+    "unknown_shots": [],
+    "accepted": [
+      "shot05"
+    ]
+  },
+  "model": "qwen3-5-397b"
+}

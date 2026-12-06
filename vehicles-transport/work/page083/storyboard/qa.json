@@ -1,0 +1,388 @@
+{
+  "brief": "kid-english/batch1-mixed/work/page083/brief.json",
+  "shots": {
+    "shot03": {
+      "ok": false,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [
+        "adult firefighter"
+      ],
+      "unexpected_others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [
+        "画面中出现了一名成年消防员，违反了“不应出现角色”的空镜要求。"
+      ],
+      "hard_issues": [
+        "空镜里出现了其它动物/人类：adult firefighter"
+      ],
+      "soft_issues": [],
+      "issues": [
+        "空镜里出现了其它动物/人类：adult firefighter"
+      ],
+      "checked_at": "2026-10-30 16:56:05"
+    },
+    "shot02": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "unexpected_others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-29 10:30:56"
+    },
+    "shot04": {
+      "ok": false,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [
+        "adult firefighter"
+      ],
+      "unexpected_others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "no",
+      "text": false,
+      "model_issues": [
+        "剧本要求为空镜（不应出现角色），但画面中出现了一名成年消防员。"
+      ],
+      "hard_issues": [
+        "空镜里出现了其它动物/人类：adult firefighter",
+        "画面内容与剧本明显不符"
+      ],
+      "soft_issues": [],
+      "issues": [
+        "空镜里出现了其它动物/人类：adult firefighter",
+        "画面内容与剧本明显不符"
+      ],
+      "checked_at": "2026-10-30 16:56:05"
+    },
+    "shot01": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "unexpected_others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-29 10:30:56"
+    },
+    "shot06": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "unexpected_others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-29 10:30:57"
+    },
+    "shot08": {
+      "ok": false,
+      "expected_facing": "",
+      "guard": false,
+      "count": 1,
+      "others": [],
+      "unexpected_others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [
+        "空镜里出现了 1 只角色（应为 0）"
+      ],
+      "soft_issues": [],
+      "issues": [
+        "空镜里出现了 1 只角色（应为 0）"
+      ],
+      "checked_at": "2026-10-30 16:56:05"
+    },
+    "shot05": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "unexpected_others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-29 10:34:13"
+    },
+    "shot07": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "unexpected_others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-29 10:30:58"
+    },
+    "shot09": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "unexpected_others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-29 10:30:58"
+    },
+    "shot10": {
+      "ok": false,
+      "expected_facing": "",
+      "guard": false,
+      "count": 1,
+      "others": [],
+      "unexpected_others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [
+        "空镜里出现了 1 只角色（应为 0）"
+      ],
+      "soft_issues": [],
+      "issues": [
+        "空镜里出现了 1 只角色（应为 0）"
+      ],
+      "checked_at": "2026-10-30 16:56:07"
+    },
+    "shot11": {
+      "ok": true,
+      "expected_facing": "right",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "unexpected_others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-29 10:30:59"
+    },
+    "shot14": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "unexpected_others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-29 10:30:59"
+    },
+    "shot12": {
+      "ok": false,
+      "expected_facing": "",
+      "guard": false,
+      "count": 1,
+      "others": [],
+      "unexpected_others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "背景中出现了围栏、树木和灯柱，不符合剧本要求的“CLEAN UNCLUTTERED ground”和“no poles”。"
+      ],
+      "hard_issues": [
+        "空镜里出现了 1 只角色（应为 0）"
+      ],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "空镜里出现了 1 只角色（应为 0）",
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-30 16:56:07"
+    },
+    "shot15": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "unexpected_others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-29 10:31:00"
+    },
+    "shot13": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "unexpected_others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "画面内容为消防车侧面全景，未按要求呈现云梯的仰视特写（Low-angle close-up）。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-29 10:30:59"
+    },
+    "shot17": {
+      "ok": false,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [
+        "消防员",
+        "消防员"
+      ],
+      "unexpected_others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [
+        "画面里还有其它动物/人类：消防员、消防员"
+      ],
+      "soft_issues": [],
+      "issues": [
+        "画面里还有其它动物/人类：消防员、消防员"
+      ],
+      "checked_at": "2026-10-30 16:56:08"
+    },
+    "shot16": {
+      "ok": false,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [
+        "adult firefighters"
+      ],
+      "unexpected_others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "no",
+      "text": false,
+      "model_issues": [
+        "画面内出现了成年消防员角色，违反了剧本要求的“不应出现角色”"
+      ],
+      "hard_issues": [
+        "空镜里出现了其它动物/人类：adult firefighters",
+        "画面内容与剧本明显不符"
+      ],
+      "soft_issues": [],
+      "issues": [
+        "空镜里出现了其它动物/人类：adult firefighters",
+        "画面内容与剧本明显不符"
+      ],
+      "checked_at": "2026-10-30 16:56:07"
+    },
+    "shot18": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "unexpected_others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-30 16:56:08"
+    }
+  },
+  "summary": {
+    "total": 18,
+    "pass": 11,
+    "fail": 7,
+    "unknown": 0,
+    "failed": [
+      "shot03",
+      "shot04",
+      "shot08",
+      "shot10",
+      "shot12",
+      "shot16",
+      "shot17"
+    ],
+    "unknown_shots": [],
+    "accepted": []
+  },
+  "model": "qwen3-5-397b",
+  "checked_at": "2026-10-30 16:56:04"
+}

@@ -1,0 +1,18 @@
+{
+ "subject": "bus",
+ "sampled": [
+  "shot01",
+  "shot04",
+  "shot07",
+  "shot09",
+  "shot12",
+  "shot15",
+  "shot18"
+ ],
+ "same_vehicle": true,
+ "score": 9,
+ "issues": [
+  "图4中车辆侧面车窗布局与其他图略有差异（单一大窗 vs 分割窗），但整体车型、配色、比例及细节特征高度一致，判定为同一辆车在不同镜头下的表现。"
+ ],
+ "ok": true
+}

@@ -1,0 +1,194 @@
+{
+  "title": "绵羊 Shep / Shep the Sheep",
+  "page": "page046",
+  "source_poster": "pages/page046/page046.png",
+  "script": "pages/page046/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片轴线：白色木栅栏 · 干草垛 · 蒲公英丛（远侧）恒在画面 LEFT，开阔草地与远处树线恒在画面 RIGHT。S01–S16 全片朝左（出场 → 它是农场常见的动物 → 蓬松皮毛 → 羊毛微距 → 毛色 → 四条短腿 → 短尾 → 长耳朵 → 可爱歪头 → 温顺 → 吃草 → 吃干草 → 毛衣毯子 → 道具空镜 → 沿栅栏走向干草垛 → 在草垛旁嗅干草）；S17 是全片唯一一次反向，用『在干草垛旁原地转身』明确交代（头与身体从左摆到右、四条腿换向），之后朝右；S18–S20 承接 S17 的朝右方向（走回草地中央 → 卧下安顿 → 夕阳拉远），不再反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm golden afternoon sunlight over the farm meadow, soft volumetric sunbeams, gentle rim light on the fluffy white fleece, a few dandelion seeds drifting in the light.",
+  "character": "Shep, a young sheep: a round fluffy body covered in thick soft white curly wool, a pale light-brown face and four short light-brown legs, two long floppy ears hanging down on either side of the head, a short fluffy white tail, and two round dark eyes with bright highlights. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.0,
+      "label": "农场草地出场 / 大远景平视缓慢推近",
+      "sub_en": "Today, let's talk about the sheep.",
+      "sub_cn": "今天，让我们聊一聊绵羊。",
+      "scene": "WIDE LANDSCAPE SHOT of a sunny farm meadow in warm golden afternoon light: a long white wooden fence with two round hay bales and a clump of dandelions stand on the LEFT side of the frame, and the open green grass with a distant line of trees stretches away on the RIGHT side of the frame. Shep the little sheep stands small in the centre of the frame on the grass in profile with his body FACING LEFT, his thick white curly wool and pale light-brown face catching the warm sun. He is the only animal in the frame. Warm golden sunlight from the LEFT, soft sunbeams across the meadow, a few dandelion seeds drifting.",
+      "motion": "Shep stands still in the meadow chewing slowly, a few dandelion seeds drift past him, then the meadow settles. Very slow camera push-in. No other animal enters the frame at any moment."
+    },
+    {
+      "id": "shot02",
+      "duration": 3.2,
+      "label": "农场常见的动物 / 中景平视",
+      "sub_en": "A sheep is a kind of animal that we often see on farms.",
+      "sub_cn": "绵羊是一种我们经常在农场见到的动物。",
+      "scene": "MEDIUM SHOT of Shep standing on the green grass in the centre of the frame with his body FACING LEFT and his head turned slightly towards the camera: thick soft white curly wool covering his round body, a pale light-brown face and four short light-brown legs, two long floppy ears hanging down beside his face, two round dark eyes with bright highlights. The white wooden fence and the round hay bales are on the LEFT side of the frame, the open grass on the RIGHT. He is the only animal in the frame - only one single sheep, no other sheep of any colour and no human appears anywhere. Warm golden sunlight from the LEFT, soft rim light on the wool.",
+      "motion": "Shep lifts his head and chews once, his two long floppy ears swaying a little, then he stands still and looks ahead to the LEFT. Only Shep moves."
+    },
+    {
+      "id": "shot03",
+      "duration": 2.8,
+      "label": "柔软蓬松的皮毛 / 中近景",
+      "sub_en": "It has a soft and fluffy coat.",
+      "sub_cn": "它有柔软蓬松的皮毛。",
+      "scene": "MEDIUM CLOSE of Shep's round body in the centre of the frame with his body FACING LEFT: his thick white curly wool ripples and fluffs out like a cloud, every soft curl catching the sun, his short pale light-brown legs planted on the grass below, and the tip of one long floppy ear just inside the frame at the top. The white wooden fence is a soft blur on the LEFT side of the frame, the green grass on the RIGHT. He is the only animal in the frame. Warm golden sunlight from the LEFT, soft rim light on every curl.",
+      "motion": "Shep shakes his whole body once so his fluffy coat ripples like a cloud, the loose curls settling slowly, then he stands still. Only Shep moves."
+    },
+    {
+      "id": "shot04",
+      "duration": 2.8,
+      "label": "毛的颜色（羊毛极微距）/ 其余部位全部出画",
+      "sub_en": "The color of its fur",
+      "sub_cn": "它的毛的颜色",
+      "scene": "MACRO CLOSE-UP of thick white curly wool filling the frame: tight soft curls of wool so fluffy that their edges blur together, warm sunlight catching the tips of the curls, and one stray wisp lifted by the breeze. The frame holds only this wool, nothing else at all. Warm golden sunlight from the LEFT, very shallow depth of field.",
+      "motion": "The soft curls lift and settle once in the warm breeze, one loose wisp of wool drifts away, then the fleece lies still and smooth. Only the wool moves."
+    },
+    {
+      "id": "shot05",
+      "duration": 2.8,
+      "label": "白色、黑色或棕色（三色由旁白承担）/ 中景平视",
+      "sub_en": "can be white, black or brown.",
+      "sub_cn": "可以是白色、黑色或棕色。",
+      "scene": "MEDIUM SHOT of Shep standing in the meadow in the centre of the frame with his body FACING LEFT: his coat is pure white curly wool glowing in the warm sun, his pale light-brown face and four short legs clear against the green grass, two long floppy ears hanging down, two round dark eyes looking ahead to the LEFT. The white wooden fence and the round hay bales are on the LEFT side of the frame, the open grass on the RIGHT. He is the only animal in the frame - only one single sheep, no other sheep of any colour appears anywhere. Warm golden sunlight from the LEFT, rich saturated colours on the wool.",
+      "motion": "Shep turns his head a little towards the camera so his white wool glows in the sun, then he blinks once and holds still. Only Shep moves."
+    },
+    {
+      "id": "shot06",
+      "duration": 2.8,
+      "label": "四条短腿 / 低机位（其余部位出画）",
+      "sub_en": "Sheep have four short legs",
+      "sub_cn": "绵羊有四条短腿",
+      "scene": "LOW-ANGLE SHOT of four short pale light-brown legs stepping through green grass, filling the frame: the low fringe of white curly wool hanging just above them and small clover leaves bending under each hoof. Only the legs and the wool fringe above them are in the frame - no head, no tail, no body. Warm golden sunlight from the LEFT, shallow depth of field.",
+      "motion": "Shep steps forward once towards the LEFT, plants all four short legs, takes one more small step, then stands still. Only his legs move."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.6,
+      "label": "从背后看短短的尾巴（四条腿全在画面里）/ 全身背面固定机位",
+      "sub_en": "and a short tail.",
+      "sub_cn": "和一条短尾巴。",
+      "scene": "FULL-BODY SIDE VIEW of Shep the sheep standing in profile on the grass, his body FACING LEFT: a round fluffy body covered in thick soft white curly wool, the small round puff of short white curly wool of his tail at the rear of his body, and below his body all FOUR short pale light-brown legs standing on the grass - the two front legs and the two hind legs clearly visible and clearly separate from each other, all four feet on the ground. No third leg, no fifth leg, no missing leg, no hidden leg. The blurred white fence is on the LEFT side of the frame, the blurred green grass on the RIGHT. Warm golden sunlight from the LEFT, soft shadows under his legs.",
+      "motion": "The short curly tail gives one small wag and the wool springs; Shep stands perfectly still with all four legs planted on the grass. All four legs stay visible the whole time and none of them disappears. Very slow gentle camera push-in."
+    },
+    {
+      "id": "shot08",
+      "duration": 2.8,
+      "label": "又长又松软的耳朵 / 中近景",
+      "sub_en": "Their ears are long and floppy,",
+      "sub_cn": "它们的耳朵又长又松软，",
+      "scene": "TIGHT MEDIUM CLOSE-UP of Shep's head and shoulders only, filling the centre of the frame: two long floppy ears hang down on either side of his pale light-brown face, soft and slightly curved, with fine white curly wool at the base of each ear, two round dark eyes with bright highlights, and a small soft muzzle. The framing is cropped at his shoulders, so the picture shows only his head, his ears and the wool of his shoulders. The white wooden fence is a soft blur on the LEFT side of the frame, the green grass on the RIGHT. Warm golden sunlight from the LEFT, soft rim light along the edges of both ears.",
+      "motion": "Both long floppy ears swing forward once and flop back down, Shep tilts his head a little to the LEFT, then he holds still. The camera keeps this head-and-shoulders framing and stays steady."
+    },
+    {
+      "id": "shot09",
+      "duration": 2.8,
+      "label": "看起来非常可爱 / 中景平视",
+      "sub_en": "which makes them look very cute.",
+      "sub_cn": "这使它们看起来非常可爱。",
+      "scene": "MEDIUM SHOT of Shep in the centre of the frame with his body FACING LEFT and his head tilted right over to one side: his two long floppy ears flop over sideways, two round dark eyes wide and bright looking towards the camera, his thick white curly wool round and fluffy, his four short pale light-brown legs planted on the grass. The white wooden fence and the round hay bales are on the LEFT side of the frame, the open grass on the RIGHT. He is the only animal in the frame. Warm golden sunlight from the LEFT, soft rim light on the wool.",
+      "motion": "Shep tilts his head further over to one side, both long ears flopping over, then he blinks once and holds the pose. Only his head and ears move."
+    },
+    {
+      "id": "shot10",
+      "duration": 3.0,
+      "label": "非常温顺 / 中景平视",
+      "sub_en": "Sheep are very gentle animals.",
+      "sub_cn": "绵羊是非常温顺的动物。",
+      "scene": "MEDIUM SHOT of Shep standing quietly on the grass in the centre of the frame with his body FACING LEFT: his head carried level, two round dark eyes calm and soft, both long floppy ears hanging still, his thick white curly wool smooth and round, and his four short pale light-brown legs planted squarely. The white wooden fence and the round hay bales are on the LEFT side of the frame, the open meadow on the RIGHT. He is the only animal in the frame - no other animal and no human appears anywhere. Warm golden sunlight from the LEFT, gentle rim light along his back.",
+      "motion": "Shep breathes slowly so his wool rises and falls, blinks one long calm blink, then stands completely still. Only Shep moves."
+    },
+    {
+      "id": "shot11",
+      "duration": 2.8,
+      "label": "喜欢吃草 / 中近景平视",
+      "sub_en": "They like to eat grass",
+      "sub_cn": "它们喜欢吃草",
+      "scene": "MEDIUM CLOSE of Shep with his head down in the centre of the frame, FACING LEFT: his muzzle is lowered into the green grass nibbling the tips of the blades, both long floppy ears hanging down beside his face, his thick white curly wool filling the upper part of the frame. The white wooden fence is a soft blur on the LEFT side of the frame, the open grass on the RIGHT. He is the only animal in the frame. Warm golden sunlight from the LEFT, shallow depth of field on the grass.",
+      "motion": "Shep lowers his muzzle into the grass and nibbles twice, a few grass blades springing back, then he lifts his head a little and chews. Only Shep moves."
+    },
+    {
+      "id": "shot12",
+      "duration": 2.8,
+      "label": "喜欢吃干草 / 中景平视",
+      "sub_en": "and hay.",
+      "sub_cn": "和干草。",
+      "scene": "MEDIUM SHOT of Shep standing at the round hay bale on the LEFT side of the frame with his body FACING LEFT: he pulls a mouthful of dry golden hay from the bale, strands of hay hanging from his muzzle, both long floppy ears swaying, his thick white curly wool bright in the sun, four short pale light-brown legs planted on the grass. The white wooden fence runs behind the bale on the LEFT side of the frame, the open meadow on the RIGHT. He is the only animal in the frame - no other animal and no human appears anywhere. Warm golden sunlight from the LEFT, golden dust motes above the hay.",
+      "motion": "Shep pulls a tuft of hay out of the bale, chews it with his head slightly raised, then leans in towards the bale for another mouthful. Only Shep moves."
+    },
+    {
+      "id": "shot13",
+      "duration": 3.2,
+      "label": "羊毛做成毛衣和毯子（道具，不是角色）/ 中景平视",
+      "sub_en": "Their wool is used to make warm sweaters and blankets.",
+      "sub_cn": "它们的羊毛被用来制作温暖的毛衣和毯子。",
+      "scene": "MEDIUM SHOT of Shep standing in the centre of the frame with his body FACING LEFT, and beside him on the clean grass a neatly folded knitted sweater and a soft folded blanket lying on the RIGHT side of the frame: the sweater is cream with a ribbed collar and small cable stitches, the blanket is soft light grey wool with a woven edge, and both are simple objects resting on the grass. Shep's thick white curly wool matches the wool of the sweater. The white wooden fence and the round hay bales are on the LEFT side of the frame. He is the only animal in the frame - no other animal and no human appears anywhere. Warm golden sunlight from the LEFT, soft rim light on the wool and on the folded knit.",
+      "motion": "Shep turns his head towards the folded sweater and blanket and sniffs once, his long ears swaying, then he stands still beside them. Only Shep moves; the sweater and the blanket stay perfectly still on the grass."
+    },
+    {
+      "id": "shot14",
+      "duration": 2.6,
+      "label": "草地上叠好的毛衣与毯子（空镜，画面内无角色）/ 微距俯视",
+      "sub_en": null,
+      "sub_cn": null,
+      "guard": false,
+      "scene": "MACRO CLOSE-UP of a neatly folded knitted sweater and a soft folded blanket lying side by side on the green grass filling the centre of the frame: the sweater is cream with a ribbed collar and small cable stitches, the blanket is soft light grey wool with a woven edge, a few dandelion heads and grass blades beside them, and no animal and no human anywhere in the frame. The white wooden fence is a soft blur on the LEFT side of the frame, the open meadow on the RIGHT. Warm golden sunlight from the LEFT, soft shadows in the folds of the wool, very shallow depth of field.",
+      "motion": "The breeze lifts one loose thread of wool and lets it fall, the dandelion heads beside the blanket sway once, then the folded sweater and blanket lie perfectly still. Nothing else in the frame moves."
+    },
+    {
+      "id": "shot15",
+      "duration": 3.0,
+      "label": "沿白栅栏走向干草垛（四条腿全在画面里）/ 全身侧视跟移",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "FULL-BODY SIDE VIEW of Shep walking slowly along the white wooden fence in the centre of the frame with his body FACING LEFT and his whole body in view: his four short pale light-brown legs are all clearly visible below his woolly body - the front-left leg lifted mid-step with the other three planted on the grass - his thick white curly wool bouncing softly with each step, both long floppy ears swinging, his round dark eyes looking ahead to the LEFT, the round hay bales getting closer on the LEFT side of the frame, the open grass on the RIGHT. He is the only animal in the frame - no other animal and no human appears anywhere. Warm golden sunlight from the LEFT, his long soft shadow trailing behind him on the RIGHT.",
+      "motion": "Shep walks two slow steps towards the LEFT along the fence with all four legs in view, his wool bouncing, then he stops and lifts his head. Camera tracks slowly alongside him. Only Shep moves."
+    },
+    {
+      "id": "shot16",
+      "duration": 2.6,
+      "label": "在干草垛旁嗅干草 / 中近景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM CLOSE of Shep standing at the round hay bale on the LEFT side of the frame with his body FACING LEFT: his muzzle is lowered onto the hay sniffing the dry golden strands, both long floppy ears hanging forward, his thick white curly wool round and soft, and one short pale light-brown front leg resting against the bale. The white wooden fence runs behind the bale on the LEFT side of the frame, the open meadow on the RIGHT. He is the only animal in the frame - no other animal and no human appears anywhere. Warm golden sunlight from the LEFT, golden dust motes in the air above the hay.",
+      "motion": "Shep sniffs the hay once, blows a small puff of dust off it, then lifts his head and starts to turn. Only Shep moves."
+    },
+    {
+      "id": "shot17",
+      "duration": 2.8,
+      "label": "在草垛旁原地转身（唯一反向）/ 全身侧面",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "FULL-BODY SIDE VIEW of Shep standing beside the round hay bale in the centre of the frame just after turning around on the spot, his body now turned and FACING RIGHT with his short fluffy white tail pointing towards the LEFT: all FOUR short pale light-brown legs clearly visible and clearly separated - the two front legs and the two hind legs - with all four feet on the grass, both long floppy ears swinging with the turn, his thick white curly wool bright in the sun, and two round dark eyes looking ahead to the RIGHT across the open meadow. The white wooden fence and the round hay bale are on the LEFT side of the frame, the open grass on the RIGHT. Warm golden sunlight from the LEFT.",
+      "motion": "Shep swivels on the spot so his head and body swing from the LEFT round to the RIGHT, all four legs stepping over one after another, then he stands facing right with all four legs planted and clearly visible. Camera holds steady."
+    },
+    {
+      "id": "shot18",
+      "duration": 2.6,
+      "label": "走回草地中央（朝右）/ 中景跟移",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT of Shep walking back into the open meadow in the centre of the frame with his body FACING RIGHT: two short pale light-brown legs caught mid-step through the green grass, his thick white curly wool bouncing, both long floppy ears swinging, two round dark eyes looking ahead to the RIGHT. The white wooden fence and the round hay bales are on the LEFT side of the frame, the open grass with dandelions on the RIGHT. He is the only animal in the frame - no other animal and no human appears anywhere. Warm golden sunlight from the LEFT, dandelion seeds drifting in the air.",
+      "motion": "Shep walks two steps towards the RIGHT through the grass, then slows down and lowers his head towards the ground. Camera tracks slowly with him. Only Shep moves."
+    },
+    {
+      "id": "shot19",
+      "duration": 2.8,
+      "label": "卧下安顿（朝右）/ 中近景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM CLOSE of Shep settled down on the grass in the centre of the frame with his body FACING RIGHT: his four short legs folded under him, his thick white curly wool spread round him like a soft cushion, both long floppy ears relaxed and hanging low, two round dark eyes half closed and calm, and his short fluffy white tail curled against his side. The white wooden fence is a soft blur on the LEFT side of the frame, the open meadow on the RIGHT. He is the only animal in the frame - no other animal and no human appears anywhere. Warm golden sunlight from the LEFT, gentle rim light along his back.",
+      "motion": "Shep folds his legs under him and settles down, chews once slowly with his eyes half closed, his short tail flicking once against his side, then he goes completely still. Only Shep moves."
+    },
+    {
+      "id": "shot20",
+      "duration": 3.2,
+      "label": "夕阳下整片农场草地拉远 / 大远景拉远",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "WIDE LANDSCAPE SHOT of the whole farm meadow in the last golden light of the afternoon: the long white wooden fence with the round hay bales and the clump of dandelions sit on the LEFT side of the frame, and the open green grass with the distant line of trees stretches away on the RIGHT side of the frame, where Shep rests as a small round white shape with his body FACING RIGHT. Warm golden sunlight low from the LEFT, soft sunbeams across the whole meadow, dandelion seeds drifting in the air.",
+      "motion": "Shep rests quietly in the meadow without moving while the camera slowly pulls back and up to show the whole farm meadow in the low sun, then everything settles still. No other movement."
+    }
+  ]
+}

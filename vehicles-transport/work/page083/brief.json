@@ -1,0 +1,196 @@
+{
+  "title": "消防车 (fire truck)",
+  "target_duration": 57.0,
+  "max_duration": 90.0,
+  "screen_direction": "Fire station and truck LEFT, visitor barrier and boy RIGHT; boy FACING LEFT. Training ground remains beside the same station.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural light, child-friendly colors, cinematic 16:9. No generated text, subtitles, labels or watermark in the image.",
+  "character": "Exactly one recurring six-year-old boy with short dark brown hair, round brown eyes, light yellow T-shirt, blue denim overalls and red canvas shoes. Keep his face, clothing and proportions consistent. He observes from a visitor area behind a barrier, never drives or operates equipment. Adult firefighters wear protective gear. No little girl.",
+  "character_refs": [
+    "character/ref.png"
+  ],
+  "refs": [
+    "vehicle/ref.png"
+  ],
+  "shots": [
+    {
+      "id": "shot01",
+      "label": "开场",
+      "sub_en": "Today, let's talk about the fire truck",
+      "sub_cn": "今天，让我们来谈谈消防车。",
+      "scene": "Wide establishing shot at the same fire station. One red fire truck is parked on LEFT. Exactly one six-year-old HUMAN boy stands behind the visitor barrier on RIGHT in a three-quarter front view, his head turned gently LEFT toward the truck. His face has a normal small human nose and mouth, no bird beak, no protruding yellow shape. Yellow T-shirt, blue overalls, red shoes. No other children.",
+      "motion": "A red fire truck stands inside the station garage. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, finishing on a clear readable frame.",
+      "guard": true,
+      "duration": 3.04
+    },
+    {
+      "id": "shot02",
+      "label": "出场",
+      "sub_en": "This is a fire engine, we also call it fire truck",
+      "sub_cn": "这是一辆消防车，我们也可以叫\"fire truck\"。",
+      "scene": "Medium shot of the same red fire truck parked outside the same station, its full profile visible. No children or bystanders in frame. The cab and the driver's seat are completely EMPTY: no driver, no person, no silhouette and no shadow of a person inside the cab.",
+      "motion": "The camera moves closer: one red fire truck is clearly visible with its body gleaming. Very slow camera push-in or slight pan, finishing on a clear readable frame. Nothing inside the cab moves and no person appears.",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot03",
+      "label": "灭火卡车",
+      "sub_en": "A fire engine is a lorry that is used to put out fires",
+      "sub_cn": "消防车是一种用于灭火的卡车。",
+      "scene": "Medium-wide shot at a controlled outdoor firefighter training ground beside the station. The same red fire truck is parked LEFT; an adult firefighter aims water at a small training fire. No child in frame.",
+      "motion": "In a cute cartoon way, the fire truck sprays water at the flames and puts the fire out. Very slow camera push-in or slight pan, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 5.64
+    },
+    {
+      "id": "shot04",
+      "label": "消防员",
+      "sub_en": "This is a firefighter, who helps keep people safe",
+      "sub_cn": "这是一名消防员，他帮助保障人们的安全。",
+      "scene": "Medium shot at the same fire station. The SAME RED fire truck from shot02, with a RED CAB and RED BODY, parked behind ONE adult firefighter in yellow protective coat and helmet. No white truck, no child.",
+      "motion": "A firefighter jumps down from the truck, carrying his gear. Very slow camera push-in or slight pan, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 4.34
+    },
+    {
+      "id": "shot05",
+      "label": "特殊制服",
+      "sub_en": "Firefighters wear special suits to protect themselves",
+      "sub_cn": "消防员们穿着特殊的制服来保护他们自己。",
+      "scene": "Close-up of the adult firefighter's protective coat, helmet and gloves hanging on a hook on the side of the same truck, and a rolled hose beside them: the clothing is empty, NO person, NO firefighter, NO child in frame.",
+      "motion": "Close-up on the firefighter's bright orange-yellow protective coat and helmet. Very slow camera push-in or slight pan, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 5.16
+    },
+    {
+      "id": "shot06",
+      "label": "警灯flashing light",
+      "sub_en": "flashing light",
+      "sub_cn": "警灯",
+      "scene": "Close-up of the red truck’s roof-mounted flashing warning lights while the truck is stationary. No people in frame; no letters or labels.",
+      "motion": "Close-up on the light bar on the roof of the truck, flashing on and off. Very slow camera push-in or slight pan, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot07",
+      "label": "驾驶室cabin",
+      "sub_en": "cabin",
+      "sub_cn": "驾驶室",
+      "scene": "Close-up side view of the EMPTY driver cab on the SAME RED fire truck from shot02. RED metal door and window surround, steering wheel visible through the window. NO PERSON, NO CHILD, NO DRIVER inside or outside the cab.",
+      "motion": "The cabin of the fire truck is shown, highlighting its parts. Very slow camera push-in or slight pan, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot08",
+      "label": "大水箱",
+      "sub_en": "The fire engine has a big water tank to put out fires",
+      "sub_cn": "消防车有一个大的水箱来灭火。",
+      "scene": "Medium side view of the SAME RED fire truck from shot02, RED CAB and RED BODY, with a built-in rectangular water tank behind its cab. It is clearly a red fire engine, NOT a separate tanker truck. Exactly one six-year-old boy in yellow T-shirt, blue denim overalls and red canvas shoes stands in the safe visitor area on the RIGHT, head turned LEFT toward the fire truck, pointing at it. He is a bystander behind the barrier and never touches the vehicle. No other child, no second person in the foreground. No firefighters in frame, no other people.",
+      "motion": "The large water tank at the back of the fire truck is shown while the boy on the RIGHT points at it. Very slow camera push-in or slight pan, finishing on a clear readable frame.",
+      "guard": true,
+      "duration": 5.52
+    },
+    {
+      "id": "shot09",
+      "label": "水罐water tank",
+      "sub_en": "water tank",
+      "sub_cn": "水箱",
+      "scene": "Close-up of the tank panel and water connections on the same red truck. No people in frame.",
+      "motion": "Close-up on the water tank, highlighting the part. Very slow camera push-in or slight pan, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot10",
+      "label": "水管喷水",
+      "sub_en": "The fire truck has a hose that can spray water very far",
+      "sub_cn": "消防车有一根能把水喷得很远的水管。",
+      "scene": "Medium shot from BEHIND a full-size ADULT firefighter with broad shoulders, wearing yellow protective coat and red helmet. The adult stands at the same training ground, operating a hose toward a small training fire on RIGHT. The SAME RED fire truck is parked in the background on LEFT. The adult face is NOT visible. No child, no small body, no boy or girl in frame.",
+      "motion": "A firefighter opens the hose and the jet of water shoots far. Very slow camera push-in or slight pan, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 5.17
+    },
+    {
+      "id": "shot11",
+      "label": "水带fire hose",
+      "sub_en": "fire hose",
+      "sub_cn": "消防水带",
+      "scene": "Close-up of the fire hose and its metal nozzle lying coiled on the ground beside the same red fire truck, water just starting to flow from the nozzle toward the RIGHT: NO person, NO firefighter, NO hands, NO child in frame.",
+      "motion": "The thick fire hose is shown, highlighting the part. Very slow camera push-in or slight pan, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot12",
+      "label": "梯子",
+      "sub_en": "Look at the ladder, it can help firefighters climb very high",
+      "sub_cn": "看那个梯子，它可以帮助消防员爬的很高。",
+      "scene": "Medium-wide shot of the SAME RED fire truck from shot02, RED CAB and RED BODY, parked at the fire station training ground. Its aerial ladder extends upward from the roof. CLEAN UNCLUTTERED ground and EMPTY ladder platform: no barrels, no poles, no cylinders and no clutter anywhere in frame, only one soft shadow under the truck. Exactly one six-year-old boy in yellow T-shirt, blue denim overalls and red canvas shoes stands in the safe visitor area on the RIGHT, head turned LEFT toward the fire truck, pointing at it. He is a bystander behind the barrier and never touches the vehicle. No other child, no second person in the foreground. No firefighters in frame, no other people.",
+      "motion": "The ladder on top of the fire truck rises slowly and reaches up high while the boy on the RIGHT watches it. Very slow camera push-in or slight pan, finishing on a clear readable frame.",
+      "guard": true,
+      "duration": 6.13
+    },
+    {
+      "id": "shot13",
+      "label": "梯子ladder",
+      "sub_en": "ladder",
+      "sub_cn": "梯子",
+      "scene": "Low-angle close-up of the raised aerial ladder on the same truck, its rungs and support structure clearly visible. No people in frame.",
+      "motion": "Close-up on the ladder, highlighting the part. Very slow camera push-in or slight pan, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot14",
+      "label": "斧头",
+      "sub_en": "Look at the axe, firefighters use the axe to break down doors",
+      "sub_cn": "看看那把斧头，消防员用那把斧头来破门。",
+      "scene": "Close-up of a firefighter’s rescue axe secured in a locked equipment compartment of the same truck. No people in frame.",
+      "motion": "A fire axe is shown as a firefighter uses it to break open a door. Very slow camera push-in or slight pan, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 6.27
+    },
+    {
+      "id": "shot15",
+      "label": "斧头axe",
+      "sub_en": "axe",
+      "sub_cn": "斧头",
+      "scene": "Close-up of the secured rescue axe and its handle in the equipment compartment. No people in frame; no weapon use shown.",
+      "motion": "Close-up on the axe, highlighting the part. Very slow camera push-in or slight pan, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot16",
+      "label": "出发灭火",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Wide shot of the same fire truck departing the training ground along a clear road, adult firefighters inside. No child or pedestrians near the vehicle.",
+      "motion": "The truck's lights flash and it races off into the distance with its siren sounding. Very slow camera push-in or slight pan, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot17",
+      "label": "保护大家",
+      "sub_en": "Firefighters help keep people safe",
+      "sub_cn": "消防员帮助保障人们的安全。",
+      "scene": "Medium-wide shot at the station visitor area after a calm training drill. The fire truck is parked on the LEFT, clean, intact and shining in the sun. Two firefighters stand on the ground coiling a hose neatly. The same boy stands behind the barrier on the RIGHT, FACING LEFT, watching them with a smile. The ground is clean and the sky is clear.",
+      "motion": "The firefighters coil the hose neatly on the ground; the parked fire truck stands calm and clean; the boy watches from behind the barrier on the RIGHT and smiles. Very slow camera push-in or slight pan, finishing on a clear readable frame.",
+      "guard": true,
+      "duration": 2.7
+    },
+    {
+      "id": "shot18",
+      "label": "温馨结尾",
+      "sub_en": "Who puts out fires?",
+      "sub_cn": "谁来扑灭大火？",
+      "scene": "Wide golden-hour shot of the same station. The same red fire truck is parked LEFT and the same boy remains behind the barrier on RIGHT, FACING LEFT. Calm ending. No flames and no smoke anywhere in the frame.",
+      "motion": "The camera pulls back on the fire station at sunset, the fire truck standing quietly. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, finishing on a clear readable frame.",
+      "guard": true,
+      "duration": 3.0
+    }
+  ]
+}

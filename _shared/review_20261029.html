@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>车辆页修复审查 · 2026-10-29</title>
+<style>
+  :root {
+    --bg:#f7f3ec; --panel:#fffdf9; --ink:#2c241c; --muted:#7b6f63;
+    --line:#e4d9c9; --red:#b5462f; --green:#2f7d5b; --amber:#a9742a;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",Arial,sans-serif; }
+  header.top { position:sticky; top:0; z-index:10; background:rgba(247,243,236,.96);
+    border-bottom:1px solid var(--line); backdrop-filter:blur(8px); }
+  .top-inner { max-width:1240px; margin:0 auto; padding:14px 22px; display:flex; gap:18px; align-items:center; flex-wrap:wrap; }
+  .brand { font-weight:600; font-size:17px; letter-spacing:.02em; }
+  .brand small { display:block; font-weight:400; font-size:12px; color:var(--muted); letter-spacing:0; }
+  .stats { display:flex; gap:14px; margin-left:auto; flex-wrap:wrap; font-size:12.5px; color:var(--muted); }
+  .stats b { color:var(--ink); font-weight:600; }
+  .tabs { display:flex; gap:6px; max-width:1240px; margin:0 auto; padding:0 22px 12px; flex-wrap:wrap; }
+  .tabs button { appearance:none; border:1px solid var(--line); background:var(--panel); color:var(--ink);
+    padding:7px 14px; border-radius:999px; font:inherit; font-size:13px; cursor:pointer; }
+  .tabs button.active { background:var(--ink); color:#fff; border-color:var(--ink); }
+  main { max-width:1240px; margin:0 auto; padding:26px 22px 70px; }
+  .page { background:var(--panel); border:1px solid var(--line); border-radius:18px; padding:22px; margin:0 0 26px;
+    box-shadow:0 8px 26px rgba(74,58,38,.05); }
+  .page-head { display:flex; align-items:flex-end; justify-content:space-between; gap:12px; }
+  .eyebrow { font-size:11.5px; letter-spacing:.12em; color:var(--muted); text-transform:uppercase; }
+  h2 { margin:2px 0 0; font-size:22px; font-weight:600; }
+  .dur { font-variant-numeric:tabular-nums; font-size:13px; color:var(--muted); border:1px solid var(--line);
+    border-radius:999px; padding:3px 10px; }
+  .feedback { margin:12px 0 16px; padding:10px 14px; background:#f4ece0; border-left:3px solid var(--amber);
+    border-radius:0 10px 10px 0; font-size:13.5px; color:#4b3d2e; }
+  .tag { display:inline-block; font-size:11px; letter-spacing:.08em; color:var(--amber); margin-right:8px; font-weight:600; }
+  .player video { width:100%; max-height:560px; background:#111; border-radius:14px; display:block; }
+  .cmps { display:grid; grid-template-columns:1fr; gap:16px; margin-top:18px; }
+  .cmp { border:1px solid var(--line); border-radius:14px; overflow:hidden; background:#fff; }
+  .cmp-head { display:flex; flex-wrap:wrap; gap:8px 12px; align-items:center; padding:10px 14px;
+    border-bottom:1px solid var(--line); background:#fbf7f0; font-size:13px; }
+  .shot { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:12px; color:var(--muted); }
+  .issue { color:var(--red); font-weight:600; }
+  .fix { color:var(--green); }
+  .imgs { display:grid; grid-template-columns:1fr 1fr; gap:1px; background:var(--line); }
+  .imgs figure { margin:0; position:relative; background:#000; }
+  .imgs img { width:100%; display:block; aspect-ratio:16/9; object-fit:cover; }
+  .imgs figcaption { position:absolute; top:8px; left:8px; font-size:11px; letter-spacing:.08em;
+    padding:2px 8px; border-radius:999px; color:#fff; }
+  .before { background:var(--red); }
+  .after { background:var(--green); }
+  .all-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+  .all-card { background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:14px; }
+  .all-head { display:flex; align-items:baseline; gap:10px; margin-bottom:10px; }
+  .all-head strong { font-weight:600; }
+  .all-head .dur { margin-left:auto; }
+  .all-card video { width:100%; border-radius:10px; background:#111; }
+  .note { color:var(--muted); font-size:12.5px; margin-top:8px; }
+  .hidden { display:none; }
+  @media (max-width:900px) {
+    .imgs { grid-template-columns:1fr; }
+    .all-grid { grid-template-columns:1fr; }
+    .stats { margin-left:0; }
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <div class="brand">车辆页修复审查<small>2026-10-29 · 088–092 报点 + 其余车辆页审查</small></div>
+    <div class="stats">
+      <span><b>5</b> 页报点全修</span>
+      <span><b>9</b> 页其他缺陷</span>
+      <span><b>19</b> 镜其他修复</span>
+      <span><b>14</b> 页重合成</span>
+      <span>QA 车辆一致性 <b>9–10</b></span>
+    </div>
+  </div>
+  <div class="tabs" role="tablist">
+    <button class="active" data-tab="main" role="tab" aria-selected="true">重点报点 088–092</button>
+    <button data-tab="other" role="tab" aria-selected="false">其他页修复</button>
+    <button data-tab="all" role="tab" aria-selected="false">全片播放</button>
+  </div>
+</header>
+<main>
+  <div id="tab-main">
+    
+    <section class="page" id="page088">
+      <div class="page-head">
+        <div>
+          <div class="eyebrow">PAGE 088 · 推土机</div>
+          <h2>推土机</h2>
+        </div>
+        <div class="dur">62.1s</div>
+      </div>
+      <div class="feedback"><span class="tag">你的反馈</span>00:05 履带不对；00:26 推土铲位置不对，不能在侧面，要在前方；两条履带方向不一致——重新出</div>
+      <div class="player"><video controls preload="metadata" poster="review_20261029/img/poster_page088.jpg"><source src="tmp/page088/final/movie.mp4" type="video/mp4">你的浏览器不支持视频播放。</video></div>
+      <div class="cmps">
+    <div class="cmp">
+      <div class="cmp-head">
+        <span class="shot">shot02</span>
+        <span class="issue">00:05 推土机履带不对</span>
+        <span class="fix">新：单铲只在前、履带连续平直，车尾无第二把铲</span>
+      </div>
+      <div class="imgs">
+        <figure><img src="review_20261029/img/088_shot02_before.jpg" alt="改前 shot02"><figcaption class="before">改前</figcaption></figure>
+        <figure><img src="review_20261029/img/088_shot02_after.jpg" alt="改后 shot02"><figcaption class="after">改后</figcaption></figure>
+      </div>
+    </div>
+    <div class="cmp">
+      <div class="cmp-head">
+        <span class="shot">shot04</span>
+        <span class="issue">两条履带转向不一致</span>
+        <span class="fix">新：双履带平行、贴地、同向</span>
+      </div>
+      <div class="imgs">
+        <figure><img src="review_20261029/img/088_shot04_before.jpg" alt="改前 shot04"><figcaption class="before">改前</figcaption></figure>
+        <figure><img src="review_20261029/img/088_shot04_after.jpg" alt="改后 shot04"><figcaption class="after">改后</figcaption></figure>
+      </div>
+    </div>
+    <div class="cmp">
+      <div class="cmp-head">
+        <span class="shot">shot07</span>
+        <span class="issue">00:26 推土铲在侧面，要往前</span>
+        <span class="fix">新：铲刀正面特写，明确在车头、推杆连车架</span>
+      </div>
+      <div class="imgs">
+        <figure><img src="review_20261029/img/088_shot07_before.jpg" alt="改前 shot07"><figcaption class="before">改前</figcaption></figure>
+        <figure><img src="review_20261029/img/088_shot07_after.jpg" alt="改后 shot07"><figcaption class="after">改后</figcaption></figure>
+      </div>
+    </div></div>
+    </section>
+    <section class="page" id="page089">
+      <div class="page-head">
+        <div>
+          <div class="eyebrow">PAGE 089 · 压路机</div>
+          <h2>压路机</h2>
+        </div>
+        <div class="dur">62.9s</div>
+      </div>
+      <div class="feedback"><span class="tag">你的反馈</span>00:41 发动机位置不对——重新出</div>
+      <div class="player"><video controls preload="metadata" poster="review_20261029/img/poster_page089.jpg"><source src="tmp/page089/final/movie.mp4" type="video/mp4">你的浏览器不支持视频播放。</video></div>
+      <div class="cmps">
+    <div class="cmp">
+      <div class="cmp-head">
+        <span class="shot">shot12</span>
+        <span class="issue">00:41 发动机位置不对</span>
+        <span class="fix">新：发动机在车尾机罩内，打开可见车尾发动机</span>
+      </div>
+      <div class="imgs">
+        <figure><img src="review_20261029/img/089_shot12_before.jpg" alt="改前 shot12"><figcaption class="before">改前</figcaption></figure>
+        <figure><img src="review_20261029/img/089_shot12_after.jpg" alt="改后 shot12"><figcaption class="after">改后</figcaption></figure>
+      </div>
+    </div></div>
+    </section>
+    <section class="page" id="page090">
+      <div class="page-head">
+        <div>
+          <div class="eyebrow">PAGE 090 · 水泥搅拌车</div>
+          <h2>水泥搅拌车</h2>
+        </div>
+        <div class="dur">76.7s</div>
+      </div>
+      <div class="feedback"><span class="tag">你的反馈</span>00:26 有问题，需要修正；水箱位置前后不一致，修正一致性问题</div>
+      <div class="player"><video controls preload="metadata" poster="review_20261029/img/poster_page090.jpg"><source src="tmp/page090/final/movie.mp4" type="video/mp4">你的浏览器不支持视频播放。</video></div>
+      <div class="cmps">
+    <div class="cmp">
+      <div class="cmp-head">
+        <span class="shot">shot06</span>
+        <span class="issue">00:26 有问题；水箱前后不一致</span>
+        <span class="fix">新：低置实心灰白水箱，位于驾驶室与滚筒之间</span>
+      </div>
+      <div class="imgs">
+        <figure><img src="review_20261029/img/090_shot06_before.jpg" alt="改前 shot06"><figcaption class="before">改前</figcaption></figure>
+        <figure><img src="review_20261029/img/090_shot06_after.jpg" alt="改后 shot06"><figcaption class="after">改后</figcaption></figure>
+      </div>
+    </div>
+    <div class="cmp">
+      <div class="cmp-head">
+        <span class="shot">shot09</span>
+        <span class="issue">水箱位置前后不一致</span>
+        <span class="fix">新：与 06/10 同位置、同颜色</span>
+      </div>
+      <div class="imgs">
+        <figure><img src="review_20261029/img/090_shot09_before.jpg" alt="改前 shot09"><figcaption class="before">改前</figcaption></figure>
+        <figure><img src="review_20261029/img/090_shot09_after.jpg" alt="改后 shot09"><figcaption class="after">改后</figcaption></figure>
+      </div>
+    </div>
+    <div class="cmp">
+      <div class="cmp-head">
+        <span class="shot">shot10</span>
+        <span class="issue">水箱位置前后不一致</span>
+        <span class="fix">新：与 06/09 同位置、同颜色</span>
+      </div>
+      <div class="imgs">
+        <figure><img src="review_20261029/img/090_shot10_before.jpg" alt="改前 shot10"><figcaption class="before">改前</figcaption></figure>
+        <figure><img src="review_20261029/img/090_shot10_after.jpg" alt="改后 shot10"><figcaption class="after">改后</figcaption></figure>
+      </div>
+    </div></div>
+    </section>
+    <section class="page" id="page091">
+      <div class="page-head">
+        <div>
+          <div class="eyebrow">PAGE 091 · 翻斗车</div>
+          <h2>翻斗车</h2>
+        </div>
+        <div class="dur">69.0s</div>
+      </div>
+      <div class="feedback"><span class="tag">你的反馈</span>00:40 有问题，好好修改；00:47 车箱翻转的方向不对；00:58 车厢有其他元素，去掉</div>
+      <div class="player"><video controls preload="metadata" poster="review_20261029/img/poster_page091.jpg"><source src="tmp/page091/final/movie.mp4" type="video/mp4">你的浏览器不支持视频播放。</video></div>
+      <div class="cmps">
+    <div class="cmp">
+      <div class="cmp-head">
+        <span class="shot">shot11</span>
+        <span class="issue">00:40 柱塞有问题</span>
+        <span class="fix">新：伸出式液压柱塞特写，斜向顶起车斗</span>
+      </div>
+      <div class="imgs">
+        <figure><img src="review_20261029/img/091_shot11_before.jpg" alt="改前 shot11"><figcaption class="before">改前</figcaption></figure>
+        <figure><img src="review_20261029/img/091_shot11_after.jpg" alt="改后 shot11"><figcaption class="after">改后</figcaption></figure>
+      </div>
+    </div>
+    <div class="cmp">
+      <div class="cmp-head">
+        <span class="shot">shot13</span>
+        <span class="issue">00:47 车斗翻转方向不对</span>
+        <span class="fix">新：柱塞顶起车斗；卸料改车尾近景，尾门低、土从尾门倒出</span>
+      </div>
+      <div class="imgs">
+        <figure><img src="review_20261029/img/091_shot13_before.jpg" alt="改前 shot13"><figcaption class="before">改前</figcaption></figure>
+        <figure><img src="review_20261029/img/091_shot13_after.jpg" alt="改后 shot13"><figcaption class="after">改后</figcaption></figure>
+      </div>
+    </div>
+    <div class="cmp">
+      <div class="cmp-head">
+        <span class="shot">shot15</span>
+        <span class="issue">00:58 车斗有其他元素</span>
+        <span class="fix">新：空车斗、背景只留一辆车</span>
+      </div>
+      <div class="imgs">
+        <figure><img src="review_20261029/img/091_shot15_before.jpg" alt="改前 shot15"><figcaption class="before">改前</figcaption></figure>
+        <figure><img src="review_20261029/img/091_shot15_after.jpg" alt="改后 shot15"><figcaption class="after">改后</figcaption></figure>
+      </div>
+    </div></div>
+    </section>
+    <section class="page" id="page092">
+      <div class="page-head">
+        <div>
+          <div class="eyebrow">PAGE 092 · 垃圾车</div>
+          <h2>垃圾车</h2>
+        </div>
+        <div class="dur">80.3s</div>
+      </div>
+      <div class="feedback"><span class="tag">你的反馈</span>还是不行，重新出吧</div>
+      <div class="player"><video controls preload="metadata" poster="review_20261029/img/poster_page092.jpg"><source src="tmp/page092/final/movie.mp4" type="video/mp4">你的浏览器不支持视频播放。</video></div>
+      <div class="cmps">
+    <div class="cmp">
+      <div class="cmp-head">
+        <span class="shot">shot04</span>
+        <span class="issue">还是不行（开斗撒漏）</span>
+        <span class="fix">新：闭斗驶离、路面干净，无垃圾袋</span>
+      </div>
+      <div class="imgs">
+        <figure><img src="review_20261029/img/092_shot04_before.jpg" alt="改前 shot04"><figcaption class="before">改前</figcaption></figure>
+        <figure><img src="review_20261029/img/092_shot04_after.jpg" alt="改后 shot04"><figcaption class="after">改后</figcaption></figure>
+      </div>
+    </div>
+    <div class="cmp">
+      <div class="cmp-head">
+        <span class="shot">shot10</span>
+        <span class="issue">垃圾没进车斗</span>
+        <span class="fix">新：单桶入斗、垃圾在斗内、地面无散落</span>
+      </div>
+      <div class="imgs">
+        <figure><img src="review_20261029/img/092_shot10_before.jpg" alt="改前 shot10"><figcaption class="before">改前</figcaption></figure>
+        <figure><img src="review_20261029/img/092_shot10_after.jpg" alt="改后 shot10"><figcaption class="after">改后</figcaption></figure>
+      </div>
+    </div>
+    <div class="cmp">
+      <div class="cmp-head">
+        <span class="shot">shot18</span>
+        <span class="issue">车头朝镜头 / 双车</span>
+        <span class="fix">新：车尾驶离、单车、男孩在右侧</span>
+      </div>
+      <div class="imgs">
+        <figure><img src="review_20261029/img/092_shot18_before.jpg" alt="改前 shot18"><figcaption class="before">改前</figcaption></figure>
+        <figure><img src="review_20261029/img/092_shot18_after.jpg" alt="改后 shot18"><figcaption class="after">改后</figcaption></figure>
+      </div>
+    </div></div>
+    </section>
+  </div>
+  <div id="tab-other" class="hidden">
+    
+    <section class="page" id="page083">
+      <div class="page-head">
+        <div>
+          <div class="eyebrow">PAGE 083 · 消防车</div>
+          <h2>消防车</h2>
+        </div>
+        <div class="dur">76.1s</div>
+      </div>
+      <div class="feedback"><span class="tag">你的反馈</span>审查发现：火画在消防车车身上</div>
+      <div class="player"><video controls preload="metadata" poster="review_20261029/img/poster_page083.jpg"><source src="tmp/page083/final/movie.mp4" type="video/mp4">你的浏览器不支持视频播放。</video></div>
+      <div class="cmps">
+    <div class="cmp">
+      <div class="cmp-head">
+        <span class="shot">shot17</span>
+        <span class="issue">火画在消防车车身上</span>
+        <span class="fix">新：消防车完好，火/烟消失</span>
+      </div>
+      <div class="imgs">
+        <figure><img src="review_20261029/img/083_shot17_before.jpg" alt="改前 shot17"><figcaption class="before">改前</figcaption></figure>
+        <figure><img src="review_20261029/img/083_shot17_after.jpg" alt="改后 shot17"><figcaption class="after">改后</figcaption></figure>
+      </div>
+    </div></div>
+    </section>
+    <section class="page" id="page084">
+      <div class="page-head">
+        <div>
+          <div class="eyebrow">PAGE 084 · 救护车</div>
+          <h2>救护车</h2>
+        </div>
+        <div class="dur">78.1s</div>
+      </div>
+      <div class="feedback"><span class="tag">你的反馈</span>审查发现：背景第二辆救护车、车外红圈</div>
+      <div class="player"><video controls preload="metadata" poster="review_20261029/img/poster_page084.jpg"><source src="tmp/page084/final/movie.mp4" type="video/mp4">你的浏览器不支持视频播放。</video></div>
+      <div class="cmps">
+    <div class="cmp">
+      <div class="cmp-head">
+        <span class="shot">shot01</span>
+        <span class="issue">背景第二辆救护车</span>
+        <span class="fix">新：只有一辆</span>
+      </div>
+      <div class="imgs">
+        <figure><img src="review_20261029/img/084_shot01_before.jpg" alt="改前 shot01"><figcaption class="before">改前</figcaption></figure>
+        <figure><img src="review_20261029/img/084_shot01_after.jpg" alt="改后 shot01"><figcaption class="after">改后</figcaption></figure>
+      </div>
+    </div>
+    <div class="cmp">
+      <div class="cmp-head">
+        <span class="shot">shot16</span>
+        <span class="issue">车外红色光圈</span>
+        <span class="fix">新：干净车身，无光圈</span>
+      </div>
+      <div class="imgs">
+        <figure><img src="review_20261029/img/084_shot16_before.jpg" alt="改前 shot16"><figcaption class="before">改前</figcaption></figure>
+        <figure><img src="review_20261029/img/084_shot16_after.jpg" alt="改后 shot16"><figcaption class="after">改后</figcaption></figure>
+      </div>
+    </div></div>
+    </section>
+    <section class="page" id="page093">
+      <div class="page-head">
+        <div>
+          <div class="eyebrow">PAGE 093 · 洒水车</div>
+          <h2>洒水车</h2>
+        </div>
+        <div class="dur">68.6s</div>
+      </div>
+      <div class="feedback"><span class="tag">你的反馈</span>审查发现：白车、轮毂光条</div>
+      <div class="player"><video controls preload="metadata" poster="review_20261029/img/poster_page093.jpg"><source src="tmp/page093/final/movie.mp4" type="video/mp4">你的浏览器不支持视频播放。</video></div>
+      <div class="cmps">
+    <div class="cmp">
+      <div class="cmp-head">
+        <span class="shot">shot03</span>
+        <span class="issue">白车（应为蓝色）</span>
+        <span class="fix">新：蓝色洒水车</span>
+      </div>
+      <div class="imgs">
+        <figure><img src="review_20261029/img/093_shot03_before.jpg" alt="改前 shot03"><figcaption class="before">改前</figcaption></figure>
+        <figure><img src="review_20261029/img/093_shot03_after.jpg" alt="改后 shot03"><figcaption class="after">改后</figcaption></figure>
+      </div>
+    </div>
+    <div class="cmp">
+      <div class="cmp-head">
+        <span class="shot">shot08</span>
+        <span class="issue">轮毂黄色光条</span>
+        <span class="fix">新：哑光轮毂</span>
+      </div>
+      <div class="imgs">
+        <figure><img src="review_20261029/img/093_shot08_before.jpg" alt="改前 shot08"><figcaption class="before">改前</figcaption></figure>
+        <figure><img src="review_20261029/img/093_shot08_after.jpg" alt="改后 shot08"><figcaption class="after">改后</figcaption></figure>
+      </div>
+    </div></div>
+    </section>
+    <section class="page" id="page096">
+      <div class="page-head">
+        <div>
+          <div class="eyebrow">PAGE 096 · 飞机</div>
+          <h2>飞机</h2>
+        </div>
+        <div class="dur">60.7s</div>
+      </div>
+      <div class="feedback"><span class="tag">你的反馈</span>审查发现：发动机上有红字/黄线</div>
+      <div class="player"><video controls preload="metadata" poster="review_20261029/img/poster_page096.jpg"><source src="tmp/page096/final/movie.mp4" type="video/mp4">你的浏览器不支持视频播放。</video></div>
+      <div class="cmps">
+    <div class="cmp">
+      <div class="cmp-head">
+        <span class="shot">shot12</span>
+        <span class="issue">发动机红字/黄线</span>
+        <span class="fix">新：干净白漆+银色风扇</span>
+      </div>
+      <div class="imgs">
+        <figure><img src="review_20261029/img/096_shot12_before.jpg" alt="改前 shot12"><figcaption class="before">改前</figcaption></figure>
+        <figure><img src="review_20261029/img/096_shot12_after.jpg" alt="改后 shot12"><figcaption class="after">改后</figcaption></figure>
+      </div>
+    </div>
+    <div class="cmp">
+      <div class="cmp-head">
+        <span class="shot">shot13</span>
+        <span class="issue">发动机红字/黄线</span>
+        <span class="fix">新：干净白漆+银色风扇</span>
+      </div>
+      <div class="imgs">
+        <figure><img src="review_20261029/img/096_shot13_before.jpg" alt="改前 shot13"><figcaption class="before">改前</figcaption></figure>
+        <figure><img src="review_20261029/img/096_shot13_after.jpg" alt="改后 shot13"><figcaption class="after">改后</figcaption></figure>
+      </div>
+    </div></div>
+    </section>
+    <section class="page" id="page097">
+      <div class="page-head">
+        <div>
+          <div class="eyebrow">PAGE 097 · 高铁</div>
+          <h2>高铁</h2>
+        </div>
+        <div class="dur">61.6s</div>
+      </div>
+      <div class="feedback"><span class="tag">你的反馈</span>审查发现：座椅颜色前后不一致</div>
+      <div class="player"><video controls preload="metadata" poster="review_20261029/img/poster_page097.jpg"><source src="tmp/page097/final/movie.mp4" type="video/mp4">你的浏览器不支持视频播放。</video></div>
+      <div class="cmps">
+    <div class="cmp">
+      <div class="cmp-head">
+        <span class="shot">shot08</span>
+        <span class="issue">座椅颜色与 07 镜不一致</span>
+        <span class="fix">新：蓝色座椅与 07 镜一致</span>
+      </div>
+      <div class="imgs">
+        <figure><img src="review_20261029/img/097_shot08_before.jpg" alt="改前 shot08"><figcaption class="before">改前</figcaption></figure>
+        <figure><img src="review_20261029/img/097_shot08_after.jpg" alt="改后 shot08"><figcaption class="after">改后</figcaption></figure>
+      </div>
+    </div></div>
+    </section>
+    <section class="page" id="page099">
+      <div class="page-head">
+        <div>
+          <div class="eyebrow">PAGE 099 · 小汽车</div>
+          <h2>小汽车</h2>
+        </div>
+        <div class="dur">81.6s</div>
+      </div>
+      <div class="feedback"><span class="tag">你的反馈</span>审查发现：车牌乱码、男孩前排无安全带</div>
+      <div class="player"><video controls preload="metadata" poster="review_20261029/img/poster_page099.jpg"><source src="tmp/page099/final/movie.mp4" type="video/mp4">你的浏览器不支持视频播放。</video></div>
+      <div class="cmps">
+    <div class="cmp">
+      <div class="cmp-head">
+        <span class="shot">shot15</span>
+        <span class="issue">车牌生成乱码</span>
+        <span class="fix">新：纯白空牌</span>
+      </div>
+      <div class="imgs">
+        <figure><img src="review_20261029/img/099_shot15_before.jpg" alt="改前 shot15"><figcaption class="before">改前</figcaption></figure>
+        <figure><img src="review_20261029/img/099_shot15_after.jpg" alt="改后 shot15"><figcaption class="after">改后</figcaption></figure>
+      </div>
+    </div>
+    <div class="cmp">
+      <div class="cmp-head">
+        <span class="shot">shot17</span>
+        <span class="issue">男孩前排无安全带</span>
+        <span class="fix">新：后排、系安全带、关门</span>
+      </div>
+      <div class="imgs">
+        <figure><img src="review_20261029/img/099_shot17_before.jpg" alt="改前 shot17"><figcaption class="before">改前</figcaption></figure>
+        <figure><img src="review_20261029/img/099_shot17_after.jpg" alt="改后 shot17"><figcaption class="after">改后</figcaption></figure>
+      </div>
+    </div></div>
+    </section>
+    <section class="page" id="page100">
+      <div class="page-head">
+        <div>
+          <div class="eyebrow">PAGE 100 · 汽车部件</div>
+          <h2>汽车部件</h2>
+        </div>
+        <div class="dur">57.6s</div>
+      </div>
+      <div class="feedback"><span class="tag">你的反馈</span>审查发现：多处车标/车牌文字、男孩钻车底</div>
+      <div class="player"><video controls preload="metadata" poster="review_20261029/img/poster_page100.jpg"><source src="tmp/page100/final/movie.mp4" type="video/mp4">你的浏览器不支持视频播放。</video></div>
+      <div class="cmps">
+    <div class="cmp">
+      <div class="cmp-head">
+        <span class="shot">shot05</span>
+        <span class="issue">VW 车标+车牌文字</span>
+        <span class="fix">新：纯色车身、空牌</span>
+      </div>
+      <div class="imgs">
+        <figure><img src="review_20261029/img/100_shot05_before.jpg" alt="改前 shot05"><figcaption class="before">改前</figcaption></figure>
+        <figure><img src="review_20261029/img/100_shot05_after.jpg" alt="改后 shot05"><figcaption class="after">改后</figcaption></figure>
+      </div>
+    </div>
+    <div class="cmp">
+      <div class="cmp-head">
+        <span class="shot">shot09</span>
+        <span class="issue">车牌文字</span>
+        <span class="fix">新：空牌</span>
+      </div>
+      <div class="imgs">
+        <figure><img src="review_20261029/img/100_shot09_before.jpg" alt="改前 shot09"><figcaption class="before">改前</figcaption></figure>
+        <figure><img src="review_20261029/img/100_shot09_after.jpg" alt="改后 shot09"><figcaption class="after">改后</figcaption></figure>
+      </div>
+    </div>
+    <div class="cmp">
+      <div class="cmp-head">
+        <span class="shot">shot10</span>
+        <span class="issue">车牌文字</span>
+        <span class="fix">新：空牌</span>
+      </div>
+      <div class="imgs">
+        <figure><img src="review_20261029/img/100_shot10_before.jpg" alt="改前 shot10"><figcaption class="before">改前</figcaption></figure>
+        <figure><img src="review_20261029/img/100_shot10_after.jpg" alt="改后 shot10"><figcaption class="after">改后</figcaption></figure>
+      </div>
+    </div>
+    <div class="cmp">
+      <div class="cmp-head">
+        <span class="shot">shot15</span>
+        <span class="issue">排气管蓝色涂鸦</span>
+        <span class="fix">新：光滑金属</span>
+      </div>
+      <div class="imgs">
+        <figure><img src="review_20261029/img/100_shot15_before.jpg" alt="改前 shot15"><figcaption class="before">改前</figcaption></figure>
+        <figure><img src="review_20261029/img/100_shot15_after.jpg" alt="改后 shot15"><figcaption class="after">改后</figcaption></figure>
+      </div>
+    </div>
+    <div class="cmp">
+      <div class="cmp-head">
+        <span class="shot">shot16</span>
+        <span class="issue">消音器刻字</span>
+        <span class="fix">新：光滑金属</span>
+      </div>
+      <div class="imgs">
+        <figure><img src="review_20261029/img/100_shot16_before.jpg" alt="改前 shot16"><figcaption class="before">改前</figcaption></figure>
+        <figure><img src="review_20261029/img/100_shot16_after.jpg" alt="改后 shot16"><figcaption class="after">改后</figcaption></figure>
+      </div>
+    </div>
+    <div class="cmp">
+      <div class="cmp-head">
+        <span class="shot">shot17</span>
+        <span class="issue">男孩钻车底</span>
+        <span class="fix">新：站立指大灯</span>
+      </div>
+      <div class="imgs">
+        <figure><img src="review_20261029/img/100_shot17_before.jpg" alt="改前 shot17"><figcaption class="before">改前</figcaption></figure>
+        <figure><img src="review_20261029/img/100_shot17_after.jpg" alt="改后 shot17"><figcaption class="after">改后</figcaption></figure>
+      </div>
+    </div></div>
+    </section>
+    <section class="page" id="page101">
+      <div class="page-head">
+        <div>
+          <div class="eyebrow">PAGE 101 · 汽车内饰</div>
+          <h2>汽车内饰</h2>
+        </div>
+        <div class="dur">57.1s</div>
+      </div>
+      <div class="feedback"><span class="tag">你的反馈</span>审查发现：男孩坐前排、无安全带</div>
+      <div class="player"><video controls preload="metadata" poster="review_20261029/img/poster_page101.jpg"><source src="tmp/page101/final/movie.mp4" type="video/mp4">你的浏览器不支持视频播放。</video></div>
+      <div class="cmps">
+    <div class="cmp">
+      <div class="cmp-head">
+        <span class="shot">shot17</span>
+        <span class="issue">男孩前排无安全带</span>
+        <span class="fix">新：后排、前座空、系安全带</span>
+      </div>
+      <div class="imgs">
+        <figure><img src="review_20261029/img/101_shot17_before.jpg" alt="改前 shot17"><figcaption class="before">改前</figcaption></figure>
+        <figure><img src="review_20261029/img/101_shot17_after.jpg" alt="改后 shot17"><figcaption class="after">改后</figcaption></figure>
+      </div>
+    </div></div>
+    </section>
+    <section class="page" id="page102">
+      <div class="page-head">
+        <div>
+          <div class="eyebrow">PAGE 102 · 直升机</div>
+          <h2>直升机</h2>
+        </div>
+        <div class="dur">70.8s</div>
+      </div>
+      <div class="feedback"><span class="tag">你的反馈</span>审查发现：多架直升机</div>
+      <div class="player"><video controls preload="metadata" poster="review_20261029/img/poster_page102.jpg"><source src="tmp/page102/final/movie.mp4" type="video/mp4">你的浏览器不支持视频播放。</video></div>
+      <div class="cmps">
+    <div class="cmp">
+      <div class="cmp-head">
+        <span class="shot">shot09</span>
+        <span class="issue">多架直升机</span>
+        <span class="fix">新：单架飞越山脊</span>
+      </div>
+      <div class="imgs">
+        <figure><img src="review_20261029/img/102_shot09_before.jpg" alt="改前 shot09"><figcaption class="before">改前</figcaption></figure>
+        <figure><img src="review_20261029/img/102_shot09_after.jpg" alt="改后 shot09"><figcaption class="after">改后</figcaption></figure>
+      </div>
+    </div>
+    <div class="cmp">
+      <div class="cmp-head">
+        <span class="shot">shot18</span>
+        <span class="issue">多架直升机</span>
+        <span class="fix">新：单架停放</span>
+      </div>
+      <div class="imgs">
+        <figure><img src="review_20261029/img/102_shot18_before.jpg" alt="改前 shot18"><figcaption class="before">改前</figcaption></figure>
+        <figure><img src="review_20261029/img/102_shot18_after.jpg" alt="改后 shot18"><figcaption class="after">改后</figcaption></figure>
+      </div>
+    </div></div>
+    </section>
+  </div>
+  <div id="tab-all" class="hidden">
+    <div class="note" style="margin:0 0 14px">14 页新成片，点击播放。视频较大，默认只加载封面。</div>
+    <div class="all-grid"><div class="all-card">
+        <div class="all-head"><span class="eyebrow">PAGE 088</span><strong>推土机</strong><span class="dur">62.1s</span></div>
+        <video controls preload="metadata" poster="review_20261029/img/poster_page088.jpg"><source src="tmp/page088/final/movie.mp4" type="video/mp4">你的浏览器不支持视频播放。</video>
+      </div><div class="all-card">
+        <div class="all-head"><span class="eyebrow">PAGE 089</span><strong>压路机</strong><span class="dur">62.9s</span></div>
+        <video controls preload="metadata" poster="review_20261029/img/poster_page089.jpg"><source src="tmp/page089/final/movie.mp4" type="video/mp4">你的浏览器不支持视频播放。</video>
+      </div><div class="all-card">
+        <div class="all-head"><span class="eyebrow">PAGE 090</span><strong>水泥搅拌车</strong><span class="dur">76.7s</span></div>
+        <video controls preload="metadata" poster="review_20261029/img/poster_page090.jpg"><source src="tmp/page090/final/movie.mp4" type="video/mp4">你的浏览器不支持视频播放。</video>
+      </div><div class="all-card">
+        <div class="all-head"><span class="eyebrow">PAGE 091</span><strong>翻斗车</strong><span class="dur">69.0s</span></div>
+        <video controls preload="metadata" poster="review_20261029/img/poster_page091.jpg"><source src="tmp/page091/final/movie.mp4" type="video/mp4">你的浏览器不支持视频播放。</video>
+      </div><div class="all-card">
+        <div class="all-head"><span class="eyebrow">PAGE 092</span><strong>垃圾车</strong><span class="dur">80.3s</span></div>
+        <video controls preload="metadata" poster="review_20261029/img/poster_page092.jpg"><source src="tmp/page092/final/movie.mp4" type="video/mp4">你的浏览器不支持视频播放。</video>
+      </div><div class="all-card">
+        <div class="all-head"><span class="eyebrow">PAGE 083</span><strong>消防车</strong><span class="dur">76.1s</span></div>
+        <video controls preload="metadata" poster="review_20261029/img/poster_page083.jpg"><source src="tmp/page083/final/movie.mp4" type="video/mp4">你的浏览器不支持视频播放。</video>
+      </div><div class="all-card">
+        <div class="all-head"><span class="eyebrow">PAGE 084</span><strong>救护车</strong><span class="dur">78.1s</span></div>
+        <video controls preload="metadata" poster="review_20261029/img/poster_page084.jpg"><source src="tmp/page084/final/movie.mp4" type="video/mp4">你的浏览器不支持视频播放。</video>
+      </div><div class="all-card">
+        <div class="all-head"><span class="eyebrow">PAGE 093</span><strong>洒水车</strong><span class="dur">68.6s</span></div>
+        <video controls preload="metadata" poster="review_20261029/img/poster_page093.jpg"><source src="tmp/page093/final/movie.mp4" type="video/mp4">你的浏览器不支持视频播放。</video>
+      </div><div class="all-card">
+        <div class="all-head"><span class="eyebrow">PAGE 096</span><strong>飞机</strong><span class="dur">60.7s</span></div>
+        <video controls preload="metadata" poster="review_20261029/img/poster_page096.jpg"><source src="tmp/page096/final/movie.mp4" type="video/mp4">你的浏览器不支持视频播放。</video>
+      </div><div class="all-card">
+        <div class="all-head"><span class="eyebrow">PAGE 097</span><strong>高铁</strong><span class="dur">61.6s</span></div>
+        <video controls preload="metadata" poster="review_20261029/img/poster_page097.jpg"><source src="tmp/page097/final/movie.mp4" type="video/mp4">你的浏览器不支持视频播放。</video>
+      </div><div class="all-card">
+        <div class="all-head"><span class="eyebrow">PAGE 099</span><strong>小汽车</strong><span class="dur">81.6s</span></div>
+        <video controls preload="metadata" poster="review_20261029/img/poster_page099.jpg"><source src="tmp/page099/final/movie.mp4" type="video/mp4">你的浏览器不支持视频播放。</video>
+      </div><div class="all-card">
+        <div class="all-head"><span class="eyebrow">PAGE 100</span><strong>汽车部件</strong><span class="dur">57.6s</span></div>
+        <video controls preload="metadata" poster="review_20261029/img/poster_page100.jpg"><source src="tmp/page100/final/movie.mp4" type="video/mp4">你的浏览器不支持视频播放。</video>
+      </div><div class="all-card">
+        <div class="all-head"><span class="eyebrow">PAGE 101</span><strong>汽车内饰</strong><span class="dur">57.1s</span></div>
+        <video controls preload="metadata" poster="review_20261029/img/poster_page101.jpg"><source src="tmp/page101/final/movie.mp4" type="video/mp4">你的浏览器不支持视频播放。</video>
+      </div><div class="all-card">
+        <div class="all-head"><span class="eyebrow">PAGE 102</span><strong>直升机</strong><span class="dur">70.8s</span></div>
+        <video controls preload="metadata" poster="review_20261029/img/poster_page102.jpg"><source src="tmp/page102/final/movie.mp4" type="video/mp4">你的浏览器不支持视频播放。</video>
+      </div></div>
+  </div>
+</main>
+<script>
+  const tabs = document.querySelectorAll('.tabs button');
+  const panels = {main:document.getElementById('tab-main'), other:document.getElementById('tab-other'), all:document.getElementById('tab-all')};
+  tabs.forEach(btn => btn.addEventListener('click', () => {
+    tabs.forEach(b => { b.classList.toggle('active', b === btn); b.setAttribute('aria-selected', b === btn ? 'true' : 'false'); });
+    Object.entries(panels).forEach(([k, el]) => el.classList.toggle('hidden', k !== btn.dataset.tab));
+    window.scrollTo({top:0, behavior:'smooth'});
+  }));
+</script>
+</body>
+</html>

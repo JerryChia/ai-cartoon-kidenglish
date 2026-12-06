@@ -1,0 +1,194 @@
+{
+  "title": "小灰狼 Lobo / Lobo the Wolf",
+  "page": "page038",
+  "source_poster": "pages/page038/page038.png",
+  "script": "pages/page038/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片轴线：雪原深处（月亮 · 远处的雪山脊线 · 松林）恒在画面 LEFT，Lobo 出发的雪脊与倒木狼穴恒在画面 RIGHT。S01–S15 全片朝左（出场 → 站定抬头 → 强壮凶猛 → 厚皮毛 → 锐利的眼睛 → 嗅闻倾听 → 头狼站岩 → 快速奔跑 → 潜行追踪 → 群体足迹 → 合作捕猎 → 仰头嗥叫 → 倾听 → 雪中行走 → 抖雪）；S16 是全片唯一一次反向，用『原地转身』明确交代，之后朝右走回狼穴；S17–S20 承接 S16 的朝右方向（走回狼穴 → 穴口卧下 → 蜷起歇息 → 拉远收束），不再反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Cold blue moonlight over fresh snow, soft volumetric moonbeams through the pine trunks, gentle rim light on the fur.",
+  "character": "Lobo, a young grey wolf cub: soft thick silver-grey fur with a darker charcoal saddle across his back and shoulders, a pale cream chest, muzzle and lower legs, two large pointed ears with dark rims and pale inner fur, two big amber-yellow eyes with black pupils and bright highlights, one black nose at the tip of a long pale muzzle, four sturdy legs with pale cream paws, and one thick bushy grey tail with a dark tip. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.2,
+      "label": "雪原月夜出场 / 大远景平视缓慢推近",
+      "sub_en": "Today, let's talk about the wolf.",
+      "sub_cn": "今天，让我们聊一聊狼。",
+      "scene": "WIDE LANDSCAPE SHOT of a frozen pine forest at night in cold blue moonlight: the full moon and a line of snowy ridges fill the LEFT side of the frame, and a fallen log with a dark den mouth under deep snow sits on the RIGHT side of the frame. Lobo the little grey wolf stands small in the centre of the frame in profile with his body FACING LEFT, his thick silver-grey fur and bushy tail catching the moonlight. He is the only animal in the frame. Cold blue moonlight from the LEFT, soft moonbeams between the pine trunks, long blue shadows across the snow.",
+      "motion": "Snow crystals drift slowly through the moonbeams, Lobo stands still with only his bushy tail swaying, then the clearing settles. Very slow camera push-in. No other animal enters the frame at any moment."
+    },
+    {
+      "id": "shot02",
+      "duration": 3.0,
+      "label": "出场站定 · 抬头挺胸 / 中景平视",
+      "sub_en": "Wolves are amazing animals.",
+      "sub_cn": "狼是令人惊叹的动物。",
+      "scene": "MEDIUM SHOT of Lobo the little grey wolf standing on a snow-covered ridge in the centre of the frame with his body FACING LEFT and his head turned a little towards the camera: thick silver-grey fur with a charcoal saddle, a pale cream chest and muzzle, two large pointed ears with dark rims standing up, two big amber-yellow eyes with bright highlights, one black nose at the tip of his long pale muzzle, four sturdy legs planted in the snow, and one thick bushy grey tail hanging behind him towards the RIGHT. The moonlit pine forest is on the LEFT side of the frame, the snow ridge falls away on the RIGHT. Cold blue moonlight from the LEFT, soft rim light along his back.",
+      "motion": "Lobo plants all four paws, lifts his head and turns it slowly towards the LEFT, then flicks both pointed ears and holds the pose. Only Lobo moves."
+    },
+    {
+      "id": "shot03",
+      "duration": 3.2,
+      "label": "强壮凶猛的姿态 / 中近景平视",
+      "sub_en": "They look strong and fierce.",
+      "sub_cn": "它们看起来强壮且凶猛。",
+      "scene": "MEDIUM CLOSE of Lobo the little grey wolf in the centre of the frame FACING LEFT with his head lowered and pushed forward: his lips are lifted just enough to show the tips of small white teeth, both pointed ears are flattened back, the thick fur on his neck and shoulders stands up in a ridge, his two big amber-yellow eyes are fixed straight ahead, his front paws are braced wide apart in the snow, and his bushy tail is stiff and straight behind him towards the RIGHT. The moonlit pines are on the LEFT side of the frame, the snowy ridge on the RIGHT. Cold blue moonlight from the LEFT, hard rim light along his shoulders.",
+      "motion": "Lobo lowers his head and pushes it forward, the fur on his neck and shoulders rises, his front paws press wider into the snow, then he holds the fierce pose. Only Lobo moves."
+    },
+    {
+      "id": "shot04",
+      "duration": 4.53,
+      "label": "厚皮毛特写 / 微距侧光",
+      "sub_en": "Wolves have thick fur that can be gray, black, or brown.",
+      "sub_cn": "狼有厚厚的皮毛，可能是灰色、黑色或棕色的。",
+      "scene": "MACRO CLOSE-UP of the thick fur on Lobo's neck and shoulder filling the centre of the frame: long silver-grey guard hairs over a charcoal undercoat, a paler cream band running down towards the chest, and a few darker brown hairs mixed in, every hair catching the light. Only the fur on his neck and shoulder is inside the frame; no eyes, no muzzle, no legs, no tail. His body is FACING LEFT. The moonlit snow on the LEFT of the frame is softly blurred, the dark pines on the RIGHT. Cold blue moonlight from the LEFT, very shallow depth of field.",
+      "motion": "The thick fur lifts and settles once in the night breeze, a few loose hairs drift free, then the coat lies flat and still. Only the fur moves."
+    },
+    {
+      "id": "shot05",
+      "duration": 2.4,
+      "label": "锐利的眼睛 / 极微距",
+      "sub_en": "Their eyes are sharp,",
+      "sub_cn": "它们的眼睛很敏锐，",
+      "scene": "EXTREME MACRO CLOSE-UP of Lobo's two amber-yellow eyes filling the centre of the frame, FACING LEFT: round black pupils, bright amber iris rings, small white catch-lights in each eye, dark eyelid rims and a few pale brow hairs above. Only the eyes are inside the frame; the ears, muzzle, paws and tail are all out of frame and must not appear. The blurred snow on the LEFT of the frame is pale, the dark pines on the RIGHT. Cold blue moonlight from the LEFT, very shallow depth of field.",
+      "motion": "Lobo's pupils narrow to sharp points, both eyes track slowly towards the LEFT, then he blinks once and holds the stare. Only the eyes move."
+    },
+    {
+      "id": "shot06",
+      "duration": 3.04,
+      "label": "嗅雪与竖耳倾听 / 中近景侧脸",
+      "sub_en": "and they have a good sense of smell and hearing.",
+      "sub_cn": "并且嗅觉和听觉都很好。",
+      "scene": "MEDIUM CLOSE of Lobo's head in profile in the centre of the frame FACING LEFT with his long pale muzzle pushed down into the snow: one black nose at the tip of the muzzle, a small cloud of frost from his breath, two large pointed ears standing up and swivelled forward, one amber-yellow eye with a bright highlight above the muzzle, and his pale cream chest below. The moonlit pines are on the LEFT side of the frame, the snowy ridge on the RIGHT. Cold blue moonlight from the LEFT, shallow depth of field.",
+      "motion": "Lobo pushes his nose deep into the snow and sniffs twice, lifts his head a little while both ears swivel forward, then holds his head level and still. Only his head and ears move."
+    },
+    {
+      "id": "shot07",
+      "duration": 3.04,
+      "label": "头狼站在岩顶 / 低机位仰拍",
+      "sub_en": "There is a leader in the pack called the alpha wolf.",
+      "sub_cn": "狼群中有一个领导者，被称为头狼。",
+      "scene": "LOW-ANGLE SHOT looking up at Lobo the little grey wolf standing on a snow-covered rock ledge in the centre of the frame with his body FACING LEFT and his head up: chin lifted high, chest pushed out, both front paws planted at the very edge of the ledge, thick silver-grey fur with a charcoal saddle, two big amber-yellow eyes looking out over the valley, and his bushy grey tail hanging straight down behind him towards the RIGHT. He is the only wolf in the frame - no second wolf appears anywhere. The moonlit pine forest and the valley are on the LEFT side of the frame, the rock face on the RIGHT. Cold blue moonlight from the LEFT, strong rim light along his chest.",
+      "motion": "Lobo steps up onto the very edge of the ledge, lifts his chin as high as he can and looks out over the valley to the LEFT, then holds the proud pose. Only Lobo moves."
+    },
+    {
+      "id": "shot08",
+      "duration": 3.0,
+      "label": "快速奔跑 / 全身侧面",
+      "sub_en": "They can run fast,",
+      "sub_cn": "它们跑得很快，",
+      "scene": "FULL-BODY SIDE VIEW of Lobo the little grey wolf running flat out in the centre of the frame, his body stretched long and FACING LEFT: both front legs reaching forward and both back legs kicked out behind, all four paws clear of the snow, his thick bushy tail streaming straight out behind him towards the RIGHT, both pointed ears swept back, his pale cream chest and legs bright against the dark fur, and a spray of snow kicked up under his paws. The moonlit pines are on the LEFT side of the frame, the snowy ridge on the RIGHT. Cold blue moonlight from the LEFT, motion blur on his tail and the snow spray.",
+      "motion": "Lobo drives off his back legs, stretches out at full speed towards the LEFT with his tail straight behind him, then drops low and keeps running out of the bottom of the frame. Camera pans with him."
+    },
+    {
+      "id": "shot09",
+      "duration": 7.21,
+      "label": "潜行追踪 / 中景平视",
+      "sub_en": "and are very smart when catching their prey, like deer or rabbits.",
+      "sub_cn": "在捕捉像鹿或兔子这样的猎物时非常聪明。",
+      "scene": "MEDIUM SHOT of Lobo the little grey wolf crouched very low in the centre of the frame FACING LEFT, his nose almost touching a fan of fresh paw prints in the snow: his shoulders hunched and his head down, both front legs bent, his two big amber-yellow eyes looking straight ahead along the trail of prints, both pointed ears pricked forward, and his thick bushy tail held low and still behind him towards the RIGHT. He is the only animal in the frame - no deer, no rabbit and no second wolf appears anywhere. The moonlit pines are on the LEFT side of the frame, the snowy ridge on the RIGHT. Cold blue moonlight from the LEFT, low soft shadows inside every print.",
+      "motion": "Lobo lowers his nose to the prints and reads them, lifts one front paw and sets it down silently, then freezes with his eyes locked ahead. Only Lobo moves."
+    },
+    {
+      "id": "shot10",
+      "duration": 2.96,
+      "label": "狼群足迹与巢穴（空镜）/ 微距俯视",
+      "sub_en": "Wolves usually live in groups called packs.",
+      "sub_cn": "狼通常群居，被称为狼群。",
+      "scene": "MACRO CLOSE-UP of fresh snow beside the mouth of a den under a fallen log: a broad trail of many wolf paw prints of different sizes, some large and some small, criss-crosses the snow and leads in and out of the dark den mouth. No animal of any kind is in the frame - no wolf, no other animal, no human. The frozen pine forest is on the LEFT side of the frame, the fallen log on the RIGHT. Cold blue moonlight from the LEFT, deep soft shadows inside every print, very shallow depth of field.",
+      "guard": false,
+      "motion": "Snow crystals drift down onto the prints, one loose snow crumb rolls into a paw print, then the trail lies still. Very slow camera drift to the right. No animal enters the frame at any moment."
+    },
+    {
+      "id": "shot11",
+      "duration": 2.8,
+      "label": "合作捕猎的预备姿态 / 中景平视",
+      "sub_en": "They work together to hunt for food.",
+      "sub_cn": "它们一起合作捕猎食物。",
+      "scene": "MEDIUM SHOT of Lobo the little grey wolf in a low stalking crouch in the centre of the frame FACING LEFT, his body pressed close to the snow: shoulders bunched and head level, both pointed ears forward, his two big amber-yellow eyes locked ahead, one front paw lifted mid-step, and three trails of paw prints in the snow converging in front of him towards the LEFT. He is the only wolf in the frame - no second wolf appears anywhere. The moonlit pines are on the LEFT side of the frame, the snowy ridge on the RIGHT. Cold blue moonlight from the LEFT, soft shadows inside the prints.",
+      "motion": "Lobo creeps forward one slow step towards the LEFT, sinks lower into the snow as the three print trails meet in front of him, then holds the crouch. Only Lobo moves."
+    },
+    {
+      "id": "shot12",
+      "duration": 3.2,
+      "label": "仰头嗥叫 / 中景低机位",
+      "sub_en": "Wolves howl to communicate with each other.",
+      "sub_cn": "狼通过嗥叫来相互交流。",
+      "scene": "MEDIUM SHOT of Lobo the little grey wolf standing on the snow-covered rock ledge in the centre of the frame FACING LEFT, his head tipped back and his muzzle raised high to the sky, his mouth a little open in a howl: his throat stretched and the fur on his neck standing up, both pointed ears laid back, his two amber-yellow eyes narrowed, his front paws braced at the edge of the ledge, and his thick bushy tail hanging down behind him towards the RIGHT. The full moon and the snowy valley are on the LEFT side of the frame, the rock face on the RIGHT. Cold blue moonlight from the LEFT, a plume of frost from his breath.",
+      "motion": "Lobo tips his muzzle up to the moon, opens his mouth and howls one long note, his throat working, then lowers his head a little and holds still. Only Lobo moves."
+    },
+    {
+      "id": "shot13",
+      "duration": 2.22,
+      "label": "嗥叫后倾听 / 中近景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM CLOSE of Lobo's head and shoulders in the centre of the frame FACING LEFT just after howling: his muzzle is coming down, both large pointed ears are swivelled forward and up, his two big amber-yellow eyes are wide and listening, his pale cream chest in view below, and a wisp of frost still hanging at his nose. The moonlit pines are on the LEFT side of the frame, the snowy ridge on the RIGHT. Cold blue moonlight from the LEFT, soft rim light on his ears.",
+      "motion": "Lobo brings his muzzle down and freezes, both pointed ears swivelling forward one after the other to listen, then he holds perfectly still. No howling."
+    },
+    {
+      "id": "shot14",
+      "duration": 2.22,
+      "label": "雪中行走 / 全身侧面",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "FULL-BODY SIDE VIEW of Lobo the little grey wolf walking slowly through deep snow in the centre of the frame with his body FACING LEFT: his head carried low, each leg sinking up to the knee, his thick bushy tail dragging a shallow line through the snow behind him towards the RIGHT, both pointed ears up, and snow dusted along his back. The moonlit pines are on the LEFT side of the frame, the snowy ridge on the RIGHT. Cold blue moonlight from the LEFT, long blue shadows in the snow.",
+      "motion": "Lobo takes three slow heavy steps towards the LEFT through the deep snow, his tail dragging a line behind him, then he stops mid-step. Only Lobo moves."
+    },
+    {
+      "id": "shot15",
+      "duration": 2.22,
+      "label": "抖落身上积雪 / 中景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT of Lobo the little grey wolf standing still in the centre of the frame FACING LEFT in the middle of a full-body shake: his back arched, the thick fur on his neck and back flared out and rising, both pointed ears flung sideways, his bushy tail whipping out towards the RIGHT, and a cloud of snow crystals flying off his coat. He is the only animal in the frame. The moonlit pines are on the LEFT side of the frame, the snowy ridge on the RIGHT. Cold blue moonlight from the LEFT, the flying snow catching the light.",
+      "motion": "Lobo shakes his whole body twice from nose to tail, the loose snow flying off his coat, then the fur settles flat and he stands still. Only Lobo and the flying snow move."
+    },
+    {
+      "id": "shot16",
+      "duration": 2.22,
+      "label": "原地转身往回走（唯一反向）/ 全身侧面",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "FULL-BODY SIDE VIEW of Lobo the little grey wolf in the centre of the frame just after turning around on the spot, his body now FACING RIGHT with his thick bushy tail pointing towards the LEFT: one front paw lifted mid-step towards the fallen log on the RIGHT side of the frame, both pointed ears up, his amber-yellow eyes looking ahead to the RIGHT, and his own paw prints behind him curving round in a half circle in the snow. The moonlit pines are on the LEFT side of the frame. Cold blue moonlight from the LEFT, his long shadow stretching away to the left.",
+      "motion": "Lobo turns on the spot so his head swings from left to right, then takes two steps towards the fallen log on the right. Camera holds steady as the log grows nearer."
+    },
+    {
+      "id": "shot17",
+      "duration": 2.22,
+      "label": "朝右走回狼穴 / 全身侧面",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "FULL-BODY SIDE VIEW of Lobo the little grey wolf walking towards the RIGHT in the centre of the frame with his body FACING RIGHT: the fallen log and its dark den mouth fill the RIGHT side of the frame and grow larger, his head carried level, his thick bushy tail hanging behind him towards the LEFT, both pointed ears up, and snow dusted along his back. The moonlit pines are far on the LEFT side of the frame. Cold blue moonlight from the LEFT, long blue shadows in the snow.",
+      "motion": "Lobo walks four steady steps towards the RIGHT, slowing as he reaches the den mouth, then stops in front of it. Camera tracks alongside him."
+    },
+    {
+      "id": "shot18",
+      "duration": 2.22,
+      "label": "穴口卧下 / 中景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT of Lobo the little grey wolf settling down in front of the den mouth under the fallen log on the RIGHT side of the frame, his body FACING RIGHT: he has folded his front legs and sunk down onto his belly in the snow, his head still up, both pointed ears relaxed, and his thick bushy tail curled round his back paws towards the LEFT. The moonlit pines and the snowy ridge are on the LEFT side of the frame. Cold blue moonlight from the LEFT, soft shadows under the log.",
+      "motion": "Lobo folds his front legs, sinks down onto his belly in the snow, turns his head once to look at the den, then settles his chin down and holds. Only Lobo moves."
+    },
+    {
+      "id": "shot19",
+      "duration": 2.22,
+      "label": "蜷起歇息 / 中近景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM CLOSE of Lobo curled up asleep in the snow at the den mouth on the RIGHT side of the frame, his body FACING RIGHT and his nose tucked towards his bushy tail: both big amber-yellow eyes half closed and calm, both pointed ears relaxed and tipped back, his pale cream chest rising and falling slowly, and a small plume of frost at his nose. The moonlit pines are on the LEFT side of the frame and softly blurred. Cold blue moonlight from the LEFT, gentle rim light along his back.",
+      "motion": "Lobo breathes slowly with one twitch of an ear and one soft blink, then his eyes close halfway and he holds still. No other movement."
+    },
+    {
+      "id": "shot20",
+      "duration": 2.22,
+      "label": "雪原拉远收束 / 大远景拉远",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "WIDE LANDSCAPE SHOT of the whole frozen pine forest at night: the moon and the snowy ridge line sit on the LEFT side of the frame, and the fallen log lies on the RIGHT side of the frame. Lobo lies curled up asleep in the centre of the frame on the open snow with his body FACING RIGHT, one small grey shape. He is the ONLY animal in the frame - there is no second wolf, no other animal and no human anywhere, and the space under the fallen log is empty. Cold blue moonlight from the LEFT, soft moonbeams between the trunks, long blue shadows across the snow, a few snow crystals in the air.",
+      "motion": "Lobo sleeps without moving while the camera slowly pulls back and up to show the whole moonlit forest, then everything settles still. No other movement."
+    }
+  ]
+}

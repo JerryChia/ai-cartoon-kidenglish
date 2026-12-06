@@ -1,0 +1,122 @@
+{
+  "title": "字母E的彩蛋花园 / Eddie's Egg-cellent Garden",
+  "page": "page004",
+  "source_poster": "work/page004/page004.png",
+  "script": "work/page004/script.md",
+  "target_duration": 49.0,
+  "max_duration": 60.0,
+  "screen_direction": "统一梦幻字母舞台：左侧鸡蛋与词1 恒在左，右侧大象草地与词2 恒在右，中央精灵帽与词3 居中偏前；角色 Eddie 始终居中偏右面向镜头，S5 向左指、S6 向右指、S7 向前指均用转头交代（不超过90°）；S9 沿左→中→右依次指认（全片唯一横移段）；结尾回中央挥手。",
+  "style": "Stylised 2.5D cartoon animation frame. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Dreamy pastel letter world tinted in egg green, soft rounded stage, fluffy white clouds, gentle sparkles, warm cheerful lighting.",
+  "character": "Eddie, a personified uppercase letter E: a chubby rounded capital letter E in egg green (#43A047), two big round sparkling dark eyes with large white highlights, rosy pink cheeks, a small cheerful smiling mouth, two stubby little arms with round mitten hands, two short stubby legs with round feet, a tiny tail nub. Bouncy, friendly, always cheerful. No accessories, no clothes.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.8,
+      "label": "角色登场 · 中景，平视，轻微推近",
+      "sub_en": "Hi! I'm letter E! I'm Eddie!",
+      "sub_cn": "嗨！我是字母 E！我叫 Eddie！",
+      "scene": "A dreamy letter world: one soft rounded pastel ground curve, a few fluffy white clouds, gentle floating sparkles, everything softly tinted in egg-green tones, warm cheerful soft light, clean simple background, cinematic 16:9. Eddie, a chubby personified letter E, bounces in from the centre of the frame, one mitten hand raised in a big friendly wave, bright sparkling eyes and rosy cheeks, standing slightly right of centre facing the camera.",
+      "motion": "Eddie pops up in the centre of the frame with a springy little bounce, lands with both round feet planted, and raises one mitten hand in a big cheerful wave. No other movement."
+    },
+    {
+      "id": "shot02",
+      "duration": 3.8,
+      "label": "喊字母音 · 中景，正面，缓推",
+      "sub_en": "E says /e/! /e/!",
+      "sub_cn": "字母 E 发 /e/ 的音！/e/！",
+      "scene": "The same dreamy letter world in egg-green tones. Eddie still slightly right of centre facing the camera, leaning forward toward the lens, mouth mid-open in the /e/ shape (jaw relaxed, lips slightly spread), two tiny golden sound-sparkles popping out from the mouth. Soft warm light, clean background.",
+      "motion": "Eddie leans toward the camera, opens the mouth into the mid-open /e/ shape with a relaxed jaw, two little sparkles pop out of the mouth, then he giggles and bounces once in place."
+    },
+    {
+      "id": "shot03",
+      "duration": 4.2,
+      "label": "口型特写 · 极近特写，慢速",
+      "sub_en": "Watch my mouth! /e/ —",
+      "sub_cn": "看我的嘴巴！/e/——",
+      "scene": "Extreme close-up on Eddie's face in the dreamy letter world: only his big sparkling eyes and his mouth fill the frame, egg-green tones softly blurred in the background with gentle sparkles. Shallow depth of field, warm soft key light on the face.",
+      "motion": "Extreme close-up: Eddie's mouth opens slowly into the mid-open /e/ shape (jaw drops a little, lips spread slightly), held briefly with a patient smile in the eyes, then relaxes slightly."
+    },
+    {
+      "id": "shot04",
+      "duration": 4.2,
+      "label": "音素重复 · 中近景，弹跳",
+      "sub_en": "/e/ /e/ /e/! E-e-e-Egg!",
+      "sub_cn": "/e/ /e/ /e/！E-e-e-Egg！",
+      "scene": "Medium close-up in the same egg-green dreamy letter world. Eddie bounces on the soft rounded ground, one bounce per sound, body springing up each time, rosy cheeks puffed, mouth mid-open /e/ each bounce, a few sparkles flying up with each jump.",
+      "motion": "Eddie bounces three times in place, one springy bounce for each /e/ sound, then lands and giggles, shaking his head happily as he says his catchphrase."
+    },
+    {
+      "id": "shot05",
+      "duration": 3.8,
+      "label": "词1 Egg · 中景，角色指向左",
+      "sub_en": "E is for Egg!",
+      "sub_cn": "E 是 Egg（鸡蛋）！",
+      "scene": "The same dreamy letter world. On the LEFT side of the frame a big speckled cream egg pops up on a small round pastel pedestal with a soft sparkle - a simple non-personified prop. Eddie stands slightly right of centre, head turned LEFT pointing at the egg with one mitten hand, delighted smile.",
+      "motion": "The egg pops in on the left with a sparkle; Eddie turns his head to the left and points at it with his mitten hand, eyes wide with delight, bouncing once."
+    },
+    {
+      "id": "shot06",
+      "duration": 3.8,
+      "label": "词2 Elephant · 中景，角色指向右",
+      "sub_en": "E is for Elephant!",
+      "sub_cn": "E 是 Elephant（大象）！",
+      "scene": "The same dreamy letter world. On the RIGHT side of the frame a small grey elephant stands calmly on a small round patch of grass, trunk resting at its side - a natural animal, no cartoon face, non-personified. Eddie stands slightly right of centre, head turned RIGHT pointing at the elephant with his other mitten hand, curious smile.",
+      "motion": "The elephant pops in on the right with a soft sparkle; Eddie turns his head to the right and points at it, tilting his head curiously, one bounce of excitement."
+    },
+    {
+      "id": "shot07",
+      "duration": 3.8,
+      "label": "词3 Elf · 中景，角色指向前",
+      "sub_en": "E is for Elf!",
+      "sub_cn": "E 是 Elf（精灵帽）！",
+      "scene": "The same dreamy letter world. In the CENTRE-front of the frame a pointed green elf hat with a soft upturned tip stands alone on a small round pedestal - a simple non-personified still-life prop, no human figure, no face. Eddie stands slightly right of centre, steps one bounce forward and points ahead at the elf hat with both mitten hands, surprised happy expression.",
+      "motion": "The elf hat pops in at the centre-front; Eddie jumps one step forward and points at it with both hands, eyes sparkling."
+    },
+    {
+      "id": "shot08",
+      "duration": 4.2,
+      "label": "chant 词1 · 中景，角色与词1并排",
+      "sub_en": "Egg! /e/ /e/ Egg!",
+      "sub_cn": "Egg！/e/ /e/ Egg！",
+      "scene": "The same dreamy letter world. The speckled egg on its pedestal is on the LEFT; Eddie stands beside it on the right, turned slightly toward the egg, clapping his mitten hands in a chant rhythm, mid-open /e/ twice then mouthing 'Egg', sparkles dancing around them.",
+      "motion": "Eddie claps twice in chant rhythm with the two /e/ sounds, then points at the egg saying 'Egg', doing one little dance step, the egg gently wobbling on its pedestal."
+    },
+    {
+      "id": "shot09",
+      "duration": 4.4,
+      "label": "chant 三词 · 全景，三道具一字排开",
+      "sub_en": "E is for Egg! E is for Elephant! E is for Elf! /e/ /e/ /e/!",
+      "sub_cn": "E 是 Egg！E 是 Elephant！E 是 Elf！/e/ /e/ /e/！",
+      "scene": "Wide shot of the whole dreamy letter world: the speckled egg on its pedestal on the LEFT, the grey elephant on its grass patch in the CENTRE, the pointed green elf hat on its pedestal on the RIGHT - all three word props lined up in one row. Eddie runs along the row in front of them, pointing at each in turn.",
+      "motion": "Eddie skips along the row from left to centre to right, pointing at the egg, then the elephant, then the elf hat as he chants each name, ending with three springy bounces in the middle."
+    },
+    {
+      "id": "shot10",
+      "duration": 4.4,
+      "label": "首音拼读 · 中近景，角色指词1",
+      "sub_en": "E says /e/, and Egg starts with /e/!",
+      "sub_cn": "E 发 /e/ 的音，Egg 以 /e/ 开头！",
+      "scene": "Medium close-up in the same dreamy letter world. Eddie stands slightly right of centre; on the LEFT the egg is softly in focus. Eddie points first at his own mouth, then at the egg, connecting the sound to the word, a small glowing arc linking his mouth to the egg.",
+      "motion": "Eddie points at his own mouth saying /e/, then turns to point at the egg, a little glowing arc appearing between his mouth and the egg, then he nods proudly."
+    },
+    {
+      "id": "shot11",
+      "duration": 4.2,
+      "label": "跟读预演 · 中景，对镜头",
+      "sub_en": "Now you! /e/ ... /e/ ... Egg! Yay!",
+      "sub_cn": "轮到你了！/e/ …… /e/ …… Egg！耶！",
+      "scene": "The same dreamy letter world, medium shot. Eddie faces the camera directly, one mitten hand gesturing invitingly toward the lens, mid-open /e/ twice slowly, then mouthing 'Egg' with a big encouraging smile, the egg softly visible on the left.",
+      "motion": "Eddie makes an inviting gesture to the camera, mouths /e/ slowly twice, then mouths 'Egg', and claps his mitten hands together on 'Yay!' with a big happy jump."
+    },
+    {
+      "id": "shot12",
+      "duration": 4.4,
+      "label": "结尾口号 · 全景，角色居中，彩带烟花",
+      "sub_en": "See it, Say it, Sound it out! Bye-bye!",
+      "sub_cn": "看一看，说一说，拼出来！拜拜！",
+      "scene": "Wide shot of the whole dreamy letter world: the three word props (egg left, elephant centre, elf hat right) softly present in the background row. Eddie stands in the CENTRE of the frame facing the camera, jumping joyfully, colourful confetti ribbons and golden sparkles bursting around him.",
+      "motion": "Eddie jumps up joyfully in the centre while confetti ribbons and sparkles burst around him, then lands and waves both mitten hands goodbye to the camera with a huge smile."
+    }
+  ],
+  "_note": "G1 简报：字母系列 6 拍结构（开场钩子/音素强化/代表词/押韵chant/拼读预演/结尾口号），page000=A … page025=Z；统一开场「Hi! I'm letter {X}!」、统一结尾「See it, Say it, Sound it out! Bye-bye!」；每页仅一个拟人字母角色。"
+}

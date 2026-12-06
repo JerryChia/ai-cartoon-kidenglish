@@ -1,0 +1,193 @@
+{
+  "title": "袋鼠妈妈 Kiki / Kiki the Kangaroo",
+  "page": "page030",
+  "source_poster": "pages/page030/page030.png",
+  "script": "pages/page030/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片轴线：澳洲内陆深处（金合欢树 · 红色巨石 · 远山）恒在画面 LEFT，Kiki 出发的桉树丛与水洼恒在画面 RIGHT。S01–S15 全片朝左运动（出场 → 展示身体 → 跳进开阔草原 → 低头吃草 → 站定远望）；S16 是全片唯一一次反向，用『原地转身』明确交代，之后朝右跳回桉树荫；S17–S20 承接 S16 的朝右方向（跳回树荫 → 蹲坐歇息 → 低头看育儿袋 → 镜头拉远），不再反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm golden outback sunlight, soft volumetric sunbeams, gentle rim light on the fur.",
+  "character": "Kiki, a mother kangaroo with a pouch: soft reddish-brown fur with a cream chest and belly, two long upright ears with pale inner fur, one long snout with a small dark nose, two small front paws, two big powerful back legs with long feet, one thick strong tail, and a soft forward-facing pouch on her belly. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.0,
+      "label": "澳洲内陆日出空镜 / 大远景平视",
+      "sub_en": "Today, let's talk about the kangaroo.",
+      "sub_cn": "今天，让我们聊一聊袋鼠。",
+      "scene": "WIDE LANDSCAPE SHOT of the Australian outback at golden sunrise: a wide red-earth plain with dry golden grass fills the frame, a big flat-topped red rock and distant blue hills stand on the LEFT side of the frame, and a clump of pale-green eucalyptus trees with a small waterhole sits on the RIGHT side of the frame. Kiki the little kangaroo stands small in the centre of the frame in profile with her body FACING LEFT, her long ears and thick tail catching the first light. She is the only animal in the frame. Warm golden sunrise light from the LEFT, long soft shadows across the red earth.",
+      "motion": "Dry grass tufts sway in the warm breeze, dust drifts across the red earth in the golden light, then the plain settles still. Very slow camera push-in over the empty landscape. No animal enters the frame at any moment."
+    },
+    {
+      "id": "shot02",
+      "duration": 2.6,
+      "label": "Kiki 出场站在桉树旁 / 中景平视",
+      "sub_en": "This is a kangaroo.",
+      "sub_cn": "这是一只袋鼠。",
+      "scene": "MEDIUM SHOT of Kiki the kangaroo standing upright beside the pale-green eucalyptus clump on the RIGHT side of the frame, her whole body in view and facing LEFT: soft reddish-brown fur, cream chest and belly, two long upright ears, one long snout, two small front paws folded in front of her chest, two big back legs planted on the red earth, thick strong tail resting on the ground behind her, and the soft pouch on her belly. The wide outback plain with the red rock and distant hills stretches away on the LEFT side of the frame. Warm golden morning light from the LEFT, soft rim light on her fur.",
+      "motion": "Kiki stands tall on her back legs, lifts her long snout and turns her head slowly towards the LEFT, then flicks both long ears and settles into the pose. Only Kiki moves."
+    },
+    {
+      "id": "shot03",
+      "duration": 3.2,
+      "label": "两只长耳朵 / 面部特写",
+      "sub_en": "The kangaroo has two long ears,",
+      "sub_cn": "袋鼠有两只长长的耳朵，",
+      "scene": "CLOSE-UP of Kiki's head filling the centre of the frame, facing LEFT and turned slightly towards the camera: two long upright ears with pale inner fur standing tall and catching the light, big dark eyes with bright highlights, soft reddish-brown fur on her forehead, one long snout with a small dark nose below. The blurred eucalyptus leaves and the waterhole are on the RIGHT side of the frame, the red plain on the LEFT is out of focus. Warm golden rim light from the LEFT, shallow depth of field.",
+      "motion": "Kiki flicks both long ears back and then forward again one after the other, tilts her head slightly and blinks once. Only her ears and head move."
+    },
+    {
+      "id": "shot04",
+      "duration": 2.4,
+      "label": "长长的口鼻部 / 中近景侧脸",
+      "sub_en": "one long snout,",
+      "sub_cn": "一个长长的口鼻部，",
+      "scene": "MEDIUM CLOSE of Kiki's head in profile in the centre of the frame facing LEFT: the long narrow snout stretches forward with a small dark nose at the tip, a few short whiskers catching the light, her big dark eye above it, one long ear standing up behind. The eucalyptus clump and the waterhole are on the RIGHT side of the frame, the red plain on the LEFT is softly blurred. Warm golden side light from the LEFT, shallow depth of field.",
+      "motion": "Kiki stretches her long snout forward, twitches her nose twice and sniffs the air, then pulls her head back and holds still. Only her head and nose move."
+    },
+    {
+      "id": "shot05",
+      "duration": 3.0,
+      "label": "两只前爪 / 贴地近景",
+      "sub_en": "two front paws,",
+      "sub_cn": "两只前爪，",
+      "scene": "GROUND-LEVEL SHOT low on the red earth: Kiki the little kangaroo stands in the centre of the frame with her body FACING LEFT, her two small front paws held up close together in front of her cream chest with small dark claws showing, her big back legs, long ears and thick tail all in view. Dry grass tufts and a few small red stones are on the LEFT side of the frame, the blurred eucalyptus trunk on the RIGHT. Warm golden light from the LEFT, very shallow depth of field.",
+      "motion": "Kiki's two front paws lift and fold together once against her chest, the small claws brushing her fur, then they settle and hold still. Only the front paws move."
+    },
+    {
+      "id": "shot06",
+      "duration": 2.8,
+      "label": "两条强壮后腿 / 低机位",
+      "sub_en": "two back legs",
+      "sub_cn": "两条后腿，",
+      "scene": "LOW-ANGLE SHOT close to the ground: Kiki the little kangaroo stands in the centre of the frame with her body FACING LEFT, her two big powerful back legs and long feet planted flat on the red earth and taking her weight, her chest, small front paws and thick tail all in view above. Dry grass and a small red stone are on the LEFT side of the frame, the blurred eucalyptus trunk on the RIGHT. Warm golden light from the LEFT, strong rim light along the muscles.",
+      "motion": "Kiki shifts her weight onto both back legs so the muscles bunch up, pushes down once on her long feet, then relaxes and holds. Only the back legs move."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.6,
+      "label": "强壮尾巴与育儿袋 / 全身侧面",
+      "sub_en": "and one strong tail.",
+      "sub_cn": "一个育儿袋和一条强壮的尾巴。",
+      "scene": "FULL-BODY SIDE VIEW of Kiki standing on the red earth in the centre of the frame facing LEFT: her thick strong tail rests on the ground behind her and stretches out to the RIGHT side of the frame, and on her belly the soft forward-facing pouch is clearly visible, its opening lined with pale cream fur and closed around nothing. Two big back legs planted, two small front paws folded at her chest, long ears up. The wide outback plain with the red rock is on the LEFT side of the frame, the eucalyptus clump on the RIGHT. Warm golden light from the LEFT, soft rim light along her tail and belly.",
+      "motion": "Kiki leans her weight back onto her thick tail, lets the tail press down on the red earth once, then straightens up and the tail settles flat behind her. Only Kiki and her tail move."
+    },
+    {
+      "id": "shot08",
+      "duration": 3.0,
+      "label": "低头吃草和叶子 / 中景平视",
+      "sub_en": "Kangaroos eat grass and leaves.",
+      "sub_cn": "袋鼠吃青草和树叶。",
+      "scene": "MEDIUM SHOT of Kiki crouched forward in the centre of the frame facing LEFT, her long snout lowered right down to the dry grass, chewing a mouthful of green grass blades with a few pale eucalyptus leaves on the ground beside her front paws, her long ears tilted back, thick tail flat on the red earth behind her. The wide outback plain with the red rock is on the LEFT side of the frame, the eucalyptus clump on the RIGHT. Warm golden light from the LEFT, dust motes in the beam.",
+      "motion": "Kiki nibbles two quick mouthfuls of grass, lifts her snout a little to chew with her cheeks working, then dips her head down for another mouthful. Only her head and jaw move."
+    },
+    {
+      "id": "shot09",
+      "duration": 2.4,
+      "label": "远跳 / 全身侧面",
+      "sub_en": "They can jump 12 meters far.",
+      "sub_cn": "它们能跳12 米远。",
+      "scene": "FULL-BODY SIDE VIEW of Kiki caught in mid-air in the centre of the frame, her body facing LEFT mid-leap and stretched long: two big back legs trailing behind her with the long feet pointed, two small front paws tucked to her chest, thick tail streaming out straight behind for balance, long ears swept back, a puff of red dust left on the ground below. The wide outback plain with the red rock is on the LEFT side of the frame, the eucalyptus clump far on the RIGHT. Warm golden light from the LEFT, motion blur on her tail and the dust.",
+      "motion": "Kiki launches off her two back legs, sails forward through the air towards the LEFT with her tail straight out, then drops and lands out of the bottom of the frame. Camera holds steady."
+    },
+    {
+      "id": "shot10",
+      "duration": 7.01,
+      "label": "前爪搏斗后腿踢 / 中景平视",
+      "sub_en": "Kangaroos fight with their front paws and kick with their back legs.",
+      "sub_cn": "它们经常用前爪打架并且用后腿踢。",
+      "scene": "MEDIUM SHOT of Kiki up on her two back legs in the centre of the frame facing LEFT in a fighting pose: both small front paws raised high in front of her chest with the claws spread, her chest puffed out, head back a little, one big back leg lifted off the ground with the long foot cocked ready to kick, thick tail braced straight down onto the red earth. The wide outback plain with the red rock is on the LEFT side of the frame, the eucalyptus clump on the RIGHT. Warm golden light from the LEFT, dust in the air.",
+      "motion": "Kiki raises both front paws and boxes the air twice, then cocks one back leg and kicks out once with her long foot, coming back down onto both feet. Only her paws and legs move."
+    },
+    {
+      "id": "shot11",
+      "duration": 6.8,
+      "label": "用尾巴支撑身体 / 中景低机位",
+      "sub_en": "They use their tails to support their bodies and keep balance.",
+      "sub_cn": "袋鼠用它们的尾巴来支撑它们的身体并保持平衡。",
+      "scene": "MEDIUM SHOT from low behind Kiki as she leans far back on the red earth in the centre of the frame facing LEFT, tilted back at an angle like a tripod: her thick strong tail is planted flat on the ground behind her and takes her whole weight like a third leg, both big back legs stretched out forward and lifted completely off the ground, both small front paws raised up in the air well clear of the earth, chest up, long ears standing tall. Exactly one kangaroo is in the frame. The wide outback plain with the red rock is on the LEFT side of the frame, the eucalyptus clump on the RIGHT. Warm golden light from the LEFT, long shadow of her tail stretching to the right.",
+      "motion": "Kiki leans slowly backwards until her tail presses down hard on the red earth and holds her weight, balances there for a moment with her front paws lifted, then rocks forward onto her back legs again. Only her body and tail move."
+    },
+    {
+      "id": "shot12",
+      "duration": 2.4,
+      "label": "澳洲内陆大远景 / 大远景",
+      "sub_en": "Kangaroos live in Australia.",
+      "sub_cn": "袋鼠生活在澳大利亚。",
+      "scene": "WIDE LANDSCAPE SHOT of the Australian outback in golden light: a wide red-earth plain with dry golden grass and a big flat-topped red rock with distant blue hills on the LEFT side of the frame, a clump of pale-green eucalyptus trees and the small waterhole on the RIGHT side of the frame, and Kiki standing small in the middle distance facing LEFT. Warm golden sunlight from the LEFT, long soft shadows and drifting dust in the light.",
+      "motion": "Kiki stands still on the wide plain with only her long ears turning in the breeze while the dry grass sways in slow waves. Very slow camera drift to the left. Only the grass and her ears move."
+    },
+    {
+      "id": "shot13",
+      "duration": 2.89,
+      "label": "开阔草原与沙漠 / 大远景",
+      "sub_en": "They like open grasslands and deserts.",
+      "sub_cn": "它们喜欢开阔的草原和沙漠",
+      "scene": "WIDE LANDSCAPE SHOT of the outback where two kinds of country meet: open green-gold grassland with tall grass and a few bushes lies on the LEFT side of the frame, and rolling red desert dunes with rippled sand stretch away on the RIGHT side of the frame, with Kiki hopping small across the middle distance facing LEFT. Warm golden afternoon sunlight from the LEFT, heat shimmer and dust in the air, wide blue sky.",
+      "motion": "Kiki hops two small slow hops towards the LEFT across the open country while the tall grass sways, then she stops and stands up to look around. Very slow camera drift. Only Kiki and the grass move."
+    },
+    {
+      "id": "shot14",
+      "duration": 5.67,
+      "label": "育儿袋 / 中景平视",
+      "sub_en": "Female kangaroos have pouches, which they carry their babies.",
+      "sub_cn": "雌性袋鼠有育儿袋，它们用育儿袋携带它们的宝宝。",
+      "scene": "MEDIUM SHOT of Kiki standing on the red earth in the centre of the frame facing LEFT with her body turned a little towards the camera so the soft pouch on her belly is clearly in view: she has lifted one small front paw and gently holds the pouch opening wide, showing the pouch lined with soft pale cream fur and completely empty inside, and she is looking down at it with her long snout lowered, long ears leaning forward. The wide outback plain with the red rock is on the LEFT side of the frame, the eucalyptus clump on the RIGHT. Warm golden light from the LEFT, soft rim light on the pouch edge. EXACTLY ONE kangaroo in the entire frame - nothing at all is inside the pouch, no baby animal and no second kangaroo appears anywhere.",
+      "motion": "Kiki lifts one small front paw, pulls the pouch opening gently wide and peeks down into the empty pouch with her snout, then lets the pouch lip close softly against her belly. Only her paw, her head and the pouch lip move."
+    },
+    {
+      "id": "shot15",
+      "duration": 1.6,
+      "label": "站定远望 / 中近景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM CLOSE of Kiki sitting up tall on her back legs in the centre of the frame facing LEFT, her thick tail flat on the red earth behind her, both long ears standing up and turned forward, big dark eyes looking far away towards the LEFT, long snout lifted, chest out. The wide outback plain with the red rock is on the LEFT side of the frame, the eucalyptus clump softly blurred on the RIGHT. Warm golden late-afternoon light from the LEFT, soft rim light on her fur.",
+      "motion": "Kiki sits up as tall as she can, flicks both long ears forward, looks out over the plain to the LEFT and breathes out slowly, then holds the pose. No hopping."
+    },
+    {
+      "id": "shot16",
+      "duration": 1.6,
+      "label": "转身往回跳（唯一反向）/ 全身侧面",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "FULL-BODY SIDE VIEW of Kiki in the centre of the frame just after turning around, her body now facing RIGHT with her thick tail pointing towards the LEFT, one big back leg lifted mid-step towards the eucalyptus clump on the RIGHT side of the frame, long ears up, small front paws folded at her chest. The wide outback plain with the red rock is on the LEFT side of the frame. Warm late-afternoon light from the LEFT, her long shadow stretching away to the left.",
+      "motion": "Kiki turns on the spot so her head swings from left to right, then hops two steps towards the eucalyptus clump on the right. Camera holds steady as the trees grow nearer."
+    },
+    {
+      "id": "shot17",
+      "duration": 1.6,
+      "label": "跳回桉树荫 / 全身侧面跟移",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "FULL-BODY SIDE VIEW of Kiki hopping towards the RIGHT in the centre of the frame, body facing RIGHT, both big back legs together mid-hop and her thick tail swinging behind her towards the LEFT, long ears swept back, a small puff of red dust under her feet, the pale-green eucalyptus clump with the waterhole filling the RIGHT side of the frame. The wide outback plain with the red rock is far on the LEFT side of the frame. Warm golden late-afternoon light from the LEFT, dust drifting in the beam.",
+      "motion": "Kiki hops twice in quick light bounces towards the RIGHT, slowing as she reaches the shade of the eucalyptus trees, then lands on both feet. Camera tracks alongside her."
+    },
+    {
+      "id": "shot18",
+      "duration": 1.6,
+      "label": "在树荫里蹲坐歇息 / 中景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT of Kiki settling down in the shade under the eucalyptus clump on the RIGHT side of the frame, her body facing RIGHT, sitting back on her thick tail with two big back legs stretched out in front of her, two small front paws resting on her chest, long ears relaxed and tilted back, eyes half closed. The waterhole glints just behind her on the RIGHT, the wide outback plain with the red rock on the LEFT. Warm late-afternoon sunlight from the LEFT with long shadows across the red earth.",
+      "motion": "Kiki sits back onto her tail, stretches both back legs out in front of her, lets out one long breath and settles her front paws on her chest. Only her body moves."
+    },
+    {
+      "id": "shot19",
+      "duration": 1.6,
+      "label": "安静下来 / 中近景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM CLOSE of Kiki resting in the shade in the centre of the frame facing RIGHT, both big dark eyes half closed and calm, long snout relaxed, both long ears drooping a little, chest rising and falling slowly, the soft pouch resting closed against her belly. The eucalyptus trunk and the glinting waterhole are on the RIGHT side of the frame, the outback plain on the LEFT is blurred in golden light. Warm rim light from the LEFT along her ears.",
+      "motion": "Kiki breathes slowly in the shade with one small twitch of an ear and a single soft blink, then her eyes close halfway and she holds still. No other movement."
+    },
+    {
+      "id": "shot20",
+      "duration": 1.6,
+      "label": "夕阳拉远收束 / 大远景拉远",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "WIDE SHOT of the whole outback at sunset: the pale-green eucalyptus clump with the small waterhole sits on the RIGHT side of the frame with Kiki resting quietly in its shade facing RIGHT, only a small brown shape, and the wide red-earth plain with the big flat-topped red rock and distant hills stretches away on the LEFT side of the frame in orange light. Warm golden sunset light from the LEFT, long shadows across the red earth, a few dust motes in the air.",
+      "motion": "Kiki rests quietly in the shade without moving while the camera slowly pulls back and up to reveal the whole golden outback, then everything settles still. No other movement."
+    }
+  ]
+}

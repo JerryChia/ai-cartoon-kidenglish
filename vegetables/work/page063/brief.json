@@ -1,0 +1,190 @@
+{
+  "title": "黄瓜 / Cucumber",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "cucumber garden and growing plants on LEFT; outdoor preparation table on RIGHT; child stays RIGHT and faces LEFT.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural sunlight, natural child-friendly colors, cinematic 16:9 frame. No text, no subtitles, no watermark.",
+  "character": "Exactly one recurring child from the reference image: about six years old, short dark brown bob haircut, round brown eyes, light yellow short-sleeve shirt, blue denim overalls, red canvas shoes. Consistent face, clothing and proportions. Fruit is realistic and never anthropomorphic.",
+  "shots": [
+    {
+      "id": "shot01",
+      "label": "开场",
+      "sub_en": "Today, let me tell you something about the cucumber.",
+      "sub_cn": "今天让我来给你们讲讲黄瓜。",
+      "scene": "Wide shot in the SAME cucumber garden, near the same outdoor wooden table when fruit is prepared. 菜园。画面主体：一根绿色的黄瓜挂在藤上。 No people, hands, faces or animals visible.",
+      "motion": "一根绿色的黄瓜挂在藤上。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot02",
+      "label": "出场",
+      "sub_en": "This is a cucumber.",
+      "sub_cn": "这是一根黄瓜。",
+      "scene": "Close-up in the SAME cucumber garden, near the same outdoor wooden table when fruit is prepared. 菜园。画面主体：镜头靠近，一根绿色的黄瓜清晰可见。 No people, hands, faces or animals visible.",
+      "motion": "镜头靠近，一根绿色的黄瓜清晰可见。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot03",
+      "label": "又长又绿",
+      "sub_en": "It is long and green and looks very fresh.",
+      "sub_cn": "它又长又绿，看起来非常新鲜。",
+      "scene": "Close-up in the SAME cucumber garden, near the same outdoor wooden table when fruit is prepared. 菜园。画面主体：展示黄瓜长长的、绿绿的形状。 No people, hands, faces or animals visible.",
+      "motion": "展示黄瓜长长的、绿绿的形状。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot04",
+      "label": "非常新鲜",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Macro shot in the SAME cucumber garden, near the same outdoor wooden table when fruit is prepared. 菜园。画面主体：特写黄瓜上的小水珠，水灵灵的很新鲜。 No people, hands, faces or animals visible.",
+      "motion": "特写黄瓜上的小水珠，水灵灵的很新鲜。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot05",
+      "label": "长在藤上",
+      "sub_en": "Cucumbers grow on vines.",
+      "sub_cn": "黄瓜长在藤蔓上。",
+      "scene": "Wide shot of long green cucumbers hanging from a climbing vine trellis in the same garden. No people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot06",
+      "label": "摘黄瓜",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up of one harvested cucumber in a garden basket beside the vine; no hands or people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot07",
+      "label": "洗一洗",
+      "sub_en": "Wash a cucumber before eating it.",
+      "sub_cn": "吃黄瓜前先洗干净。",
+      "scene": "Close-up of one cucumber under a clean stream of water at the garden-side wash station; no hands or people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 4
+    },
+    {
+      "id": "shot08",
+      "label": "咬一口",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close shot of the same child at the garden table biting one washed cucumber piece; no unwashed produce.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": true,
+      "duration": 2
+    },
+    {
+      "id": "shot09",
+      "label": "脆脆的",
+      "sub_en": "They taste crispy and a little bit sweet.",
+      "sub_cn": "它们尝起来脆脆的，还有一点甜。",
+      "scene": "Close-up of the same child smiling after tasting crisp washed cucumber slices at the garden table.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": true,
+      "duration": 5
+    },
+    {
+      "id": "shot10",
+      "label": "有点甜",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close shot of the same child holding one washed cucumber strip and smiling at the garden table.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": true,
+      "duration": 2
+    },
+    {
+      "id": "shot11",
+      "label": "很多水分",
+      "sub_en": "Cucumbers contain a lot of water.",
+      "sub_cn": "黄瓜含有很多水分。",
+      "scene": "Macro shot of one cucumber cut in half, juicy pale-green interior and clear droplets visible on the garden table; no people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot12",
+      "label": "生吃",
+      "sub_en": "Cucumbers are usually eaten raw.",
+      "sub_cn": "黄瓜通常是生吃的。",
+      "scene": "Medium close shot of the same child eating a clean raw cucumber strip at the garden table.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": true,
+      "duration": 3
+    },
+    {
+      "id": "shot13",
+      "label": "健康",
+      "sub_en": "A cucumber is an interesting vegetable.",
+      "sub_cn": "黄瓜是一种有趣的蔬菜。",
+      "scene": "Close-up of a fresh cucumber and washed cucumber slices on the SAME table, no energy symbols or people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot14",
+      "label": "做黄瓜条",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up of cucumber ALREADY cut into long strips by an offscreen adult on the garden table; knife far away, no people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot15",
+      "label": "黄瓜条",
+      "sub_en": "Those are some cucumber strips.",
+      "sub_cn": "那是一些黄瓜条。",
+      "scene": "Close-up of neat green cucumber strips on a plate at the SAME table. No people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot16",
+      "label": "做沙拉",
+      "sub_en": "You can also use cucumbers to make salads.",
+      "sub_cn": "你也可以用黄瓜来做沙拉。",
+      "scene": "Close-up of a salad bowl of washed cucumber slices and other vegetables at the SAME table. No people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot17",
+      "label": "小朋友吃",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close shot of the same child enjoying a washed cucumber strip beside the salad bowl.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": true,
+      "duration": 2
+    },
+    {
+      "id": "shot18",
+      "label": "温馨结尾",
+      "sub_en": "Can we eat cucumbers raw?",
+      "sub_cn": "我们可以生吃黄瓜吗？",
+      "scene": "Wide golden-hour shot in the SAME cucumber garden, the same child at RIGHT facing LEFT, fruit plants at LEFT. No other people or animals.",
+      "motion": "镜头拉远，夕阳下的菜园，黄瓜藤翠绿。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 3
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "title": "梨 / Pear",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "pear orchard and fruit plants on LEFT; outdoor preparation table on RIGHT; child stays RIGHT and faces LEFT.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural sunlight, natural child-friendly colors, cinematic 16:9 frame. No text, no subtitles, no watermark.",
+  "character": "Exactly one recurring child from the reference image: about six years old, short dark brown bob haircut, round brown eyes, light yellow short-sleeve shirt, blue denim overalls, red canvas shoes. Consistent face, clothing and proportions. Fruit is realistic and never anthropomorphic.",
+  "shots": [
+    {
+      "id": "shot01",
+      "label": "开场",
+      "sub_en": "Today, let me tell you something about the pear.",
+      "sub_cn": "今天让我来给你们讲讲梨。",
+      "scene": "Wide shot in the SAME pear orchard, near the same outdoor wooden table when fruit is prepared. 果园。画面主体：一个黄绿的梨挂在枝头。 No people, hands, faces or animals visible.",
+      "motion": "一个黄绿的梨挂在枝头。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 4
+    },
+    {
+      "id": "shot02",
+      "label": "出场",
+      "sub_en": "This is a pear.",
+      "sub_cn": "这是一个梨。",
+      "scene": "Close-up in the SAME pear orchard, near the same outdoor wooden table when fruit is prepared. 梨树。画面主体：镜头靠近，一颗黄绿色的梨清晰可见。 No people, hands, faces or animals visible.",
+      "motion": "镜头靠近，一颗黄绿色的梨清晰可见。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot03",
+      "label": "泪珠形状",
+      "sub_en": "It usually has a funny shape, kind of like a teardrop.",
+      "sub_cn": "它通常有一个有趣的形状，有点像泪珠。",
+      "scene": "Macro shot in the SAME pear orchard, near the same outdoor wooden table when fruit is prepared. 梨树。画面主体：特写梨有趣的形状，上面小下面大，像一颗泪珠。 No people, hands, faces or animals visible.",
+      "motion": "特写梨有趣的形状，上面小下面大，像一颗泪珠。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 4
+    },
+    {
+      "id": "shot04",
+      "label": "光滑外皮",
+      "sub_en": "The skin of a pear is smooth and can be green, yellow or brown.",
+      "sub_cn": "梨的外皮光滑，可以是绿色、黄色或棕色的。",
+      "scene": "Macro shot in the SAME pear orchard, near the same outdoor wooden table when fruit is prepared. 梨树。画面主体：特写梨光滑的外皮，在阳光下泛着光泽。 No people, hands, faces or animals visible.",
+      "motion": "特写梨光滑的外皮，在阳光下泛着光泽。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot05",
+      "label": "多种颜色",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot in the SAME pear orchard, near the same outdoor wooden table when fruit is prepared. 梨树下。画面主体：展示一排梨，有绿色的、黄色的，还有棕色的。 No people, hands, faces or animals visible.",
+      "motion": "展示一排梨，有绿色的、黄色的，还有棕色的。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot06",
+      "label": "挂在树上",
+      "sub_en": "In the orchard, you can see many pear trees with pears hanging on them.",
+      "sub_cn": "在果园里，你可以看到许多梨树上挂着梨。",
+      "scene": "Wide shot in the SAME pear orchard, near the same outdoor wooden table when fruit is prepared. 梨树。画面主体：镜头拉远，展示梨树上挂满梨，果实累累。 No people, hands, faces or animals visible.",
+      "motion": "镜头拉远，展示梨树上挂满梨，果实累累。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot07",
+      "label": "摘梨",
+      "sub_en": "Pears grow on trees.",
+      "sub_cn": "梨长在树上。",
+      "scene": "Close-up in the SAME pear orchard, near the same outdoor wooden table when fruit is prepared. 梨树。画面主体：一双手把梨从枝头摘下来。 Only the same child from reference is visible, on the RIGHT and facing LEFT; no other people or animals.",
+      "motion": "一双手把梨从枝头摘下来。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 3
+    },
+    {
+      "id": "shot08",
+      "label": "洗一洗",
+      "sub_en": "Wash a pear before eating.",
+      "sub_cn": "吃梨前先洗干净。",
+      "scene": "Close-up of a yellow-green pear under a gentle stream of clean water at the orchard-side wash station. No people or animals.",
+      "motion": "把梨放在水龙头下冲洗。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot09",
+      "label": "削皮",
+      "sub_en": "You can peel it if you like.",
+      "sub_cn": "喜欢的话可以削皮。",
+      "scene": "Close-up of a clean pear on the SAME outdoor table with an optional curl of peel beside it; peeler safely away. No people or animals.",
+      "motion": "用削皮器削掉梨皮。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot10",
+      "label": "咬一口",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up in the SAME pear orchard, near the same outdoor wooden table when fruit is prepared. 厨房。画面主体：咬下一口梨，咔嚓一声。 Only the same child from reference is visible, on the RIGHT and facing LEFT; no other people or animals.",
+      "motion": "咬下一口梨，咔嚓一声。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 2
+    },
+    {
+      "id": "shot11",
+      "label": "甜又多汁",
+      "sub_en": "When you take a bite of a pear, it tastes sweet and juicy.",
+      "sub_cn": "当你咬一口梨时，它尝起来又甜又多汁。",
+      "scene": "Close-up in the SAME pear orchard, near the same outdoor wooden table when fruit is prepared. 厨房。画面主体：梨汁水在嘴里，甜美的表情。 Only the same child from reference is visible, on the RIGHT and facing LEFT; no other people or animals.",
+      "motion": "The same child takes a bite of a juicy pear slice and her eyes brighten at the sweet taste. She stays in place; slow push-in; finish on a clear smiling pose.",
+      "guard": true,
+      "duration": 4
+    },
+    {
+      "id": "shot12",
+      "label": "直接吃",
+      "sub_en": "We can eat pears directly.",
+      "sub_cn": "我们可以直接吃梨。",
+      "scene": "Close-up in the SAME pear orchard, near the same outdoor wooden table when fruit is prepared. 厨房。画面主体：又咬一口，直接吃，很享受。 Only the same child from reference is visible, on the RIGHT and facing LEFT; no other people or animals.",
+      "motion": "又咬一口，直接吃，很享受。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 3
+    },
+    {
+      "id": "shot13",
+      "label": "可爱水果",
+      "sub_en": "A pear is a kind of lovely fruit.",
+      "sub_cn": "梨是一种可爱的水果。",
+      "scene": "Close-up in the SAME pear orchard, near the same outdoor wooden table when fruit is prepared. 厨房。画面主体：拿起一颗圆圆的梨，展示它可爱的样子。 Only the same child from reference is visible, on the RIGHT and facing LEFT; no other people or animals.",
+      "motion": "The same child lifts a round ripe pear in both hands and shows it with a happy look. She stays in place; gentle push-in; finish on a clear view of the pear.",
+      "guard": true,
+      "duration": 3
+    },
+    {
+      "id": "shot14",
+      "label": "做梨汁",
+      "sub_en": "We can make pear juice to drink.",
+      "sub_cn": "我们可以制作梨汁来喝。",
+      "scene": "Medium close shot of pear cubes in a clear blender jar on the SAME outdoor orchard table. No people or animals.",
+      "motion": "把梨块放进榨汁机，果汁流出来。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot15",
+      "label": "梨汁",
+      "sub_en": "This is a cup of pear juice.",
+      "sub_cn": "这是一杯梨汁。",
+      "scene": "Close-up of a glass of pale golden pear juice beside washed pear pieces on the SAME outdoor orchard table. No people or animals.",
+      "motion": "一杯清亮的梨汁摆在桌上，插着吸管。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot16",
+      "label": "小朋友喝",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close shot of the same child drinking from the glass of pale golden pear juice at the SAME orchard table. Only one child is visible.",
+      "motion": "小朋友端起梨汁，喝了一口，开心地笑起来。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 2
+    },
+    {
+      "id": "shot17",
+      "label": "分享",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot of the same child at RIGHT holding a washed pear toward an offscreen friend at LEFT in the SAME orchard; only the recurring child is visible.",
+      "motion": "小朋友把梨分给小伙伴，大家一起开心地吃。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 2
+    },
+    {
+      "id": "shot18",
+      "label": "温馨结尾",
+      "sub_en": "What does a pear look like?",
+      "sub_cn": "梨看起来像什么？",
+      "scene": "Wide golden-hour shot in the SAME pear orchard, the same child at RIGHT facing LEFT, fruit plants at LEFT. No other people or animals.",
+      "motion": "镜头拉远，夕阳下的梨树，梨挂满枝头。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 3
+    }
+  ]
+}

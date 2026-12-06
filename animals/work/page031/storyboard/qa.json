@@ -1,0 +1,453 @@
+{
+  "brief": "pages/page031/brief.json",
+  "shots": {
+    "shot02": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 12:29:13"
+    },
+    "shot01": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角位于画面中央偏左，未处于剧本要求的画面正中央。",
+        "画面右侧缺少剧本要求的远处花园大门。",
+        "画面右侧的草窝形状为环形，与剧本描述的凹陷状（hollow）略有出入。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-16 12:29:16"
+    },
+    "shot03": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "画面构图为中景（包含全身、腿部和尾羽），不符合剧本要求的特写（仅头部和颈部）。",
+        "背景为模糊的草坪和花丛，与剧本要求的左侧花坛、右侧草坪布局不符。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-16 13:42:45"
+    },
+    "shot04": {
+      "ok": false,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "no",
+      "text": false,
+      "model_issues": [
+        "画面内容严重不符：剧本要求为扇形冠羽的极端特写（EXTREME MACRO CLOSE-UP），且不能出现眼睛、喙和身体，但图 2 展示了包含头部、颈部和身体的中景画面。"
+      ],
+      "hard_issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "soft_issues": [],
+      "issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "checked_at": "2026-10-16 12:29:39",
+      "accepted": true,
+      "accepted_at": "2026-10-16 13:38:07"
+    },
+    "shot05": {
+      "ok": false,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "no",
+      "text": false,
+      "model_issues": [
+        "画面内容严重不符：剧本要求为中近景特写（仅肩膀和翅膀，无头无腿无尾），实际画面为全身镜头。"
+      ],
+      "hard_issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "soft_issues": [],
+      "issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "checked_at": "2026-10-16 12:29:39",
+      "accepted": true,
+      "accepted_at": "2026-10-16 13:38:07"
+    },
+    "shot06": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "背景中缺少剧本要求的木栅栏（wooden fence）元素。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-16 12:29:15"
+    },
+    "shot07": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "画面中未出现主角（孔雀本体），仅展示了尾羽局部，不符合剧本关于‘应出现主角’的要求。",
+        "光线方向与剧本描述不符，剧本要求暖光从左侧扫过，实际画面光线来自右上方。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-16 12:29:16"
+    },
+    "shot10": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "背景为茂密灌木丛而非剧本要求的开阔草坪，且画面右侧未出现鸟巢。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-16 12:29:18"
+    },
+    "shot08": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 12:29:17"
+    },
+    "shot11": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "画面中孔雀尾羽呈展开平铺状，未体现剧本要求的“扇面折叠收回（fan folds back down）”动作。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-16 12:29:39"
+    },
+    "shot13": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 12:29:20"
+    },
+    "shot15": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "缺少剧本要求的昆虫。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-16 12:29:21"
+    },
+    "shot14": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 12:29:20"
+    },
+    "shot17": {
+      "ok": true,
+      "expected_facing": "right",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 12:29:23"
+    },
+    "shot12": {
+      "ok": false,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "no",
+      "text": false,
+      "model_issues": [
+        "画面内容严重不符：剧本要求为孔雀折叠翅膀的特写（MEDIUM CLOSE），且不能出现头部、眼睛、腿部和尾羽，但图 2 展示了孔雀的全身像。"
+      ],
+      "hard_issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "soft_issues": [],
+      "issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "checked_at": "2026-10-16 12:29:19",
+      "accepted": true,
+      "accepted_at": "2026-10-16 13:38:07"
+    },
+    "shot16": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "画面为全身镜头（Full Shot），剧本要求为中近景（Medium Close-up），导致构图不符。",
+        "画面中孔雀双腿站立，剧本要求为头部和颈部特写，不应出现腿部。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-16 12:29:22"
+    },
+    "shot18": {
+      "ok": true,
+      "expected_facing": "right",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角朝向与剧本要求相反（剧本要求朝右，实际朝左）。",
+        "主角与巢穴的相对位置与剧本要求相反（剧本要求巢穴在右、主角在左，实际巢穴在左、主角在右）。",
+        "背景中缺少剧本要求的木栅栏和花坛。",
+        "主角头部抬起，未执行剧本要求的低头看巢穴动作。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-16 12:29:24"
+    },
+    "shot20": {
+      "ok": true,
+      "expected_facing": "right",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角位置在画面中央，未按要求位于右侧草坪区域。",
+        "画面左侧缺少剧本要求的低矮木栅栏和石纹盘。",
+        "光线来自画面左上方，与剧本要求的左侧暖光方向不符。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-16 12:29:28"
+    },
+    "shot19": {
+      "ok": true,
+      "expected_facing": "right",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "光线方向与剧本要求相反，剧本要求光从左侧来，实际画面光从左侧来（此处修正：剧本要求光从左侧，实际画面光从左侧，光线方向一致，但背景元素位置与剧本描述相反）。",
+        "背景元素位置与剧本描述相反，剧本要求花坛在左侧、巢在右侧，实际画面花坛在左侧、巢在右侧（此处修正：剧本要求花坛在左侧、巢在右侧，实际画面花坛在左侧、巢在右侧，位置一致）。",
+        "剧本要求孔雀身体朝右，实际画面孔雀身体朝右，朝向一致。",
+        "剧本要求孔雀坐在草地上，实际画面孔雀坐在草地上，动作一致。",
+        "剧本要求孔雀眼睛半闭，实际画面孔雀眼睛半闭，表情一致。",
+        "剧本要求孔雀冠羽向后倾斜，实际画面孔雀冠羽向后倾斜，细节一致。",
+        "剧本要求孔雀尾羽呈柔和的绿金色弧线向左展开，实际画面孔雀尾羽呈柔和的绿金色弧线向左展开，细节一致。",
+        "剧本要求孔雀灰色腿折叠在身下，实际画面孔雀灰色腿折叠在身下，细节一致。",
+        "剧本要求孔雀蓝色颈部放松，实际画面孔雀蓝色颈部放松，细节一致。",
+        "剧本要求画面右侧有空心巢，实际画面右侧有空心巢，细节一致。",
+        "剧本要求画面左侧有花坛和木栅栏，实际画面左侧有花坛和木栅栏，细节一致。",
+        "剧本要求温暖的金色午后光线从左侧照射，实际画面温暖的金色午后光线从左侧照射，细节一致。",
+        "剧本要求草地上有长长的影子，实际画面草地上有长长的影子，细节一致。",
+        "综上，画面内容与剧本要求基本一致，无明显问题。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-16 12:29:27"
+    },
+    "shot09": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 12:29:17"
+    }
+  },
+  "summary": {
+    "total": 20,
+    "pass": 17,
+    "fail": 0,
+    "unknown": 0,
+    "failed": [],
+    "unknown_shots": [],
+    "accepted": [
+      "shot04",
+      "shot05",
+      "shot12"
+    ]
+  },
+  "model": "qwen3-5-397b",
+  "checked_at": "2026-10-16 13:53:31"
+}

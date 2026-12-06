@@ -1,0 +1,122 @@
+{
+  "title": "字母S的阳光星星花园 / Sam's Sunny Star Garden",
+  "page": "page018",
+  "source_poster": "work/page018/page018.png",
+  "script": "work/page018/script.md",
+  "target_duration": 49.0,
+  "max_duration": 60.0,
+  "screen_direction": "统一梦幻字母舞台：太阳与词1 恒在左，绿蛇与词2 恒在右，星星与词3 居中偏前；角色 Sam 始终居中偏右面向镜头，S5 向左指、S6 向右指、S7 向前指均用转头交代（不超过90°）；S9 沿左→中→右依次指认（全片唯一横移段）；结尾回中央挥手。",
+  "style": "Stylised 2.5D cartoon animation frame. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Dreamy pastel letter world tinted in sun gold, soft rounded stage, fluffy white clouds, gentle sparkles, warm cheerful lighting.",
+  "character": "Sam, a personified uppercase letter S: a chubby rounded capital letter S in sun gold (#FDD835), two big round sparkling dark eyes with large white highlights, rosy pink cheeks, a small cheerful smiling mouth, two stubby little arms with round mitten hands, two short stubby legs with round feet, a tiny tail nub. Bouncy, friendly, always cheerful. No accessories, no clothes.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.8,
+      "label": "角色登场 · 中景，平视，轻微推近",
+      "sub_en": "Hi! I'm letter S! I'm Sam!",
+      "sub_cn": "嗨！我是字母 S！我叫 Sam！",
+      "scene": "A dreamy letter world: one soft rounded pastel ground curve, a few fluffy white clouds, gentle floating sparkles, everything softly tinted in sun-gold tones, warm cheerful soft light, clean simple background, cinematic 16:9. Sam, a chubby personified letter S, bounces in from the centre of the frame, one mitten hand raised in a big friendly wave, bright sparkling eyes and rosy cheeks, standing slightly right of centre facing the camera.",
+      "motion": "Sam pops up in the centre of the frame with a springy little bounce, lands with both round feet planted, and raises one mitten hand in a big cheerful wave. No other movement."
+    },
+    {
+      "id": "shot02",
+      "duration": 3.8,
+      "label": "喊字母音 · 中景，正面，缓推",
+      "sub_en": "S says /s/! /s/!",
+      "sub_cn": "字母 S 发 /s/ 的音！/s/！",
+      "scene": "The same dreamy letter world in sun-gold tones. Sam still slightly right of centre facing the camera, leaning forward toward the lens, teeth close together, air hissing through a narrow gap in an exaggerated /s/ mouth shape, two tiny golden sound-sparkles popping out from the mouth. Soft warm light, clean background.",
+      "motion": "Sam leans toward the camera, makes an exaggerated /s/ mouth shape, two little sparkles pop out of the mouth, then he giggles and bounces once in place."
+    },
+    {
+      "id": "shot03",
+      "duration": 4.2,
+      "label": "口型特写 · 极近特写，慢速",
+      "sub_en": "Watch my mouth! /s/ —",
+      "sub_cn": "看我的嘴巴！/s/——",
+      "scene": "Extreme close-up on Sam's face in the dreamy letter world: only his big sparkling eyes and his mouth fill the frame, sun-gold tones softly blurred in the background with gentle sparkles. Shallow depth of field, warm soft key light on the face.",
+      "motion": "Extreme close-up: teeth close slowly, a narrow gap releasing a soft /s/ hiss, held briefly with a patient smile in the eyes, then relaxes slightly."
+    },
+    {
+      "id": "shot04",
+      "duration": 4.2,
+      "label": "音素重复 · 中近景，弹跳",
+      "sub_en": "/s/ /s/ /s/! S-s-s-Star!",
+      "sub_cn": "/s/ /s/ /s/！S-s-s-Star！",
+      "scene": "Medium close-up in the same sun-gold dreamy letter world. Sam bounces on the soft rounded ground, one bounce per sound, body springing up each time, rosy cheeks puffed, mouth shaping /s/ each bounce, a few sparkles flying up with each jump.",
+      "motion": "Sam bounces three times in place, one springy bounce for each /s/ sound, then lands and giggles, shaking his head happily as he says his catchphrase."
+    },
+    {
+      "id": "shot05",
+      "duration": 3.8,
+      "label": "词1 Sun · 中景，角色指向左",
+      "sub_en": "S is for Sun!",
+      "sub_cn": "S 是 Sun（太阳）！",
+      "scene": "The same dreamy letter world. On the LEFT side of the frame a plain round golden sun with soft straight rays floats on a small pastel pedestal - a featureless disk with NO face, no smile, no eyes, a simple non-personified prop. Sam stands slightly right of centre, head turned LEFT pointing at the sun with one mitten hand, delighted smile.",
+      "motion": "The plain golden sun pops in on the left with a sparkle; Sam turns his head to the left and points at it with his mitten hand, eyes wide with delight, bouncing once."
+    },
+    {
+      "id": "shot06",
+      "duration": 3.8,
+      "label": "词2 Snake · 中景，角色指向右",
+      "sub_en": "S is for Snake!",
+      "sub_cn": "S 是 Snake（蛇）！",
+      "scene": "The same dreamy letter world. On the RIGHT side of the frame a friendly-green snake coils quietly around a smooth grey stone, head resting calmly - a natural animal, no cartoon face, non-personified. Sam stands slightly right of centre, head turned RIGHT pointing at the snake with his other mitten hand, curious smile.",
+      "motion": "The quiet green snake pops in coiled on the stone on the right with a soft sparkle; Sam turns his head to the right and points at it, tilting his head curiously, one bounce of excitement."
+    },
+    {
+      "id": "shot07",
+      "duration": 3.8,
+      "label": "词3 Star · 中景，角色指向前",
+      "sub_en": "S is for Star!",
+      "sub_cn": "S 是 Star（星星）！",
+      "scene": "The same dreamy letter world. In the CENTRE-front of the frame a big five-pointed golden star rests on a small round pastel pedestal, glossy highlight on its points - a simple non-personified prop. Sam stands slightly right of centre, steps one bounce forward and points ahead at the star with both mitten hands, surprised happy expression.",
+      "motion": "The big golden star pops in on its pedestal at the centre-front; Sam jumps one step forward and points at it with both hands, eyes sparkling."
+    },
+    {
+      "id": "shot08",
+      "duration": 4.2,
+      "label": "chant 词1 · 中景，角色与词1并排",
+      "sub_en": "Sun! /s/ /s/ Sun!",
+      "sub_cn": "Sun！/s/ /s/ Sun！",
+      "scene": "The same dreamy letter world. The Sun prop is on the LEFT; Sam stands beside it on the right, turned slightly toward the sun, clapping his mitten hands in a chant rhythm, mouth shaping /s/ twice then mouthing 'Sun', sparkles dancing around them.",
+      "motion": "Sam claps twice in chant rhythm with the two /s/ sounds, then points at the sun saying 'Sun', doing one little dance step, the prop slightly wobbling on its spot."
+    },
+    {
+      "id": "shot09",
+      "duration": 4.4,
+      "label": "chant 三词 · 全景，三道具一字排开",
+      "sub_en": "S is for Sun! S is for Snake! S is for Star! /s/ /s/ /s/!",
+      "sub_cn": "S 是 Sun！S 是 Snake！S 是 Star！/s/ /s/ /s/！",
+      "scene": "Wide shot of the whole dreamy letter world: the Sun prop on the LEFT, the Snake prop in the CENTRE, the Star prop on the RIGHT - all three word props lined up in one row. Sam runs along the row in front of them, pointing at each in turn.",
+      "motion": "Sam skips along the row from left to centre to right, pointing at the sun, then the snake, then the star as he chants each name, ending with three springy bounces in the middle."
+    },
+    {
+      "id": "shot10",
+      "duration": 4.4,
+      "label": "首音拼读 · 中近景，角色指词1",
+      "sub_en": "S says /s/, and Sun starts with /s/!",
+      "sub_cn": "S 发 /s/ 的音，Sun 以 /s/ 开头！",
+      "scene": "Medium close-up in the same dreamy letter world. Sam stands slightly right of centre; on the LEFT the Sun prop is softly in focus. he points first at his own mouth, then at the sun, connecting the sound to the word, a small glowing arc linking his mouth to the sun.",
+      "motion": "Sam points at his own mouth saying /s/, then turns to point at the sun, a little glowing arc appearing between his mouth and the sun, then he nods proudly."
+    },
+    {
+      "id": "shot11",
+      "duration": 4.2,
+      "label": "跟读预演 · 中景，对镜头",
+      "sub_en": "Now you! /s/ ... /s/ ... Sun! Yay!",
+      "sub_cn": "轮到你了！/s/ …… /s/ …… Sun！耶！",
+      "scene": "The same dreamy letter world, medium shot. Sam faces the camera directly, one mitten hand gesturing invitingly toward the lens, mouth shaping /s/ twice slowly, then mouthing 'Sun' with a big encouraging smile, the Sun prop softly visible on the left.",
+      "motion": "Sam makes an inviting gesture to the camera, mouths /s/ slowly twice, then mouths 'Sun', and claps his mitten hands together on 'Yay!' with a big happy jump."
+    },
+    {
+      "id": "shot12",
+      "duration": 4.4,
+      "label": "结尾口号 · 全景，角色居中，彩带烟花",
+      "sub_en": "See it, Say it, Sound it out! Bye-bye!",
+      "sub_cn": "看一看，说一说，拼出来！拜拜！",
+      "scene": "Wide shot of the whole dreamy letter world: the three word props (Sun left, Snake centre, Star right) softly present in the background row. Sam stands in the CENTRE of the frame facing the camera, jumping joyfully, colourful confetti ribbons and golden sparkles bursting around him.",
+      "motion": "Sam jumps up joyfully in the centre while confetti ribbons and sparkles burst around him, then lands and waves both mitten hands goodbye to the camera with a huge smile."
+    }
+  ],
+  "_note": "G1 简报：字母系列 6 拍结构（开场钩子/音素强化/代表词/押韵chant/拼读预演/结尾口号），page000=A … page025=Z；统一开场「Hi! I'm letter {X}!」、统一结尾「See it, Say it, Sound it out! Bye-bye!」；每页仅一个拟人字母角色。"
+}

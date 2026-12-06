@@ -1,0 +1,193 @@
+{
+  "title": "小象 Ellie 的草原一天 / Ellie the Little Elephant",
+  "page": "page012",
+  "source_poster": "pages/page012/page012.png",
+  "script": "pages/page012/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片单轴线：水（水洼 / 芦苇 / 睡莲 / 深水 / 水面反光）恒在画面 LEFT，陆（泥岸 + 干草 + 金合欢树 + 枯枝 + 低矮灌木 + 远山）恒在画面 RIGHT。S01–S18 主角与视线统一朝左（朝水洼 / 朝草原深处）；S19 是全片唯一一次反向，用『水中原地转身』明确交代，之后朝右迈两步走向泥岸；S20 承接 S19 的朝右方向，不再反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm golden afternoon sunlight, soft volumetric sunbeams, gentle rim light on the dusty grey skin.",
+  "character": "Ellie, a chubby baby elephant: a small round slate-grey body with soft dusty-grey wrinkled skin, a pair of huge floppy fan-shaped ears, a long flexible trunk curling up at the tip, two big round dark eyes with bright white highlights, two tiny white tusks just poking out beside her mouth, a thin little tail with a tuft, and four short sturdy legs. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.0,
+      "label": "两根小象牙迎光 / 头部特写缓推",
+      "sub_en": "The elephant has two long teeth, we call them tusks.",
+      "sub_cn": "大象有两颗长长的牙齿，我们称之为象牙。",
+      "scene": "Close-up at the waterhole in warm golden light: Ellie the baby elephant's head fills the centre of the frame in profile with her body FACING LEFT, her long trunk hanging down in front of her chest, two tiny white tusks just poking out beside her mouth and catching a bright rim of sunlight, her huge floppy ear relaxed behind her head and fine grey wrinkles across her dusty skin. Blurred dark water with reeds and lily pads on the LEFT side of the frame, blurred sunlit dry grass and the trunk of a flat-topped acacia tree on the RIGHT side of the frame.",
+      "motion": "Ellie holds still in profile, then lifts the tip of her trunk a little so the two tiny tusks catch the sunlight, and settles. Reeds sway gently behind her. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot02",
+      "duration": 3.2,
+      "label": "草原走向水洼 / 大远景缓推",
+      "sub_en": "Today, let's talk about the elephant.",
+      "sub_cn": "今天，让我们聊一聊大象。",
+      "scene": "Wide landscape shot of an African savanna in warm golden light: a shallow waterhole with reeds, lily pads and dark water lies on the LEFT side of the frame, while the dry golden grassland with one flat-topped acacia tree, a line of low bushes and distant blue hills stretches across the RIGHT side of the frame. Ellie the baby elephant walks slowly across the grass in the lower-centre of the frame, her small chubby body FACING LEFT toward the waterhole, her long trunk swinging low and her huge ears flapping gently.",
+      "motion": "Ellie walks slowly toward the waterhole with her trunk swinging and her ears flapping, then she slows down and stops at the water's edge. Dry grass sways in the warm wind. Slow smooth camera push-in."
+    },
+    {
+      "id": "shot03",
+      "duration": 2.8,
+      "label": "正脸自我介绍 / 中景平视",
+      "sub_en": "This is an elephant.",
+      "sub_cn": "这是一头大象。",
+      "scene": "Medium shot at the waterhole edge in warm golden light: the dark water with reeds and lily pads fills the LEFT side of the frame, the sunlit muddy bank with dry grass and a fallen acacia branch fills the RIGHT side of the frame. Ellie the baby elephant stands in the centre of the frame with her chubby body angled toward the LEFT and her head turned to face the camera, her huge floppy fan-shaped ears spread wide, her long trunk lifted in a friendly greeting and her big round dark eyes bright.",
+      "motion": "Ellie stands still at the water's edge, turns her head to face the camera and blinks once, her trunk tip curling upward. Water rings spread gently behind her feet. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot04",
+      "duration": 2.8,
+      "label": "扬鼻嘟嘟叫 / 中近景",
+      "sub_en": "The elephant says toot toot.",
+      "sub_cn": "大象的叫声是嘟嘟嘟嘟。",
+      "scene": "Medium close-up at the waterhole edge in warm golden light: Ellie the baby elephant lifts her long trunk straight up in front of her face with the tip curling like a little trumpet, her mouth open in a happy toot and her huge ears spread wide, her chubby body still angled FACING LEFT. Dark water with reeds and lily pads on the LEFT side of the frame, sunlit dry grass and the shadow of a flat-topped acacia tree on the RIGHT side of the frame.",
+      "motion": "Ellie lifts her trunk high and blows a happy little toot, the tip curling like a trumpet, then she lowers the trunk again and grins. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot05",
+      "duration": 2.6,
+      "label": "两只圆眼睛 / 近景正脸偏左",
+      "sub_en": "The elephant has two eyes,",
+      "sub_cn": "大象有两只眼睛，",
+      "scene": "Close-up at the waterhole edge in warm golden light: Ellie the baby elephant's face is turned three-quarters toward the LEFT so both of her big round dark eyes with bright white highlights sit in the centre of the frame, fine grey wrinkles around them and her huge floppy ear behind, her long trunk curving down out of the lower frame. Blurred dark water with reeds on the LEFT side of the frame, warm sunlit dry grass bokeh on the RIGHT side of the frame.",
+      "motion": "Ellie's eyes blink slowly once, then her pupils widen in the warm light as she looks toward the LEFT. Gentle camera follow on the face."
+    },
+    {
+      "id": "shot06",
+      "duration": 2.6,
+      "label": "两只大耳朵张开 / 中近景",
+      "sub_en": "two large ears,",
+      "sub_cn": "两只大耳朵，",
+      "scene": "Medium close-up at the waterhole edge in warm golden light: Ellie the baby elephant's two huge floppy fan-shaped ears fill both sides of the frame, spread wide open with warm sun glowing pink through their thin edges, her small grey head in the centre turned toward the camera and her trunk lifted in a happy curl beside her cheek. Blurred dark water with reeds lies on the LEFT side of the frame, warm sunlit dry grass and acacia shade on the RIGHT side of the frame.",
+      "motion": "Both huge ears swing forward, then flap outward once with the sun glowing pink through their thin edges, and settle wide open. Gentle camera follow on the head."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.6,
+      "label": "一个长鼻子卷动 / 近景",
+      "sub_en": "one long nose,",
+      "sub_cn": "一个长鼻子，",
+      "scene": "Close-up at the waterhole edge in warm golden light: Ellie the baby elephant's long trunk fills the centre of the frame, reaching down from her head with the tip rolling and unrolling like a soft grey rope, two small round nostrils at the very tip and fine wrinkles along its length, her chubby body in profile FACING LEFT behind it. Blurred dark water with reeds on the LEFT side of the frame, sunlit dry grass bokeh and acacia shade on the RIGHT side of the frame.",
+      "motion": "Ellie's trunk unrolls downward, then curls up and rolls inward at the tip twice, and stops. Gentle camera follow on the trunk."
+    },
+    {
+      "id": "shot08",
+      "duration": 2.6,
+      "label": "两根小象牙 / 头部中近景",
+      "sub_en": "two tusks",
+      "sub_cn": "两根象牙",
+      "scene": "Medium close-up at the waterhole edge in warm golden light: Ellie the baby elephant's head fills the centre of the frame in profile with her body FACING LEFT, her long trunk lifted clear of her mouth, her two tiny white tusks just poking out beside her lips and catching the light, her huge floppy ear relaxed behind her head. Blurred dark water with reeds on the LEFT side of the frame, warm sunlit dry grass on the RIGHT side of the frame.",
+      "motion": "Ellie lifts her trunk out of the way, then turns her head a little so the two tiny tusks catch the light, and holds the pose. Gentle camera follow on the head."
+    },
+    {
+      "id": "shot09",
+      "duration": 2.6,
+      "label": "一条小尾巴 / 侧后方中近景",
+      "sub_en": "and one long tail.",
+      "sub_cn": "和一条长尾巴。",
+      "scene": "Medium close-up from a three-quarter rear angle at the waterhole edge in warm golden light: Ellie the baby elephant's round grey rump and her thin little tail with its tuft fill the centre of the frame, the tail swinging out to one side, her four short sturdy legs planted on the muddy bank and her huge ear just visible ahead, her chubby body FACING LEFT. Dark water with reeds and lily pads on the LEFT side of the frame, sunlit dry grass and a fallen acacia branch on the RIGHT side of the frame.",
+      "motion": "The thin tail swings out to one side, flicks twice and settles, water rings spreading around her hind feet. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot10",
+      "duration": 2.8,
+      "label": "灰色皮肤全身 / 中景",
+      "sub_en": "Elephants are grey.",
+      "sub_cn": "大象是灰色的。",
+      "scene": "Medium shot at the waterhole edge in warm golden light: Ellie the baby elephant stands on the sunlit bank with her whole chubby body in view, her dusty grey wrinkled skin glowing in the warm light, her long trunk resting on the ground and her huge fan-shaped ears spread wide. The dark water with reeds and lily pads on the LEFT side of the frame, dry golden grass and the flat-topped acacia tree on the RIGHT side of the frame.",
+      "motion": "Ellie stands still on the bank, then turns her head slowly toward the camera as her ears spread wide so the warm light plays on her dusty grey skin. Dust motes drift. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot11",
+      "duration": 3.2,
+      "label": "卷青草吃 / 中景",
+      "sub_en": "Elephants like to eat grass, leaves,",
+      "sub_cn": "大象喜欢吃草、树叶，",
+      "scene": "Medium shot on the savanna grass in warm golden light: Ellie the baby elephant stands with her head lowered, her long trunk curled around a tuft of green grass and lifting it toward her mouth, a few blades already sticking out of the side of her lips, her huge ears relaxed and her chubby body FACING LEFT. The waterhole with reeds glinting on the LEFT side of the frame, dry golden grass and the flat-topped acacia tree on the RIGHT side of the frame.",
+      "motion": "Ellie curls her trunk around a tuft of green grass and pulls it up to her mouth, then chews with a few blades sticking out of her lips. Dry grass sways. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot12",
+      "duration": 3.0,
+      "label": "树叶果子与花 / 近景",
+      "sub_en": "fruits and flowers.",
+      "sub_cn": "水果和花朵。",
+      "scene": "Close-up on the savanna grass in warm golden light: Ellie the baby elephant's head fills the centre of the frame with her body angled toward the LEFT, her long trunk lifted with a bunch of green leaves and one round red fruit held at the tip, juice shining on her lips and a small pink flower resting beside them, her huge ear relaxed behind. A leafy green bush with a low clump of pink flowers on the LEFT side of the frame, dry golden grass on the RIGHT side of the frame.",
+      "motion": "Ellie's trunk lifts a bunch of green leaves and one round red fruit to her mouth, then she picks up a small pink flower and holds it at her trunk tip. Gentle camera follow on the head."
+    },
+    {
+      "id": "shot13",
+      "duration": 2.6,
+      "label": "闻小花（无字幕）/ 近景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up on the savanna grass in warm golden light: Ellie the baby elephant holds one small pink flower at the very tip of her trunk right in front of her eye, sniffing it, her huge floppy ear relaxed behind her head and her chubby body angled toward the LEFT. A low clump of pink flowers with green leaves on the LEFT side of the frame, dry golden grass and acacia shade on the RIGHT side of the frame.",
+      "motion": "Ellie holds the small pink flower at her trunk tip and sniffs it, her eyes half closing with pleasure, then she lets the flower drift down. Gentle camera follow on the head."
+    },
+    {
+      "id": "shot14",
+      "duration": 3.0,
+      "label": "象鼻伸进水里舀水 / 近景",
+      "sub_en": "The elephant has a long nose, we call it trunk.",
+      "sub_cn": "大象有一个长鼻子，我们称之为象鼻。",
+      "scene": "Close-up at the waterhole in warm golden light: Ellie the baby elephant's long trunk reaches down and dips into the dark water, the tip curling to scoop up a mouthful with ripples spreading outward, her chubby grey body in profile FACING LEFT behind it and her huge ear relaxed. Dark water with reeds and lily pads on the LEFT side of the frame, the sunlit muddy bank with dry grass on the RIGHT side of the frame.",
+      "motion": "Ellie's trunk dips into the water, curls to scoop up a mouthful, then lifts the dripping tip toward her mouth and holds it there. Ripples spread outward. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot15",
+      "duration": 2.8,
+      "label": "两只大耳朵全开 / 中景",
+      "sub_en": "Elephants have large ears.",
+      "sub_cn": "大象有大耳朵。",
+      "scene": "Medium shot at the waterhole edge in warm golden light: Ellie the baby elephant stands facing the camera with her two huge fan-shaped ears spread as wide as they go and warm sun glowing through their thin edges, her long trunk lifted between them and her chubby body angled toward the LEFT. Dark water with reeds and lily pads on the LEFT side of the frame, dry golden grass and the flat-topped acacia tree on the RIGHT side of the frame.",
+      "motion": "Ellie spreads both huge ears as wide as they go and gives them one slow swing, then holds them open. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot16",
+      "duration": 3.0,
+      "label": "扇耳朵降温 / 中近景",
+      "sub_en": "They keep cool by flapping them.",
+      "sub_cn": "它们通过扇动耳朵来保持凉爽。",
+      "scene": "Medium close-up at the waterhole edge in warm golden light: Ellie the baby elephant's head and shoulders fill the frame as her two huge floppy ears flap back and forth fast, small puffs of dust and a few water droplets flying out from their edges, her long trunk curled up out of the way and her chubby body angled toward the LEFT. Dark water with lily pads on the LEFT side of the frame, sunlit dry grass and acacia shade on the RIGHT side of the frame.",
+      "motion": "Ellie flaps both huge ears back and forth quickly with small puffs of dust and a few droplets flying from the edges, then she slows the flapping to a stop. Gentle camera follow on the head."
+    },
+    {
+      "id": "shot17",
+      "duration": 2.6,
+      "label": "吸水喷水（无字幕）/ 中景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot at the waterhole in warm golden light: Ellie the baby elephant stands knee-deep in the dark water with her long trunk lifted high, spraying a fine arc of water over her own back, droplets sparkling in the sun, her huge ears relaxed and her chubby body FACING LEFT. Dark water with reeds and lily pads on the LEFT side of the frame, the sunlit muddy bank with dry grass on the RIGHT side of the frame.",
+      "motion": "Ellie wades in knee-deep, lifts her trunk and sprays a fine arc of water over her back, then shakes her head once so droplets fly. Water rings spread. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot18",
+      "duration": 3.0,
+      "label": "小跑过来的小象 / 中景",
+      "sub_en": "Look at the baby elephants, we call them calves.",
+      "sub_cn": "看那些小象，我们称之为幼崽。",
+      "scene": "Medium shot on the savanna grass in warm golden light: Ellie the baby elephant trots toward the camera with her little trunk swinging and her huge ears bouncing, one front foot lifted mid-step and small puffs of dust rising behind her, the waterhole with reeds glinting behind her on the LEFT side of the frame, dry golden grass and the flat-topped acacia tree on the RIGHT side of the frame.",
+      "motion": "Ellie trots a few steps toward the camera with her trunk swinging and her ears bouncing, then she stops, looks up and tilts her head. Dust rises from her feet. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot19",
+      "duration": 2.8,
+      "label": "水中原地转身（唯一反向）/ 中景跟随",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot at the waterhole in warm golden light: Ellie the baby elephant pivots in place in the shallow water, her chubby body swinging round from the LEFT to FACE RIGHT toward the sunlit muddy bank, the turn caught mid-way with her thin tail swinging outward and water rings and droplets spreading around her legs, her huge ears lifted. Dark water with reeds and lily pads on the LEFT side of the frame, the sunlit muddy bank with dry grass and a fallen acacia branch on the RIGHT side of the frame.",
+      "motion": "Ellie pivots in place in the shallow water, her body swinging round from facing LEFT to facing RIGHT with water rings and droplets spreading around her legs, then she takes two slow steps toward the bank. Gentle camera follow."
+    },
+    {
+      "id": "shot20",
+      "duration": 3.4,
+      "label": "陆地上最大的动物 / 大远景缓拉",
+      "sub_en": "Elephants are the biggest animals on the land.",
+      "sub_cn": "大象是陆地上最大的动物。",
+      "scene": "Wide landscape shot on the open savanna in warm golden light: Ellie the baby elephant stands small in the centre of the frame on the dry golden grassland, dwarfed by the wide landscape around her, her chubby body FACING RIGHT and her head and trunk raised. The dark waterhole with reeds and lily pads glinting on the LEFT side of the frame, the flat-topped acacia tree, a line of low bushes and the distant blue hills on the RIGHT side of the frame, long shadows stretching across the grass.",
+      "motion": "Ellie stands still in the wide landscape, raises her head and trunk slowly and looks out over the plain, then holds the proud pose. Long shadows stretch and the grass sways in the warm wind. Very slow smooth camera pull-back."
+    }
+  ]
+}

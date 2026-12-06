@@ -1,0 +1,202 @@
+{
+  "title": "小母鸡的午后 / Penny's Afternoon",
+  "page": "page007",
+  "source_poster": "pages/page007/page007.png",
+  "script": "pages/page007/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片锁定：画面左侧恒为院子草地深处（食盆 / 谷粒与虫子 / 草窝 / 远处夕阳），画面右侧恒为木栅栏与红顶鸡舍（家）。Penny 全片面朝左、向左移动，无任何向左之外的运动方向。唯一例外镜：S02 —— 结尾 Penny 转头回看镜头（头转向右后方），已在 S02 的 motion 里用「转头回看」明确交代，S03 起立即恢复朝左，此后全片不再有反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm golden afternoon sunlight over a farmyard, soft volumetric sunbeams with floating dust motes, gentle rim light on the feathers.",
+  "character": "Penny, a plump mother hen: brown-and-white speckled feathers, a bright red comb and a small red wattle, a short pointed orange beak, round dark eyes, a small fanned tail, and two orange legs each with three toes. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.0,
+      "label": "农家院子开场 / 大远景缓推",
+      "sub_en": "Today, let's talk about the chicken.",
+      "sub_cn": "今天，让我们聊一聊鸡。",
+      "scene": "Sunny farmyard in warm golden afternoon light: bright green grass with tiny yellow wildflowers stretches away to the far LEFT of the frame, a low wooden fence and a small red-roofed wooden chicken coop stand on the RIGHT side of the frame. Penny the hen stands in the open doorway of the coop on the right-centre of the frame, one orange foot lifted just over the wooden threshold, her whole plump body turned to the LEFT, head up. Wide establishing shot, eye level, deep depth of field, warm sunbeams and floating dust motes.",
+      "motion": "Penny steps down from the coop threshold onto the grass, takes two slow steps forward to the left, then stops and stands still with her head lifted. Only Penny moves; the grass and fence stay still. Slow gentle camera push-in."
+    },
+    {
+      "id": "shot02",
+      "duration": 3.0,
+      "label": "出场站定 / 中景平视",
+      "sub_en": "This is a girl chicken; we call it hen.",
+      "sub_cn": "这是一只雌性的鸡，我们叫它母鸡。",
+      "scene": "Sunny farmyard: bright green grass with tiny yellow wildflowers on the LEFT side of the frame, the low wooden fence and the small red-roofed chicken coop on the RIGHT side of the frame. Penny stands on the grass in the centre of the frame, plump body in side profile turned to the LEFT, head turned back towards the camera, round dark eyes looking straight at the lens, bright red comb glowing in the sunlight, orange feet planted. Medium shot, eye level.",
+      "motion": "Penny walks two steps to the left, plants her orange feet, then turns her head back towards the camera and holds the look, her speckled tail feathers settling with one small bounce."
+    },
+    {
+      "id": "shot03",
+      "duration": 2.8,
+      "label": "咯咯叫 / 头部特写",
+      "sub_en": "The hen says cluck cluck.",
+      "sub_cn": "母鸡说咯咯。",
+      "scene": "Tight close-up of Penny's head and neck filling the centre of the frame, body turned to the LEFT, short pointed orange beak wide open mid-cluck, bright red comb and small red wattle lifted, round dark eyes bright, brown-and-white speckled feathers catching the sun. Green farmyard grass out of focus on the LEFT of the frame, blurred wooden fence on the RIGHT. Shallow depth of field, eye level.",
+      "motion": "Penny opens her short pointed orange beak and clucks three times, her throat feathers puffing with each cluck, then she closes her beak and blinks once."
+    },
+    {
+      "id": "shot04",
+      "duration": 2.43,
+      "label": "红鸡冠 / 头顶微距",
+      "sub_en": "The rooster has one red comb,",
+      "sub_cn": "公鸡有一个红色鸡冠、",
+      "scene": "Extreme close-up of the top of Penny's head: the bright red comb with its soft rounded points fills the upper-centre of the frame, glossy with a strong warm highlight, brown-and-white speckled head feathers below it. Green farmyard grass out of focus on the LEFT of the frame, blurred wooden fence on the RIGHT. Shallow depth of field, slightly low eye level.",
+      "motion": "Penny dips her head down and lifts it again, so the red comb wobbles softly twice and settles upright. Only the head and comb move."
+    },
+    {
+      "id": "shot05",
+      "duration": 2.4,
+      "label": "红垂肉 / 下颌微距",
+      "sub_en": "one red wattle,",
+      "sub_cn": "一个红色垂肉、",
+      "scene": "Close-up of the lower half of Penny's head: the small bright red wattle hangs under her chin in the centre of the frame, glossy with a warm highlight, the short pointed orange beak just above it, brown-and-white speckled neck feathers around it. Green farmyard grass blurred on the LEFT of the frame, blurred wooden fence on the RIGHT. Shallow depth of field, eye level.",
+      "motion": "Penny turns her head slightly to the left and clucks once, so the small red wattle swings softly and settles. Only the head and wattle move."
+    },
+    {
+      "id": "shot06",
+      "duration": 2.4,
+      "label": "尖嘴 / 喙部微距",
+      "sub_en": "one sharp beak,",
+      "sub_cn": "一个尖尖的嘴、",
+      "scene": "Macro close-up of Penny's short pointed orange beak in the centre of the frame, the beak tip sharp and glossy, the upper and lower halves just touching, a few golden grains lying on the green grass just below and to the LEFT of the beak, brown-and-white speckled face feathers around it, blurred wooden fence on the RIGHT of the frame. Very shallow depth of field, eye level.",
+      "motion": "Penny opens her beak, jabs it down at the grass to the left and closes it on nothing, then lifts her head with the beak shut."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.4,
+      "label": "翅膀 / 中近景侧身",
+      "sub_en": "two wings,",
+      "sub_cn": "两个翅膀、",
+      "scene": "Medium close-up of Penny's body in side profile turned to the LEFT: her two brown-and-white speckled wings are lifted a little away from her sides and held half open in the centre of the frame, the wing nearest the camera showing layered feathers with a glossy edge highlight, her orange legs planted on the green grass below. Green farmyard grass on the LEFT of the frame, blurred wooden fence on the RIGHT. Eye level.",
+      "motion": "Penny lifts both wings out from her body, flaps them twice with a small puff of dust, then folds them back flat against her sides."
+    },
+    {
+      "id": "shot08",
+      "duration": 2.4,
+      "label": "两条腿 / 低机位近景",
+      "sub_en": "two legs",
+      "sub_cn": "两个腿",
+      "scene": "Low-angle close-up at grass level: Penny's two orange legs with three toes each are planted firmly on the green grass in the centre of the frame, the nearest leg large in the foreground with glossy scale texture, her plump speckled body above, green grass and wildflowers stretching to the LEFT of the frame, blurred chicken coop on the RIGHT. Low camera, shallow depth of field.",
+      "motion": "Penny lifts her right foot, takes one deliberate step to the left, plants it and shifts her weight onto it. Only the legs and body move."
+    },
+    {
+      "id": "shot09",
+      "duration": 2.4,
+      "label": "小扇尾 / 侧后方中景",
+      "sub_en": "and one big tail.",
+      "sub_cn": "和一个大尾巴。",
+      "scene": "Medium shot from behind and to the side of Penny: her small fanned tail of brown-and-white speckled feathers is raised in the centre-right of the frame, the feathers spread in a neat half-fan with a warm rim light on their edges, her body turned to the LEFT away from the camera, green grass on the LEFT of the frame, blurred wooden fence on the RIGHT. Eye level, shallow depth of field.",
+      "motion": "Penny lifts her small fanned tail a little higher, gives it two quick flicks, then lets it settle down again. Only the tail and hindquarters move."
+    },
+    {
+      "id": "shot10",
+      "duration": 2.99,
+      "label": "挺胸抬头 / 中景平视",
+      "sub_en": "This is a boy chicken; we call it rooster.",
+      "sub_cn": "这是一只雄性的鸡，我们叫它公鸡。",
+      "scene": "Medium shot: Penny stands on the green grass in the centre of the frame, chest puffed out and body upright, her neck stretched up tall and her red comb and wattle catching the light, whole body turned to the LEFT, orange feet planted wide. The grassy farmyard stretches to the LEFT of the frame, the low wooden fence and the red-roofed coop are on the RIGHT. Eye level, warm golden backlight.",
+      "motion": "Penny pushes her chest out, stretches her neck up as tall as she can and holds the proud pose for a moment, then settles back down onto her feet."
+    },
+    {
+      "id": "shot11",
+      "duration": 2.91,
+      "label": "大声叫 / 头颈特写",
+      "sub_en": "The rooster says cock-a-doodle-doo.",
+      "sub_cn": "公鸡说喔喔喔。",
+      "scene": "Close-up of Penny's head and neck in the centre of the frame, her head lifted high and her short pointed orange beak wide open in the middle of a loud call, the bright red comb standing up and the small red wattle swinging, round dark eyes bright, brown-and-white speckled neck feathers stretched. Green farmyard grass blurred on the LEFT of the frame, blurred wooden fence on the RIGHT. Eye level, warm golden sunlight behind her.",
+      "motion": "Penny lifts her head up, opens her beak wide and lets out a long loud call, her throat feathers puffing out with the sound, then lowers her head and closes her beak."
+    },
+    {
+      "id": "shot12",
+      "duration": 4.51,
+      "label": "小鸡冠 / 头顶微距",
+      "sub_en": "The hen has a small comb, and the rooster has a big one.",
+      "sub_cn": "母鸡有一个小小的鸡冠，公鸡有一个大大的鸡冠。",
+      "scene": "Extreme close-up of Penny's head from the side: the small rounded red comb on top of her head sits in the centre of the frame with a bright glossy highlight and reads clearly as a modest, small comb against her rounded head, brown-and-white speckled head feathers around it, short pointed orange beak below. Green farmyard grass out of focus on the LEFT of the frame, blurred wooden fence on the RIGHT. Shallow depth of field, eye level.",
+      "motion": "Penny tilts her head to one side and then to the other, showing the small comb from two angles, then straightens her head and blinks. Only the head moves."
+    },
+    {
+      "id": "shot13",
+      "duration": 2.9,
+      "label": "小尾巴 / 侧面中景",
+      "sub_en": "The rooster's tail is bigger than the hen's.",
+      "sub_cn": "公鸡的尾巴比母鸡的更大。",
+      "scene": "Medium shot from the side: Penny stands on the green grass turned to the LEFT, her small fanned tail held low and modest at the right side of her body, brown-and-white speckled feathers neatly layered, her orange feet planted. A single tall thin wooden fence post stands far on the RIGHT of the frame, green grass and wildflowers stretch to the LEFT. Eye level, warm side light.",
+      "motion": "Penny raises her small tail a little and fans it open, then folds it back down and tilts her head down at it. Only the tail and head move."
+    },
+    {
+      "id": "shot14",
+      "duration": 2.6,
+      "label": "啄谷粒 / 喙部微距",
+      "sub_en": "Their beaks are very sharp.",
+      "sub_cn": "它们的嘴特别锋利。",
+      "scene": "Macro close-up: Penny's short pointed orange beak is pressed down onto a small smooth grey stone in the centre of the frame, a single golden grain cracking against the stone right at the beak tip, brown-and-white speckled face feathers around the beak, green farmyard grass on the LEFT of the frame, blurred wooden fence on the RIGHT. Very shallow depth of field, eye level.",
+      "motion": "Penny hammers her sharp beak down onto the grain on the stone three times until the grain splits, then lifts her head and swallows."
+    },
+    {
+      "id": "shot15",
+      "duration": 3.0,
+      "label": "吃谷粒、草和虫子 / 贴地中近景",
+      "sub_en": "They eat grains, grass and worms.",
+      "sub_cn": "它们吃谷粒、草和虫子。",
+      "scene": "Medium close-up at grass level: Penny stands on the green grass turned to the LEFT in the centre of the frame, head lowered with her beak among a small heap of golden grains, a few blades of green grass and one small pink worm lying on the grass just to the LEFT of her beak, orange feet planted. The grassy farmyard and the tin food dish are on the LEFT of the frame, the low wooden fence is on the RIGHT. Eye level, warm golden light.",
+      "motion": "Penny pecks up three grains one after another, nips one blade of grass, then snaps up the small pink worm and lifts her head with her beak shut."
+    },
+    {
+      "id": "shot16",
+      "duration": 2.6,
+      "label": "刨土找食 / 低机位近景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Low ground-level shot: Penny stands on the green grass turned to the LEFT in the centre of the frame, one orange foot lifted and raked back through a small patch of loose brown soil that she has scratched open just to the LEFT of her feet, tiny clods of soil and dust flying, her plump speckled body above, head tilted down watching the soil. Green farmyard grass on the LEFT of the frame, blurred wooden fence on the RIGHT. Low camera, shallow depth of field.",
+      "motion": "Penny scratches the loose soil twice with her right foot, sending small clods of earth flying, then freezes with her head down and stares at the freshly scratched patch."
+    },
+    {
+      "id": "shot17",
+      "duration": 2.73,
+      "label": "叼住虫子 / 贴地微距",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Tight close-up at grass level: Penny's head is down at the freshly scratched brown soil in the centre of the frame, her short pointed orange beak clamped shut around a small pink worm that hangs half out of her beak, round dark eyes bright and focused, speckled face feathers dusted with a little soil, green farmyard grass on the LEFT of the frame, blurred wooden fence on the RIGHT. Low camera, very shallow depth of field.",
+      "motion": "Penny snaps her beak shut on the worm, lifts her head up, tips it back and swallows the worm in one go, then shakes a little soil off her beak."
+    },
+    {
+      "id": "shot18",
+      "duration": 3.57,
+      "label": "草窝与一颗蛋 / 中景平视",
+      "sub_en": "Look, this is a baby chicken; we call it chick.",
+      "sub_cn": "看，这是一只小鸡宝宝；我们称之为雏鸡。",
+      "scene": "Medium shot: a round straw nest with a soft hollow centre sits on the green grass on the LEFT side of the frame in the middle distance, holding one small smooth white egg; Penny stands on the grass in the centre of the frame turned towards the nest on her LEFT, head lowered and tilted, round dark eyes looking down into the empty side of the nest. The low wooden fence and the red-roofed coop are on the RIGHT side of the frame. Eye level, warm golden light.",
+      "motion": "Penny walks two steps to the left towards the straw nest, stops beside it and lowers her head right down to look into the nest, then lifts her head and clucks softly once."
+    },
+    {
+      "id": "shot19",
+      "duration": 2.73,
+      "label": "卧进草窝 / 中景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot: the round straw nest with its hollow centre sits on the green grass on the LEFT side of the frame, the single small white egg pushed gently to one side of the hollow; Penny is settling down into the nest with her plump speckled body lowered over the straw, orange feet tucked under her, body turned to the LEFT, head up. The low wooden fence and the red-roofed coop are on the RIGHT of the frame. Eye level, warm golden light.",
+      "motion": "Penny steps into the straw nest, shuffles her body down onto the straw and settles, tucking her orange feet under her, then fluffs her speckled feathers once and sits still."
+    },
+    {
+      "id": "shot20",
+      "duration": 2.73,
+      "label": "望向远处夕阳 / 中远景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium-wide shot: Penny sits in the round straw nest on the LEFT side of the frame in the middle distance, body turned to the LEFT, head lifted and looking away towards the far end of the farmyard, her red comb catching the low golden sun, warm sunbeams and long shadows across the green grass. The low wooden fence and the red-roofed coop are on the RIGHT side of the frame. Eye level, golden hour.",
+      "motion": "Penny lifts her head and gazes towards the far grass on the left, blinks slowly twice, then settles her head down a little with a soft contented cluck."
+    },
+    {
+      "id": "shot21",
+      "duration": 2.73,
+      "label": "夕阳里安静下来 / 大远景缓慢拉远",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Wide golden-hour shot of the whole farmyard: the round straw nest with Penny sitting in it is on the LEFT side of the frame in the middle distance, green grass and tiny yellow wildflowers all around, the low wooden fence and the small red-roofed chicken coop on the RIGHT side of the frame, long warm shadows and drifting dust motes in the air. Penny sits still in the nest turned to the LEFT, eyes half closed and content. Eye level, deep depth of field, slow pull-back.",
+      "motion": "Penny closes her eyes to narrow contented slits and tucks her beak down into her chest feathers, breathing slowly. The camera pulls back slowly to reveal the whole farmyard. No other movement."
+    }
+  ]
+}

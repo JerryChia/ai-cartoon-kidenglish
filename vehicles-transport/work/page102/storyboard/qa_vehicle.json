@@ -1,0 +1,18 @@
+{
+ "subject": "helicopter",
+ "sampled": [
+  "shot01",
+  "shot04",
+  "shot07",
+  "shot09",
+  "shot12",
+  "shot15",
+  "shot18"
+ ],
+ "same_vehicle": true,
+ "score": 9,
+ "issues": [
+  "图1中直升机下方悬挂的吊桶颜色为黄色，而图2、图3、图5中为橙色/红色，存在道具颜色不一致的情况。"
+ ],
+ "ok": true
+}

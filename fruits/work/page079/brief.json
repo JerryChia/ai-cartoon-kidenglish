@@ -1,0 +1,190 @@
+{
+  "title": "杨桃 / Star Fruit",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "star-fruit orchard and growing plants on LEFT; outdoor preparation table on RIGHT; child stays RIGHT and faces LEFT.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural sunlight, natural child-friendly colors, cinematic 16:9 frame. No text, no subtitles, no watermark.",
+  "character": "Exactly one recurring child from the reference image: about six years old, short dark brown bob haircut, round brown eyes, light yellow short-sleeve shirt, blue denim overalls, red canvas shoes. Consistent face, clothing and proportions. Fruit is realistic and never anthropomorphic.",
+  "shots": [
+    {
+      "id": "shot01",
+      "label": "开场",
+      "sub_en": "Today, let's talk about the star fruit.",
+      "sub_cn": "今天，让我们来谈谈杨桃。",
+      "scene": "Wide shot in the SAME star-fruit orchard: yellow-green star fruit hanging on tree branches. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 3.04
+    },
+    {
+      "id": "shot02",
+      "label": "出场",
+      "sub_en": "This is a star fruit.",
+      "sub_cn": "这是一个杨桃。",
+      "scene": "Close-up in the SAME star-fruit orchard: one whole five-ridged star fruit on branch. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot03",
+      "label": "横着切开",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up in the SAME star-fruit orchard at the same outdoor wooden table: star fruit already cut crosswise by adult, no knife. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 2.0
+    },
+    {
+      "id": "shot04",
+      "label": "像星星",
+      "sub_en": "The star fruit looks like a star when you cut it across.",
+      "sub_cn": "当你把杨桃横着切开时，它看起来像一颗星星。",
+      "scene": "Macro shot in the SAME star-fruit orchard at the same outdoor wooden table: star-shaped cross-section of star fruit on table. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 5.11
+    },
+    {
+      "id": "shot05",
+      "label": "为什么叫star fruit",
+      "sub_en": "That's why it's called the star fruit.",
+      "sub_cn": "这就是它被称为杨桃（星果）的原因。",
+      "scene": "Close-up in the SAME star-fruit orchard: five-pointed star-fruit slices beside whole fruit. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot06",
+      "label": "黄绿颜色",
+      "sub_en": "The color of the star fruit is usually yellow or green.",
+      "sub_cn": "杨桃的颜色通常是黄色或绿色。",
+      "scene": "Macro shot in the SAME star-fruit orchard: yellow-green ripe star fruit on the table. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 5.06
+    },
+    {
+      "id": "shot07",
+      "label": "光滑有光泽",
+      "sub_en": "It has a smooth and shiny skin.",
+      "sub_cn": "它有光滑且有光泽的表皮。",
+      "scene": "Macro shot in the SAME star-fruit orchard at the same outdoor wooden table: macro of smooth glossy star-fruit skin. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot08",
+      "label": "茎stem",
+      "sub_en": "stem",
+      "sub_cn": "茎",
+      "scene": "Close-up in the SAME star-fruit orchard at the same outdoor wooden table: close-up of short star-fruit stem. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot09",
+      "label": "皮skin",
+      "sub_en": "skin",
+      "sub_cn": "皮",
+      "scene": "Macro shot in the SAME star-fruit orchard at the same outdoor wooden table: macro of thin edible star-fruit skin. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot10",
+      "label": "摘杨桃",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Macro shot in the SAME star-fruit orchard at the same outdoor wooden table: harvested star fruit in a basket beneath tree. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 2.0
+    },
+    {
+      "id": "shot11",
+      "label": "咬一口",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up in the SAME star-fruit orchard at the same outdoor wooden table: prepared washed star-fruit slice on a plate. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 2.0
+    },
+    {
+      "id": "shot12",
+      "label": "多汁又甜",
+      "sub_en": "Take a bite; it can be juicy and sweet.",
+      "sub_cn": "咬一口，它可能多汁又甜。",
+      "scene": "Medium shot in the SAME star-fruit orchard at the same outdoor wooden table: child tasting one prepared star-fruit slice. Exactly one recurring child from the reference, on RIGHT facing LEFT; no other people or animals.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": true,
+      "duration": 4.0
+    },
+    {
+      "id": "shot13",
+      "label": "可能有点酸",
+      "sub_en": "Maybe a little sour too.",
+      "sub_cn": "可能也有点酸。",
+      "scene": "Medium shot in the SAME star-fruit orchard at the same outdoor wooden table: child smiling at its sweet-tart flavor. Exactly one recurring child from the reference, on RIGHT facing LEFT; no other people or animals.",
+      "motion": "Gentle slow push-in on the same child tasting a slice of star fruit, her eyes brightening at the sweet-and-sour taste. She stays in place; finish on a clear smiling pose.",
+      "guard": true,
+      "duration": 3.0
+    },
+    {
+      "id": "shot14",
+      "label": "果肉flesh",
+      "sub_en": "flesh",
+      "sub_cn": "果肉",
+      "scene": "Close-up in the SAME star-fruit orchard at the same outdoor wooden table: translucent star-fruit flesh in a slice. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot15",
+      "label": "直接吃",
+      "sub_en": "You can eat it fresh just like that.",
+      "sub_cn": "你可以就这样新鲜地吃。",
+      "scene": "Close-up in the SAME star-fruit orchard at the same outdoor wooden table: fresh washed star-fruit slices on plate. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot16",
+      "label": "水果沙拉",
+      "sub_en": "Or put it in a fruit salad.",
+      "sub_cn": "或者把它放进水果沙拉里。",
+      "scene": "Close-up in the SAME star-fruit orchard at the same outdoor wooden table: star-shaped star-fruit slices in a fruit salad. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot17",
+      "label": "小朋友吃",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot in the SAME star-fruit orchard at the same outdoor wooden table: child holding a washed star-shaped slice. Exactly one recurring child from the reference, on RIGHT facing LEFT; no other people or animals.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": true,
+      "duration": 2.0
+    },
+    {
+      "id": "shot18",
+      "label": "温馨结尾",
+      "sub_en": "What shape does a star fruit look like when you cut it?",
+      "sub_cn": "杨桃切开后看起来像什么形状？",
+      "scene": "Wide shot in the SAME star-fruit orchard: sunset star-fruit orchard and child. Exactly one recurring child from the reference, on RIGHT facing LEFT; no other people or animals.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": true,
+      "duration": 5.17
+    }
+  ]
+}

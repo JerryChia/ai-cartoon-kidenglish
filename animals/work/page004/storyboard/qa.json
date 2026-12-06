@@ -1,0 +1,459 @@
+{
+  "brief": "pages/page004/brief.json",
+  "shots": {
+    "shot02": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-15 11:38:23"
+    },
+    "shot04": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-15 11:50:51"
+    },
+    "shot03": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "景深不够浅，背景珊瑚清晰可见，未达到剧本要求的“不可辨认的模糊块”效果。",
+        "画面包含了胸鳍和部分身体，未严格符合“画面中无全身”及“头部填满画面中心”的极特写构图要求。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:38:24"
+    },
+    "shot01": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角体型过大且位于画面中央，不符合剧本要求的“小剪影”及“位于左侧三分之一处”。",
+        "主角朝向错误，剧本要求吻部指向左侧，实际画面中吻部指向右侧。",
+        "背景右侧的珊瑚岩壁和海藻位置偏下，未延伸至画面远端高处。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:38:24"
+    },
+    "shot07": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-15 11:38:24"
+    },
+    "shot05": {
+      "ok": false,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "no",
+      "text": false,
+      "model_issues": [
+        "画面内容严重不符：剧本要求特写鲨鱼后半身且头部完全出画，实际画面展示了鲨鱼全身及头部。",
+        "构图不符：剧本要求头部位于画面左侧之外，实际头部位于画面左侧之内。"
+      ],
+      "hard_issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "soft_issues": [],
+      "issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "checked_at": "2026-10-15 11:50:51",
+      "accepted": true,
+      "accepted_at": "2026-10-15 12:20:35"
+    },
+    "shot06": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角胸鳍未如剧本要求向左右两侧完全张开，而是自然下垂。",
+        "背景右侧的珊瑚岩墙模糊程度不足，且位置过于靠近主体，未达到“远处软模糊”的效果。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:38:25"
+    },
+    "shot08": {
+      "ok": false,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "no",
+      "text": false,
+      "model_issues": [
+        "画面内容为全身像，剧本要求为嘴部特写（Close-up of snout and open mouth），构图严重不符。",
+        "剧本要求背景为右侧模糊的珊瑚岩壁，实际背景为右侧珊瑚礁和左侧水面，场景元素不符。"
+      ],
+      "hard_issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "soft_issues": [],
+      "issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "checked_at": "2026-10-15 11:50:52",
+      "accepted": true,
+      "accepted_at": "2026-10-15 12:20:35"
+    },
+    "shot09": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角应为侧面全身像，实际为3/4侧身且体型偏大，未体现剧本要求的渺小感。",
+        "背景右侧岩壁高度不足，未形成剧本要求的“tall wall”压迫感。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:38:26"
+    },
+    "shot10": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角朝向为正面（front），与剧本要求的侧身（side view）不符。",
+        "背景珊瑚岩壁位于画面右侧，与剧本要求的左侧（LEFT side）相反。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:38:26"
+    },
+    "shot11": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角朝向为左前侧（能看到双眼），而非剧本要求的侧面（snout pointing LEFT）。",
+        "背景缺少剧本要求的右侧深色珊瑚岩壁（dark coral rock wall）。",
+        "画面缺少剧本要求的右下侧冷色水层和冷光闪烁效果。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:38:26"
+    },
+    "shot12": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角姿态为游动而非剧本要求的极速冲刺流线型（胸鳍未紧贴身体，身体未完全拉直）。",
+        "画面缺少剧本要求的右侧深色珊瑚岩壁。",
+        "缺少剧本要求的尾部气泡和运动模糊效果。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:38:27"
+    },
+    "shot13": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角位于画面左侧，与剧本要求的“位于画面中央”不符。",
+        "背景右侧的珊瑚岩壁清晰可见，与剧本要求的“远处模糊”不符。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:50:51"
+    },
+    "shot14": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角嘴巴张开呈大笑状，未按要求做出打哈欠的动作。",
+        "主角双眼状态为一只睁开一只闭眼（眨眼），未按要求双眼半闭。",
+        "背景右侧珊瑚礁清晰可见，未按要求呈现为远处的柔和模糊效果。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:38:28"
+    },
+    "shot17": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-15 11:38:28"
+    },
+    "shot16": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角身体朝向右侧，剧本要求朝向左侧。",
+        "主角嘴巴张开幅度不足，未呈现剧本要求的“大张嘴露出多排牙齿”的状态。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:38:28"
+    },
+    "shot15": {
+      "ok": false,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "no",
+      "text": false,
+      "model_issues": [
+        "画面内容严重不符：剧本要求为嘴部特写（EXTREME MACRO CLOSE-UP），但图 2 为包含头部和胸鳍的中近景。",
+        "画面内容严重不符：剧本明确要求“no eyes in frame”（画面内无眼睛），但图 2 中清晰可见双眼。",
+        "画面内容严重不符：剧本要求“no full body”（无全身），但图 2 展示了角色的头部、胸鳍及部分躯干，超出了特写范围。"
+      ],
+      "hard_issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "soft_issues": [],
+      "issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "checked_at": "2026-10-15 11:50:55",
+      "accepted": true,
+      "accepted_at": "2026-10-15 12:20:35"
+    },
+    "shot20": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-15 11:38:29"
+    },
+    "shot18": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角朝向错误：剧本要求侧身（snout pointing LEFT），实际画面为3/4侧脸朝向镜头。",
+        "背景元素缺失：画面右侧缺少剧本要求的深色珊瑚岩壁（dark coral rock wall）。",
+        "动作细节不符：剧本要求嘴巴张开（mouth open），实际画面为露齿微笑，嘴部未呈张开状态。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:38:29"
+    },
+    "shot19": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角朝向为左前侧（3/4 侧脸），而非剧本要求的正侧面（side view）。",
+        "主角眼睛睁大，与剧本要求的“半闭（half closed）”不符。",
+        "主角表情为露齿笑，与剧本要求的“平静（calm）”神态不符。",
+        "主角胸鳍向下伸展，与剧本要求的“向两侧张开（spread wide）”不符。",
+        "背景中右侧岩壁和左侧阳光位置正确，但整体色调偏亮蓝，与剧本要求的“dark coral rock wall”氛围略有出入。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:38:30"
+    }
+  },
+  "summary": {
+    "total": 20,
+    "pass": 17,
+    "fail": 0,
+    "unknown": 0,
+    "failed": [],
+    "unknown_shots": [],
+    "accepted": [
+      "shot05",
+      "shot08",
+      "shot15"
+    ]
+  },
+  "model": "qwen3-5-397b"
+}

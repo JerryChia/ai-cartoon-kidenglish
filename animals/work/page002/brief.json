@@ -1,0 +1,202 @@
+{
+  "title": "小狗狗的快乐一天 / Coco's Happy Day",
+  "page": "page002",
+  "source_poster": "pages/page002/page002.png",
+  "script": "pages/page002/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "室内：落地窗恒在左，狗窝/食盆/木门恒在右；院子：花园深处/小路/泥坑恒在左，家在右；追球与散步段统一朝左运动；S11 唯一一次朝右（回望屋内）用转头交代，S19 唯一一次反向用转身交代。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm golden afternoon sunlight, soft volumetric sunbeams, gentle rim light on the fur.",
+  "character": "Coco, a 3-month-old cream-white Labrador puppy: round chubby face, floppy triangular ears, huge dark round eyes with big white highlights, wet black nose, soft short cream-white fur with a slightly paler belly, four chunky paws, thick tapering tail. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.4,
+      "label": "蜷在狗窝熟睡 / 中远景缓推",
+      "sub_en": "Today, let's talk about the dog.",
+      "sub_cn": "今天，让我们聊一聊狗。",
+      "scene": "Cosy living room interior: warm wooden floorboards, a tall French window with an opened sash and a drifting sheer white curtain on the LEFT side of the frame, a wooden dog bed with a soft cream cushion and a ceramic food bowl on the RIGHT side of the frame. Coco is curled into a tight sleeping ball inside the wooden dog bed on the right-centre of the frame, eyes closed, tail wrapped around its body, breathing softly. Medium-wide eye-level composition, the puppy in the lower-right third.",
+      "motion": "The puppy sleeps curled up in the dog bed, breathing softly with only a tiny rise and fall of the belly and one small ear twitch. Warm sunbeams drift slowly. Very slow smooth camera push-in. No other movement."
+    },
+    {
+      "id": "shot02",
+      "duration": 3.2,
+      "label": "打哈欠伸懒腰 / 近景跟随头部",
+      "sub_en": "Dogs love to sleep for much of the day.",
+      "sub_cn": "狗狗一天中大部分时间都在睡觉。",
+      "scene": "Cosy living room interior, warm golden light pouring in from the tall French window on the LEFT. Close-up of Coco still lying in the wooden dog bed on the RIGHT side of the frame: eyes just opening, mouth stretched wide open in a big yawn, front paws pushed forward in a stretch, ears flopping loosely. Warm sunbeams, soft shallow depth of field, head in the centre-right of the frame.",
+      "motion": "The sleeping puppy slowly opens its eyes, yawns widely with its mouth stretched open, then pushes its front paws forward in a long stretch. Gentle camera follow on the head."
+    },
+    {
+      "id": "shot03",
+      "duration": 2.8,
+      "label": "撑地站起坐好 / 中景平视",
+      "sub_en": "This is a dog.",
+      "sub_cn": "这是一只狗狗。",
+      "scene": "Cosy living room interior, warm wooden floorboards, French window on the LEFT, wooden dog bed and ceramic food bowl on the RIGHT. Medium eye-level shot: Coco has just pushed itself up on its front legs and is settling into a neat sit on the floor in the centre of the frame, front legs straight, looking up towards the camera, ears flopping, tail resting on the floor.",
+      "motion": "The puppy pushes itself up on its front legs, sits down neatly on the floor with straight front legs, then lifts its head and looks up towards the camera. Tail resting on the floor."
+    },
+    {
+      "id": "shot04",
+      "duration": 2.8,
+      "label": "对镜头汪汪叫 / 近景正脸偏左",
+      "sub_en": "The dog says woof woof.",
+      "sub_cn": "狗狗叫起来汪汪。",
+      "scene": "Cosy living room interior with warm sunbeams from the French window on the LEFT. Close-up frontal shot of Coco sitting in the centre of the frame facing the camera with its body turned slightly to the left, mouth wide open mid-bark, eyes bright, ears flopping, tail beginning to wag. Shallow depth of field.",
+      "motion": "The sitting puppy opens its mouth wide and barks once, then closes its mouth and starts wagging its tail happily, with small natural head movement."
+    },
+    {
+      "id": "shot05",
+      "duration": 2.2,
+      "label": "湿黑鼻头微距 / 抽动嗅玻璃",
+      "sub_en": "The dog has one nose,",
+      "sub_cn": "狗狗有一个鼻子，",
+      "scene": "EXTREME MACRO CLOSE-UP with very shallow depth of field: Coco's wet black nose fills the centre of the frame and is huge in scale, nose leather glistening with tiny highlights, one nostril in sharp focus, fine white whiskers crossing the frame, soft cream muzzle fur around the nose, the eyes far above and completely out of focus. Warm sunbeams coming from the LEFT. No full body in frame.",
+      "motion": "The puppy's wet nose twitches twice, then turns slightly towards the window on the left and sniffs. Only the nose and muzzle move, everything else stays still."
+    },
+    {
+      "id": "shot06",
+      "duration": 2.2,
+      "label": "双耳转向窗外 / 中近景侧后方",
+      "sub_en": "two big ears,",
+      "sub_cn": "两只大耳朵，",
+      "scene": "Tight CLOSE-UP of Coco's head and ears filling most of the frame, shot from slightly behind and to the side: the head is turned to the LEFT and both big floppy cream ears are swinging outward to the LEFT, the ear nearest the camera flipped up in mid-swing. On the LEFT third of the frame the tall French window is clearly visible with its white wooden frame, bright glass and a drifting sheer white curtain; the room is on the RIGHT. Warm sunlight through the window makes the ear edges glow translucent. Head and ears only - no full body, no legs, no wide shot.",
+      "motion": "The puppy turns its head further to the left towards the window, both big floppy ears swing outward to the left and settle, then it blinks once. Subtle head movement only."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.2,
+      "label": "全身抖毛蓬开 / 中景平视",
+      "sub_en": "soft fur,",
+      "sub_cn": "软软的毛，",
+      "scene": "Cosy living room interior, French window on the LEFT. Medium eye-level shot: Coco stands in the centre of the frame facing LEFT, body caught mid-shake, cream fur fluffed out, ears flying, tiny fur strands and dust motes sparkling in the sunbeams, front paws planted on the wooden floorboards.",
+      "motion": "The puppy takes half a step back, then shakes its whole body from head to tail so the cream fur fluffs out and flies, then stands still with its paws planted."
+    },
+    {
+      "id": "shot08",
+      "duration": 2.2,
+      "label": "前爪搭上窗台 / 贴地仰拍微距",
+      "sub_en": "four paws,",
+      "sub_cn": "四个爪子，",
+      "scene": "Extreme LOW-ANGLE close-up at the tall French window on the LEFT: the lower half of the frame is the wooden window sill, and Coco's two chunky cream front paws are planted flat on that sill, the nearest paw huge in the foreground with soft pink pads and short claws clearly visible. Behind and above the paws the bright window glass with its white wooden frame and a drifting sheer curtain fills the upper-LEFT of the frame, warm sun flare streaming through. The puppy's blurred chest and chin above. No wide shot, no full body, no legs other than the two front paws.",
+      "motion": "The puppy lifts its left front paw and presses it down onto the wooden window sill, pads settling, then shifts a little weight onto it. Only the front paw and chest move."
+    },
+    {
+      "id": "shot09",
+      "duration": 2.2,
+      "label": "尾巴加速摇成半圆 / 中景侧后方",
+      "sub_en": "and one tail.",
+      "sub_cn": "和一条尾巴。",
+      "scene": "Cosy living room interior, French window on the LEFT. Medium shot from behind-side of Coco standing and facing LEFT towards the window: the thick cream tail sweeps in a wide blurred arc on the RIGHT side of the frame, hindquarters swaying gently, ears flopping. Motion blur on the tail only, everything else sharp.",
+      "motion": "The puppy's thick tail swings slowly side to side, speeds up into a wide happy arc, then lifts high while the hindquarters sway gently. Only the tail and hindquarters move."
+    },
+    {
+      "id": "shot10",
+      "duration": 2.2,
+      "label": "听口令头一偏 / 中近景平视",
+      "sub_en": "They are very smart.",
+      "sub_cn": "狗狗非常聪明。",
+      "scene": "Cosy living room interior, French window on the LEFT. Medium close-up at eye level: Coco sits in the centre of the frame, head tilted to one side as it listens, ears lifted slightly forward while still flopping down, eyes wide, bright and attentive, tail curled on the floor.",
+      "motion": "The puppy tilts its head to one side as if listening, ears lifting slightly forward, eyes widening, then nods once and returns to the attentive pose."
+    },
+    {
+      "id": "shot11",
+      "duration": 3.2,
+      "label": "走到窝边回望屋内 / 中景轻横移",
+      "sub_en": "Many people keep a dog as a pet.",
+      "sub_cn": "很多人把狗作为宠物。",
+      "scene": "Cosy living room interior: warm wooden floorboards, French window on the LEFT, a wooden dog bed with a soft cream cushion, a ceramic food bowl and a wooden door on the RIGHT side of the frame. Medium shot: Coco stands beside the dog bed on the RIGHT half of the frame with its HEAD TURNED TO THE RIGHT, looking back over its shoulder at the dog bed and the food bowl, ears turned to the right, tail relaxed and hanging down. The puppy's muzzle points towards the RIGHT edge of the frame.",
+      "motion": "The puppy takes a couple of steps to the right towards its dog bed, then turns its head to the right and looks back at the bed and the food bowl, ears turning to the right, tail hanging relaxed."
+    },
+    {
+      "id": "shot12",
+      "duration": 2.8,
+      "label": "推门出屋看到球 / 中景跟随右移",
+      "sub_en": "Dogs love to play games.",
+      "sub_cn": "狗狗喜欢玩游戏。",
+      "scene": "Sunny garden seen from inside the house: a wooden door on the RIGHT side of the frame is pushed half open, warm living-room floorboards in the foreground. Coco stands at the doorway with one front paw pushing the door open, body leaning forward, head and eyes locked onto a small red rubber ball lying on the green grass on the LEFT side of the frame. Bright afternoon sun outside.",
+      "motion": "The puppy pushes the wooden door open with its front paw, steps out over the threshold onto the grass, then leans forward with its eyes locked on the red ball on the left."
+    },
+    {
+      "id": "shot13",
+      "duration": 2.6,
+      "label": "四蹄腾空飞奔 / 侧面同速跟拍",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Sunny green garden: bright green grass, a low stone wall and a big leafy tree far in the distance on the LEFT, the house with its wooden door far on the RIGHT. Full-body side view of Coco galloping at full speed towards the LEFT, all four paws off the ground in mid-stride, ears swept back, tail streaming behind, motion blur on the grass. Side tracking shot, low camera.",
+      "motion": "The puppy gallops at full speed towards the left, all four paws leaving the ground in mid-stride, ears swept back and tail streaming behind. Camera tracks alongside at the same speed."
+    },
+    {
+      "id": "shot14",
+      "duration": 2.4,
+      "label": "跳起空中咬住球 / 低机位仰拍",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Sunny green garden with bright grass, the house with its wooden door far on the RIGHT. Low-angle shot looking up: Coco is AIRBORNE and completely off the ground in the centre of the frame, front paws stretched forward and up, mouth wide open about to bite, and a small red rubber ball hangs in mid-air just to the LEFT of its open mouth - the ball is NOT yet in the mouth. Body stretched out in a leap, ears flying, bright sky and sun flare behind.",
+      "motion": "The puppy leaps up off the ground with its front paws stretched forward, opens its mouth wide and catches the red ball in mid-air, then lands on its front paws."
+    },
+    {
+      "id": "shot15",
+      "duration": 3.2,
+      "label": "叼球沿小路小跑 / 侧面平移跟拍",
+      "sub_en": "They love to have a walk every day.",
+      "sub_cn": "它们喜欢每天散步。",
+      "scene": "Sunny green garden with a narrow stone path running from the RIGHT towards the garden depths on the LEFT, low flower bushes along the path, a low stone wall and a big leafy tree far on the LEFT. Full-body side view of Coco trotting towards the LEFT along the path with the small red rubber ball held in its mouth, tail held high and swinging, ears bouncing. Side panning shot at eye level.",
+      "motion": "The puppy turns around with the red ball in its mouth and trots towards the left along the stone path, tail held high and swinging, ears bouncing with each step. Camera pans alongside."
+    },
+    {
+      "id": "shot16",
+      "duration": 3.0,
+      "label": "停下低头嗅地面 / 低机位近景",
+      "sub_en": "They have a good sense of smell.",
+      "sub_cn": "它们嗅觉非常灵敏。",
+      "scene": "Sunny garden, the stone path on the LEFT leading into the garden depths, the house far on the RIGHT. Low ground-level close shot: Coco stands with its head lowered right down to the grass, wet black nose pressed close to the ground and sniffing, both floppy ears pricked forward, eyes looking down at the grass, tail held up. Blades of grass in sharp foreground, shallow depth of field. No ball in the frame.",
+      "motion": "The puppy stops walking, lowers its head right down to the grass and sniffs, nose sweeping left and right, ears pricked forward, then locks onto something on the left."
+    },
+    {
+      "id": "shot17",
+      "duration": 2.4,
+      "label": "看到泥坑压低蓄势 / 侧面低机位",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Sunny garden: a large round patch of dark sticky mud with brown puddles and splashes is clearly visible on the LEFT side of the frame in the middle distance; the house with its wooden door is far on the RIGHT. Low side shot: Coco crouches very low on the grass in the centre of the frame facing LEFT, body tense, eyes wide and locked on the mud pit on the left, hindquarters wiggling, ready to spring. Grass blades in the foreground.",
+      "motion": "The crouching puppy lowers itself even further, wiggles its hindquarters twice to gather power in its back legs, eyes fixed on the mud pit on the left, then springs forward."
+    },
+    {
+      "id": "shot18",
+      "duration": 3.0,
+      "label": "冲进泥坑翻滚 / 中景轻微跟随",
+      "sub_en": "They love to roll in sticky mud.",
+      "sub_cn": "它们喜欢在黏糊糊的泥浆里打滚。",
+      "scene": "Sunny garden: a round patch of dark sticky mud among the green grass on the LEFT side of the frame. Medium shot: Coco is lying on its side in the middle of the mud pit, legs kicking in the air mid-roll, cream fur splattered with brown mud, mouth open happily, ears flopping. Splashes of mud flying, warm afternoon sun.",
+      "motion": "The puppy charges into the mud pit, flops down on its side and rolls over twice with its legs kicking in the air, splashing mud, then pushes itself back up onto its paws."
+    },
+    {
+      "id": "shot19",
+      "duration": 3.0,
+      "label": "甩泥回家吃食 / 中近景室内视角",
+      "sub_en": "They eat meat and plants.",
+      "sub_cn": "它们吃肉类和植物。",
+      "scene": "Cosy living room interior seen from inside: warm wooden floorboards, French window on the LEFT, a ceramic food bowl on the RIGHT of the frame. Medium-close shot: Coco stands on the floor in the centre of the frame, its cream fur still covered in patches of brown mud, body caught mid-shake with muddy water droplets flying off the fur, head lowered towards the ceramic food bowl on the RIGHT which holds pieces of meat and green vegetables. Warm sunbeams.",
+      "motion": "The puppy shakes its whole body hard so muddy water flies off the fur, then walks to the food bowl on the right and lowers its head to eat the meat and vegetables."
+    },
+    {
+      "id": "shot20",
+      "duration": 3.0,
+      "label": "舔嘴趴下蹭地板 / 中景缓推",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Cosy living room interior, warm wooden floorboards, the tall French window on the LEFT with soft sunbeams falling across the floor. Medium eye-level shot: Coco lies flat on the sunlit floorboards in the centre of the frame, head raised and tongue licking its lips, eyes half closed and content, ears relaxed, tail curled beside its body.",
+      "motion": "The puppy lifts its head and licks its lips, eyes half closing contentedly, then lies down flat on the sunlit floorboards and rubs its chin against the floor. Slow gentle camera push-in."
+    },
+    {
+      "id": "shot21",
+      "duration": 3.0,
+      "label": "回窝蜷睡镜头拉远 / 缓慢拉远",
+      "sub_en": "This is a baby dog; we call it puppy.",
+      "sub_cn": "这是一只狗宝宝，我们可以叫它小狗狗。",
+      "scene": "Cosy living room interior seen wide: warm wooden floorboards, the tall French window with a drifting sheer curtain on the LEFT, a wooden dog bed with a soft cream cushion and a ceramic food bowl on the RIGHT side of the frame. Coco is curled into a small sleeping ball inside the dog bed on the RIGHT of the frame, eyes closed, tail wrapped around its body. Late-afternoon golden sunbeams fill the room.",
+      "motion": "The puppy climbs back into its dog bed, curls up into a tight ball and closes its eyes, breathing softly. The camera slowly pulls back to reveal the whole room. No other movement."
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "title": "帝王蝶 Bella · 身体部位 / Bella the Butterfly: Body Parts",
+  "page": "page033",
+  "source_poster": "pages/page033/page033.png",
+  "script": "pages/page033/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片轴线：阳光花园里的花丛与宽叶巢叶（红花 · 白色小雏菊 · 宽叶植物）恒在画面 LEFT，绿草地小径恒在画面 RIGHT。承接 p032 末镜（Bella 停在草地小径旁的白色雏菊上、身体朝右、低头看自己的身体）：S01–S15 全部朝右（出场 → 全身总览 → 逐部位特写：头 → 触角 → 胸部 → 六条腿 → 腹部 → 两对翅膀），其中 S15 为无角色空镜（花瓣与露珠，无朝向）；S16 是全片唯一一次反向，用『在雏菊上原地转身』明确交代，之后朝左面向花丛与宽叶巢叶；S17–S20 承接 S16 的朝左方向（触角前探 → 六条腿站定 → 两对翅膀张开 → 拉远收束，巢叶上的一颗小卵在画面 LEFT），不再反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Bright warm morning sunlight in a sunny garden, warm light glowing through the petals and the broad leaves, glossy highlights along the wings and soft shadows under the flower.",
+  "character": "Bella, a young cartoon monarch butterfly: bright orange wings with bold black veins and a wide black outer margin dotted with small white spots, both wing pairs rounded and soft-edged; a slim black fuzzy thorax and a striped black-and-white abdomen; two thin black antennae with tiny round clubs at the tips; six thin black legs; a small round head with two big friendly dark eyes. No accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.0,
+      "label": "花园晨光出场 · 承接 p032 末镜提问 / 大远景平视缓慢推近",
+      "sub_en": "Let's find out what Bella's body is made of.",
+      "sub_cn": "让我们来看看，Bella 的身体由什么组成。",
+      "scene": "WIDE LANDSCAPE SHOT of a sunny garden in bright morning light: the flower bed with bright red flowers, white daisies and tall broad-leaved plants stands on the LEFT side of the frame, and the green grass path with scattered white daisies runs away on the RIGHT side of the frame. Bella the little monarch butterfly stands on a white daisy beside the grass path in the middle distance on the RIGHT side of the frame with her body FACING RIGHT and her head tipped down over her own orange wings, only a small bright orange shape in the wide green garden. She is the only animal in the frame. Bright warm morning sunlight from the LEFT, long soft shadows and a few drifting petals in the air.",
+      "motion": "Bella lifts her head up off her own body and turns it slowly, her two antennae swinging, while the grass and the daisies sway in the breeze; then she settles and holds still. Very slow camera push-in towards her. No other animal enters the frame at any moment."
+    },
+    {
+      "id": "shot02",
+      "duration": 2.8,
+      "label": "全身总览（站在雏菊上，翅膀合拢） / 中景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT of Bella the little monarch butterfly standing on a white daisy in the centre of the frame with her body FACING RIGHT: her bright orange wings with bold black veins are folded up together above her slim black body, her six thin black legs grip the yellow flower centre, her two thin antennae curve forward, and her head is lifted as she looks down over her own body. The flower bed with the red flowers and the broad green leaves is on the LEFT side of the frame, the green grass path on the RIGHT. Bright warm morning sunlight from the LEFT, soft rim light along the folded wing edges.",
+      "motion": "Bella opens her folded wings a little, fans them once and closes them softly over her back, then holds still. Only Bella moves."
+    },
+    {
+      "id": "shot03",
+      "duration": 2.8,
+      "label": "头部（仅头入画） / 微距极特写",
+      "sub_en": "Head.",
+      "sub_cn": "头。",
+      "scene": "EXTREME MACRO CLOSE-UP of Bella's small round head filling the centre of the frame FACING RIGHT: only the round fuzzy black head with its two big friendly dark eyes and their bright highlights is in frame, no antennae, no body, no wings, no legs, no abdomen. The blurred white daisy petals are on the LEFT side of the frame, the blurred broad green leaf on the RIGHT. Bright warm morning sunlight from the LEFT, strong glossy highlights in the eyes, very shallow depth of field.",
+      "motion": "Bella blinks once, her big dark eyes swivel slightly towards the RIGHT, then she holds the look. Only the head and the eyes move."
+    },
+    {
+      "id": "shot04",
+      "duration": 2.6,
+      "label": "两根触角（仅触角入画） / 微距极特写",
+      "sub_en": "2 antennae.",
+      "sub_cn": "两根触角。",
+      "scene": "EXTREME MACRO CLOSE-UP of Bella's two thin black antennae rising into the upper centre of the frame and curving towards the RIGHT, with her body FACING RIGHT: only the two thin antennae and their tiny round clubs at the tips are in frame, no head, no eyes, no body, no wings, no legs. The blurred white daisy petals and the red flower are on the LEFT side of the frame, the blurred grass path on the RIGHT. Bright warm morning sunlight from the LEFT glowing through the thin antennae, very shallow depth of field.",
+      "motion": "Both antennae sway slowly towards the RIGHT and curl back a little, the tiny round clubs quivering, then they settle and hold still. Only the antennae move."
+    },
+    {
+      "id": "shot05",
+      "duration": 2.8,
+      "label": "胸部（仅胸部入画） / 微距极特写",
+      "sub_en": "thorax.",
+      "sub_cn": "胸部。",
+      "scene": "EXTREME MACRO CLOSE-UP of Bella's slim fuzzy black thorax in the centre of the frame with her body FACING RIGHT: only the small black fuzzy thorax dotted with a few tiny white spots is in frame, no head, no eyes, no abdomen, no wings, no legs. The blurred yellow daisy centre is on the LEFT side of the frame, the blurred broad green leaf on the RIGHT. Bright warm morning sunlight from the LEFT, fine rim light along the fuzzy hairs, very shallow depth of field.",
+      "motion": "The fuzzy black thorax rises and falls once with a slow breath and the tiny hairs quiver in the light, then it settles still. Only the thorax moves."
+    },
+    {
+      "id": "shot06",
+      "duration": 2.8,
+      "label": "六条腿（仅腿入画） / 微距极特写",
+      "sub_en": "6 legs.",
+      "sub_cn": "六条腿。",
+      "scene": "EXTREME MACRO CLOSE-UP of Bella's six thin black legs gripping the yellow flower centre across the lower half of the frame with her body FACING RIGHT: only the six thin black legs and the tiny claws at their tips are in frame, no head, no eyes, no body, no wings, no abdomen. The blurred white daisy petals are on the LEFT side of the frame, the blurred green grass on the RIGHT. Bright warm morning sunlight from the LEFT, crisp little shadows under the legs, very shallow depth of field.",
+      "motion": "The six thin legs shift their grip one after another on the flower centre, one small claw lifting and setting back down, then all six hold tight and still. Only the legs move."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.6,
+      "label": "腹部（仅腹部入画） / 微距极特写",
+      "sub_en": "Abdomen.",
+      "sub_cn": "腹部。",
+      "scene": "EXTREME MACRO CLOSE-UP of Bella's slim striped abdomen in the centre of the frame with her body FACING RIGHT and the tip of the abdomen pointing towards the LEFT: only the abdomen with its black-and-white bands is in frame, no head, no eyes, no thorax, no wings, no legs. The blurred white daisy petals are on the LEFT side of the frame, the blurred broad green leaf on the RIGHT. Bright warm morning sunlight from the LEFT, soft highlight along each pale band, very shallow depth of field.",
+      "motion": "The striped abdomen pulses gently as Bella breathes and the tip curls a little further towards the LEFT, then it relaxes and holds still. Only the abdomen moves."
+    },
+    {
+      "id": "shot08",
+      "duration": 3.2,
+      "label": "两对翅膀（仅翅膀入画） / 微距极特写",
+      "sub_en": "2 pairs of wings.",
+      "sub_cn": "两对翅膀。",
+      "scene": "EXTREME MACRO CLOSE-UP of Bella's two pairs of wings filling the frame with her body FACING RIGHT: the upper forewing overlaps the lower hindwing, both bright orange with bold black veins and a wide black outer margin dotted with small white spots, and the wing tips point towards the LEFT; only the two pairs of wings are in frame, no head, no eyes, no body, no legs, no abdomen. The blurred white daisy is on the LEFT side of the frame, the blurred red flower on the RIGHT. Bright warm morning sunlight from the LEFT glowing through the orange wing membrane, very shallow depth of field.",
+      "motion": "The folded wings open a little way so the two pairs separate and the black veins catch the light, then they close softly together again and hold. Only the wings move."
+    },
+    {
+      "id": "shot09",
+      "duration": 2.8,
+      "label": "触角顶端小球（仅触角入画） / 微距极特写",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "EXTREME MACRO CLOSE-UP of the two tiny round clubs at the very tips of Bella's antennae in the upper centre of the frame with her body FACING RIGHT: only the two thin black antennae and their small round tips are in frame, no head, no eyes, no body, no wings. The blurred white daisy petals are on the LEFT side of the frame, the blurred grass path on the RIGHT. Bright warm morning sunlight from the LEFT, warm light glowing through the thin antennae, very shallow depth of field.",
+      "motion": "The two tiny round clubs quiver and swing slowly towards the RIGHT and back again, then they hold still in the light. Only the antennae move."
+    },
+    {
+      "id": "shot10",
+      "duration": 2.8,
+      "label": "圆圆的大眼睛（仅头部入画） / 微距极特写",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "EXTREME MACRO CLOSE-UP of Bella's two big friendly dark eyes on her small round head filling the centre of the frame FACING RIGHT: only the round fuzzy black head and its two big glossy dark eyes are in frame, no antennae, no body, no wings, no legs. The blurred white daisy petals are on the LEFT side of the frame, the blurred broad green leaf on the RIGHT. Bright warm morning sunlight from the LEFT, a bright soft reflection in each eye, very shallow depth of field.",
+      "motion": "Bella blinks slowly once, her dark eyes open again and a small bright highlight slides across them as she turns her look a little further towards the RIGHT, then she holds still. Only the eyes and the head move."
+    },
+    {
+      "id": "shot11",
+      "duration": 2.8,
+      "label": "胸部的绒毛（仅胸部入画） / 微距极特写",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "EXTREME MACRO CLOSE-UP of the fine fuzzy hairs on Bella's thorax in the centre of the frame with her body FACING RIGHT: only the small fuzzy black thorax and its soft hairs are in frame, no head, no eyes, no abdomen, no wings, no legs. The blurred yellow daisy centre is on the LEFT side of the frame, the blurred broad green leaf on the RIGHT. Bright warm morning sunlight from the LEFT rimming every tiny hair with warm light, very shallow depth of field.",
+      "motion": "The fuzzy hairs on the thorax ruffle very slightly in the warm breeze and lie flat again, then nothing moves. Only the thorax hairs move."
+    },
+    {
+      "id": "shot12",
+      "duration": 3.0,
+      "label": "六条腿在花心换步（仅腿入画） / 微距极特写",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "EXTREME MACRO CLOSE-UP of Bella's six thin black legs on the yellow flower centre across the lower half of the frame with her body FACING RIGHT: only the six thin black legs with their tiny claws are in frame, no head, no eyes, no body, no wings, no abdomen. The blurred white daisy petals are on the LEFT side of the frame, the blurred green grass on the RIGHT. Bright warm morning sunlight from the LEFT, crisp shadows of the legs across the yellow flower centre, very shallow depth of field.",
+      "motion": "The six legs lift and set down one after another in a slow little walking step towards the RIGHT, then all six plant firmly on the flower centre and hold. Only the legs move."
+    },
+    {
+      "id": "shot13",
+      "duration": 2.6,
+      "label": "腹部条纹与呼吸（仅腹部入画） / 微距极特写",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "EXTREME MACRO CLOSE-UP of the black-and-white bands along Bella's abdomen in the centre of the frame with her body FACING RIGHT and the slim tip of the abdomen pointing towards the LEFT: only the striped abdomen is in frame, no head, no eyes, no thorax, no wings, no legs. The blurred white daisy petals are on the LEFT side of the frame, the blurred red flower on the RIGHT. Bright warm morning sunlight from the LEFT, warm rim light along the pale bands, very shallow depth of field.",
+      "motion": "The pale bands of the abdomen stretch and relax with one slow breath and the tip dips a little towards the LEFT, then the abdomen holds still. Only the abdomen moves."
+    },
+    {
+      "id": "shot14",
+      "duration": 2.8,
+      "label": "翅膀黑色外缘与白点（仅翅膀入画） / 微距极特写",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "EXTREME MACRO CLOSE-UP of the wide black outer margin of Bella's wing sweeping across the frame with her body FACING RIGHT: only the black wing margin and the small white spots dotted along it are in frame, no head, no eyes, no body, no legs, no abdomen. The blurred orange wing surface is on the LEFT side of the frame, the blurred garden on the RIGHT. Bright warm morning sunlight from the LEFT, every white spot catching a bright highlight, very shallow depth of field.",
+      "motion": "The wing margin shivers once so the small white spots flash in the sunlight, then the wing settles and the spots hold still. Only the wing moves."
+    },
+    {
+      "id": "shot15",
+      "duration": 3.0,
+      "label": "空镜 · 花瓣上的露珠（画面内无角色） / 微距极特写",
+      "sub_en": null,
+      "sub_cn": null,
+      "guard": false,
+      "scene": "EXTREME MACRO CLOSE-UP of a single white daisy petal filling the centre of the frame with two clear dew drops resting on it: no animal of any kind is in the frame, no butterfly, no insect, no bird, no human. The blurred flower bed with white daisies and red flowers is on the LEFT side of the frame, the blurred grass path on the RIGHT. Bright warm morning sunlight from the LEFT shining through the dew drops, tiny rainbow sparkles, very shallow depth of field.",
+      "motion": "The dew drops tremble on the petal as the flower sways in the breeze, one drop slides a little way down the petal and stops, then the petal settles still. Nothing else moves."
+    },
+    {
+      "id": "shot16",
+      "duration": 3.0,
+      "label": "在雏菊上原地转身（全片唯一反向） / 全身侧面",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "FULL-BODY SIDE VIEW of Bella the little monarch butterfly on the white daisy in the centre of the frame just after turning around, her body now FACING LEFT with her striped abdomen and the tips of her folded wings pointing towards the RIGHT: her orange wings are folded up above her back, her six thin black legs grip the yellow flower centre, one antenna swung forward. The flower bed with the red flowers and the broad green leaves is on the LEFT side of the frame, the green grass path on the RIGHT. Bright warm morning sunlight from the LEFT, her small soft shadow falling to the right across the petals.",
+      "motion": "Bella turns on the spot on the daisy so her head swings from right to left and her folded wings tilt round with her, then she settles with her antennae pointing towards the left, towards the flower bed. Camera holds steady. No other animal is in the frame."
+    },
+    {
+      "id": "shot17",
+      "duration": 2.8,
+      "label": "转身后触角前探（仅触角入画） / 微距极特写",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "EXTREME MACRO CLOSE-UP of Bella's two thin black antennae reaching towards the LEFT side of the frame with her body FACING LEFT: only the two thin antennae and their tiny round clubs are in frame, no head, no eyes, no body, no wings, no legs. The blurred white daisy petals and the red flower are on the LEFT side of the frame, the blurred grass path on the RIGHT. Bright warm morning sunlight from the LEFT, warm light glowing through the thin antennae, very shallow depth of field.",
+      "motion": "Both antennae lean forward towards the LEFT and swing slowly once, the round tips feeling the air, then they hold the forward position. Only the antennae move."
+    },
+    {
+      "id": "shot18",
+      "duration": 2.8,
+      "label": "六条腿在花心站定（仅腿入画） / 微距极特写",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "EXTREME MACRO CLOSE-UP of Bella's six thin black legs planted on the yellow flower centre across the lower half of the frame with her body FACING LEFT: only the six thin black legs and the tiny claws at their tips are in frame, no head, no eyes, no body, no wings, no abdomen. The blurred white daisy petals are on the LEFT side of the frame, the blurred green grass on the RIGHT. Bright warm morning sunlight from the LEFT, crisp little shadows under the legs, very shallow depth of field.",
+      "motion": "All six thin legs press down once together on the flower centre and grip tight, the tiny claws curling, then they hold without moving. Only the legs move."
+    },
+    {
+      "id": "shot19",
+      "duration": 3.0,
+      "label": "两对翅膀张开（仅翅膀入画） / 微距极特写",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "EXTREME MACRO CLOSE-UP of Bella's two pairs of wings opening wide across the frame with her body FACING LEFT: the bright orange forewings lift away from the hindwings, bold black veins and the wide black margin dotted with small white spots catching the light, and the wing tips sweep towards the RIGHT; only the two pairs of wings are in frame, no head, no eyes, no body, no legs, no abdomen. The blurred white daisy is on the LEFT side of the frame, the blurred grass path on the RIGHT. Bright warm morning sunlight from the LEFT glowing through the orange wing membrane, very shallow depth of field.",
+      "motion": "The two pairs of wings swing open wide in one slow beat and hold there trembling in the morning light, then they settle half open. Only the wings move."
+    },
+    {
+      "id": "shot20",
+      "duration": 3.0,
+      "label": "拉远收束 · 巢叶上的一颗小卵（钩子指向 p034 生命周期） / 大远景拉远",
+      "sub_en": "But where does a butterfly's life begin?",
+      "sub_cn": "可是，蝴蝶的一生是从哪里开始的呢？",
+      "scene": "WIDE SHOT of the whole sunny garden in bright morning light: the flower bed with the red flowers and the tall broad-leaved plants stands on the LEFT side of the frame, where one single broad green leaf holds one tiny pale round egg with nothing else on it, and the green grass path with white daisies runs away on the RIGHT side of the frame. Bella the little monarch butterfly stands on a white daisy in the centre of the frame with her body FACING LEFT, her head turned towards the broad leaf with the egg, and her orange wings half open. She is the only animal in the frame: the tiny egg is not an animal, and no caterpillar, no second butterfly and no human appears anywhere. Bright warm morning sunlight from the LEFT, warm light across the petals and the broad leaf.",
+      "motion": "Bella fans her half-open wings slowly while her antennae point towards the broad leaf on the left, then she folds her wings and holds still as the camera pulls slowly back and up to reveal the whole sunny garden. Nothing else in the frame ever moves or appears."
+    }
+  ]
+}

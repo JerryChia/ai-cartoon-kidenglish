@@ -1,0 +1,122 @@
+{
+  "title": "字母U的雨伞倒立世界 / Uppy's Umbrella Upside World",
+  "page": "page020",
+  "source_poster": "work/page020/page020.png",
+  "script": "work/page020/script.md",
+  "target_duration": 49.0,
+  "max_duration": 60.0,
+  "screen_direction": "统一梦幻字母舞台：雨伞与词1 恒在左，礼帽与词2 恒在右，向上箭头与词3 居中偏前；角色 Uppy 始终居中偏右面向镜头，S5 向左指、S6 向右指、S7 向前指均用转头交代（不超过90°）；S9 沿左→中→右依次指认（全片唯一横移段）；结尾回中央挥手。",
+  "style": "Stylised 2.5D cartoon animation frame. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Dreamy pastel letter world tinted in umbrella purple, soft rounded stage, fluffy white clouds, gentle sparkles, warm cheerful lighting.",
+  "character": "Uppy, a personified uppercase letter U: a chubby rounded capital letter U in umbrella purple (#7E57C2), two big round sparkling dark eyes with large white highlights, rosy pink cheeks, a small cheerful smiling mouth, two stubby little arms with round mitten hands, two short stubby legs with round feet, a tiny tail nub. Bouncy, friendly, always cheerful. No accessories, no clothes.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.8,
+      "label": "角色登场 · 中景，平视，轻微推近",
+      "sub_en": "Hi! I'm letter U! I'm Uppy!",
+      "sub_cn": "嗨！我是字母 U！我叫 Uppy！",
+      "scene": "A dreamy letter world: one soft rounded pastel ground curve, a few fluffy white clouds, gentle floating sparkles, everything softly tinted in umbrella-purple tones, warm cheerful soft light, clean simple background, cinematic 16:9. Uppy, a chubby personified letter U, bounces in from the centre of the frame, one mitten hand raised in a big friendly wave, bright sparkling eyes and rosy cheeks, standing slightly right of centre facing the camera.",
+      "motion": "Uppy pops up in the centre of the frame with a springy little bounce, lands with both round feet planted, and raises one mitten hand in a big cheerful wave. No other movement."
+    },
+    {
+      "id": "shot02",
+      "duration": 3.8,
+      "label": "喊字母音 · 中景，正面，缓推",
+      "sub_en": "U says /ʌ/! /ʌ/!",
+      "sub_cn": "字母 U 发 /ʌ/ 的音！/ʌ/！",
+      "scene": "The same dreamy letter world in umbrella-purple tones. Uppy still slightly right of centre facing the camera, leaning forward toward the lens, mouth relaxed and slightly open in an exaggerated /ʌ/ central-vowel mouth shape, two tiny golden sound-sparkles popping out from the mouth. Soft warm light, clean background.",
+      "motion": "Uppy leans toward the camera, makes an exaggerated /ʌ/ mouth shape, two little sparkles pop out of the mouth, then he giggles and bounces once in place."
+    },
+    {
+      "id": "shot03",
+      "duration": 4.2,
+      "label": "口型特写 · 极近特写，慢速",
+      "sub_en": "Watch my mouth! /ʌ/ —",
+      "sub_cn": "看我的嘴巴！/ʌ/——",
+      "scene": "Extreme close-up on Uppy's face in the dreamy letter world: only his big sparkling eyes and his mouth fill the frame, umbrella-purple tones softly blurred in the background with gentle sparkles. Shallow depth of field, warm soft key light on the face.",
+      "motion": "Extreme close-up: mouth opens slowly into a relaxed /ʌ/ central vowel, held briefly with a patient smile in the eyes, then relaxes slightly."
+    },
+    {
+      "id": "shot04",
+      "duration": 4.2,
+      "label": "音素重复 · 中近景，弹跳",
+      "sub_en": "/ʌ/ /ʌ/ /ʌ/! U-u-u-Up!",
+      "sub_cn": "/ʌ/ /ʌ/ /ʌ/！U-u-u-Up！",
+      "scene": "Medium close-up in the same umbrella-purple dreamy letter world. Uppy bounces on the soft rounded ground, one bounce per sound, body springing up each time, rosy cheeks puffed, mouth shaping /ʌ/ each bounce, a few sparkles flying up with each jump.",
+      "motion": "Uppy bounces three times in place, one springy bounce for each /ʌ/ sound, then lands and giggles, shaking his head happily as he says his catchphrase."
+    },
+    {
+      "id": "shot05",
+      "duration": 3.8,
+      "label": "词1 Umbrella · 中景，角色指向左",
+      "sub_en": "U is for Umbrella!",
+      "sub_cn": "U 是 Umbrella（雨伞）！",
+      "scene": "The same dreamy letter world. On the LEFT side of the frame an open purple umbrella stands upright on a small round pastel pedestal, curved handle and ribbed canopy - a simple non-personified prop. Uppy stands slightly right of centre, head turned LEFT pointing at the umbrella with one mitten hand, delighted smile.",
+      "motion": "The open purple umbrella pops in on the left with a sparkle; Uppy turns his head to the left and points at it with his mitten hand, eyes wide with delight, bouncing once."
+    },
+    {
+      "id": "shot06",
+      "duration": 3.8,
+      "label": "词2 Uncle · 中景，角色指向右",
+      "sub_en": "U is for Uncle!",
+      "sub_cn": "U 是 Uncle（叔叔）！",
+      "scene": "The same dreamy letter world. On the RIGHT side of the frame a men's black top hat rests on a small wooden stand - a still prop, no human figure, no face, non-personified. Uppy stands slightly right of centre, head turned RIGHT pointing at the uncle with his other mitten hand, curious smile.",
+      "motion": "The black top hat pops in on its stand on the right with a soft sparkle; Uppy turns his head to the right and points at it, tilting his head curiously, one bounce of excitement."
+    },
+    {
+      "id": "shot07",
+      "duration": 3.8,
+      "label": "词3 Up · 中景，角色指向前",
+      "sub_en": "U is for Up!",
+      "sub_cn": "U 是 Up（向上）！",
+      "scene": "The same dreamy letter world. In the CENTRE-front of the frame a glowing golden upward-pointing arrow floats gently in the air, a soft light trail beneath it - a simple non-personified prop. Uppy stands slightly right of centre, steps one bounce forward and points ahead at the up with both mitten hands, surprised happy expression.",
+      "motion": "The glowing upward arrow floats in at the centre-front; Uppy jumps one step forward and points at it with both hands, eyes sparkling."
+    },
+    {
+      "id": "shot08",
+      "duration": 4.2,
+      "label": "chant 词1 · 中景，角色与词1并排",
+      "sub_en": "Umbrella! /ʌ/ /ʌ/ Umbrella!",
+      "sub_cn": "Umbrella！/ʌ/ /ʌ/ Umbrella！",
+      "scene": "The same dreamy letter world. The Umbrella prop is on the LEFT; Uppy stands beside it on the right, turned slightly toward the umbrella, clapping his mitten hands in a chant rhythm, mouth shaping /ʌ/ twice then mouthing 'Umbrella', sparkles dancing around them.",
+      "motion": "Uppy claps twice in chant rhythm with the two /ʌ/ sounds, then points at the umbrella saying 'Umbrella', doing one little dance step, the prop slightly wobbling on its spot."
+    },
+    {
+      "id": "shot09",
+      "duration": 4.4,
+      "label": "chant 三词 · 全景，三道具一字排开",
+      "sub_en": "U is for Umbrella! U is for Uncle! U is for Up! /ʌ/ /ʌ/ /ʌ/!",
+      "sub_cn": "U 是 Umbrella！U 是 Uncle！U 是 Up！/ʌ/ /ʌ/ /ʌ/！",
+      "scene": "Wide shot of the whole dreamy letter world: the Umbrella prop on the LEFT, the Uncle prop in the CENTRE, the Up prop on the RIGHT - all three word props lined up in one row. Uppy runs along the row in front of them, pointing at each in turn.",
+      "motion": "Uppy skips along the row from left to centre to right, pointing at the umbrella, then the uncle, then the up as he chants each name, ending with three springy bounces in the middle."
+    },
+    {
+      "id": "shot10",
+      "duration": 4.4,
+      "label": "首音拼读 · 中近景，角色指词1",
+      "sub_en": "U says /ʌ/, and Umbrella starts with /ʌ/!",
+      "sub_cn": "U 发 /ʌ/ 的音，Umbrella 以 /ʌ/ 开头！",
+      "scene": "Medium close-up in the same dreamy letter world. Uppy stands slightly right of centre; on the LEFT the Umbrella prop is softly in focus. he points first at his own mouth, then at the umbrella, connecting the sound to the word, a small glowing arc linking his mouth to the umbrella.",
+      "motion": "Uppy points at his own mouth saying /ʌ/, then turns to point at the umbrella, a little glowing arc appearing between his mouth and the umbrella, then he nods proudly."
+    },
+    {
+      "id": "shot11",
+      "duration": 4.2,
+      "label": "跟读预演 · 中景，对镜头",
+      "sub_en": "Now you! /ʌ/ ... /ʌ/ ... Umbrella! Yay!",
+      "sub_cn": "轮到你了！/ʌ/ …… /ʌ/ …… Umbrella！耶！",
+      "scene": "The same dreamy letter world, medium shot. Uppy faces the camera directly, one mitten hand gesturing invitingly toward the lens, mouth shaping /ʌ/ twice slowly, then mouthing 'Umbrella' with a big encouraging smile, the Umbrella prop softly visible on the left.",
+      "motion": "Uppy makes an inviting gesture to the camera, mouths /ʌ/ slowly twice, then mouths 'Umbrella', and claps his mitten hands together on 'Yay!' with a big happy jump."
+    },
+    {
+      "id": "shot12",
+      "duration": 4.4,
+      "label": "结尾口号 · 全景，角色居中，彩带烟花",
+      "sub_en": "See it, Say it, Sound it out! Bye-bye!",
+      "sub_cn": "看一看，说一说，拼出来！拜拜！",
+      "scene": "Wide shot of the whole dreamy letter world: the three word props (Umbrella left, Uncle centre, Up right) softly present in the background row. Uppy stands in the CENTRE of the frame facing the camera, jumping joyfully, colourful confetti ribbons and golden sparkles bursting around him.",
+      "motion": "Uppy jumps up joyfully in the centre while confetti ribbons and sparkles burst around him, then lands and waves both mitten hands goodbye to the camera with a huge smile."
+    }
+  ],
+  "_note": "G1 简报：字母系列 6 拍结构（开场钩子/音素强化/代表词/押韵chant/拼读预演/结尾口号），page000=A … page025=Z；统一开场「Hi! I'm letter {X}!」、统一结尾「See it, Say it, Sound it out! Bye-bye!」；每页仅一个拟人字母角色。"
+}

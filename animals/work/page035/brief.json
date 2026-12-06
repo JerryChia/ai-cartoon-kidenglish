@@ -1,0 +1,193 @@
+{
+  "title": "小猴子 Mango / Mango the Little Monkey",
+  "page": "page035",
+  "source_poster": "pages/page035/page035.png",
+  "script": "pages/page035/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片轴线：森林深处的巨大苔藓树干与垂下的藤蔓（含挂满香蕉和红苹果的果树）恒在画面 LEFT，Mango 出发并最终返回的那根粗树枝与茂密树冠恒在画面 RIGHT。S01–S16 全片朝左（出场 → 逐部位展示 → 抓藤荡秋千 → 爬树干 → 树间跳跃 → 手脚抓枝 → 歪头思考 → 用细树枝够香蕉 → 吃水果 → 咽下舔嘴 → 尾巴卷枝荡起 → 抓藤荡过树间）；S17 是全片唯一一次反向，用『原地转身』明确交代，之后朝右走回自己的树枝；S18–S20 承接 S17 的朝右方向（荡回树枝坐下 → 安静下来 → 夕阳拉远），不再反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm golden sunbeams slanting through the jungle leaves, dappled light on the fur, soft rim light on the tail.",
+  "character": "Mango, a young cartoon monkey: a small chubby body covered in soft golden-brown fur with a pale cream face, ears, chest, hands and feet; a round face with a wide flat nose, a big toothy grin and large dark brown eyes; two very long slender arms, two long legs, and one very long thin tail with a small tuft at the tip. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.0,
+      "label": "丛林晨光出场 / 大远景平视缓慢推近",
+      "sub_en": "Today, let's talk about the monkey.",
+      "sub_cn": "今天，让我们聊一聊猴子。",
+      "scene": "WIDE LANDSCAPE SHOT of a lush green jungle in warm morning light: a huge mossy trunk with long hanging vines and a tall tree loaded with yellow bananas and red apples stand on the LEFT side of the frame, and the deep leafy canopy with the thick branch where Mango lives stretches away on the RIGHT side of the frame. Mango the little monkey sits small on the branch in the centre of the frame in profile with his body FACING LEFT, his long tail curling down below the branch. He is the only animal in the frame. Warm golden sunbeams slanting in from the LEFT through the leaves, soft haze in the air.",
+      "motion": "Leaves sway and sunbeams drift across the canopy, Mango sits still with only his long tail swinging gently, then the jungle settles. Very slow camera push-in. No other animal enters the frame at any moment."
+    },
+    {
+      "id": "shot02",
+      "duration": 2.8,
+      "label": "自我介绍 · 坐直眨眼 / 中景平视",
+      "sub_en": "This is a monkey.",
+      "sub_cn": "这是一只猴子。",
+      "scene": "MEDIUM SHOT of Mango the little monkey sitting on the thick branch in the centre of the frame with his body FACING LEFT and his head turned a little towards the camera: soft golden-brown fur with a pale cream face, ears, chest, hands and feet, large dark brown eyes, a wide flat nose and a big toothy grin, two very long slender arms, two long legs and one long thin tail curling around the branch below him. The mossy trunk with the vines and the fruit tree are on the LEFT side of the frame, the leafy canopy on the RIGHT. Warm golden morning light from the LEFT, soft rim light on his fur.",
+      "motion": "Mango sits up, tilts his head and blinks twice at the camera, then grips the branch with both hands and holds the pose. Only Mango moves."
+    },
+    {
+      "id": "shot03",
+      "duration": 2.8,
+      "label": "滑稽的脸 / 面部特写",
+      "sub_en": "The monkey has a funny face,",
+      "sub_cn": "猴子有一张滑稽的脸、",
+      "scene": "CLOSE-UP of Mango's face filling the centre of the frame, his head FACING LEFT and turned slightly towards the camera: soft golden-brown fur around a pale cream face, a wide flat nose, big dark brown eyes with bright highlights, and a huge toothy grin stretching wide. The blurred leafy canopy is on the RIGHT side of the frame, the mossy trunk on the LEFT is out of focus. Warm golden rim light from the LEFT, shallow depth of field.",
+      "motion": "Mango puffs out his cheeks, waggles his eyebrows and stretches his grin even wider, then blinks and holds the funny face. Only his face moves."
+    },
+    {
+      "id": "shot04",
+      "duration": 2.6,
+      "label": "两条长胳膊 / 中近景",
+      "sub_en": "two long arms,",
+      "sub_cn": "两条长长的胳膊、",
+      "scene": "MEDIUM CLOSE of Mango's two very long slender arms in the centre of the frame with his body FACING LEFT: only the arms, shoulders and hands are in frame, no head, no face, no legs, no tail; both arms reach out wide and grip the branch above him, golden-brown fur on the arms and pale cream skin on the hands with slim fingers. The mossy trunk and the fruit tree are on the LEFT side of the frame, the leafy canopy on the RIGHT. Warm golden light from the LEFT, soft shadow under the arms.",
+      "motion": "Mango reaches both long arms up and out, stretches them as far as they go and hangs on the branch for a moment, then pulls them back in. Only the arms move."
+    },
+    {
+      "id": "shot05",
+      "duration": 2.6,
+      "label": "两条长腿 / 低机位仰角",
+      "sub_en": "two long legs,",
+      "sub_cn": "两条长长的腿、",
+      "scene": "LOW-ANGLE SHOT looking up at Mango's two long legs in the centre of the frame with his body FACING LEFT: only the legs and feet are in frame, no head, no face, no arms, no tail; the two long legs hang down from the branch with pale cream feet and slim toes gripping the bark, golden-brown fur on the shins. The mossy trunk with the vines is on the LEFT side of the frame, the leafy canopy on the RIGHT. Warm golden light from the LEFT, soft rim light along the legs.",
+      "motion": "Mango swings both long legs forward and back twice, kicks them out, then hooks his feet around the branch and holds. Only the legs move."
+    },
+    {
+      "id": "shot06",
+      "duration": 2.8,
+      "label": "一条长尾巴（倒挂） / 全身侧面",
+      "sub_en": "and one long tail.",
+      "sub_cn": "和一条长长的尾巴。",
+      "scene": "FULL-BODY SIDE VIEW of Mango hanging upside down from the branch in the centre of the frame, his body FACING LEFT with his one very long thin tail coiled twice around the branch above and its small tufted tip dangling free towards the RIGHT, both long arms hanging down and both long legs dangling, golden-brown fur with a pale cream chest. The mossy trunk with the vines and the fruit tree are on the LEFT side of the frame, the leafy canopy on the RIGHT. Warm golden light from the LEFT, soft rim light along the tail.",
+      "motion": "Mango swings gently from his coiled tail, tightens the coil once and pulls himself a little higher, then rocks to a stop. Only his tail and body swing."
+    },
+    {
+      "id": "shot07",
+      "duration": 3.0,
+      "label": "抓藤荡秋千 / 中景",
+      "sub_en": "Monkeys are very interesting animals.",
+      "sub_cn": "猴子是非常有趣的动物。",
+      "scene": "MEDIUM SHOT of Mango swinging on a long hanging vine in the centre of the frame, his body FACING LEFT and leaning forward in the swing: both long arms gripping the vine above his head, both long legs kicked out behind him towards the RIGHT, his long tail streaming out for balance, mouth open in a happy shout, golden-brown fur catching the light. The mossy trunk with the vines is on the LEFT side of the frame, the leafy canopy on the RIGHT. Warm golden light from the LEFT, motion blur on his tail and legs.",
+      "motion": "Mango grips the vine, swings forward once and back, then lets go and lands lightly on the branch. Camera holds steady."
+    },
+    {
+      "id": "shot08",
+      "duration": 3.0,
+      "label": "手脚并用爬树干 / 低机位中景仰角",
+      "sub_en": "Monkeys are very good climbers.",
+      "sub_cn": "猴子是非常出色的攀爬者。",
+      "scene": "LOW-ANGLE SHOT of Mango climbing the huge mossy trunk on the LEFT side of the frame, his body FACING LEFT and pressed against the bark: both long arms reaching up to grip the trunk and both long feet braced on the bark below, his long tail curled up over his back, pale cream hands and feet spread wide on the moss, golden-brown fur. The leafy canopy and the fruit tree are on the RIGHT side of the frame. Warm golden light from the LEFT, dust and bark flakes in the beam.",
+      "motion": "Mango reaches one long arm up, pulls himself higher, sets his feet and climbs three quick hand-over-hand steps up the trunk. Camera tilts up with him."
+    },
+    {
+      "id": "shot09",
+      "duration": 2.8,
+      "label": "树间跳跃腾空 / 全身侧面",
+      "sub_en": "They can jump from tree to tree easily.",
+      "sub_cn": "它们能够轻松地从一棵树跳到另一棵树。",
+      "scene": "FULL-BODY SIDE VIEW of Mango caught in mid-air between two trees in the centre of the frame, his body FACING LEFT and stretched out in a long leap: both long arms reaching forward, both long legs trailing behind, his long tail streaming out straight behind him towards the RIGHT, mouth open, golden-brown fur and pale cream chest catching the light, leaves flying behind him. The fruit tree with the bananas is on the LEFT side of the frame, the thick branch on the RIGHT. Warm golden light from the LEFT, motion blur on his tail and the leaves.",
+      "motion": "Mango springs off the branch, sails across the gap towards the LEFT with his tail straight out, then catches the next branch and holds. Camera holds steady."
+    },
+    {
+      "id": "shot10",
+      "duration": 5.67,
+      "label": "手脚紧抓树枝 / 微距极特写",
+      "sub_en": "Their hands and feet help them hold on to branches tightly.",
+      "sub_cn": "它们的手和脚帮助它们紧紧抓住树枝。",
+      "scene": "EXTREME MACRO CLOSE-UP of Mango's pale cream hands and feet gripping the rough bark of a branch in the centre of the frame: only the four slim limbs, the fingers and the toes are in frame, no head, no face, no body; the long fingers wrap right around the bark and the toes hook over the top, golden-brown fur on the wrists and ankles. The mossy trunk is a soft blur on the LEFT side of the frame, the leafy canopy on the RIGHT. Warm golden light from the LEFT, very shallow depth of field.",
+      "motion": "The fingers and toes tighten their grip one after another, a little bark flakes off under the pressure, then the grip holds firm. Only the hands and feet move."
+    },
+    {
+      "id": "shot11",
+      "duration": 2.6,
+      "label": "很聪明 · 歪头思考 / 中近景",
+      "sub_en": "Monkeys are very smart.",
+      "sub_cn": "猴子非常聪明。",
+      "scene": "MEDIUM CLOSE of Mango sitting on the branch in the centre of the frame FACING LEFT, his head tilted to one side with one eyebrow raised: big dark brown eyes looking sharply towards the LEFT, one slim finger tapping his chin, a wide flat nose, a small knowing grin, his long tail curled around the branch. The fruit tree with the bananas hangs on the LEFT side of the frame, the leafy canopy on the RIGHT. Warm golden light from the LEFT, soft rim light around his face.",
+      "motion": "Mango tilts his head the other way, taps his chin twice with one finger and his eyes light up as he works something out. Only his head, eyes and finger move."
+    },
+    {
+      "id": "shot12",
+      "duration": 3.04,
+      "label": "用细树枝够香蕉 / 中景平视",
+      "sub_en": "For example, they can use tools to get food.",
+      "sub_cn": "例如，它们能够使用工具来获取食物。",
+      "scene": "MEDIUM SHOT of Mango reaching out from his branch in the centre of the frame with his body FACING LEFT: one long arm holds a thin bare twig and its forked tip is hooked around a bunch of yellow bananas on the LEFT side of the frame, with two red apples hanging beside them; his other hand grips the branch and his long tail balances behind him towards the RIGHT. The mossy trunk with the vines is on the LEFT side of the frame. Warm golden light from the LEFT, dust motes in the beam.",
+      "motion": "Mango pokes the thin twig out, hooks it around the bunch of bananas and pulls it closer hand over hand, then grabs the bananas with his free hand. Only his arm and the twig move."
+    },
+    {
+      "id": "shot13",
+      "duration": 5.1,
+      "label": "吃香蕉和苹果 / 中景平视",
+      "sub_en": "Monkeys love to eat fruits like bananas and apples.",
+      "sub_cn": "猴子喜欢吃像香蕉和苹果这样的水果。",
+      "scene": "MEDIUM SHOT of Mango sitting on the branch in the centre of the frame FACING LEFT, peeling a yellow banana with both hands while a red apple rests beside him on the branch: golden-brown fur, a pale cream face, bright eyes, cheeks already full, his long tail wrapped around the branch below. The fruit tree with the vines is on the LEFT side of the frame, the leafy canopy on the RIGHT. Warm golden light from the LEFT, soft rim light on the fruit.",
+      "motion": "Mango peels the banana, takes two big bites, then grabs the red apple and bites into it too, cheeks bulging. Only his hands, mouth and head move."
+    },
+    {
+      "id": "shot14",
+      "duration": 2.51,
+      "label": "咽下最后一口 · 舔嘴 / 中近景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM CLOSE of Mango's face and chest in the centre of the frame FACING LEFT: his cheeks are still full, one hand wipes across his wide mouth, his big dark brown eyes are half closed with pleasure, golden-brown fur and a pale cream face, and a banana skin rests on the branch beside him on the LEFT. The leafy canopy is a soft blur on the RIGHT side of the frame. Warm golden afternoon light from the LEFT, soft rim light on his fur.",
+      "motion": "Mango swallows the last mouthful, licks his lips with a happy smack and lets out a satisfied little sigh. Only his mouth and head move."
+    },
+    {
+      "id": "shot15",
+      "duration": 2.51,
+      "label": "用尾巴卷枝荡起 / 中景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT of Mango hanging by his one long thin tail from the branch in the centre of the frame, his body FACING LEFT and swinging forward: his tail coiled tight around the branch above, both long arms folded on his pale cream chest, both long legs swinging free, a big grin on his face. The mossy trunk with the vines is on the LEFT side of the frame, the leafy canopy on the RIGHT. Warm golden late-afternoon light from the LEFT, dust motes in the air.",
+      "motion": "Mango coils his tail around the branch, swings forward and back twice, then flips upright and lands on his feet on the branch. Only his body and tail move."
+    },
+    {
+      "id": "shot16",
+      "duration": 2.51,
+      "label": "抓藤荡过树间 / 中景跟随",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT of Mango sailing across the frame on a long hanging vine, his body FACING LEFT and stretched out in the swing: both long arms gripping the vine high above, both long legs swept back towards the RIGHT, his long tail flying out behind him, leaves scattering in his wake. The mossy trunk with the vines is on the LEFT side of the frame, the leafy canopy on the RIGHT. Warm golden late-afternoon light from the LEFT, motion blur on the vine and his tail.",
+      "motion": "Mango swings across on the vine in one long arc towards the LEFT, then lets go and drops out of the bottom of the frame. Camera tracks with him."
+    },
+    {
+      "id": "shot17",
+      "duration": 2.51,
+      "label": "原地转身（全片唯一反向） / 全身侧面",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "FULL-BODY SIDE VIEW of Mango in the centre of the frame just after turning around on the branch, his body now FACING RIGHT with his long tail sweeping around behind him towards the LEFT, one long arm lifted mid-step towards the thick leafy branch on the RIGHT side of the frame, mouth open in a small grin. The mossy trunk with the vines and the fruit tree are on the LEFT side of the frame. Warm golden late-afternoon light from the LEFT, his long shadow falling to the left.",
+      "motion": "Mango turns on the spot so his head swings from left to right, then walks two steps along the branch towards the leafy canopy on the right. Camera holds steady."
+    },
+    {
+      "id": "shot18",
+      "duration": 2.51,
+      "label": "荡回自己的树枝坐下 / 中景跟随",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT of Mango settling onto his own thick branch on the RIGHT side of the frame, his body FACING RIGHT and crouched low: both long arms resting on the bark in front of him, both long legs folded under his chest, his long tail hanging down and curling around the branch below, head up and eyes bright. The mossy trunk with the vines is far on the LEFT side of the frame. Warm golden late-afternoon light from the LEFT, long shadows across the leaves.",
+      "motion": "Mango swings down onto the branch, crouches low and shuffles along it two short steps, then sits up and holds still. Camera tracks alongside him."
+    },
+    {
+      "id": "shot19",
+      "duration": 2.51,
+      "label": "安静下来 · 尾巴轻摆 / 中近景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM CLOSE of Mango sitting on the branch in the centre of the frame FACING RIGHT, his big dark brown eyes half closed and calm, golden-brown fur and pale cream face relaxed, both hands resting on his knees, his long tail hanging straight down and swaying a little. The leafy canopy is on the RIGHT side of the frame, the mossy trunk on the LEFT is blurred in golden light. Warm golden rim light from the LEFT along his fur.",
+      "motion": "Mango breathes slowly, blinks once with a soft sigh, his tail sways gently and then he holds perfectly still. No other movement."
+    },
+    {
+      "id": "shot20",
+      "duration": 2.51,
+      "label": "夕阳拉远收束 / 大远景拉远",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "WIDE SHOT of the whole jungle at sunset: the huge mossy trunk with the hanging vines and the fruit tree with bananas and apples sit on the LEFT side of the frame, and the deep leafy canopy fills the RIGHT side of the frame. Mango sits still on his thick branch in the centre of the frame with his body FACING RIGHT, a small golden-brown shape with his long tail hanging down. He is the ONLY animal in the frame - there is no second monkey, no other animal and no human anywhere, and the branches around him are empty. Warm golden sunset light from the LEFT, sunbeams slanting through the leaves, a few leaves drifting down.",
+      "motion": "Mango sits still on his branch while the camera slowly pulls back and up to reveal the whole golden jungle, then everything settles. No other movement."
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "title": "小长颈鹿的草原一天 / Gigi on the Savanna",
+  "page": "page003",
+  "source_poster": "pages/page003/page003.png",
+  "script": "pages/page003/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "草原：远方地平线 / 夕阳 / 成片金合欢树林恒在画面左侧，近处草坡（齐腰高的小树苗 / 开红花的低矮灌木 / 白蚁丘与枯枝）恒在画面右侧；地标「一棵巨大的金合欢树」恒在画面左侧中景，S03 / S09 / S17 复用同一棵树同一位置。Gigi 站立与运动一律朝左（S11–S15 奔跑、漫步统一朝左）。唯一反向镜是 S02：转身朝右走向镜头做自我介绍，用「转身」动作明确交代；S19 为正面朝向镜头，不计为左右反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm golden late-afternoon sunlight on the African savanna, soft volumetric sunbeams, gentle rim light on the fur.",
+  "character": "Gigi, a young giraffe: tall slender body with a very long neck, warm golden-tan coat covered in dark brown patchwork spots, two small knobs on top of the head, big gentle dark eyes with long eyelashes, a soft cream muzzle, four long slim legs, and a long tail with a black tuft at the tip. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.4,
+      "label": "远景出场，站在草原上高过树线 / 大远景平视缓推",
+      "sub_en": "Today, let's talk about the giraffe.",
+      "sub_cn": "今天，让我们聊一聊长颈鹿。",
+      "scene": "African savanna at golden hour: a vast plain of dry golden grass, the setting sun and a distant line of acacia trees on the LEFT side of the frame, one tall acacia tree standing in the middle distance on the LEFT, and a low grassy slope with a waist-high sapling and a clump of low red-flowering bushes on the RIGHT side of the frame. Gigi, a young giraffe, stands in the right third of the frame in side view FACING LEFT in a calm standing pose, neck upright, tail hanging down, her head rising above the distant treeline on the left. Wide establishing shot, eye level, the giraffe small in the frame, warm golden backlight and long shadows stretching to the LEFT.",
+      "motion": "Gigi stands perfectly still on the savanna, only her long tail flicks once and her neck sways gently with her breathing. Very slow smooth camera push-in. No walking, no other movement."
+    },
+    {
+      "id": "shot02",
+      "duration": 3.0,
+      "label": "转身走近镜头自我介绍 / 中全景平视固定",
+      "sub_en": "This is a giraffe.",
+      "sub_cn": "这是一只长颈鹿。",
+      "scene": "African savanna at golden hour, the setting sun and the distant acacia treeline on the LEFT side of the frame, the low grassy slope on the RIGHT. Gigi stands in the centre of the frame TURNED TO THE RIGHT, her body and muzzle pointing towards the RIGHT edge of the frame and towards the camera, her head lowered to camera height, ears perked, big gentle dark eyes looking straight into the lens, long neck angled forward, tail hanging. Full-body medium-wide shot, eye level, fixed camera, warm golden rim light along her neck.",
+      "motion": "Gigi turns her whole body around to the right, takes three slow steps towards the camera on her long legs, then lowers her head down to camera height and stops, looking into the lens. Her neck sways gently with each step."
+    },
+    {
+      "id": "shot03",
+      "duration": 3.0,
+      "label": "抬头把脖子伸到最高、与树冠齐平 / 仰拍中景上摇",
+      "sub_en": "Giraffes are the tallest animals in the world.",
+      "sub_cn": "长颈鹿是世界上最高的动物。",
+      "scene": "African savanna at golden hour: the big acacia tree with its wide flat crown fills the upper-LEFT of the frame, the setting sun and the distant treeline beyond it on the LEFT, the low grassy slope on the RIGHT. Gigi stands right beside the acacia tree in the centre-right of the frame in side view FACING LEFT, her long neck stretched straight up and her chin lifted so that her head is level with the top of the tree crown, ears forward, tail hanging. Low-angle medium shot looking up, sun flare behind the neck.",
+      "motion": "Gigi lifts her head, her long neck straightens upward section by section, her chin rises until her head is level with the top of the acacia crown, then she holds the tallest pose with only a small blink. Camera tilts slowly upward with the neck."
+    },
+    {
+      "id": "shot04",
+      "duration": 2.4,
+      "label": "头顶两只小角特写 / 大特写浅景深",
+      "sub_en": "The giraffe has two horns,",
+      "sub_cn": "长颈鹿有2只角，",
+      "scene": "EXTREME CLOSE-UP of the top of Gigi's head filling the centre of the frame: the two small knobby horns on top of the head are huge in scale, a short tuft of hair between them, one ear on each side, and a slice of the distant savanna treeline and setting sun on the LEFT of the frame behind her. Her head is turned so that her muzzle points towards the LEFT edge of the frame, warm golden rim light along the top of the head, very shallow depth of field. Head only - no full body, no legs.",
+      "motion": "Gigi's two small knobs of horn tilt slightly, one ear swivels around, then both settle back into place. Only the top of her head moves."
+    },
+    {
+      "id": "shot05",
+      "duration": 2.4,
+      "label": "大眼睛眨眼特写 / 大特写极浅景深",
+      "sub_en": "two big eyes,",
+      "sub_cn": "2个大大的眼睛，",
+      "scene": "EXTREME CLOSE-UP of Gigi's eye: one big gentle dark eye with long lashes fills the left-centre of the frame, glossy highlight on the eyeball reflecting the golden savanna, the soft cream muzzle below it, the second eye partly visible on the RIGHT of the frame, and the setting sun with the distant treeline on the LEFT of the frame behind her. Very shallow depth of field, head only, warm golden light.",
+      "motion": "Gigi blinks slowly once, her long lashes sweeping down and up, then her pupil widens slightly as she focuses forward. Only the eye and muzzle move."
+    },
+    {
+      "id": "shot06",
+      "duration": 2.4,
+      "label": "长脖子弯下又抬起 / 中景侧面跟摇",
+      "sub_en": "one long neck,",
+      "sub_cn": "1个长长的脖子，",
+      "scene": "Medium side shot of Gigi standing on the savanna, her body in profile FACING LEFT, her long neck arcing down from her shoulder towards the golden grass on the LEFT of the frame, the distant acacia treeline and the setting sun on the LEFT, the low grassy slope with red-flowering bushes on the RIGHT. The whole length of the neck is in frame from shoulder to head, warm golden side light with a bright rim highlight running down the neck.",
+      "motion": "Gigi lowers her long neck in a smooth downward arc until her head is near the grass, then lifts it slowly back up along the same elegant curve and stops with her head held high. Only the neck and head move, her four legs stay planted."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.4,
+      "label": "四条长腿稳稳站定 / 低机位中景",
+      "sub_en": "four long legs",
+      "sub_cn": "4条长长的腿，",
+      "scene": "Low-angle medium shot on the savanna: Gigi's four long slim legs fill the centre of the frame planted firmly on the dry golden grass, her slender spotted body and the lower part of her neck above them, the distant treeline and setting sun on the LEFT of the frame, the low grassy slope on the RIGHT, long shadows stretching to the LEFT. Legs and lower body only - no head in frame, warm golden light.",
+      "motion": "Gigi shifts her weight, plants her four long legs a little further apart, then stands perfectly still and steady on the grass. Only the legs and hooves move."
+    },
+    {
+      "id": "shot08",
+      "duration": 2.4,
+      "label": "长尾巴甩动赶蝇 / 特写后躯",
+      "sub_en": "and one long tail.",
+      "sub_cn": "1条长长的尾巴。",
+      "scene": "Close-up of Gigi's hindquarters on the savanna: her long tail with its black tuft at the tip hangs down the LEFT side of the frame, her spotted hindquarters and one hind leg on the RIGHT of the frame, the distant treeline and setting sun on the LEFT of the frame behind her. Shallow depth of field, warm golden backlight glowing through the tail hairs. Tail and hindquarters only - no head, no front legs.",
+      "motion": "Gigi's long tail swings out to one side, flicks twice at the flies, then swings back and settles down still. Only the tail moves."
+    },
+    {
+      "id": "shot09",
+      "duration": 3.4,
+      "label": "与大树并排，成年身高 4–6 米 / 仰拍全景上摇",
+      "sub_en": "An adult giraffe can be 4 meters to 6 meters tall.",
+      "sub_cn": "成年长颈鹿有4到6米高。",
+      "scene": "African savanna at golden hour: the big acacia tree with its wide flat crown stands on the LEFT side of the frame, the setting sun and the distant treeline beyond it on the LEFT, the low grassy slope on the RIGHT. Gigi stands right beside the acacia tree in the centre-right of the frame in side view FACING LEFT, her body stretched tall and her long neck held vertically straight up so that her head reaches the top edge of the frame, ears forward, tail hanging. Low-angle wide shot looking up, both the tree and the giraffe at full height in frame, warm golden backlight.",
+      "motion": "Gigi straightens her long neck up to its full height, tips her head back, then holds the tallest pose with only her ears moving. Slow low-angle camera tilt upward. No other movement."
+    },
+    {
+      "id": "shot10",
+      "duration": 3.0,
+      "label": "低头嗅齐腰小树苗，1–2 米尺度参照 / 中景侧面",
+      "sub_en": "A baby giraffe can be 1 meter to 2 meters tall.",
+      "sub_cn": "幼年长颈鹿有1到2米高。",
+      "scene": "Medium shot on the savanna: a small waist-high sapling with a few thin leaves stands on the RIGHT side of the frame on the low grassy slope beside the red-flowering bushes, the distant acacia treeline and the setting sun on the LEFT of the frame. Gigi stands just behind the sapling in side view FACING LEFT with her long neck bent right down, her soft cream muzzle beside the thin leaves at the top of the sapling, which only reaches her chest, her big eyes looking at the tiny leaves, front legs slightly apart. Warm golden side light, shallow depth of field.",
+      "motion": "Gigi lowers her head down beside the waist-high sapling, sniffs the thin leaves at its tip twice, then lifts her head a little and holds still. Only the neck and head move."
+    },
+    {
+      "id": "shot11",
+      "duration": 2.6,
+      "label": "后腿蹬地起步加速 / 侧面全景起跟",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "African savanna: a wide open plain of golden grass, the distant treeline and setting sun on the LEFT of the frame, the low grassy slope with bushes far behind on the RIGHT. Full-body side view of Gigi in the centre of the frame FACING LEFT, her body leaning forward with her hind legs pushing off the ground, front legs reaching forward in the first stride, neck stretched forward, tail lifted. Side shot, eye level, camera starting to track.",
+      "motion": "Gigi pushes off with her hind legs, her long legs fold and stretch through the first strides, she gathers speed and her neck swings forward with each step. Camera starts to track alongside her."
+    },
+    {
+      "id": "shot12",
+      "duration": 3.0,
+      "label": "四蹄腾空全速飞奔 / 侧面同速跟拍低机位",
+      "sub_en": "They run very fast.",
+      "sub_cn": "它们跑的很快。",
+      "scene": "African savanna: golden grass streaking past in the foreground, the distant treeline and setting sun on the LEFT of the frame, the low grassy slope far behind on the RIGHT. Full-body side view of Gigi galloping at full speed towards the LEFT in the centre of the frame, all four long legs stretched out in mid-stride with hooves off the ground, neck stretched forward and level, tail streaming out behind her, ears swept back, dust and grass flying. Side tracking shot at the same speed, low camera.",
+      "motion": "Gigi gallops at full speed towards the left, all four hooves leaving the ground in mid-stride, neck stretched forward and tail streaming behind her. Camera tracks alongside at exactly the same speed."
+    },
+    {
+      "id": "shot13",
+      "duration": 2.6,
+      "label": "刹车停步，侧腹起伏喘气抖耳 / 侧面中景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "African savanna: the distant treeline and setting sun on the LEFT of the frame, the low grassy slope with the waist-high sapling and red-flowering bushes on the RIGHT. Full-body side view of Gigi standing still in the centre of the frame FACING LEFT, all four legs planted on the grass, chest and flanks rising and falling as she breathes, neck up, tail hanging, a small cloud of dust settling around her hooves. Medium side shot, eye level, warm golden light.",
+      "motion": "Gigi brakes, plants her four long legs and comes to a stop, her flanks rising and falling as she catches her breath, then she shakes her head once and flicks her ears. Dust settles around her hooves."
+    },
+    {
+      "id": "shot14",
+      "duration": 2.8,
+      "label": "低头嗅白蚁丘、拨开枯枝 / 中近景浅景深",
+      "sub_en": "They love to explore.",
+      "sub_cn": "它们喜欢探索。",
+      "scene": "African savanna: a low grey termite mound and a fallen dry branch lie on the LEFT side of the frame in the middle distance, the distant treeline and setting sun on the LEFT, the low grassy slope on the RIGHT. Medium close shot: Gigi stands in the centre of the frame in side view FACING LEFT with her long neck bent right down, her soft cream muzzle almost touching the termite mound, ears pricked forward, big eyes wide with curiosity, front legs slightly apart. Warm golden light, shallow depth of field.",
+      "motion": "Gigi lowers her head down to the termite mound, sniffs it twice, then pushes the dry branch aside with her muzzle and tilts her head to look closer. Only the neck and head move."
+    },
+    {
+      "id": "shot15",
+      "duration": 2.8,
+      "label": "慢步走向左侧、抬头望地平线 / 全景侧面轻横移",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "African savanna: the distant treeline and the setting sun on the LEFT of the frame, the low grassy slope with the waist-high sapling on the RIGHT. Full-body side view of Gigi walking slowly towards the LEFT in the centre of the frame, one front leg lifted mid-step, neck level, tail swinging, her head turned so that her muzzle points towards the LEFT horizon. Wide side shot, eye level, warm golden light and long shadows.",
+      "motion": "Gigi walks slowly forward towards the left with her long legs stepping one after another, lifts her head to look at the far horizon, then stops mid-step and holds still. Camera pans gently with her."
+    },
+    {
+      "id": "shot16",
+      "duration": 3.0,
+      "label": "草原大远景，成片金合欢树暗示群居 / 极缓推近",
+      "sub_en": "They live in groups in Africa.",
+      "sub_cn": "它们成群的生活在非洲。",
+      "scene": "Wide African savanna at golden hour: a large group of acacia trees stands clustered together along the far LEFT side of the frame with the setting sun glowing behind them, open golden grassland fills the centre of the frame, and the near grassy slope with the waist-high sapling and red-flowering bushes is on the RIGHT. Gigi stands alone in the centre-left of the frame in side view FACING LEFT, small in the vast landscape, neck upright, her long shadow stretching towards the LEFT. Very wide shot, eye level, warm golden haze.",
+      "motion": "Gigi stands still and looks out over the wide grassland, her tail swinging slowly, then she takes one slow step forward towards the left. Very slow camera push-in on the wide landscape."
+    },
+    {
+      "id": "shot17",
+      "duration": 2.8,
+      "label": "伸长脖子卷树顶树叶 / 中景略仰跟颈",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "African savanna: the big acacia tree with its wide flat crown fills the upper-LEFT of the frame, the setting sun and the distant treeline beyond it on the LEFT, the low grassy slope with red-flowering bushes on the RIGHT. Medium shot looking slightly up: Gigi stands beside the tree in the centre-right of the frame in side view FACING LEFT, her long neck stretched up at an angle into the crown, her muzzle among the small green leaves at the top of the tree, mouth open mid-bite, long tongue curling around a leafy branch, ears forward. Warm golden backlight through the leaves.",
+      "motion": "Gigi stretches her neck up into the acacia crown, curls her long tongue around a leafy branch, pulls the leaves into her mouth and chews them, then reaches for the next branch. Only the neck, head and tongue move."
+    },
+    {
+      "id": "shot18",
+      "duration": 3.0,
+      "label": "低头吃红花与落地小果实 / 中近景浅景深",
+      "sub_en": "They eat leaves, flowers and fruits.",
+      "sub_cn": "它们吃树叶、花和果实。",
+      "scene": "African savanna: a clump of low bushes covered in small red flowers stands on the RIGHT side of the frame on the grassy slope, a few small round fallen fruits lie on the golden grass in front of the bushes on the RIGHT, the distant treeline and setting sun on the LEFT. Medium close shot: Gigi stands in the centre of the frame in side view FACING LEFT with her long neck bent right down, her cream muzzle in the red flowers and her tongue curling around a flower head, small round fruits beside her mouth, eyes half closed and content. Shallow depth of field, warm golden light.",
+      "motion": "Gigi lowers her head into the flowering bushes, curls her tongue around a red flower and pulls it into her mouth, then sweeps her muzzle across the grass and picks up two small round fruits. Only the neck, head and tongue move."
+    },
+    {
+      "id": "shot19",
+      "duration": 3.2,
+      "label": "低头看镜头，幼崽身份自述 / 中近景正面",
+      "sub_en": "This is a baby giraffe; we call it calf.",
+      "sub_cn": "这是一只长颈鹿宝宝，我们称它为长颈鹿幼崽。",
+      "scene": "African savanna at golden hour: the small waist-high sapling with thin leaves stands on the RIGHT side of the frame on the low grassy slope, the setting sun and the distant acacia treeline on the LEFT. Medium close shot: Gigi stands beside the little sapling in the centre of the frame with her body turned towards the camera and her head lowered to camera height, her big gentle dark eyes looking straight into the lens, long lashes, ears perked, the small sapling only reaching her chest. Warm golden rim light along her neck and head.",
+      "motion": "Gigi lowers her head down to camera height, blinks slowly and looks straight into the lens, then tilts her head a little to one side and holds still. Only the head and neck move."
+    },
+    {
+      "id": "shot20",
+      "duration": 3.4,
+      "label": "走上草坡望向夕阳，镜头缓慢拉远 / 全景拉远",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Wide African savanna at sunset: the setting sun glows just above the horizon on the LEFT side of the frame, the distant acacia treeline is silhouetted on the LEFT, the open golden grassland and the low grassy slope with the waist-high sapling and red-flowering bushes are on the RIGHT. Gigi stands in profile in the centre of the frame FACING LEFT on the low grassy slope, her long neck upright and her head lifted towards the sunset, tail hanging still, her long shadow stretching to the LEFT across the grass. Wide shot, eye level, warm golden backlight.",
+      "motion": "Gigi takes a few slow steps forward up to the top of the grassy slope, stops, lifts her head towards the setting sun and stands still with her neck upright, breathing calmly. The camera slowly pulls back to reveal the wide savanna. No other movement."
+    }
+  ]
+}

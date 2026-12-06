@@ -1,0 +1,354 @@
+{
+  "brief": "kid-english/batch1-mixed/work/page087/brief.json",
+  "shots": {
+    "shot01": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [
+        "成人司机"
+      ],
+      "unexpected_others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-27 17:25:36"
+    },
+    "shot04": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [
+        "adult driver"
+      ],
+      "unexpected_others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-27 17:25:36"
+    },
+    "shot02": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [
+        "成人司机"
+      ],
+      "unexpected_others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-27 17:26:36"
+    },
+    "shot03": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "unexpected_others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-27 17:25:36"
+    },
+    "shot05": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [
+        "成人司机"
+      ],
+      "unexpected_others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-27 17:25:38"
+    },
+    "shot08": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [
+        "adult driver"
+      ],
+      "unexpected_others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-27 17:25:38"
+    },
+    "shot06": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [
+        "adult driver"
+      ],
+      "unexpected_others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-27 17:25:37"
+    },
+    "shot07": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [
+        "adult driver"
+      ],
+      "unexpected_others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-27 17:25:38"
+    },
+    "shot09": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [
+        "成人司机"
+      ],
+      "unexpected_others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-27 17:25:38"
+    },
+    "shot10": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [
+        "adult driver"
+      ],
+      "unexpected_others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-27 17:25:38"
+    },
+    "shot11": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [
+        "成人司机"
+      ],
+      "unexpected_others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-27 17:26:37"
+    },
+    "shot12": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [
+        "adult driver"
+      ],
+      "unexpected_others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-27 17:25:39"
+    },
+    "shot13": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [
+        "adult worker"
+      ],
+      "unexpected_others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-27 17:25:39"
+    },
+    "shot14": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [
+        "adult driver"
+      ],
+      "unexpected_others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-27 17:25:40"
+    },
+    "shot15": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [
+        "adult driver"
+      ],
+      "unexpected_others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-27 17:26:38"
+    },
+    "shot17": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [
+        "成人司机"
+      ],
+      "unexpected_others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-27 17:25:41"
+    },
+    "shot16": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [
+        "adult driver"
+      ],
+      "unexpected_others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-27 17:25:41"
+    },
+    "shot18": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "unexpected_others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-27 17:25:42"
+    }
+  },
+  "summary": {
+    "total": 18,
+    "pass": 18,
+    "fail": 0,
+    "unknown": 0,
+    "failed": [],
+    "unknown_shots": [],
+    "accepted": []
+  },
+  "model": "qwen3-5-397b",
+  "checked_at": "2026-10-27 17:25:35"
+}

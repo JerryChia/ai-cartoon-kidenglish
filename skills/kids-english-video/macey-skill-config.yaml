@@ -1,0 +1,51 @@
+settings:
+  gateway_url:
+    type: string
+    label: 生图/生视频网关地址
+    hint: 形如 http://<host>:<port>，向用户索取
+    required: true
+    env: MACEY_VIDEO_GATEWAY_URL
+  upstream:
+    type: string
+    label: 上游服务名
+    hint: 网关后面的上游服务标识，缺省 imagery
+    default: imagery
+    env: MACEY_VIDEO_UPSTREAM
+  api_token:
+    type: string
+    label: API 访问令牌
+    hint: 网关的 Bearer 令牌，向用户索取
+    required: true
+    sensitive: true
+    env: MACEY_VIDEO_API_TOKEN
+  image_model:
+    type: string
+    label: 生图模型
+    default: qwen-image-2.1
+  video_model:
+    type: string
+    label: 生视频模型
+    default: h3-ref2v
+  size_tier:
+    type: string
+    label: 画质档位
+    hint: draft（快）/ standard（默认）
+    default: standard
+  pages_root:
+    type: string
+    label: 分类的 work 根目录
+    hint: pageNNN 的父目录，形如 <repo>/kid-english/animals/work；分机执行时两台机器要指向同一批项目
+    required: false
+    env: KIDS_VIDEO_PAGES_ROOT
+  series:
+    type: string
+    label: 当前分类目录名
+    hint: kid-english 下的系列名（animals / fruits / vegetables / vehicles-transport / alphabet / …）；多分类并存时用它免去每次写 --root
+    required: false
+    env: KIDS_VIDEO_SERIES
+  tts_root:
+    type: string
+    label: TTS 工程根目录
+    hint: 仅 G5（本机）需要，含 f5-venv / models / ref；缺省 <repo>/kid-english/_env/tts
+    required: false
+    env: KIDS_VIDEO_TTS_ROOT

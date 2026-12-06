@@ -1,0 +1,193 @@
+{
+  "title": "小毛驴 Dilly / Dilly the Donkey",
+  "page": "page043",
+  "source_poster": "pages/page043/page043.png",
+  "script": "pages/page043/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片轴线：农场小院的木栅栏与石子小路（沿路向田野方向的远方）恒在画面 LEFT，干草堆（小院这一侧 · 回家的方向）恒在画面 RIGHT。S01–S16 全片朝左（出场 → 四条腿 → 尾巴 → 结实 → 短厚毛 → 毛色 → 大耳朵 → 听得很清楚 → 勤劳走路 → 拉小木车 → 背草捆 → 对镜头眨眼 → 蹭木栅栏 → 小跑 → 站定可爱 → 收势停下）；S17 是全片唯一一次反向，用『原地转身』明确交代（头从左摆到右、四条腿交叉转身），之后朝右；S18–S20 承接 S17 的朝右方向（走回干草堆吃草 → 半闭眼安顿 → 金色天光拉远），不再反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm golden afternoon sunlight over the farm yard, soft dusty light beams across the haystack, gentle rim light on the donkey's grey fur and white muzzle, long soft shadows on the stone path.",
+  "character": "Dilly, a small friendly donkey: short thick soft grey fur over his body, a white muzzle, two long grey ears that stick out sideways, four slim thin legs with small dark hooves, and a short thin tail with a dark tuft. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.2,
+      "label": "农场小院出场 / 大远景平视缓慢推近",
+      "sub_en": "Today, let's talk about the donkey.",
+      "sub_cn": "今天，让我们聊一聊驴。",
+      "scene": "WIDE LANDSCAPE SHOT of the farm yard in warm afternoon light: the stone path and the long wooden fence run away along the LEFT side of the frame, the tall golden haystack stands on the RIGHT side of the frame, and Dilly the little donkey stands small in the centre of the frame in profile with his body FACING LEFT, his short thick grey fur, white muzzle and two long ears catching the sun. He is the only animal in the frame, no people and no other animal anywhere. Warm golden sunlight from the LEFT, dusty light beams over the haystack, long soft shadows on the stone path.",
+      "motion": "Dust drifts in the warm light, Dilly stands still with only his two long ears turning a little, then the yard settles quiet. Very slow camera push-in. No person and no other animal enters the frame at any moment."
+    },
+    {
+      "id": "shot02",
+      "duration": 2.8,
+      "label": "四条细腿踩在石子路上 / 极微距",
+      "sub_en": "A donkey has four legs,",
+      "sub_cn": "驴有四条腿，",
+      "scene": "EXTREME MACRO CLOSE-UP of four thin grey legs with small neat dark hooves planted on flat grey paving stones, filling the frame: fine short grey fur above each hoof, a soft shadow line under each, and a few stalks of grass between the stones. Only the legs and the stones are in the frame - no head, no body, no tail. Warm golden sunlight from the LEFT, very shallow depth of field.",
+      "motion": "Dilly plants one front hoof on the stones, shifts his weight so all four slim legs stand square, then the hooves settle and hold still. Only the legs move."
+    },
+    {
+      "id": "shot03",
+      "duration": 2.4,
+      "label": "小尾巴甩走飞虫 / 极微距",
+      "sub_en": "and a tail.",
+      "sub_cn": "和一条尾巴。",
+      "scene": "EXTREME MACRO CLOSE-UP of Dilly's short thin tail hanging down in the centre of the frame, FACING LEFT: a short thin grey tail with a dark tuft at the tip, fine short fur along it and a few loose hairs catching the sun against the warm wooden fence behind. Only the tail and the fence rails are inside the frame; no eyes, no head, no body, no legs. The wooden fence on the LEFT of the frame, the haystack blurred on the RIGHT. Warm golden sunlight from the LEFT, very shallow depth of field.",
+      "motion": "Dilly's tail lifts a little, swings once to the side and flicks away a single fly, then hangs down and holds still. Only the tail moves."
+    },
+    {
+      "id": "shot04",
+      "duration": 4.01,
+      "label": "个子不大但很结实 / 中景平视",
+      "sub_en": "Donkeys are usually not very big, but they are strong.",
+      "sub_cn": "驴通常体型不大，但很强壮。",
+      "scene": "MEDIUM SHOT of Dilly standing square on the stone path in the centre of the frame with his body FACING LEFT: his compact little body braced, chest pushed out and neck lowered, his four slim legs planted wide, his short thick grey fur and white muzzle lit by the sun, his two long ears pricked up and his short tail lifted. He is the only animal in the frame, no people and no other animal anywhere. The wooden fence runs along the LEFT of the frame, the golden haystack on the RIGHT. Warm golden sunlight from the LEFT, dust motes in the air, a long shadow under his hooves.",
+      "motion": "Dilly plants his hooves wide, braces his compact body and pushes his chest out with a small proud nod, then stands firm and still. Only Dilly moves."
+    },
+    {
+      "id": "shot05",
+      "duration": 2.8,
+      "label": "肩上的短厚毛 / 微距",
+      "sub_en": "They have short, thick fur",
+      "sub_cn": "它们有着短而浓密的毛，",
+      "scene": "MEDIUM SHOT from a three-quarter REAR angle of Dilly's back and rump, his hindquarters turned towards the camera and his head lowered out of the frame beyond the LEFT edge: dense short grey fur standing up in a soft even pile across his back and rump, a paler grey underlayer, a few loose hairs lifting in the warm air and a faint sunlit sheen along the top of the coat, his short tail hanging down on the RIGHT side of the frame. Only his back and his rump are inside the frame - no eyes, no muzzle, no nostrils, no ears and no face anywhere in the frame. He keeps his head down and does not turn it. The sunlit fence on the LEFT of the frame is blurred, the haystack on the RIGHT. Warm golden sunlight from the LEFT.",
+      "motion": "Dilly stands perfectly still with his hindquarters towards the camera. The short thick fur on his back and rump lifts and settles once in the warm breeze, two loose hairs drift away, then the coat lies smooth and still. He never turns his head and no face ever enters the frame. Very slow gentle camera push-in on his back."
+    },
+    {
+      "id": "shot06",
+      "duration": 4.26,
+      "label": "同一身灰毛读出三种色阶（高风险）/ 中近景",
+      "sub_en": "that can be different colors like gray, brown, or black.",
+      "sub_cn": "毛色可以是灰色、棕色或黑色等不同的颜色。",
+      "scene": "MEDIUM CLOSE of Dilly's back and flank in the centre of the frame with his body FACING LEFT: the same short grey coat reading three shades in the one warm light - pale silvery grey along the sunlit top of his back, warm brown where the low sun grazes his hip, and near-black in the deep shadow under his belly - with his short tail and one hind leg at the edge of the frame. He is the only animal in the frame, no people and no other animal anywhere, and no colour swatches or patches appear anywhere. The wooden fence on the LEFT of the frame, the haystack on the RIGHT. Warm golden sunlight from the LEFT, soft shadows in the hollow of his flank.",
+      "motion": "Dilly shifts his weight so the light slides across his coat, the three shades of the same grey deepening and easing once, then he holds still. Only Dilly and the light on his coat move."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.8,
+      "label": "向外支棱的长耳朵 / 中近景",
+      "sub_en": "Donkeys have big ears that stick out.",
+      "sub_cn": "驴有向外支棱着的大耳朵。",
+      "scene": "MEDIUM CLOSE of Dilly's head in the centre of the frame with his body FACING LEFT and his head lifted: two long grey ears sticking straight out to the sides, soft pale fur inside each ear, his white muzzle and one dark eye just below, and the short fur on his neck smooth. He is the only animal in the frame, no people and no other animal anywhere. The wooden fence on the LEFT of the frame, the haystack on the RIGHT. Warm golden sunlight from the LEFT, rim light along the edge of both ears.",
+      "motion": "Dilly lifts his head, both long ears swing out and settle at their full spread, then he holds his head still with the ears standing out. Only his head and ears move."
+    },
+    {
+      "id": "shot08",
+      "duration": 3.0,
+      "label": "靠耳朵听得很清楚 / 中近景",
+      "sub_en": "They can hear very well with those ears.",
+      "sub_cn": "它们靠这些耳朵能听得很清楚。",
+      "scene": "MEDIUM CLOSE of Dilly's head in the centre of the frame with his body FACING LEFT, his head turned a little further towards the LEFT and tipped: both long ears swivelled forward and aimed at the LEFT side of the frame, the pale inner fur of each ear showing, his white muzzle closed, one dark eye wide and calm. He is the only animal in the frame, no people and no other animal anywhere. The wooden fence on the LEFT of the frame, the haystack on the RIGHT. Warm golden sunlight from the LEFT, shallow depth of field.",
+      "motion": "Dilly swivels both long ears forward towards a sound on the LEFT, tips his head a little and holds the listening pose, one ear twitching once. Only his head and ears move."
+    },
+    {
+      "id": "shot09",
+      "duration": 3.0,
+      "label": "低头沿小路稳稳走 / 中景跟移",
+      "sub_en": "Donkeys are very hardworking.",
+      "sub_cn": "驴非常勤劳。",
+      "scene": "MEDIUM SHOT of Dilly walking steadily along the stone path in the centre of the frame with his body FACING LEFT: head carried low and forward, four slim legs mid-step, his short thick grey fur and white muzzle sunlit, two long ears swinging with the pace and a small puff of dust at each hoof. He is the only animal in the frame, no people and no other animal anywhere. The wooden fence runs along the LEFT of the frame, the golden haystack on the RIGHT. Warm golden sunlight from the LEFT, dust in the air behind him.",
+      "motion": "Dilly steps off with one front hoof, plods two steady steps with his head nodding, then keeps walking on towards the LEFT without stopping. Camera tracks alongside him."
+    },
+    {
+      "id": "shot10",
+      "duration": 4.15,
+      "label": "自己拉着小木车走 / 全身侧面跟移",
+      "sub_en": "In some places, people use them to carry things",
+      "sub_cn": "在一些地方，人们用它们来搬运东西，",
+      "scene": "FULL-BODY SIDE VIEW of Dilly pulling a small wooden cart along the stone path in the centre of the frame with his body FACING LEFT: two light wooden shafts running back from his shoulders to a little two-wheeled cart loaded with two bundles of hay, his four slim legs mid-stride, his head low and his two long ears swinging. He is the only animal in the frame, no people and no other animal anywhere, and the cart has no driver. The wooden fence on the LEFT of the frame, the haystack on the RIGHT. Warm golden sunlight from the LEFT, dust rolling off the cart wheels.",
+      "motion": "Dilly leans into the shafts, the little cart rolls forward on its two wheels, then he keeps pulling it steadily towards the LEFT. Camera tracks alongside him. No person and no other animal appears at any moment."
+    },
+    {
+      "id": "shot11",
+      "duration": 2.8,
+      "label": "背着草捆走过干草堆 / 中景跟移",
+      "sub_en": "or help with farm work.",
+      "sub_cn": "或帮忙干农活。",
+      "scene": "MEDIUM SHOT of Dilly walking past the tall haystack in the centre of the frame with his body FACING LEFT, a small bundle of loose hay carried on his back: the hay bundle lying flat across his shoulders, his four slim legs mid-step on the stone path, his head low and his two long ears swinging. He is the only animal in the frame, no people and no other animal anywhere. The wooden fence on the LEFT of the frame, the golden haystack on the RIGHT of the frame. Warm golden sunlight from the LEFT, chaff floating in the light.",
+      "motion": "Dilly shifts the bundle of hay on his back into place, takes two steady steps past the haystack, then keeps plodding towards the LEFT. Camera tracks alongside him. No person and no other animal appears at any moment."
+    },
+    {
+      "id": "shot12",
+      "duration": 2.8,
+      "label": "对镜头友好地眨眼 / 中近景",
+      "sub_en": "They are also friendly",
+      "sub_cn": "它们也很友好，",
+      "scene": "MEDIUM CLOSE of Dilly's head in the centre of the frame with his body FACING LEFT and his head turned to look straight out at the camera: his dark eye soft and calm, one eye closing into a slow friendly wink, his white muzzle relaxed and his two long ears standing up. He is the only animal in the frame, no people and no other animal anywhere. The wooden fence on the LEFT of the frame, the haystack on the RIGHT. Warm golden sunlight from the LEFT, gentle rim light around his head.",
+      "motion": "Dilly turns his head towards the camera, gives one slow friendly wink, then holds his head there with one more soft blink. Only his head and his eye move."
+    },
+    {
+      "id": "shot13",
+      "duration": 3.0,
+      "label": "蹭木栅栏、竖起长耳朵 / 中近景",
+      "sub_en": "and can become good friends with humans.",
+      "sub_cn": "能和人类成为好朋友。",
+      "scene": "MEDIUM CLOSE of Dilly standing beside the wooden fence in the centre of the frame with his body FACING LEFT, his white muzzle pressed against the top rail as he rubs his cheek along the wood: his eye half closed and happy, both long ears standing up and tilted forward, the short grey fur on his neck smooth. He is the only animal in the frame, no people and no other animal anywhere. The wooden fence runs along the LEFT of the frame, the golden haystack on the RIGHT. Warm golden sunlight from the LEFT, soft light on the rail.",
+      "motion": "Dilly rubs his white muzzle along the fence rail, nudges the wood once, then lifts both long ears up and holds there content. Only his head and ears move."
+    },
+    {
+      "id": "shot14",
+      "duration": 3.04,
+      "label": "自己小跑一段、耳朵甩动（无马）/ 全身侧面跟移",
+      "sub_en": "Although donkeys might not run as fast as horses,",
+      "sub_cn": "虽然驴可能不像马跑得那么快，",
+      "scene": "FULL-BODY SIDE VIEW of Dilly trotting along the stone path in the centre of the frame with his body FACING LEFT: four slim legs caught in a light springy trot with one front hoof off the ground, his short thick grey fur sunlit, his head carried forward and both long ears flopping up and down. He is the only animal in the frame, no people and no other animal anywhere, and no horse appears anywhere. The wooden fence on the LEFT of the frame, the golden haystack on the RIGHT. Warm golden sunlight from the LEFT, dust kicking up behind his hooves.",
+      "motion": "Dilly pushes off into a light trot, both long ears flopping with each stride, then he runs on towards the LEFT with the dust trailing behind him. Camera tracks alongside him. No horse and no other animal appears at any moment."
+    },
+    {
+      "id": "shot15",
+      "duration": 3.04,
+      "label": "站定、偏头、慢慢眨眼 / 中景平视",
+      "sub_en": "they are still very important and lovely animals.",
+      "sub_cn": "但它们仍然是非常重要和可爱的动物。",
+      "scene": "MEDIUM SHOT of Dilly standing calm in the centre of the frame with his body FACING LEFT, his head slightly tilted towards the camera: both long ears up and relaxed, his white muzzle and one dark eye soft, his short thick grey fur glowing in the late light, his short tail hanging easy and his four slim legs planted still. He is the only animal in the frame, no people and no other animal anywhere. The wooden fence on the LEFT of the frame, the golden haystack on the RIGHT. Warm golden sunlight from the LEFT, warm rim light along his back and ears.",
+      "motion": "Dilly tilts his head a little, blinks slowly and lets both long ears settle, then stands still and lovely in the light. Only Dilly moves."
+    },
+    {
+      "id": "shot16",
+      "duration": 2.45,
+      "label": "收势停下喘气 / 中景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT of Dilly slowing to a stop at the end of the stone path in the centre of the frame with his body FACING LEFT: his four slim legs coming together, his head lifting as he breathes out, both long ears settling back, dust drifting past his hooves and his short tail going still. He is the only animal in the frame, no people and no other animal anywhere. The wooden fence on the LEFT of the frame, the golden haystack on the RIGHT. Warm golden sunlight from the LEFT, dust hanging in the air.",
+      "motion": "Dilly takes one last step, brings all four legs together and lets out a long breath through his white muzzle, then stands quietly with his ears settling. Only Dilly moves."
+    },
+    {
+      "id": "shot17",
+      "duration": 2.45,
+      "label": "原地转身（全片唯一反向）/ 全身侧面机位固定",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "FULL-BODY SIDE VIEW of Dilly turning on the spot on the stone path in the centre of the frame, his body FACING RIGHT as he comes round with his short tail pointing towards the LEFT side of the frame, his four slim legs crossing in the turn, his head swinging from the LEFT to the RIGHT and both long ears following. He is the only animal in the frame, no people and no other animal anywhere. The wooden fence on the LEFT of the frame, the golden haystack on the RIGHT of the frame. Warm golden sunlight from the LEFT, a small puff of dust under his hooves.",
+      "motion": "Dilly plants his front hooves, swings his head from left to right and swivels his whole body round on the spot, then stands facing RIGHT. Camera holds steady."
+    },
+    {
+      "id": "shot18",
+      "duration": 2.45,
+      "label": "在干草堆边吃草（朝右）/ 中景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT of Dilly standing at the tall haystack on the RIGHT side of the frame with his body FACING RIGHT, his white muzzle buried in the loose golden hay as he takes a mouthful: his four slim legs planted on the stone path, both long ears flopped forward, the short grey fur on his back sunlit and a few stalks of hay stuck in his forelock. He is the only animal in the frame, no people and no other animal anywhere. The wooden fence and the stone path are on the LEFT of the frame. Warm golden sunlight from the LEFT, hay dust floating in the light.",
+      "motion": "Dilly takes a mouthful of hay from the stack, chews with his head turned to the RIGHT, then swallows and lifts his muzzle a little. Only Dilly moves."
+    },
+    {
+      "id": "shot19",
+      "duration": 2.4,
+      "label": "半闭眼安顿下来（朝右）/ 中近景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM CLOSE of Dilly's head and shoulders on the RIGHT side of the frame with his body FACING RIGHT: his dark eye half closed and sleepy, his white muzzle clean, both long ears drooping easy, the short thick grey fur on his neck fluffed up in the warm light and his short tail hanging still. He is the only animal in the frame, no people and no other animal anywhere. The tall haystack is on the RIGHT of the frame, the wooden fence and the stone path blurred on the LEFT. Warm golden sunlight from the LEFT, gentle rim light along his head.",
+      "motion": "Dilly lets his eyelids fall halfway, breathes out slowly through his nose, then holds still and sleepy. Only his eyes and his breath move."
+    },
+    {
+      "id": "shot20",
+      "duration": 2.45,
+      "label": "金色天光拉远收束 / 大远景拉远",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "WIDE LANDSCAPE SHOT of the whole farm yard in the low golden light: the wooden fence and the long stone path run away along the LEFT side of the frame, the tall golden haystack stands on the RIGHT side of the frame, and Dilly stands small beside the haystack on the RIGHT with his body FACING RIGHT, a calm little grey shape with two long ears. He is the only animal in the frame, no people and no other animal anywhere. Low warm golden sunlight from the LEFT, long shadows across the yard, dust and chaff drifting in the light.",
+      "motion": "Dilly stands still beside the haystack while the camera slowly pulls back and up to show the whole farm yard in the warm light, then everything settles still. Only the camera moves."
+    }
+  ]
+}

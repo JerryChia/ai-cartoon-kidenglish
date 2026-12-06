@@ -1,0 +1,460 @@
+{
+  "brief": "pages/page008/brief.json",
+  "shots": {
+    "shot01": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角位置在画面右侧前景，剧本要求位于右侧中景且距离较远。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:39:27"
+    },
+    "shot04": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角头部朝向右侧，与剧本要求的向左（LEFT）不符。",
+        "画面为全身/半身像，包含了腿部和身体，与剧本要求的特写（Close-up）及颈部延伸出画框（curving down out of frame）不符。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:52:05"
+    },
+    "shot05": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "画面内容为特写镜头，但图 2 呈现的是包含颈部和头部的中近景，景别不符。",
+        "剧本要求喙闭合，图 2 中喙部微张。",
+        "剧本要求左侧为金色草、右侧为灰色灌木，图 2 中右侧灌木呈现暖黄色调，与描述不符。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:52:05"
+    },
+    "shot06": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "画面构图与剧本要求不符，剧本要求颈部占据画面主体且头部位于顶部，实际画面为头部和颈部居中。",
+        "主角朝向与剧本要求不符，剧本要求身体向左转，实际画面主角身体和头部朝向右侧。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:39:29"
+    },
+    "shot02": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-15 11:39:29"
+    },
+    "shot03": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角朝向应为左侧身，实际为正面朝向镜头。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:39:29"
+    },
+    "shot07": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角头部朝向为正面（front），剧本要求为向左（left）。",
+        "背景左侧为草地，右侧为灌木，与剧本要求的“左侧草地、右侧灌木”方位相反。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:39:30"
+    },
+    "shot08": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角头部朝向为右侧，与剧本要求的向左转不符。",
+        "背景左侧为开阔草原而非剧本要求的金色稀树草原，右侧灌木位置与剧本描述相反。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:39:30"
+    },
+    "shot10": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角朝向错误，剧本要求向左（left），实际为正面（front）。",
+        "机位高度不符，剧本要求低机位与膝盖齐平，实际为平视或略高视角。",
+        "主角腿部动作不符，剧本要求双腿张开站立（braced and planted wide），实际为行走姿态。",
+        "背景元素缺失，画面左侧缺少剧本要求的开阔草原（open savanna）。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:39:31"
+    },
+    "shot12": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-15 11:39:31"
+    },
+    "shot09": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "画面缺失剧本要求的左侧开阔草原（open savanna）背景，仅显示模糊灌木。",
+        "画面未体现剧本要求的“最近的一条腿在前景巨大”的透视构图，双腿大小基本一致。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:39:31"
+    },
+    "shot11": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角身体姿态不符，剧本要求身体大幅前倾且翅膀张开保持平衡，图中主角身体直立且翅膀未张开。",
+        "主角腿部动作不符，剧本要求一腿后蹬一腿即将着地，图中主角双腿均着地。",
+        "背景元素缺失，画面左侧未出现剧本要求的开阔草原。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:39:31"
+    },
+    "shot13": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角头部朝向为正面（front），剧本要求为侧身（Side shot）。",
+        "主角身体姿态为直立，剧本要求身体压低（body low）。",
+        "背景左侧为草地，右侧为灌木，与剧本要求的左侧开阔草地、右侧灌木的布局相反。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:39:32"
+    },
+    "shot16": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "背景色调偏暖黄，与剧本要求的绿色灌木和草原环境不符。",
+        "画面中缺少剧本要求的喙旁土壤上的猎物（dark specks of small prey）。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:39:32"
+    },
+    "shot15": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角头部朝向为正面（front），剧本要求向左（left）。",
+        "主角位于画面中央，剧本要求位于画面左侧。",
+        "背景缺少剧本要求的右侧沙带和枯灌木丛。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:39:33"
+    },
+    "shot18": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角头部朝向为正面（front），剧本要求为向左（left）。",
+        "背景中缺少剧本要求的右侧枯灌木丛。",
+        "主角位于画面中央，剧本要求位于画面中央偏左。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:39:34"
+    },
+    "shot19": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角朝向与剧本要求不符，剧本要求向左（left），实际为正面（front）。",
+        "背景元素位置与剧本描述相反，剧本要求金合欢树在左侧、灌木在右侧，实际画面中金合欢树在左侧但灌木也在左侧（或右侧不明显），且主角位于画面中央而非偏左。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:39:34"
+    },
+    "shot20": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角姿态为站立，剧本要求为蹲伏（crouched）。",
+        "主角在画面中比例过大，剧本要求为远景中的微小身影（small/tiny）。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:39:35"
+    },
+    "shot17": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-15 11:39:38"
+    },
+    "shot14": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角朝向错误，剧本要求向左奔跑，画面中主角正对镜头",
+        "主角腿部缺乏剧本要求的强烈动态模糊效果",
+        "背景中右侧灌木丛位置与剧本描述的左侧不符"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-15 11:52:05"
+    }
+  },
+  "summary": {
+    "total": 20,
+    "pass": 20,
+    "fail": 0,
+    "unknown": 0,
+    "failed": [],
+    "unknown_shots": []
+  },
+  "model": "qwen3-5-397b",
+  "checked_at": "2026-10-15 11:52:03"
+}

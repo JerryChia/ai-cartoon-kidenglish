@@ -1,0 +1,122 @@
+{
+  "title": "字母C的酷酷小车 / Cody's Cool Car Ride",
+  "page": "page002",
+  "source_poster": "work/page002/page002.png",
+  "script": "work/page002/script.md",
+  "target_duration": 49.0,
+  "max_duration": 60.0,
+  "screen_direction": "统一梦幻字母舞台：小猫与词1 恒在左，小车与词2 恒在右，曲奇饼干与词3 居中偏前；角色 Cody 始终居中偏右面向镜头，S5 向左指、S6 向右指、S7 向前指均用转头交代（不超过90°）；S9 沿左→中→右依次指认（全片唯一横移段）；结尾回中央挥手。",
+  "style": "Stylised 2.5D cartoon animation frame. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Dreamy pastel letter world tinted in bright orange, soft rounded stage, fluffy white clouds, gentle sparkles, warm cheerful lighting.",
+  "character": "Cody, a personified uppercase letter C: a chubby rounded capital letter C in bright orange (#FF9800), two big round sparkling dark eyes with large white highlights, rosy pink cheeks, a small cheerful smiling mouth, two stubby little arms with round mitten hands, two short stubby legs with round feet, a tiny tail nub. Bouncy, friendly, always cheerful. No accessories, no clothes.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.8,
+      "label": "角色登场 · 中景，平视，轻微推近",
+      "sub_en": "Hi! I'm letter C! I'm Cody!",
+      "sub_cn": "嗨！我是字母 C！我叫 Cody！",
+      "scene": "A dreamy letter world: one soft rounded pastel ground curve, a few fluffy white clouds, gentle floating sparkles, everything softly tinted in bright-orange tones, warm cheerful soft light, clean simple background, cinematic 16:9. Cody, a chubby personified letter C, bounces in from the centre of the frame, one mitten hand raised in a big friendly wave, bright sparkling eyes and rosy cheeks, standing slightly right of centre facing the camera.",
+      "motion": "Cody pops up in the centre of the frame with a springy little bounce, lands with both round feet planted, and raises one mitten hand in a big cheerful wave. No other movement."
+    },
+    {
+      "id": "shot02",
+      "duration": 3.8,
+      "label": "喊字母音 · 中景，正面，缓推",
+      "sub_en": "C says /k/! /k/!",
+      "sub_cn": "字母 C 发 /k/ 的音！/k/！",
+      "scene": "The same dreamy letter world in bright-orange tones. Cody still slightly right of centre facing the camera, leaning forward toward the lens, mouth stretched wide open in an exaggerated /k/ mouth shape (back of the mouth open, lips slightly parted), two tiny golden sound-sparkles popping out from the mouth. Soft warm light, clean background.",
+      "motion": "Cody leans toward the camera, opens his mouth shaping the /k/ sound, two little sparkles pop out of the mouth, then he giggles and bounces once in place."
+    },
+    {
+      "id": "shot03",
+      "duration": 4.2,
+      "label": "口型特写 · 极近特写，慢速",
+      "sub_en": "Watch my mouth! /k/ —",
+      "sub_cn": "看我的嘴巴！/k/——",
+      "scene": "Extreme close-up on Cody's face in the dreamy letter world: only his big sparkling eyes and his open mouth fill the frame, bright-orange tones softly blurred in the background with gentle sparkles. Shallow depth of field, warm soft key light on the face.",
+      "motion": "Extreme close-up: Cody's mouth opens very slowly and exaggeratedly shaping the /k/ sound, held briefly with a patient smile in the eyes, then closes slightly."
+    },
+    {
+      "id": "shot04",
+      "duration": 4.2,
+      "label": "音素重复 · 中近景，弹跳",
+      "sub_en": "/k/ /k/ /k/! C-c-c-Cookie!",
+      "sub_cn": "/k/ /k/ /k/！C-c-c-Cookie！",
+      "scene": "Medium close-up in the same bright-orange dreamy letter world. Cody bounces on the soft rounded ground, one bounce per sound, body springing up each time, rosy cheeks puffed, mouth shaping /k/ each bounce, a few sparkles flying up with each jump.",
+      "motion": "Cody bounces three times in place, one springy bounce for each /k/ sound, then lands and giggles, shaking his head happily as he says his catchphrase."
+    },
+    {
+      "id": "shot05",
+      "duration": 3.8,
+      "label": "词1 Cat · 中景，角色指向左",
+      "sub_en": "C is for Cat!",
+      "sub_cn": "C 是 Cat（小猫）！",
+      "scene": "The same dreamy letter world. On the LEFT side of the frame a small ginger cat sits quietly on a soft round cushion, tail curled, calm - a natural animal, no cartoon face, non-personified. Cody stands slightly right of centre, head turned LEFT pointing at the cat with one mitten hand, delighted smile.",
+      "motion": "The ginger cat on its cushion pops in on the left with a soft sparkle; Cody turns his head to the left and points at it with his mitten hand, eyes wide with delight, bouncing once."
+    },
+    {
+      "id": "shot06",
+      "duration": 3.8,
+      "label": "词2 Car · 中景，角色指向右",
+      "sub_en": "C is for Car!",
+      "sub_cn": "C 是 Car（小汽车）！",
+      "scene": "The same dreamy letter world. On the RIGHT side of the frame a little round red toy car with cute wheels pops up on a small round pastel pedestal with a soft sparkle - a simple non-personified prop. Cody stands slightly right of centre, head turned RIGHT pointing at the car with his other mitten hand, curious smile.",
+      "motion": "The little red car pops in on the right with a sparkle; Cody turns his head to the right and points at it, tilting his head curiously, one bounce of excitement."
+    },
+    {
+      "id": "shot07",
+      "duration": 3.8,
+      "label": "词3 Cookie · 中景，角色指向前",
+      "sub_en": "C is for Cookie!",
+      "sub_cn": "C 是 Cookie（曲奇饼干）！",
+      "scene": "The same dreamy letter world. In the CENTRE-front of the frame a big round chocolate-chip cookie with a few sprinkles pops up on a small round pastel plate - a simple non-personified prop. Cody stands slightly right of centre, steps one bounce forward and points ahead at the cookie with both mitten hands, surprised happy expression.",
+      "motion": "The chocolate-chip cookie on its plate pops in at the centre-front; Cody jumps one step forward and points at it with both hands, eyes sparkling."
+    },
+    {
+      "id": "shot08",
+      "duration": 4.2,
+      "label": "chant 词1 · 中景，角色与词1并排",
+      "sub_en": "Cat! /k/ /k/ Cat!",
+      "sub_cn": "Cat！/k/ /k/ Cat！",
+      "scene": "The same dreamy letter world. The ginger cat on its cushion is on the LEFT; Cody stands beside it on the right, turned slightly toward the cat, clapping his mitten hands in a chant rhythm, mouth shaping /k/ twice then mouthing 'Cat', sparkles dancing around them.",
+      "motion": "Cody claps twice in chant rhythm with the two /k/ sounds, then points at the cat saying 'Cat', doing one little dance step, the cat blinking once calmly."
+    },
+    {
+      "id": "shot09",
+      "duration": 4.4,
+      "label": "chant 三词 · 全景，三道具一字排开",
+      "sub_en": "C is for Cat! C is for Car! C is for Cookie! /k/ /k/ /k/!",
+      "sub_cn": "C 是 Cat！C 是 Car！C 是 Cookie！/k/ /k/ /k/！",
+      "scene": "Wide shot of the whole dreamy letter world: the ginger cat on its cushion on the LEFT, the little red car on its pedestal in the CENTRE, the chocolate-chip cookie on its plate on the RIGHT - all three word props lined up in one row. Cody runs along the row in front of them, pointing at each in turn.",
+      "motion": "Cody skips along the row from left to centre to right, pointing at the cat, then the car, then the cookie as he chants each name, ending with three springy bounces in the middle."
+    },
+    {
+      "id": "shot10",
+      "duration": 4.4,
+      "label": "首音拼读 · 中近景，角色指词1",
+      "sub_en": "C says /k/, and Cat starts with /k/!",
+      "sub_cn": "C 发 /k/ 的音，Cat 以 /k/ 开头！",
+      "scene": "Medium close-up in the same dreamy letter world. Cody stands slightly right of centre; on the LEFT the ginger cat on its cushion is softly in focus. He points first at his own mouth, then at the cat, connecting the sound to the word, a small glowing arc linking his mouth to the cat.",
+      "motion": "Cody points at his own mouth saying /k/, then turns to point at the cat, a little glowing arc appearing between his mouth and the cat, then he nods proudly."
+    },
+    {
+      "id": "shot11",
+      "duration": 4.2,
+      "label": "跟读预演 · 中景，对镜头",
+      "sub_en": "Now you! /k/ ... /k/ ... Cat! Yay!",
+      "sub_cn": "轮到你了！/k/ …… /k/ …… Cat！耶！",
+      "scene": "The same dreamy letter world, medium shot. Cody faces the camera directly, one mitten hand gesturing invitingly toward the lens, mouth shaping /k/ twice slowly, then mouthing 'Cat' with a big encouraging smile, the ginger cat softly visible on the left.",
+      "motion": "Cody makes an inviting gesture to the camera, mouths /k/ slowly twice, then mouths 'Cat', and claps his mitten hands together on 'Yay!' with a big happy jump."
+    },
+    {
+      "id": "shot12",
+      "duration": 4.4,
+      "label": "结尾口号 · 全景，角色居中，彩带烟花",
+      "sub_en": "See it, Say it, Sound it out! Bye-bye!",
+      "sub_cn": "看一看，说一说，拼出来！拜拜！",
+      "scene": "Wide shot of the whole dreamy letter world: the three word props (cat left, car centre, cookie right) softly present in the background row. Cody stands in the CENTRE of the frame facing the camera, jumping joyfully, colourful confetti ribbons and golden sparkles bursting around him.",
+      "motion": "Cody jumps up joyfully in the centre while confetti ribbons and sparkles burst around him, then lands and waves both mitten hands goodbye to the camera with a huge smile."
+    }
+  ],
+  "_note": "G1 简报：字母系列 6 拍结构（开场钩子/音素强化/代表词/押韵chant/拼读预演/结尾口号），page000=A … page025=Z；统一开场「Hi! I'm letter {X}!」、统一结尾「See it, Say it, Sound it out! Bye-bye!」；每页仅一个拟人字母角色。"
+}

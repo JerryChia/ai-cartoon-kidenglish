@@ -1,0 +1,202 @@
+{
+  "title": "小马驹 Nell 的农场一天 / Nell the Little Foal",
+  "page": "page017",
+  "source_poster": "pages/page017/page017.png",
+  "script": "pages/page017/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片单轴线：农场建筑侧（红顶木马厩 + 木栅栏 + 干草垛 + 水槽 + 风车 + 空木车）恒在画面 LEFT，开阔草场侧（绿色草场 + 土跑道 + 远处起伏丘陵）恒在画面 RIGHT。S01–S13 主角与视线统一朝左（朝马厩与农场建筑）；S14 是全片唯一一次反向，用『原地转身』明确交代，之后朝右走向开阔草场；S15–S21 承接 S14 的朝右方向，不再反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm golden afternoon sunlight, soft volumetric sunbeams, gentle rim light on the glossy chestnut coat.",
+  "character": "Nell, a young foal: a small compact body on four long slim legs, a warm chestnut-brown coat with a glossy sheen, a dark near-black mane and tail, a soft pale-white muzzle with two small round nostrils, two large dark eyes with bright highlights, two small pointed ears, and four neat hoofs with pale grey hooves. No collar, no accessories, no saddle, no bridle.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.0,
+      "label": "农场草场全景 / 大远景平视缓推",
+      "sub_en": "Today, let's talk about the horse.",
+      "sub_cn": "今天，让我们聊一聊马。",
+      "scene": "Wide landscape shot of a sunny farm pasture in warm golden light: a red-roofed wooden stable with a fenced paddock, a stack of hay bales, a water trough and a tall windmill stand on the LEFT side of the frame, while the open green meadow with a dirt track and distant rolling hills stretches away on the RIGHT side of the frame. Nell the little foal stands in the lower-left third of the frame, her small slim body FACING LEFT toward the stable, head lifted and ears perked, tail relaxed.",
+      "motion": "Nell stands still in the pasture, then lifts her head slightly and sniffs the warm air with one ear flicking. Hay dust drifts and meadow grass sways. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot02",
+      "duration": 2.8,
+      "label": "回头眨眼自我介绍 / 中景平视",
+      "sub_en": "This is a horse.",
+      "sub_cn": "这是一只马。",
+      "scene": "Medium shot at the farm pasture in warm golden light: the red-roofed stable, the hay bales and the tall windmill stand on the LEFT side of the frame, the open green meadow with the dirt track lies on the RIGHT side of the frame. Nell the little foal stands in the centre of the frame, her slim body angled toward the LEFT, head turned back toward the camera with a friendly blink, her dark mane falling over her neck and warm rim light on her glossy chestnut coat.",
+      "motion": "Nell stands still in the pasture, then turns her head slightly toward the camera and blinks once, her long tail swishing once behind her. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot03",
+      "duration": 2.6,
+      "label": "扬头嘶鸣 / 头部近景",
+      "sub_en": "The horse says neigh neigh.",
+      "sub_cn": "马叫起来'嘶嘶嘶'。",
+      "scene": "Close-up at the farm pasture in warm golden light: Nell the little foal's head fills the centre of the frame, her pale-white muzzle lifted and her mouth open in a cheerful neigh, two small pointed ears perked forward, her dark mane shining, her slim body angled toward the LEFT. Blurred sunlit paddock fence and hay bales on the LEFT side of the frame, blurred green meadow bokeh on the RIGHT side.",
+      "motion": "Nell raises her head, opens her mouth wide and neighs, her ears swivelling forward, then she settles into a soft nicker. Gentle camera follow on the head."
+    },
+    {
+      "id": "shot04",
+      "duration": 2.6,
+      "label": "口鼻部 / 头部近景",
+      "sub_en": "The horse has a muzzle,",
+      "sub_cn": "马有口鼻部，",
+      "scene": "Close-up at the farm pasture in warm golden light: Nell the little foal's head sits in the centre of the frame with her soft pale-white muzzle most prominent, two small round nostrils gently flaring and a whiskery chin, her large dark eyes just above and her dark mane falling behind, her body angled toward the LEFT. Blurred paddock fence on the LEFT side of the frame, blurred sunlit meadow bokeh on the RIGHT side.",
+      "motion": "Nell's pale muzzle sniffs at the warm air, her nostrils flare twice, then she nudges at a tuft of grass and holds still. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot05",
+      "duration": 2.4,
+      "label": "两只耳朵 / 头部近景",
+      "sub_en": "two ears,",
+      "sub_cn": "两只耳朵，",
+      "scene": "Close-up at the farm pasture in warm golden light: Nell the little foal's head sits in the centre of the frame with her two small pointed ears standing up at the top, dark mane hair falling between them, her big dark eyes below and her pale muzzle at the bottom of the frame, her body angled toward the LEFT. Blurred stable and hay bales on the LEFT side of the frame, blurred green meadow bokeh on the RIGHT side.",
+      "motion": "The two pointed ears prick up, the nearer ear swivels outward twice, then both settle back with a small twitch. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot06",
+      "duration": 2.6,
+      "label": "两只眼睛 / 近景正脸偏左",
+      "sub_en": "two eyes,",
+      "sub_cn": "两只眼睛，",
+      "scene": "Close-up at the farm pasture in warm golden light: Nell the little foal's face is turned three-quarters toward the LEFT so both of her large dark eyes with long lashes and bright white highlights sit in the centre of the frame, her dark mane falling over her forehead and her pale muzzle just below. Blurred paddock fence on the LEFT side of the frame, warm sunlit meadow bokeh on the RIGHT side.",
+      "motion": "Nell's eyes blink slowly once, then her pupils widen in the warm light as she looks toward the LEFT, and she holds the calm gaze. Gentle camera follow on the face."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.6,
+      "label": "鬃毛迎风 / 颈肩中近景",
+      "sub_en": "a mane,",
+      "sub_cn": "鬃毛，",
+      "scene": "Medium close-up at the farm pasture in warm golden light: Nell the little foal's neck and shoulders fill the centre of the frame with her dark near-black mane flowing down over the crest, a few strands lifting in the breeze and warm highlights glinting along the hair, her slim body FACING LEFT. Blurred sunlit stable and hay bales on the LEFT side of the frame, blurred green meadow on the RIGHT side.",
+      "motion": "The dark mane lifts and ripples in the warm breeze, a few strands fall forward over her neck, then it settles smooth and glossy. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot08",
+      "duration": 2.6,
+      "label": "四条长腿 / 低机位中景",
+      "sub_en": "four long legs,",
+      "sub_cn": "四条长腿，",
+      "scene": "Low-angle shot at the farm pasture in warm golden light: Nell the little foal's four long slim legs fill the lower half of the frame as she stands on the dirt track, warm sunlight raking along her chestnut coat and her small compact body above, her body FACING LEFT. The wooden paddock fence and the red-roofed stable on the LEFT side of the frame, the open meadow and the dirt track on the RIGHT side.",
+      "motion": "Nell shifts her weight, one long front leg stepping forward and then the other, then she settles standing tall on all four legs. Very slow low-angle camera push-in."
+    },
+    {
+      "id": "shot09",
+      "duration": 2.6,
+      "label": "四个蹄子 / 低机位近景",
+      "sub_en": "four hoofs",
+      "sub_cn": "四个蹄子",
+      "scene": "Low-angle close-up on the dirt track in warm golden light: Nell the little foal's four neat hoofs and the lower part of her long legs fill the lower frame, her pale grey hooves resting on the dry dirt with a few small pebbles and blades of grass, her body FACING LEFT. The fenced paddock and hay bales on the LEFT side of the frame, the open dirt track and meadow on the RIGHT side.",
+      "motion": "Nell lifts one front hoof and taps it down onto the dirt, then the other, small puffs of dust rising around her pale grey hoofs. Very slow low-angle push-in."
+    },
+    {
+      "id": "shot10",
+      "duration": 2.8,
+      "label": "长尾巴 / 侧后方中近景",
+      "sub_en": "and a long tail.",
+      "sub_cn": "和一条长尾巴。",
+      "scene": "Medium close-up at the farm pasture in warm golden light: Nell the little foal stands in the centre of the frame with her body angled slightly towards the camera, her long dark tail with its flowing black hair swishing out to the RIGHT side of the frame and her rounded hindquarters and long hind legs clearly in view, her head and shoulders turned three-quarters towards the camera in the upper left. Blurred paddock fence on the LEFT side of the frame, blurred green meadow and dirt track on the RIGHT side.",
+      "motion": "The long dark tail swishes out, flicks twice from side to side, then falls still with the tip resting against her hocks. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot11",
+      "duration": 4.62,
+      "label": "一只马身上的三种毛色 / 中景",
+      "sub_en": "Horses come in many colors, such as brown, black and white.",
+      "sub_cn": "马有很多种颜色，比如棕色、黑色和白色。",
+      "scene": "Medium shot at the farm pasture in warm golden light: Nell the little foal stands in the centre of the frame on the open grass, her chestnut-brown coat glowing in the warm sun while her dark near-black mane and tail and her pale white muzzle read as three clear tones across one single body, her slim body FACING LEFT. Blurred stable and hay bales on the LEFT side of the frame, the open meadow and dirt track on the RIGHT side.",
+      "motion": "Nell stands still and turns her head slowly so the warm light slides along her brown coat, her black mane and her white muzzle, then she holds the pose with one blink. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot12",
+      "duration": 2.6,
+      "label": "农场全景 / 大远景缓推",
+      "sub_en": "Most horses live on farms.",
+      "sub_cn": "大多数马生活在农场里。",
+      "scene": "Wide landscape shot of the working farm in warm golden light: the red-roofed wooden stable, wooden fence rails, stacked hay bales, a water trough and a tall windmill stand on the LEFT side of the frame, while the wide green meadow with a dirt track and distant rolling hills opens on the RIGHT side of the frame. Nell the little foal stands small in the lower-centre of the frame, her slim body FACING LEFT toward the farm buildings, ears perked and tail low.",
+      "motion": "Nell walks slowly toward the farm buildings on the LEFT, her long legs stepping one after another, then she stops and looks up. Meadow grass sways and hay dust drifts. Slow smooth camera push-in."
+    },
+    {
+      "id": "shot13",
+      "duration": 2.8,
+      "label": "马厩门口 / 中景平视",
+      "sub_en": "They live in a stable.",
+      "sub_cn": "它们住在马厩里。",
+      "scene": "Medium shot at the farmyard in warm golden light: the open doorway of the red-roofed wooden stable with a soft bed of straw and a hanging rope, a stack of hay bales and a water trough stand on the LEFT side of the frame, the fenced paddock and green meadow on the RIGHT side of the frame. Nell the little foal stands in the centre of the frame on the straw in front of the open stable doorway, her slim body FACING LEFT and her head lowered, warm light spilling out of the doorway behind her.",
+      "motion": "Nell steps up to the open stable doorway, dips her muzzle toward the straw, then stands quietly in the warm light. Straw dust floats in the sunbeam. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot14",
+      "duration": 1.69,
+      "label": "原地转身（唯一反向）/ 中景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot at the farmyard in warm golden light: Nell the little foal pivots in place on the dirt track, her slim body swinging from the LEFT round to FACE RIGHT toward the open meadow, the turn caught mid-way with her long dark tail sweeping outward and dust rising around her pale grey hoofs. The red-roofed stable, the hay bales and the wooden fence on the LEFT side of the frame, the open meadow and the dirt track on the RIGHT side of the frame.",
+      "motion": "Nell pivots in place, her body swinging from facing LEFT to facing RIGHT, dust rising around her hoofs, then she takes two slow steps toward the open meadow. Gentle camera follow."
+    },
+    {
+      "id": "shot15",
+      "duration": 2.8,
+      "label": "长腿又长又壮 / 低机位中景",
+      "sub_en": "Their legs are long and strong.",
+      "sub_cn": "它们的腿又长又壮。",
+      "scene": "Low-angle medium shot on the open meadow in warm golden light: Nell the little foal stands tall on the dirt track with her four long strong legs clearly extended and her chestnut coat glowing in the sun, her slim body FACING RIGHT and her head raised, warm rim light running down her legs. The farm buildings and the wooden fence lie on the LEFT side of the frame, the open meadow and distant rolling hills on the RIGHT side of the frame.",
+      "motion": "Nell plants her four legs and stretches up tall, her long legs taut, then she holds the proud stance with one slow blink. Very slow low-angle camera push-in."
+    },
+    {
+      "id": "shot16",
+      "duration": 2.6,
+      "label": "疾驰奔跑 / 大远景跟随",
+      "sub_en": "They can run very fast.",
+      "sub_cn": "它们能跑得非常快。",
+      "scene": "Wide shot on the open meadow in warm golden light: Nell the little foal gallops across the grass in the centre of the frame, her long legs stretched mid-stride and her dark mane and tail streaming behind her, her slim body FACING RIGHT, dust kicking up from the dirt track. The farm buildings and the wooden fence lie on the LEFT side of the frame, the open meadow and the distant rolling hills on the RIGHT side of the frame.",
+      "motion": "Nell breaks into a fast gallop toward the RIGHT, her long legs stretching and gathering, then she keeps the smooth stride. Grass whips past and dust streams behind her. Smooth camera tracking alongside."
+    },
+    {
+      "id": "shot17",
+      "duration": 1.69,
+      "label": "四蹄离地的瞬间 / 中景跟随",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot on the open meadow in warm golden light: Nell the little foal sweeps past the camera at full gallop, her slim body FACING RIGHT, mane and tail flying and all four hoofs off the ground in the moment of suspension, dust billowing around her legs. The farm buildings and the wooden fence lie on the LEFT side of the frame, the open meadow and the distant rolling hills on the RIGHT side of the frame.",
+      "motion": "Nell gallops past at full speed, all four hoofs leaving the ground, then she eases down to a trot and slows to a walk. Dust billows behind her. Smooth camera tracking alongside."
+    },
+    {
+      "id": "shot18",
+      "duration": 4.4,
+      "label": "空木车与车辕（运输劳作）/ 中景",
+      "sub_en": "They are used for transportation, work and sports.",
+      "sub_cn": "它们被用于运输、劳作和运动。",
+      "scene": "Medium shot at the farmyard in warm golden light: Nell the little foal stands in the centre of the frame beside an empty wooden cart with two shafts resting on the ground, a low rail fence and a long wooden pole lying on the grass nearby, her slim body FACING RIGHT, head raised and warm light glinting on the cart's wooden spokes. The empty cart, the hay bales and the red-roofed stable on the LEFT side of the frame, the open meadow and the dirt track on the RIGHT side of the frame.",
+      "motion": "Nell steps forward beside the cart, lowers her head toward the wooden shafts, then lifts her head and stands calmly beside the cart. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot19",
+      "duration": 4.86,
+      "label": "干草青草与胡萝卜苹果 / 中近景",
+      "sub_en": "They eat hay and grass, but they also like carrots and apples.",
+      "sub_cn": "它们吃干草和青草，但它们也喜欢胡萝卜和苹果。",
+      "scene": "Medium close-up at the farmyard in warm golden light: Nell the little foal's head sits in the centre of the frame with her muzzle deep in a pile of dry hay and green grass, two orange carrots and two round red apples lying on the straw in front of her, her slim body FACING RIGHT. The wooden cart and the hay bales on the LEFT side of the frame, the open meadow and the wooden fence on the RIGHT side of the frame.",
+      "motion": "Nell lowers her muzzle into the hay and chews twice, then lifts her head with a few blades of hay and a green grass tuft sticking out of her lips. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot20",
+      "duration": 3.04,
+      "label": "小马驹点头 / 中景平视",
+      "sub_en": "Look, there is a baby horse; we call it foal.",
+      "sub_cn": "看，这里有一匹小马宝宝，我们称之为小马驹。",
+      "scene": "Medium shot at the sunny meadow in warm golden light: Nell the little foal stands in the centre of the frame on the green grass, small and slim with her long legs and short baby body, ears perked and her long tail lifted, her slim body FACING RIGHT. The farm buildings and the wooden fence lie on the LEFT side of the frame, the open meadow with a patch of yellow wildflowers on the RIGHT side of the frame.",
+      "motion": "Nell stands still in the meadow, turns her head toward the camera and gives a small friendly nod, then holds the pose. Wildflowers nod in the breeze. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot21",
+      "duration": 1.69,
+      "label": "安静收尾 / 中近景缓拉",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close-up on the meadow in warm golden light: Nell the little foal stands quietly on the grass at the edge of the farmyard, her slim body FACING RIGHT, head lowered, eyes half closed and calm, her long dark tail hanging loose and warm rim light running along her chestnut coat. The farm buildings and the hay bales are blurred on the LEFT side of the frame, the open meadow and the distant rolling hills are blurred on the RIGHT side of the frame.",
+      "motion": "Nell stands quietly, lowers her head and lets her eyes half close, her breathing slow and calm, her long tail hanging still. Very slow smooth camera pull-back."
+    }
+  ]
+}

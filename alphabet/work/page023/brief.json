@@ -1,0 +1,122 @@
+{
+  "title": "字母X的音乐盒乐园 / Xylo's Xylophone Box Band",
+  "page": "page023",
+  "source_poster": "work/page023/page023.png",
+  "script": "work/page023/script.md",
+  "target_duration": 49.0,
+  "max_duration": 60.0,
+  "screen_direction": "统一梦幻字母舞台：Box（盒子）与词1 恒在左，Fox（狐狸）与词2 恒在右，Xylophone（木琴）与词3 居中偏前；角色 Xylo 始终居中偏右面向镜头，S5 向左指、S6 向右指、S7 向前指均用转头交代（不超过90°）；S9 沿左→中→右依次指认（全片唯一横移段）；结尾回中央挥手。",
+  "style": "Stylised 2.5D cartoon animation frame. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Dreamy pastel letter world tinted in xylophone slate blue, soft rounded stage, fluffy white clouds, gentle sparkles, warm cheerful lighting.",
+  "character": "Xylo, a personified uppercase letter X: a chubby rounded capital letter X in xylophone slate blue (#607D8B), two big round sparkling dark eyes with large white highlights, rosy pink cheeks, a small cheerful smiling mouth, two stubby little arms with round mitten hands, two short stubby legs with round feet, a tiny tail nub. Bouncy, friendly, always cheerful. No accessories, no clothes.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.8,
+      "label": "角色登场 · 中景，平视，轻微推近",
+      "sub_en": "Hi! I'm letter X! I'm Xylo!",
+      "sub_cn": "嗨！我是字母 X！我叫 Xylo！",
+      "scene": "A dreamy letter world: one soft rounded pastel ground curve, a few fluffy white clouds, gentle floating sparkles, everything softly tinted in xylophone-slate-blue tones, warm cheerful soft light, clean simple background, cinematic 16:9. Xylo, a chubby personified letter X, bounces in from the centre of the frame, one mitten hand raised in a big friendly wave, bright sparkling eyes and rosy cheeks, standing slightly right of centre facing the camera.",
+      "motion": "Xylo pops up in the centre of the frame with a springy little bounce, lands with both round feet planted, and raises one mitten hand in a big cheerful wave. No other movement."
+    },
+    {
+      "id": "shot02",
+      "duration": 3.8,
+      "label": "喊字母音 · 中景，正面，缓推",
+      "sub_en": "X says /ks/! /ks/!",
+      "sub_cn": "字母 X 发 /ks/ 的音！/ks/！",
+      "scene": "The same dreamy letter world in xylophone-slate-blue tones. Xylo still slightly right of centre facing the camera, leaning forward toward the lens, mouth shaped for /ks/ (a soft /k/ followed by a hissing /s/), two tiny golden sound-sparkles popping out from the mouth. Soft warm light, clean background.",
+      "motion": "Xylo leans toward the camera, shapes the /ks/ sound with a soft /k/ then a hissing /s/, two little sparkles pop out of the mouth, then it giggles and bounces once in place."
+    },
+    {
+      "id": "shot03",
+      "duration": 4.2,
+      "label": "口型特写 · 极近特写，慢速",
+      "sub_en": "Watch my mouth! /ks/ —",
+      "sub_cn": "看我的嘴巴！/ks/——",
+      "scene": "Extreme close-up on Xylo's face in the dreamy letter world: only its big sparkling eyes and its open mouth fill the frame, xylophone-slate-blue tones softly blurred in the background with gentle sparkles. Shallow depth of field, warm soft key light on the face.",
+      "motion": "Extreme close-up: Xylo's mouth shapes the /ks/ sound very slowly and exaggeratedly, held briefly with a patient smile in the eyes, then relaxes slightly."
+    },
+    {
+      "id": "shot04",
+      "duration": 4.2,
+      "label": "音素重复 · 中近景，弹跳",
+      "sub_en": "/ks/ /ks/ /ks/! X-x-x-Xylophone!",
+      "sub_cn": "/ks/ /ks/ /ks/！X-x-x-Xylophone！",
+      "scene": "Medium close-up in the same xylophone-slate-blue dreamy letter world. Xylo bounces on the soft rounded ground, one bounce per sound, body springing up each time, rosy cheeks puffed, mouth shaping /ks/ each bounce, a few sparkles flying up with each jump.",
+      "motion": "Xylo bounces three times in place, one springy bounce for each /ks/ sound, then lands and giggles, shaking its head happily as it says its catchphrase."
+    },
+    {
+      "id": "shot05",
+      "duration": 3.8,
+      "label": "词1 Box · 中景，角色指向左",
+      "sub_en": "X is for Box!",
+      "sub_cn": "X 是 Box（盒子）！",
+      "scene": "The same dreamy letter world. On the LEFT side of the frame a colorful lidded gift box with a ribbon on a small round pastel pedestal with a soft sparkle - a simple non-personified prop. Xylo stands slightly right of centre, head turned LEFT pointing at it with one mitten hand, delighted smile.",
+      "motion": "The ribbon box on its pedestal pops in on the left with a sparkle; Xylo turns its head to the left and points at it with its mitten hand, eyes wide with delight, bouncing once."
+    },
+    {
+      "id": "shot06",
+      "duration": 3.8,
+      "label": "词2 Fox · 中景，角色指向右",
+      "sub_en": "X is for Fox!",
+      "sub_cn": "X 是 Fox（狐狸）！",
+      "scene": "The same dreamy letter world. On the RIGHT side of the frame a quiet orange-red fox sitting calmly on a small round patch of grass, bushy tail curled, natural pose, no cartoon face - a natural animal, non-personified. Xylo stands slightly right of centre, head turned RIGHT pointing at it with its other mitten hand, curious smile.",
+      "motion": "The sitting fox on the grass patch pops in on the right with a soft sparkle; Xylo turns its head to the right and points at it, tilting its head curiously, one bounce of excitement."
+    },
+    {
+      "id": "shot07",
+      "duration": 3.8,
+      "label": "词3 Xylophone · 中景，角色指向前",
+      "sub_en": "X is for Xylophone!",
+      "sub_cn": "X 是 Xylophone（木琴）！",
+      "scene": "The same dreamy letter world. In the CENTRE-front of the frame a small rainbow-bar xylophone with two resting mallets on a small round pastel stand - a simple non-personified prop. Xylo stands slightly right of centre, steps one bounce forward and points ahead at it with both mitten hands, surprised happy expression.",
+      "motion": "The rainbow-bar xylophone on its stand pops in at the centre-front; Xylo jumps one step forward and points at it with both hands, eyes sparkling."
+    },
+    {
+      "id": "shot08",
+      "duration": 4.2,
+      "label": "chant 词1 · 中景，角色与词1并排",
+      "sub_en": "Box! /ks/ /ks/ Box!",
+      "sub_cn": "Box！/ks/ /ks/ Box！",
+      "scene": "The same dreamy letter world. The ribbon box on its pedestal is on the LEFT; Xylo stands beside it on the right, turned slightly toward the box, clapping its mitten hands in a chant rhythm, mouth shaping /ks/ twice then mouthing 'Box', sparkles dancing around them.",
+      "motion": "Xylo claps twice in chant rhythm with the two /ks/ sounds, then points at the box saying 'Box', doing one little dance step, the prop gently settling on its spot."
+    },
+    {
+      "id": "shot09",
+      "duration": 4.4,
+      "label": "chant 三词 · 全景，三道具一字排开",
+      "sub_en": "X is for Box! X is for Fox! X is for Xylophone! /ks/ /ks/ /ks/!",
+      "sub_cn": "X 是 Box！X 是 Fox！X 是 Xylophone！/ks/ /ks/ /ks/！",
+      "scene": "Wide shot of the whole dreamy letter world: the ribbon box on its pedestal on the LEFT, the sitting fox on the grass patch in the CENTRE, the rainbow-bar xylophone on its stand on the RIGHT - all three word props lined up in one row. Xylo runs along the row in front of them, pointing at each in turn.",
+      "motion": "Xylo skips along the row from left to centre to right, pointing at the box, then the fox, then the xylophone as it chants each name, ending with three springy bounces in the middle."
+    },
+    {
+      "id": "shot10",
+      "duration": 4.4,
+      "label": "首音拼读 · 中近景，角色指词1",
+      "sub_en": "X says /ks/, and Box ends with /ks/!",
+      "sub_cn": "X 发 /ks/ 的音，Box 里有 /ks/ 的音！",
+      "scene": "Medium close-up in the same dreamy letter world. Xylo stands slightly right of centre; on the LEFT the ribbon box on its pedestal is softly in focus. Xylo points first at its own mouth, then at the box, connecting the sound to the word, a small glowing arc linking its mouth to the box.",
+      "motion": "Xylo points at its own mouth saying /ks/, then turns to point at the box, a little glowing arc appearing between its mouth and the box, then it nods proudly."
+    },
+    {
+      "id": "shot11",
+      "duration": 4.2,
+      "label": "跟读预演 · 中景，对镜头",
+      "sub_en": "Now you! /ks/ ... /ks/ ... Box! Yay!",
+      "sub_cn": "轮到你了！/ks/ …… /ks/ …… Box！耶！",
+      "scene": "The same dreamy letter world, medium shot. Xylo faces the camera directly, one mitten hand gesturing invitingly toward the lens, mouth shaping /ks/ twice slowly, then mouthing 'Box' with a big encouraging smile, the ribbon box on its pedestal softly visible on the left.",
+      "motion": "Xylo makes an inviting gesture to the camera, mouths /ks/ slowly twice, then mouths 'Box', and claps its mitten hands together on 'Yay!' with a big happy jump."
+    },
+    {
+      "id": "shot12",
+      "duration": 4.4,
+      "label": "结尾口号 · 全景，角色居中，彩带烟花",
+      "sub_en": "See it, Say it, Sound it out! Bye-bye!",
+      "sub_cn": "看一看，说一说，拼出来！拜拜！",
+      "scene": "Wide shot of the whole dreamy letter world: the three word props (the ribbon box on its pedestal left, the sitting fox on the grass patch centre, the rainbow-bar xylophone on its stand right) softly present in the background row. Xylo stands in the CENTRE of the frame facing the camera, jumping joyfully, colourful confetti ribbons and golden sparkles bursting around its.",
+      "motion": "Xylo jumps up joyfully in the centre while confetti ribbons and sparkles burst around its, then lands and waves both mitten hands goodbye to the camera with a huge smile."
+    }
+  ],
+  "_note": "G1 简报：字母系列 6 拍结构（开场钩子/音素强化/代表词/押韵chant/拼读预演/结尾口号），page000=A … page025=Z；统一开场「Hi! I'm letter {X}!」、统一结尾「See it, Say it, Sound it out! Bye-bye!」；每页仅一个拟人字母角色。"
+}

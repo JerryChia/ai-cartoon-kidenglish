@@ -1,0 +1,193 @@
+{
+  "title": "小鸵鸟的大草原 / Ozzy's Savanna",
+  "page": "page008",
+  "source_poster": "pages/page008/page008.png",
+  "script": "pages/page008/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片锁定：画面左侧恒为开阔草原 / 金合欢树 / 地平线 / 草窝与巨蛋，画面右侧恒为干枯灰灌木与浅色沙地（沙漠边缘）。Ozzy 全片面朝左、向左行走与奔跑，无任何向左之外的运动方向。唯一例外镜：S02 —— 结尾 Ozzy 转头看向镜头（头转向右后方），已在 S02 的 motion 里用「转头看镜头」明确交代，S03 起立即恢复朝左，此后全片不再有反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm golden afternoon sunlight over the African savanna, soft volumetric sunbeams through the dust, gentle rim light on the feathers.",
+  "character": "Ozzy, a tall ostrich: fluffy black-and-white plumage with white tail and wing feathers, a long slender pale neck, a small head with big dark eyes and long eyelashes, a flat broad pale beak, and two very long powerful pale-grey legs with two toes each. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.0,
+      "label": "草原开场 / 大远景缓推",
+      "sub_en": "Today, let's talk about the ostrich.",
+      "sub_cn": "今天，让我们聊一聊鸵鸟。",
+      "scene": "Wide establishing shot of the African savanna at golden hour: flat open grassland with dry golden grass stretches away to the far horizon on the LEFT side of the frame, a tall flat-topped acacia tree stands on the LEFT, a few dry grey bushes and a band of pale sand mark the desert edge on the RIGHT side of the frame. Ozzy the ostrich stands far away on the right-centre of the frame in the middle distance, a tall dark silhouette in side profile turned to the LEFT, long neck upright. Deep depth of field, eye level, warm sunbeams and dust in the air.",
+      "motion": "Ozzy stands still in the distance, then takes three slow strides forward to the left with his long neck swaying gently, and stops with his head up. Only Ozzy moves; the grass sways a little in the breeze."
+    },
+    {
+      "id": "shot02",
+      "duration": 2.6,
+      "label": "出场站定 / 中全景平视",
+      "sub_en": "This is an ostrich.",
+      "sub_cn": "这是一只鸵鸟。",
+      "scene": "Medium-wide shot of the savanna: open golden grassland with the flat-topped acacia tree far on the LEFT of the frame, dry grey bushes on the RIGHT of the frame. Ozzy stands in the centre of the frame in full side profile turned to the LEFT, his fluffy black body and white tail and wing feathers lit by the sun, long slender pale neck up, small head level, two very long pale-grey legs planted. Eye level, warm side light.",
+      "motion": "Ozzy plants his two-toed feet, straightens his long legs and rises to his full height, then turns his small head towards the camera and holds the look."
+    },
+    {
+      "id": "shot03",
+      "duration": 3.0,
+      "label": "世界最大的鸟 / 低机位仰拍",
+      "sub_en": "The ostrich is the largest bird in the world.",
+      "sub_cn": "鸵鸟是世界上最大的鸟。",
+      "scene": "Low-angle shot looking up: Ozzy stands at his full height in the centre of the frame in side profile turned to the LEFT, his small head and long pale neck reaching high into the frame, fluffy black plumage and white wing feathers glowing with rim light, the flat-topped acacia tree far on the LEFT of the frame barely reaching as high as his head, open savanna and a wide blue-gold sky above, dry grey bushes on the RIGHT of the frame. Low camera, dramatic warm backlight.",
+      "motion": "Ozzy stretches his long neck straight up and holds it there, his small head turning slightly left, then settles his neck into a gentle curve."
+    },
+    {
+      "id": "shot04",
+      "duration": 2.6,
+      "label": "小脑袋 / 头部特写",
+      "sub_en": "The ostrich has one small head,",
+      "sub_cn": "鸵鸟有一个小脑袋、",
+      "scene": "Close-up of Ozzy's small head in the centre of the frame, body turned to the LEFT: the head is small and neat with big dark eyes with long eyelashes, a flat broad pale beak closed, soft short pale down on the crown, the long slender pale neck curving down out of frame, fluffy black neck plumage below. Golden savanna grass out of focus on the LEFT of the frame, blurred dry grey bushes on the RIGHT. Shallow depth of field, eye level.",
+      "motion": "Ozzy turns his small head a little to the left, blinks twice with his long lashes, then dips his head and lifts it again."
+    },
+    {
+      "id": "shot05",
+      "duration": 2.4,
+      "label": "坚硬的喙 / 喙部微距",
+      "sub_en": "one hard beak,",
+      "sub_cn": "坚硬的喙、",
+      "scene": "Macro close-up of Ozzy's flat broad pale beak in the centre of the frame, the beak closed and glossy with a hard pale highlight along its ridge and a little fine dust on the surface, one big dark eye just above and to the right of the beak, short pale down around it. Golden savanna grass on the LEFT of the frame, blurred dry grey bushes on the RIGHT. Very shallow depth of field, eye level.",
+      "motion": "Ozzy opens his flat beak wide, snaps it shut hard twice with a crisp click, then holds it closed."
+    },
+    {
+      "id": "shot06",
+      "duration": 2.6,
+      "label": "长脖子 / 颈部中近景",
+      "sub_en": "one long neck,",
+      "sub_cn": "长长的脖子、",
+      "scene": "Medium close-up of Ozzy's long slender pale neck filling the frame as a tall curve, body turned to the LEFT, short pale down and fine bristles on the neck catching a warm rim light along its left edge, his small head at the top of the frame, fluffy black shoulder plumage at the bottom. Open golden savanna on the LEFT of the frame, blurred dry grey bushes on the RIGHT. Eye level, warm backlight.",
+      "motion": "Ozzy lowers his long neck down until his head is near the grass, then sweeps it back up into a tall upright curve and holds it still."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.6,
+      "label": "两个翅膀 / 侧面中景",
+      "sub_en": "two wings,",
+      "sub_cn": "两个翅膀、",
+      "scene": "Medium shot from the side: Ozzy stands in the centre of the frame turned to the LEFT, both wings lifted a little away from his fluffy black body and held half open, the long white wing feathers spread in a bright fan with warm rim light, his small head up and long neck straight. Open savanna grass on the LEFT of the frame, dry grey bushes on the RIGHT. Eye level.",
+      "motion": "Ozzy lifts both wings out from his body, flaps them twice so the white feathers flash, then folds them back down against his sides."
+    },
+    {
+      "id": "shot08",
+      "duration": 2.6,
+      "label": "柔软的羽毛 / 身体中近景",
+      "sub_en": "soft feathers",
+      "sub_cn": "柔软的羽毛",
+      "scene": "Medium close-up of Ozzy's body plumage in the centre of the frame: the fluffy black body feathers and the long soft white tail and wing feathers are puffed out and layered, body turned to the LEFT, warm sunlight glowing through the loose feather tips. Open golden savanna on the LEFT of the frame, dry grey bushes on the RIGHT. Eye level, shallow depth of field.",
+      "motion": "Ozzy shakes his whole body once from head to tail so the fluffy black and white plumage puffs out and floats, then the feathers settle flat again."
+    },
+    {
+      "id": "shot09",
+      "duration": 2.6,
+      "label": "两条长腿 / 低机位近景",
+      "sub_en": "and two long legs.",
+      "sub_cn": "和两条长腿。",
+      "scene": "Low-angle close-up at grass level: Ozzy's two very long powerful pale-grey legs with two toes each are planted on the dry golden grass in the centre of the frame, the nearest leg huge in the foreground with glossy scale texture and thick thigh muscle, his fluffy black body high above, open savanna on the LEFT of the frame, blurred dry grey bushes on the RIGHT. Low camera, shallow depth of field.",
+      "motion": "Ozzy lifts one long leg, takes one high deliberate stride to the left and plants his two-toed foot, then shifts his weight onto it."
+    },
+    {
+      "id": "shot10",
+      "duration": 3.0,
+      "label": "腿非常强壮 / 低机位侧拍",
+      "sub_en": "Their legs are very strong.",
+      "sub_cn": "它们的腿非常强壮。",
+      "scene": "Low side shot: Ozzy stands in the centre of the frame turned to the LEFT, both long pale-grey legs braced and planted wide on the dry grass, the thigh muscles bulging under the pale skin and the toes gripping the ground, a small puff of dust around his feet, fluffy black body and white tail feathers above, open savanna on the LEFT of the frame, dry grey bushes on the RIGHT. Low camera, eye level with his knees.",
+      "motion": "Ozzy presses both long legs down and stamps his feet twice on the grass, kicking up a puff of dust, then stands braced and still."
+    },
+    {
+      "id": "shot11",
+      "duration": 2.8,
+      "label": "起跑 / 侧面低机位",
+      "sub_en": "They can run very fast.",
+      "sub_cn": "它们能跑得非常快。",
+      "scene": "Side shot: Ozzy is in the centre of the frame turned to the LEFT, body already leaning far forward and long neck stretched out low, both wings lifted out for balance, one long leg pushed back and the other about to strike the ground, dry grass and dust flying under his feet, open savanna on the LEFT of the frame, dry grey bushes on the RIGHT. Low camera, eye level, warm backlight.",
+      "motion": "Ozzy leans forward, pushes off hard with both long legs and breaks into a run towards the left, his neck stretched out low and his wings lifting for balance."
+    },
+    {
+      "id": "shot12",
+      "duration": 2.8,
+      "label": "疾驰 / 侧面同速跟拍",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Full-body side view of Ozzy galloping at full speed towards the LEFT across the golden savanna, both long legs stretched far apart in mid-stride and both feet off the ground, long neck stretched forward and low, small head level, white wing feathers streaming, dust billowing behind his feet, the acacia tree far on the LEFT of the frame, dry grey bushes on the RIGHT. Side tracking shot at eye level.",
+      "motion": "Ozzy gallops flat out towards the left, his two long legs swinging through a full stride and both feet leaving the ground, dust streaming behind him. The camera tracks alongside at the same speed."
+    },
+    {
+      "id": "shot13",
+      "duration": 2.8,
+      "label": "张开翅膀仍在地上 / 侧面中景",
+      "sub_en": "They have wings, but can't fly.",
+      "sub_cn": "它们有翅膀，但不能飞。",
+      "scene": "Side shot of Ozzy running towards the LEFT across the savanna, both wings fully spread out to the sides like sails with the long white feathers fanned and lit from behind, his body low and long neck stretched forward, both feet still striking the ground, dust flying, open grass on the LEFT of the frame, dry grey bushes on the RIGHT. Eye level, warm backlight.",
+      "motion": "Ozzy spreads both wings wide and flaps them twice while still running on the ground towards the left, his feet never leaving the grass, then holds the wings out steady."
+    },
+    {
+      "id": "shot14",
+      "duration": 2.8,
+      "label": "高速奔跑扬尘 / 全景跟拍",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Wide side shot: Ozzy is a blurred streak in the centre of the frame racing towards the LEFT, both long legs blurred in a fast stride, both wings held out wide, dust billowing up in a long trail behind him, the acacia tree far on the LEFT of the frame, dry grey bushes and pale sand on the RIGHT. Low side tracking shot, motion blur on the legs and dust, warm golden backlight.",
+      "motion": "Ozzy races flat out towards the left with his legs a blur and dust rolling up behind him, then begins to slow and lifts his head. The camera tracks alongside and eases off as he slows."
+    },
+    {
+      "id": "shot15",
+      "duration": 3.4,
+      "label": "停下站定（草原与沙漠）/ 大远景",
+      "sub_en": "They like the savanna and the desert.",
+      "sub_cn": "它们喜欢热带草原和沙漠。",
+      "scene": "Wide landscape shot: lush green-and-gold savanna grass with the flat-topped acacia tree on the LEFT side of the frame, a band of pale sand and dry grey desert bushes on the RIGHT side of the frame, the horizon far away in the middle of the frame. Ozzy stands in the centre of the frame turned to the LEFT, body still, long neck upright, small head up, thin dust settling around his feet. Eye level, deep depth of field, warm golden light.",
+      "motion": "Ozzy stops running, plants both feet, straightens his long neck up tall and stands still, his chest heaving twice as he catches his breath."
+    },
+    {
+      "id": "shot16",
+      "duration": 3.4,
+      "label": "吃植物、草、虫子和蜥蜴 / 贴地中近景",
+      "sub_en": "They eat plants, grass, bugs and lizards.",
+      "sub_cn": "它们吃植物、草、虫子和蜥蜴。",
+      "scene": "Medium close-up at grass level: Ozzy stands in the centre of the frame turned to the LEFT, his long neck bent right down so his flat beak is among a low green bush with small leaves, a patch of green grass and a few tiny out-of-focus dark specks of small prey on the dry soil just to the LEFT of his beak, his two long pale-grey legs planted behind him. Open savanna on the LEFT of the frame, dry grey bushes on the RIGHT. Low camera, shallow depth of field.",
+      "motion": "Ozzy nips three small leaves off the bush, plucks a tuft of grass, then snaps his flat beak down onto the small prey on the soil and lifts his head with his beak shut."
+    },
+    {
+      "id": "shot17",
+      "duration": 3.0,
+      "label": "巨大的鸵鸟蛋 / 贴地中景",
+      "sub_en": "Ostrich eggs are large.",
+      "sub_cn": "鸵鸟蛋很大。",
+      "scene": "Medium shot at ground level: a shallow scrape in the dry golden soil on the LEFT side of the frame holds one single very large smooth cream-white ostrich egg, huge and glossy with a warm highlight, a few dry grass stalks around it. Ozzy stands on the right-centre of the frame turned towards the egg on his LEFT, his long neck curved right down, small head low and close to the egg, big dark eyes looking at it. Dry grey bushes on the RIGHT of the frame. Low camera, shallow depth of field.",
+      "motion": "Ozzy lowers his small head right down beside the huge egg, nudges it gently once with the tip of his flat beak, then lifts his head and looks down at it."
+    },
+    {
+      "id": "shot18",
+      "duration": 3.0,
+      "label": "独自站在非洲草原 / 大远景",
+      "sub_en": "They live in groups in Africa.",
+      "sub_cn": "它们在非洲群居生活。",
+      "scene": "Wide golden-hour shot of the African savanna: open grassland with the flat-topped acacia tree on the LEFT side of the frame, dry grey bushes and the pale desert sand on the RIGHT side of the frame, the horizon wide and empty. Ozzy stands alone in the centre of the frame turned to the LEFT at his full height, long neck upright, small head raised, white tail feathers glowing, long shadows stretching to the left across the grass. Eye level, deep depth of field, warm golden light.",
+      "motion": "Ozzy stands tall and still on the open savanna, turning his small head slowly from the far left horizon to the right and back again, then lifts his long neck higher. Nothing else in the frame moves except the swaying grass."
+    },
+    {
+      "id": "shot19",
+      "duration": 3.0,
+      "label": "在夕阳里卧下 / 中远景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium-wide golden-hour shot: Ozzy stands in the centre of the frame turned to the LEFT, his long neck curved gently down and his small head level, fluffy black plumage rimmed with warm light, white wing feathers soft and relaxed, long shadows on the grass pointing left, the flat-topped acacia tree a dark silhouette far on the LEFT of the frame, dry grey bushes on the RIGHT. Eye level, warm low sun behind him.",
+      "motion": "Ozzy folds his long legs and settles down onto the grass in a low crouch with his neck still upright, then blinks slowly twice and rests."
+    },
+    {
+      "id": "shot20",
+      "duration": 3.0,
+      "label": "夕阳草原安静下来 / 大远景缓慢拉远",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Wide golden-hour savanna landscape seen from far away: Ozzy is a small crouched figure on the golden grass in the centre of the frame, turned to the LEFT with his long neck curved, tiny against the vast plain; the flat-topped acacia tree and open grassland are on the LEFT side of the frame, dry grey bushes and pale sand on the RIGHT, the low sun and long shadows filling the frame. Eye level, deep depth of field, slow pull-back.",
+      "motion": "Ozzy stays crouched and perfectly still on the grass, breathing slowly. The camera pulls back slowly until the whole savanna fills the frame. No other movement."
+    }
+  ]
+}

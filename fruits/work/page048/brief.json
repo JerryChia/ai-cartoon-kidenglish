@@ -1,0 +1,200 @@
+{
+  "title": "西瓜 / Watermelon",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "Field LEFT, outdoor wooden table RIGHT; child stays to the RIGHT of the table and faces LEFT. Red flesh slice LEFT, yellow flesh slice RIGHT.",
+  "style": "Hand-painted 2D storybook animation with soft watercolor textures, gentle pencil outlines, warm summer sunlight, lush watermelon leaves, natural child-friendly colors. Cinematic 16:9 frame. No text, no subtitles, no watermark.",
+  "character": "One cheerful young child, about six years old, short dark brown bob haircut, round brown eyes, light yellow short-sleeve shirt, blue denim overalls, red canvas shoes; consistent face, clothing and proportions in every shot. Only the child is the recurring character. The watermelon is a realistic striped fruit, not an anthropomorphic character.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 4,
+      "label": "瓜田开场 / 远景",
+      "sub_en": "Today, let me tell you something about the watermelon.",
+      "sub_cn": "今天让我来给你们讲讲西瓜。",
+      "scene": "Wide shot of a sunny watermelon field. One striped round watermelon sits on its vine at center, partially under broad green leaves. No people or animals in frame.",
+      "motion": "Slow push toward the central watermelon; leaves sway lightly.",
+      "guard": false
+    },
+    {
+      "id": "shot02",
+      "duration": 3,
+      "label": "完整西瓜 / 中近景",
+      "sub_en": "This is a watermelon.",
+      "sub_cn": "这是一个西瓜。",
+      "scene": "Medium close shot of the same whole round watermelon at center, attached to its vine in the field. No people or animals in frame.",
+      "motion": "Camera gently moves closer while the vine and leaves sway.",
+      "guard": false
+    },
+    {
+      "id": "shot03",
+      "duration": 3,
+      "label": "绿色条纹 / 大特写",
+      "sub_en": "It has dark green and light green stripes.",
+      "sub_cn": "它有深绿色和浅绿色的条纹。",
+      "scene": "Macro shot of the same watermelon rind filling the frame, alternating dark green and light green stripes. No people or animals in frame.",
+      "motion": "Very gentle camera pan across the stripes.",
+      "guard": false
+    },
+    {
+      "id": "shot04",
+      "duration": 3,
+      "label": "形状 / 中景",
+      "sub_en": "The watermelon is round or oval.",
+      "sub_cn": "西瓜是圆形或椭圆形的。",
+      "scene": "Medium shot of the entire same watermelon on its vine, its round slightly oval silhouette clearly visible, bright field behind. No people or animals in frame.",
+      "motion": "Camera eases backward to reveal its full silhouette.",
+      "guard": false
+    },
+    {
+      "id": "shot05",
+      "duration": 3,
+      "label": "藤蔓 / 近景",
+      "sub_en": "It grows on the watermelon vine.",
+      "sub_cn": "它长在西瓜藤上。",
+      "scene": "Close-up of the whole watermelon at left with its stem visibly connected to a winding green vine extending toward the right. No people or animals in frame.",
+      "motion": "Camera tracks from fruit along the connected vine.",
+      "guard": false
+    },
+    {
+      "id": "shot06",
+      "duration": 3,
+      "label": "采瓜置桌 / 中景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot at field edge: the same child stands to the RIGHT of the striped watermelon, facing LEFT, hands gently ready to lift it. A wooden picnic table is behind the child on the RIGHT. No knife visible.",
+      "motion": "The child gently picks up the fruit and places it on the nearby table.",
+      "guard": true
+    },
+    {
+      "id": "shot07",
+      "duration": 3,
+      "label": "成人切瓜 / 桌面近景",
+      "sub_en": "Let me cut the watermelon into slices.",
+      "sub_cn": "让我把西瓜切成片。",
+      "scene": "Close-up of the same watermelon on the wooden table, already halved; a kitchen knife rests safely on the far edge of the table, away from the child. No humans, hands, faces or animals in frame.",
+      "motion": "Still-life shot on the wooden table: the halved watermelon rests perfectly still while one thin slice slowly tilts and settles a little further to the right, its bright red inner face catching the sunlight; the knife stays untouched on the far edge of the table. Nothing else appears at any moment - no person, no child, no hand, no arm, no face, no animal, no glow, no light beam, no magic effect and no purple or magenta colour anywhere. Very slow camera push-in.",
+      "guard": false
+    },
+    {
+      "id": "shot08",
+      "duration": 3,
+      "label": "一片西瓜 / 特写",
+      "sub_en": "This is a slice of watermelon.",
+      "sub_cn": "这是一块西瓜。",
+      "scene": "Close-up of one triangular watermelon slice on the same wooden table, red flesh, green rind and black seeds clearly visible. No people or animals in frame.",
+      "motion": "Camera gently pushes toward the slice.",
+      "guard": false
+    },
+    {
+      "id": "shot09",
+      "duration": 3,
+      "label": "红色瓜瓤 / 大特写",
+      "sub_en": "Look, the red part is flesh.",
+      "sub_cn": "看，红色的部分是瓜瓤。",
+      "scene": "Macro shot of the red flesh of that same slice filling the frame, fresh and moist, green rind only at bottom edge. No people or animals in frame.",
+      "motion": "Tiny glints of light play across the moist red flesh.",
+      "guard": false
+    },
+    {
+      "id": "shot10",
+      "duration": 2,
+      "label": "黑色西瓜籽 / 大特写",
+      "sub_en": "The black ones are seeds.",
+      "sub_cn": "黑色的是籽。",
+      "scene": "Macro shot of several black seeds embedded in red watermelon flesh on the same slice. No people or animals in frame.",
+      "motion": "Camera moves subtly from one black seed to the next.",
+      "guard": false
+    },
+    {
+      "id": "shot11",
+      "duration": 2,
+      "label": "挑出瓜籽 / 近景",
+      "sub_en": "I take out the seeds.",
+      "sub_cn": "我把籽挑出来。",
+      "scene": "Close-up of the same child’s hand at the wooden table, gently picking a black seed from the watermelon slice; child sleeve is light yellow, no face in frame.",
+      "motion": "Child removes one seed and puts it on a small plate.",
+      "guard": true
+    },
+    {
+      "id": "shot12",
+      "duration": 3,
+      "label": "咬一口 / 中近景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close shot of the same child in yellow shirt and blue overalls at the table, facing LEFT, holding the seed-free red watermelon slice near the mouth.",
+      "motion": "Child takes one bite and smiles.",
+      "guard": true
+    },
+    {
+      "id": "shot13",
+      "duration": 3,
+      "label": "多汁香甜 / 面部特写",
+      "sub_en": "Take a bite, it is juicy and sweet.",
+      "sub_cn": "咬一口，多汁又香甜。",
+      "scene": "Close-up of the same smiling child facing LEFT, holding the bitten watermelon slice, a tiny glistening drop of juice on the fruit, neat and clean.",
+      "motion": "Child smiles with delight; a drop of juice glints on the slice.",
+      "guard": true
+    },
+    {
+      "id": "shot14",
+      "duration": 4,
+      "label": "黄瓤西瓜 / 特写",
+      "sub_en": "Some watermelon flesh is yellow.",
+      "sub_cn": "有些西瓜瓤是黄色的。",
+      "scene": "Close-up of a second watermelon slice with bright yellow flesh on the RIGHT side of the same wooden table; the red slice remains at the LEFT edge. No people or animals in frame.",
+      "motion": "Camera slides right to reveal the yellow slice.",
+      "guard": false
+    },
+    {
+      "id": "shot15",
+      "duration": 2,
+      "label": "红黄对比 / 俯拍",
+      "sub_en": "Look, there is one over there.",
+      "sub_cn": "看，那里就有一块。",
+      "scene": "Top-down shot of the red-fleshed slice on the LEFT and yellow-fleshed slice on the RIGHT side by side on the wooden table. No people or animals in frame.",
+      "motion": "Camera settles to show both colors clearly.",
+      "guard": false
+    },
+    {
+      "id": "shot16",
+      "duration": 3,
+      "label": "准备果汁 / 中近景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close shot on the same outdoor table: one adult hand holds pieces of RED watermelon flesh above a clear blender jar. Yellow slice stays on a small plate to the RIGHT. No child or animals in frame.",
+      "motion": "Adult hand drops red fruit pieces into the blender; simple cut to filled jar.",
+      "guard": false
+    },
+    {
+      "id": "shot17",
+      "duration": 3,
+      "label": "一杯西瓜汁 / 特写",
+      "sub_en": "This is a cup of watermelon juice.",
+      "sub_cn": "这是一杯西瓜汁。",
+      "scene": "Close-up of a clear glass filled with red watermelon juice and a paper straw on the same wooden table. Red and yellow slices sit behind it. No people or animals in frame.",
+      "motion": "The juice surface gently settles; camera slowly pushes closer.",
+      "guard": false
+    },
+    {
+      "id": "shot18",
+      "duration": 3,
+      "label": "快乐品尝 / 中近景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close shot of the same child in yellow shirt and blue overalls at the outdoor table, facing LEFT, holding the glass of red watermelon juice with both hands, straw near lips.",
+      "motion": "Child takes one sip and smiles, eyes narrowing with joy.",
+      "guard": true
+    },
+    {
+      "id": "shot19",
+      "duration": 4,
+      "label": "夕阳提问 / 远景",
+      "sub_en": "What colors can watermelon flesh be?",
+      "sub_cn": "西瓜的瓜瓤可以是什么颜色的？",
+      "scene": "Wide golden-hour shot of the watermelon field and the same wooden table. The same child stands at the RIGHT of frame, facing LEFT toward the field, red and yellow slices visible on the table.",
+      "motion": "Camera slowly pulls back as the light warms toward sunset.",
+      "guard": true
+    }
+  ]
+}

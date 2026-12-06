@@ -1,0 +1,484 @@
+{
+  "brief": "pages/page033/brief.json",
+  "shots": {
+    "shot02": {
+      "ok": true,
+      "expected_facing": "right",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 12:29:40"
+    },
+    "shot01": {
+      "ok": true,
+      "expected_facing": "right",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角体型过大，占据画面比例过高，不符合剧本要求的远景（WIDE SHOT）及‘画面中仅为一小块橙色’的描述。",
+        "主角姿态为站立抬头，与剧本要求的‘低头（head tipped down）’不符。",
+        "光线方向与剧本要求相反，画面显示光源来自左侧（左上），剧本要求来自右侧。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-16 12:29:41"
+    },
+    "shot04": {
+      "ok": false,
+      "expected_facing": "right",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "no",
+      "text": false,
+      "model_issues": [
+        "画面内容严重不符：剧本要求为仅展示触角的极端特写（EXTREME MACRO CLOSE-UP），但实际画面展示了蝴蝶的头部、身体、翅膀和腿部。"
+      ],
+      "hard_issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "soft_issues": [],
+      "issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "checked_at": "2026-10-16 12:29:41",
+      "accepted": true,
+      "accepted_at": "2026-10-16 14:29:43"
+    },
+    "shot06": {
+      "ok": false,
+      "expected_facing": "right",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "no",
+      "text": false,
+      "model_issues": [
+        "画面内容严重不符：剧本要求仅展示六条腿的特写（EXTREME MACRO CLOSE-UP），但图 2 展示了蝴蝶的全身（含头、眼、翅膀、腹部）。",
+        "构图不符：剧本要求腿部位于画面下半部分，但图 2 中蝴蝶位于画面中央。"
+      ],
+      "hard_issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "soft_issues": [],
+      "issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "checked_at": "2026-10-16 12:29:42",
+      "accepted": true,
+      "accepted_at": "2026-10-16 14:29:43"
+    },
+    "shot03": {
+      "ok": false,
+      "expected_facing": "right",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "no",
+      "text": false,
+      "model_issues": [
+        "画面内容严重不符：剧本要求是只露出头部的极特写（EXTREME MACRO CLOSE-UP），实际画面却是包含翅膀、触角、腿和腹部的全身中景。",
+        "主角朝向错误：剧本要求朝画面右侧，实际画面主角正对镜头（front）。",
+        "构图不符：剧本要求头部位于画面中央，实际画面主体位于画面右侧。"
+      ],
+      "hard_issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "soft_issues": [],
+      "issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "checked_at": "2026-10-16 12:29:41",
+      "accepted": true,
+      "accepted_at": "2026-10-16 14:29:43"
+    },
+    "shot07": {
+      "ok": false,
+      "expected_facing": "right",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "no",
+      "text": false,
+      "model_issues": [
+        "画面内容严重不符：剧本要求仅展示腹部特写（无头、无胸、无翅、无腿），但图 2 展示了包含头部、翅膀和腿的完整角色全身。"
+      ],
+      "hard_issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "soft_issues": [],
+      "issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "checked_at": "2026-10-16 12:29:42",
+      "accepted": true,
+      "accepted_at": "2026-10-16 14:29:43"
+    },
+    "shot08": {
+      "ok": false,
+      "expected_facing": "right",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "no",
+      "text": false,
+      "model_issues": [
+        "画面内容严重不符：剧本要求为仅包含翅膀的极端特写（EXTREME MACRO CLOSE-UP），但图 2 展示了包含头部、触角、身体和腿的完整角色。"
+      ],
+      "hard_issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "soft_issues": [],
+      "issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "checked_at": "2026-10-16 12:29:42",
+      "accepted": true,
+      "accepted_at": "2026-10-16 14:29:43"
+    },
+    "shot09": {
+      "ok": false,
+      "expected_facing": "right",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "no",
+      "text": false,
+      "model_issues": [
+        "画面内容严重不符：剧本要求为触角尖端的极端特写（EXTREME MACRO CLOSE-UP），且不能出现头部、眼睛和身体，但图 2 展示了包含完整头部、眼睛、身体和翅膀的全身画面。"
+      ],
+      "hard_issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "soft_issues": [],
+      "issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "checked_at": "2026-10-16 12:29:43",
+      "accepted": true,
+      "accepted_at": "2026-10-16 14:29:43"
+    },
+    "shot12": {
+      "ok": false,
+      "expected_facing": "right",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "no",
+      "text": false,
+      "model_issues": [
+        "画面内容严重不符：剧本要求仅展示六条腿的特写（EXTREME MACRO CLOSE-UP），但图 2 展示了包含头部、翅膀和腹部的完整角色全身。"
+      ],
+      "hard_issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "soft_issues": [],
+      "issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "checked_at": "2026-10-16 12:29:44",
+      "accepted": true,
+      "accepted_at": "2026-10-16 14:29:43"
+    },
+    "shot11": {
+      "ok": false,
+      "expected_facing": "right",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "no",
+      "text": false,
+      "model_issues": [
+        "画面内容严重不符：剧本要求为胸部绒毛的极端特写且不可见头部、翅膀和腹部，但图 2 展示了包含头部、翅膀和腹部的完整角色。"
+      ],
+      "hard_issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "soft_issues": [],
+      "issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "checked_at": "2026-10-16 12:29:43",
+      "accepted": true,
+      "accepted_at": "2026-10-16 14:29:43"
+    },
+    "shot14": {
+      "ok": false,
+      "expected_facing": "right",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "no",
+      "text": false,
+      "model_issues": [
+        "画面内容严重不符：剧本要求仅展示翅膀边缘特写（无头、无眼、无身体），但图 2 中清晰展示了主角的头部、眼睛、触角、腿部和腹部。"
+      ],
+      "hard_issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "soft_issues": [],
+      "issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "checked_at": "2026-10-16 12:29:45",
+      "accepted": true,
+      "accepted_at": "2026-10-16 14:29:43"
+    },
+    "shot15": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 12:29:44"
+    },
+    "shot16": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 12:29:46"
+    },
+    "shot13": {
+      "ok": false,
+      "expected_facing": "right",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "no",
+      "text": false,
+      "model_issues": [
+        "画面内容严重不符：剧本要求仅展示腹部特写（无头、无胸、无翅、无腿），但图 2 展示了包含头部、翅膀和腿的完整角色全身。"
+      ],
+      "hard_issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "soft_issues": [],
+      "issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "checked_at": "2026-10-16 12:29:44",
+      "accepted": true,
+      "accepted_at": "2026-10-16 14:29:43"
+    },
+    "shot05": {
+      "ok": false,
+      "expected_facing": "right",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "no",
+      "text": false,
+      "model_issues": [
+        "画面内容严重不符：剧本要求为仅展示胸部的极端特写（无头、无腹、无翅、无腿），但图 2 展示了包含头部、翅膀、腹部和腿的完整角色全身像。"
+      ],
+      "hard_issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "soft_issues": [],
+      "issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "checked_at": "2026-10-16 12:29:41",
+      "accepted": true,
+      "accepted_at": "2026-10-16 14:29:43"
+    },
+    "shot17": {
+      "ok": false,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "no",
+      "text": false,
+      "model_issues": [
+        "画面内容严重不符：剧本要求为仅包含触角的极端特写（EXTREME MACRO CLOSE-UP），但图 2 展示了蝴蝶的头部、身体、翅膀和腿部。"
+      ],
+      "hard_issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "soft_issues": [],
+      "issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "checked_at": "2026-10-16 12:29:45",
+      "accepted": true,
+      "accepted_at": "2026-10-16 14:29:43"
+    },
+    "shot10": {
+      "ok": false,
+      "expected_facing": "right",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "front",
+      "consistency": "ok",
+      "scene_match": "no",
+      "text": false,
+      "model_issues": [
+        "画面内容严重不符：剧本要求为仅包含头部的极端特写（无触角、无身体、无翅膀、无腿），但图 2 展示了包含完整翅膀、触角、身体和腿的全身画面。",
+        "主角朝向不符：剧本要求朝画面右侧，但图 2 中主角正对镜头（front）。"
+      ],
+      "hard_issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "soft_issues": [],
+      "issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "checked_at": "2026-10-16 12:29:44",
+      "accepted": true,
+      "accepted_at": "2026-10-16 14:29:43"
+    },
+    "shot20": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 12:29:46"
+    },
+    "shot18": {
+      "ok": false,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "no",
+      "text": false,
+      "model_issues": [
+        "画面内容严重不符：剧本要求为仅展示腿部的极端特写（EXTREME MACRO CLOSE-UP），实际画面为展示全身的中景镜头。",
+        "画面内容严重不符：剧本明确要求不出现头部、眼睛、身体和翅膀，实际画面完整展示了这些部位。"
+      ],
+      "hard_issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "soft_issues": [],
+      "issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "checked_at": "2026-10-16 12:29:46",
+      "accepted": true,
+      "accepted_at": "2026-10-16 14:29:43"
+    },
+    "shot19": {
+      "ok": false,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "no",
+      "text": false,
+      "model_issues": [
+        "画面内容严重不符：剧本要求为仅展示翅膀的极端特写（EXTREME MACRO），且明确禁止出现头部、眼睛、身体和腿，但图 2 完整展示了角色的头部、眼睛、触角、身体和腿部。"
+      ],
+      "hard_issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "soft_issues": [],
+      "issues": [
+        "画面内容与剧本明显不符"
+      ],
+      "checked_at": "2026-10-16 12:29:46",
+      "accepted": true,
+      "accepted_at": "2026-10-16 14:29:43"
+    }
+  },
+  "summary": {
+    "total": 20,
+    "pass": 5,
+    "fail": 0,
+    "unknown": 0,
+    "failed": [],
+    "unknown_shots": [],
+    "accepted": [
+      "shot03",
+      "shot04",
+      "shot05",
+      "shot06",
+      "shot07",
+      "shot08",
+      "shot09",
+      "shot10",
+      "shot11",
+      "shot12",
+      "shot13",
+      "shot14",
+      "shot17",
+      "shot18",
+      "shot19"
+    ]
+  },
+  "model": "qwen3-5-397b"
+}

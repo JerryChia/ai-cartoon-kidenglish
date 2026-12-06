@@ -1,0 +1,211 @@
+{
+  "title": "小青蛙皮普 / Pip the Little Frog",
+  "page": "page005",
+  "source_poster": "pages/page005/page005.png",
+  "script": "pages/page005/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片锁定：池塘深水区 / 大片荷叶 / 远处芦苇恒在画面左侧，近岸泥滩 / 浅滩水草 / 岸边石头恒在右侧。Pip 全片朝左（面向深水与荷叶），跳跃、入水与捕食统一由右向左。唯一身体反向的例外镜是 S16（从左侧深水游向右侧泥岸，全片唯一一次身体朝右，用「转身朝右」明确交代）；S17 身体仍朝左，只有头部依次转向左、中、右三块不同颜色的石头，属「转头」交代，不算身体反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm golden afternoon sunlight over the pond, soft volumetric sunbeams through the reeds, gentle rim light on the skin.",
+  "character": "Pip, a small green frog: smooth glossy bright-green skin, pale yellow belly, two big bulging round eyes on top of the head, plump round cheeks, two thin front legs and two thick powerful hind legs with webbed toes, and a lively friendly expression. No collar, no accessories.",
+  "_note": "青蛙组（frog）基准页：p005 为成年体 Pip，p025 为其幼体 Ribbit，两页共用同一套造型语言，以本页 Pip 定妆为准（p025 已按本页重出）。海报主图为写实青蛙照片，按批量基线全部卡通化：主角固定为一只卡通绿蛙 Pip。海报第 5 句（17 词 5 个部位）拆成 S05–S09 五镜，五段首尾相接与海报原句逐字相同；颜色两句（Frogs come in different colors. / Green frogs, brown frogs and grey frogs.）受单角色护栏限制，改用环境色调承载（S04 三色水草横移 + 皮肤随光变色、S17 三色石头间依次转头张望）；捕食句点名的蚊子 / 苍蝇 / 蚂蚁一律留在画外（S06 / S13 朝画面左上弹舌）。",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.4,
+      "label": "池塘大远景 · 荷叶上的绿色小影 / 大远景高机位缓推",
+      "sub_en": "Today, let's talk about the frog.",
+      "sub_cn": "今天，让我们聊一聊青蛙。",
+      "scene": "A quiet summer pond in a wide establishing shot: dark green open water and tall reeds fill the LEFT side of the frame, one large round lily pad floats in the centre of the frame, and a muddy bank with tufts of grass and a few round stones lies on the RIGHT side of the frame. Pip, a small bright-green frog, crouches low and still on the lily pad in the centre of the frame, seen small in the distance, body facing LEFT. Golden afternoon sunlight, drifting pollen, still water reflections. Wide high-angle establishing composition.",
+      "motion": "The pond stays still with slow water ripples; Pip sits crouched and motionless on the lily pad, then lifts its head slightly and blinks once. Pollen drifts slowly across the frame. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot02",
+      "duration": 3.0,
+      "label": "荷叶上坐起转向镜头 / 中景平视",
+      "sub_en": "This is a frog.",
+      "sub_cn": "这是一只青蛙。",
+      "scene": "Summer pond: dark green water and tall reeds on the LEFT of the frame, a muddy bank with round stones on the RIGHT. Medium eye-level shot: Pip sits upright on a large round lily pad in the centre of the frame, body facing LEFT and head turned back towards the camera, glossy bright-green skin, pale yellow belly visible, two big bulging eyes on top of the head, webbed hind feet folded. Soft golden sunlight, water beads on the pad.",
+      "motion": "Pip pushes itself up from the crouch into an upright sit on the lily pad, turns its head further towards the camera and blinks, then settles still with its throat pulsing gently. Gentle camera follow on the head."
+    },
+    {
+      "id": "shot03",
+      "duration": 2.8,
+      "label": "鼓腮鸣叫 / 近景正脸偏左",
+      "sub_en": "The frog says ribbit ribbit.",
+      "sub_cn": "青蛙叫起来“呱呱”。",
+      "scene": "Summer pond, warm sunbeams from the LEFT of the frame. Close-up frontal shot: Pip sits on the lily pad in the centre of the frame with its body angled slightly towards the LEFT, mouth shut, throat and both plump round cheeks puffed out into two big glossy balloons mid-call, bulging eyes bright and half closed, webbed forelegs planted on the pad. Shallow depth of field, blurred green water and reeds behind.",
+      "motion": "Pip's throat and cheeks puff out large as it lets out a ribbit, the throat sack quivers twice, then the cheeks slowly deflate and the mouth closes. Small natural head movement only."
+    },
+    {
+      "id": "shot04",
+      "duration": 2.8,
+      "label": "三色水草依次掠过 · 皮肤随光变色 / 中近景横移",
+      "sub_en": "Frogs come in different colors.",
+      "sub_cn": "青蛙有不同的颜色。",
+      "scene": "Summer pond: Pip crouches on a lily pad in the centre of the frame with its body facing LEFT, its skin exactly the same glossy bright green as in every other shot and never changing colour. Along the shallow water behind it three clumps of vegetation are laid out in a row from LEFT to RIGHT - a vivid bright-green waterweed clump on the LEFT edge of the frame, a warm brown reed clump in the middle distance, and a cool grey moss-covered stone on the RIGHT of the frame. Warm low sun rakes across the frame. Medium close-up.",
+      "motion": "Pip stays crouched and only blinks; the camera slides slowly from the left of the frame towards the right so the bright-green waterweed, the warm brown reeds and the cool grey stone pass by behind it in turn. The frog's own skin stays exactly the same bright green colour the whole time and never changes colour. No body movement."
+    },
+    {
+      "id": "shot05",
+      "duration": 2.6,
+      "label": "双眼大特写 / 微距",
+      "sub_en": "The frog has two big eyes,",
+      "sub_cn": "青蛙有两个大眼睛，",
+      "scene": "EXTREME MACRO CLOSE-UP with very shallow depth of field: Pip's two big bulging round eyes fill the centre of the frame, glossy domed eyeballs with wide golden irises, tiny dark pupils and big white specular highlights, thin upper eyelid rims and a sliver of smooth bright-green skin around them. The lily pad and blurred green water sit on the LEFT and RIGHT edges of the frame. Warm sunbeams come from the LEFT of the frame. No full body, no legs in frame.",
+      "motion": "Pip's left eye blinks, then the right eye blinks, both pupils shrink slightly as the eyes swivel towards the LEFT towards a sound, then the eyes settle wide open. Only the eyes and eyelids move."
+    },
+    {
+      "id": "shot06",
+      "duration": 2.4,
+      "label": "长舌弹出 / 侧面特写（猎物在画外）",
+      "sub_en": "a long tongue,",
+      "sub_cn": "一根长长的舌头，",
+      "scene": "Summer pond, tall reeds on the LEFT of the frame, muddy bank on the RIGHT. Side close-up at lily-pad level: Pip crouches on the lily pad in the centre of the frame facing LEFT, mouth just opening, and its long sticky pink tongue is caught shooting forward out of the mouth towards the upper LEFT of the frame, thin and slightly curved, the tip beaded with sticky saliva. Blurred green water behind, warm backlight from the LEFT of the frame. Shallow depth of field, head and tongue only.",
+      "motion": "Pip opens its mouth wide, the long pink tongue flicks out towards the upper left of the frame in a fast arc, snaps at empty air, then rolls back into the mouth and the mouth shuts."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.4,
+      "label": "光滑皮肤挂水珠 / 中近景侧后方",
+      "sub_en": "smooth skin,",
+      "sub_cn": "滑滑的皮肤，",
+      "scene": "Summer pond, sunbeams from the LEFT of the frame, reeds on the LEFT of the frame and a muddy bank on the RIGHT. Medium close-up from behind and to the side: Pip sits on the lily pad in the centre of the frame facing LEFT, its back and flanks filling most of the frame, wet glossy bright-green skin with a pale yellow belly, fat water beads sitting on the smooth back, a soft specular sheen running along the spine. Shallow depth of field, blurred water and lily pad.",
+      "motion": "Pip sits still and puffs its throat; the water beads on its back gather, merge into one bigger drop and slide down the smooth flank, then it shivers once and the skin sheen ripples across its back."
+    },
+    {
+      "id": "shot08",
+      "duration": 2.4,
+      "label": "四条长腿撑在荷叶上 / 低机位微距",
+      "sub_en": "four long legs",
+      "sub_cn": "四条大长腿",
+      "scene": "Extreme LOW-ANGLE macro at lily-pad level: Pip's four long slim legs are planted on the big round lily pad in the centre of the frame, the two thin front legs straight and the two thick powerful hind legs folded in a deep Z with webbed toes spread flat on the wet pad. Dark green pond water and tall reeds fill the LEFT of the frame, the muddy bank with round stones fills the RIGHT of the frame. Warm sun flare from the LEFT of the frame, dew on the pad. No head, no full body.",
+      "motion": "Pip's two thin front legs press down and straighten, then the two thick hind legs unfold slightly as it shifts its weight forward, the webbed toes splaying on the wet pad, then it settles. Only the legs and toes move."
+    },
+    {
+      "id": "shot09",
+      "duration": 2.6,
+      "label": "白肚皮贴着水面 / 侧视水线视角",
+      "sub_en": "and a white belly.",
+      "sub_cn": "和一个白白的肚皮。",
+      "scene": "Summer pond seen at water level: dark green open water on the LEFT of the frame, the muddy bank on the RIGHT. Side shot with the camera just above the waterline: Pip floats half submerged in the centre of the frame facing LEFT, its pale yellow-white round belly pressed close to the water surface and clearly visible from below the waterline, the bright-green back and one bulging eye above the surface, webbed hind legs trailing behind. Ripples and warm sun sparkles come from the LEFT of the frame.",
+      "motion": "Pip floats still with its belly against the water surface, then paddles its webbed hind legs once so the white belly lifts a little above the waterline and bobs, then it settles back. Gentle bobbing motion only."
+    },
+    {
+      "id": "shot10",
+      "duration": 2.8,
+      "label": "后腿肌肉鼓起蓄力 / 侧面低机位特写",
+      "sub_en": "They have strong back legs.",
+      "sub_cn": "它们有强壮的后腿。",
+      "scene": "Summer pond, tall reeds on the LEFT of the frame, muddy bank on the RIGHT. Low side close-up: Pip crouches low on the lily pad in the centre of the frame facing LEFT, its two thick powerful hind legs folded tightly like coiled springs in the foreground, the thigh muscles bulging under glossy bright-green skin, long webbed toes gripping the wet pad. Warm sunlight from the LEFT of the frame rims the leg. Shallow depth of field, hind legs and lower body only.",
+      "motion": "Pip folds its hind legs even tighter, the thigh muscles swell and the webbed toes grip the pad harder, then it relaxes slightly and the muscles soften. Only the hind legs move."
+    },
+    {
+      "id": "shot11",
+      "duration": 2.6,
+      "label": "压低蓄势 / 侧面低机位（无字幕）",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Summer pond, tall reeds on the LEFT of the frame, muddy bank on the RIGHT. Low side shot: Pip crouches very low and flat on the lily pad in the centre of the frame facing LEFT, body tense and tilted forward, hind legs coiled tight, chin almost touching the pad, both bulging eyes locked on the open water on the LEFT of the frame, webbed forelegs gripping the pad. Warm sun flare from the LEFT of the frame, blurred reeds behind.",
+      "motion": "Pip sits on the lily pad and slowly leans its upper body forward and down, lowering its head a little, its throat pulsing gently, then holds the pose still. A very slow camera push-in. Exactly one frog is in the frame at all times: no second frog, no double image, and no reflection of the frog in the water."
+    },
+    {
+      "id": "shot12",
+      "duration": 3.2,
+      "label": "腾空跃起 / 侧面同速跟拍",
+      "sub_en": "They are good at jumping.",
+      "sub_cn": "它们擅长跳跃。",
+      "scene": "Summer pond: dark green water and tall reeds on the LEFT of the frame, the muddy bank with round stones on the RIGHT. Full-body side view in the air: Pip is airborne and completely off the ground in the centre of the frame, stretched out flat with all four long legs trailing behind, webbed toes spread wide, throat puffed, body facing LEFT and flying towards the LEFT of the frame. Water droplets trail off the pad below, bright sky and warm sun flare behind. Side tracking shot, low camera.",
+      "motion": "Pip kicks off the lily pad with its thick hind legs, arcs up through the air towards the left of the frame with its legs trailing, then drops and lands flat on a second lily pad on the left with a small splash. Camera tracks alongside at the same speed. Only one single frog is in the frame the whole time; no other creature, no floating object and no second frog appears."
+    },
+    {
+      "id": "shot13",
+      "duration": 3.2,
+      "label": "弹舌捕食（猎物留在画外） / 中近景侧后方",
+      "sub_en": "They eat insects such as mosquitoes, flies and ants.",
+      "sub_cn": "它们吃昆虫比如蚊子、苍蝇、蚂蚁。",
+      "scene": "Summer pond, tall reeds on the LEFT of the frame, muddy bank on the RIGHT. Medium close-up from behind and to the side: Pip sits on a lily pad in the centre of the frame facing LEFT, mouth open and its long sticky pink tongue stretched far out towards the upper LEFT of the frame and out past the LEFT edge of the frame, both bulging eyes wide and tracking, throat puffed, webbed forelegs planted. Warm backlight from the LEFT of the frame, blurred green water. The prey itself is completely outside the frame - nothing but empty air and reeds in the direction of the tongue.",
+      "motion": "Pip tracks something with its eyes towards the upper left of the frame, then snaps its long sticky tongue out past the left edge of the frame, whips it back into its mouth and closes its mouth, swallowing. Small head tilt only."
+    },
+    {
+      "id": "shot14",
+      "duration": 2.6,
+      "label": "吞咽鼓腮满足 / 近景（无字幕）",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Summer pond, warm sunbeams from the LEFT of the frame. Close-up frontal shot: Pip sits on the lily pad in the centre of the frame with its body angled slightly towards the LEFT, throat bulging and rippling as it swallows, plump cheeks puffed, big eyes half closed and content, webbed forelegs resting on the pad. Shallow depth of field, blurred green water and reeds behind.",
+      "motion": "Pip gulps twice with its throat rippling, licks the corner of its mouth with the tip of its pink tongue, then closes its eyes half way and settles with a satisfied little puff of the cheeks."
+    },
+    {
+      "id": "shot15",
+      "duration": 2.6,
+      "label": "跃入水中 · 水花 / 侧面中景（无字幕）",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Summer pond at water level: dark green open water on the LEFT of the frame, the muddy bank with round stones on the RIGHT. Side medium shot: Pip is caught mid-leap above the water in the centre of the frame, body facing LEFT and diving down towards the LEFT of the frame, all four long legs stretched out, webbed hind feet spread like paddles, a fan of water droplets thrown up behind it, one lily pad on the RIGHT edge of the frame behind. Warm sun flare from the LEFT of the frame.",
+      "motion": "Pip pushes off the lily pad, springs up and dives down into the water on the left of the frame, sending up a small splash and a ring of ripples, then disappears below the surface."
+    },
+    {
+      "id": "shot16",
+      "duration": 3.0,
+      "label": "半水半岸（水陆交界）/ 中景低机位 —— 全片唯一一次身体朝右",
+      "sub_en": "Frogs can live both in water and on land.",
+      "sub_cn": "它们可以生活在水里和陆地上。",
+      "scene": "Summer pond: dark green open water and tall reeds fill the LEFT half of the frame, and a wet muddy bank with tufts of grass and round stones fills the RIGHT half of the frame. Low medium shot at the waterline: Pip has swum to the bank and now sits half in and half out of the water in the centre of the frame, its two thin front legs planted on the wet mud of the RIGHT bank and its lower body and webbed hind legs still floating in the water on the LEFT of the frame, bright-green back and white belly both visible, body facing RIGHT towards the bank. Warm afternoon sunlight from the LEFT of the frame.",
+      "motion": "Pip paddles with its webbed hind legs from the water on the left towards the bank on the right, turns its body towards the right, then plants both thin front legs on the wet mud and stops half in and half out of the water."
+    },
+    {
+      "id": "shot17",
+      "duration": 2.8,
+      "label": "三色石头间依次张望 / 中景平视",
+      "sub_en": "Green frogs, brown frogs and grey frogs.",
+      "sub_cn": "绿色青蛙、棕色青蛙和灰色青蛙。",
+      "scene": "Summer pond shore: three big stones are lined up from LEFT to RIGHT in the foreground of the frame - a vivid green moss-covered stone on the LEFT, a warm brown clay-coloured stone in the centre, and a cool grey smooth stone on the RIGHT. Pip crouches on the warm brown stone in the centre of the frame with its body facing LEFT, glossy bright-green skin, bulging eyes, webbed forelegs planted. Warm low sun from the LEFT of the frame, blurred pond water behind.",
+      "motion": "Pip turns its head to the left to look at the green mossy stone, turns its head to the right to look at the grey stone, then turns its head back to the centre and blinks. Only the head turns - the body stays facing left."
+    },
+    {
+      "id": "shot18",
+      "duration": 3.2,
+      "label": "池塘全景 · 青蛙在荷叶中央 / 大远景缓推",
+      "sub_en": "Frogs are interesting and important creatures in nature.",
+      "sub_cn": "青蛙在自然界中是有趣且重要的生物。",
+      "scene": "A wide summer pond view: dark green open water, a broad band of tall reeds and three round lily pads fill the LEFT side of the frame, and the muddy bank with grass tufts and round stones lies on the RIGHT side of the frame. Pip sits small and centred on the biggest lily pad in the centre of the frame, body facing LEFT, chin up and throat puffed mid-call, glossy bright-green skin catching the light. Golden late-afternoon sunlight, still air, pollen motes and soft sunbeams through the reeds. Wide high-angle composition.",
+      "motion": "Pip puffs its throat and lets out one ribbit, lifts its chin higher, then settles still and looks out towards the open water on the left. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot19",
+      "duration": 3.4,
+      "label": "夕阳里安静望向远方 / 中景缓推（无字幕）",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Summer pond in late golden light: dark green water and tall reeds on the LEFT of the frame, the muddy bank with round stones on the RIGHT. Medium shot: Pip sits quietly on a lily pad in the centre of the frame facing LEFT, chin up and both big bulging eyes looking out towards the far reeds on the LEFT of the frame, throat soft and unpuffed, webbed forelegs relaxed on the pad. Warm golden rim light on its back, still water, no other creature anywhere in the frame.",
+      "motion": "Pip settles down from the call, lowers its chin slightly, blinks once and holds still looking out to the left of the frame. Ripples drift slowly across the water. Very slow camera push-in."
+    },
+    {
+      "id": "shot20",
+      "duration": 3.2,
+      "label": "蜷在荷叶上打盹 · 镜头拉远 / 缓慢拉远",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "A wide summer pond at dusk: dark green water and a band of tall reeds on the LEFT of the frame, the muddy bank with round stones on the RIGHT. Pip is curled into a small round sleeping ball on the biggest lily pad in the centre of the frame, eyes closed, legs tucked in, throat barely moving, seen small in the distance. Warm amber sunset light, long reflections on the still water. Wide high-angle composition.",
+      "motion": "Pip tucks its legs in and closes its eyes, breathing softly with only a tiny rise and fall of the throat, and the camera slowly pulls back to reveal the whole quiet pond. No other movement."
+    }
+  ],
+  "group": {
+    "id": "frog",
+    "name": "青蛙",
+    "pages": [
+      "page005",
+      "page025"
+    ],
+    "kind": "same-species",
+    "schedule": "adjacent",
+    "note": "p005 青蛙基础（成年体）+ p025 青蛙生命周期（幼体→成体）。同一物种两个版面，**作为一个整体处理**：排产相邻、共用同一套造型语言（**以 p005 的 Pip 定妆为准**，p025 是其幼体阶段——配色/眼型/脸型完全一致，仅体型更圆胖并带尾根，以承载「尾巴渐短」的生命周期），台词互相承接。",
+    "rule": [
+      "G1：写剧本时先读同组所有页的 raw_text，统一角色名、术语与句式口径；同组页之间要有承接句（上一页结尾→本页开头）。",
+      "G2：角色定妆必须共用同一套造型语言（同一物种的同一配色/眼型/体型特征），同组页的 ref 图放在一起对比后再定稿。",
+      "G3：分镜的场景、光线方向、色调与同组页连续；同一场景在不同页出现时，构图与道具保持一致。",
+      "G4/G5：镜头衔接与旁白节奏对齐同组页，必要时在上一页结尾留钩子。"
+    ]
+  }
+}

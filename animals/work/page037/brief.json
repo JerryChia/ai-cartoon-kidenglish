@@ -1,0 +1,193 @@
+{
+  "title": "小棕熊 Bruno / Bruno the Little Brown Bear",
+  "page": "page037",
+  "source_poster": "pages/page037/page037.png",
+  "script": "pages/page037/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片轴线：森林深处（浆果灌木丛 · 浅溪 · 大树的树干与树冠）恒在画面 LEFT，山脚岩壁下的洞穴（洞口堆着枯叶）恒在画面 RIGHT。S01–S15 全片朝左（出场 → 站高显壮 → 展示皮毛 → 圆头小眼 → 大爪子 → 爬树 → 拉下浆果枝 → 吃浆果坚果 → 溪边抬爪 → 拍水花 → 舔爪 → 大量进食 → 圆肚子 → 打哈欠 → 最后回头）；S16 是全片唯一一次反向，用『原地转身』明确交代，之后朝右走向洞穴；S17–S20 承接 S16 的朝右方向（钻进洞穴 → 蜷起入睡 → 冬眠飘雪 → 雪林拉远），不再反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm golden autumn sunlight in a deep forest, soft volumetric sunbeams through the falling leaves, gentle rim light on the shaggy fur.",
+  "character": "Bruno, a chubby little brown bear cub: a round plump body covered in thick shaggy warm-brown fur with a paler tan muzzle, chest and belly, a big round head with two small rounded ears with pale inner fur, two small round dark eyes with bright highlights, one big shiny black nose, a small mouth, four big sturdy paws with pale curved claws, and one short stubby tail. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.0,
+      "label": "秋日森林出场 / 大远景平视缓慢推近",
+      "sub_en": "Today, let's talk about the brown bear.",
+      "sub_cn": "今天，让我们聊一聊棕熊。",
+      "scene": "WIDE LANDSCAPE SHOT of a deep forest in warm golden autumn light: a thicket of berry bushes heavy with small red berries with a clear shallow stream beside it stands on the LEFT side of the frame, and the rocky slope with a dark den mouth heaped with dry leaves rises on the RIGHT side of the frame. Bruno the little brown bear stands small in the centre of the frame in profile with his body FACING LEFT, his shaggy brown fur and round ears catching the light. He is the only animal in the frame. Warm golden autumn sunlight from the LEFT, long soft shadows across the fallen leaves, a few yellow leaves drifting down.",
+      "motion": "Yellow leaves drift down through the golden light, Bruno stands still with only his ears turning, then the forest settles. Very slow smooth camera push-in. No other animal enters the frame at any moment."
+    },
+    {
+      "id": "shot02",
+      "duration": 3.04,
+      "label": "站起来又大又壮 / 中景平视",
+      "sub_en": "The brown bear is a very big and strong animal.",
+      "sub_cn": "棕熊是一种体型非常庞大且强壮的动物。",
+      "scene": "MEDIUM SHOT of Bruno the little brown bear standing up on his two hind legs in the centre of the frame with his body FACING LEFT and his head turned a little towards the camera: his chest pushed out and his two front paws lifted a little, thick shaggy warm-brown fur, a paler tan muzzle and chest, a big shiny black nose, two small round dark eyes, two small rounded ears, and four big sturdy paws with pale claws planted on the leaves. The berry bushes and the stream are on the LEFT side of the frame, the rocky slope with the den on the RIGHT. Warm golden autumn light from the LEFT, soft rim light along his shaggy fur.",
+      "motion": "Bruno pushes himself up onto his hind legs, stretches to his full height and spreads his front paws, then settles into the tall pose and holds it. Only Bruno moves."
+    },
+    {
+      "id": "shot03",
+      "duration": 5.01,
+      "label": "厚实毛茸茸的棕毛 / 中近景（背部皮毛）",
+      "sub_en": "It has a thick and furry coat which is usually brown.",
+      "sub_cn": "它有一层通常为棕色的厚实且毛茸茸的皮毛。",
+      "scene": "MEDIUM CLOSE of Bruno's shoulder and back in the centre of the frame with his body FACING LEFT: only the thick shaggy coat fills the frame, long warm-brown hairs with lighter tan tips standing up in dense tufts and rippling in waves, and the blurred berry bushes on the LEFT side of the frame with the blurred rocky slope on the RIGHT. No head, no eyes, no legs, no paws are in the frame. Warm golden autumn light from the LEFT, strong rim light along the fur tips, shallow depth of field.",
+      "motion": "Bruno's coat lifts and ripples in one long shiver from his shoulder down his back, a few loose hairs drift off, then the fur settles flat and still. Only the fur moves."
+    },
+    {
+      "id": "shot04",
+      "duration": 2.94,
+      "label": "圆圆的脑袋和小眼睛 / 面部特写",
+      "sub_en": "They have a round head and small eyes.",
+      "sub_cn": "它们有圆圆的脑袋和小小的眼睛。",
+      "scene": "CLOSE-UP of Bruno's big round head filling the centre of the frame, FACING LEFT and turned a little towards the camera: his round furry head, two small round dark eyes with bright highlights, a big shiny black nose at the tip of a paler tan muzzle, two small rounded ears with pale inner fur, and thick shaggy brown fur framing his face. The blurred berry bushes are on the LEFT side of the frame, the blurred rocky slope on the RIGHT. Warm golden autumn light from the LEFT, shallow depth of field, soft highlights in his eyes.",
+      "motion": "Bruno blinks once, tilts his round head to one side and sniffs twice with his black nose, then his ears flick forward and he holds still. Only his head moves."
+    },
+    {
+      "id": "shot05",
+      "duration": 2.99,
+      "label": "大爪子与锋利爪子 / 贴地近景",
+      "sub_en": "Brown bears have big paws with sharp claws.",
+      "sub_cn": "棕熊有长着锋利爪子的大爪子。",
+      "scene": "GROUND-LEVEL SHOT close on the fallen leaves: Bruno's two big front paws with pale curved claws are planted side by side in the centre of the frame with his body FACING LEFT, the long claws pressing into the dry leaves, his sturdy furry legs and shaggy chest in view above the paws. A scatter of small red berries and brown nuts lies on the leaves on the LEFT side of the frame, the rocky slope with the den on the RIGHT. Warm golden autumn light from the LEFT, very shallow depth of field, soft shadows in the leaves.",
+      "motion": "Bruno presses both big paws down into the leaves, flexes his long claws in and out once, then lifts one paw a little and holds it. Only his paws and claws move."
+    },
+    {
+      "id": "shot06",
+      "duration": 4.4,
+      "label": "用爪子爬树 / 中景仰角",
+      "sub_en": "These claws help them catch food and climb trees.",
+      "sub_cn": "这些爪子帮助它们捕捉食物和爬树。",
+      "scene": "LOW-ANGLE SHOT of the big tree trunk on the LEFT side of the frame: Bruno the little brown bear clings to the rough bark in the centre of the frame with his body FACING LEFT, both front paws hooked high on the trunk with his pale claws dug into the wood, his hind paws braced lower down, his round head up and his shaggy body stretched long. The berry bushes and the stream are on the LEFT side of the frame, the rocky slope with the den far on the RIGHT. Warm golden autumn light from the LEFT, strong rim light on his fur and on the bark texture.",
+      "motion": "Bruno hooks both front paws higher up the trunk, hauls his body up with his claws, kicks once with a hind paw, then climbs a little way and stops to look up. Gentle camera tilt up with him."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.09,
+      "label": "拉下浆果枝 / 中景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT of the berry thicket on the LEFT side of the frame: Bruno the little brown bear stands on his hind legs in the centre of the frame with his body FACING LEFT, one front paw pulling a heavy berry branch down towards his muzzle, sprays of small red berries and a few brown nuts hanging in front of him, his round head tipped up and his pale claws curled around the twig. The rocky slope with the dark den mouth is on the RIGHT side of the frame. Warm golden autumn light from the LEFT, glossy highlights on the berries.",
+      "motion": "Bruno hooks the branch with one paw and pulls it down, the red berries swing close to his muzzle, he sniffs them and lets the branch spring back a little, then he catches it again. Only his paw and head move."
+    },
+    {
+      "id": "shot08",
+      "duration": 6.04,
+      "label": "大口吃浆果和坚果 / 中近景平视",
+      "sub_en": "They eat many things like berries, nuts, fish and small animals.",
+      "sub_cn": "它们吃很多东西，比如浆果、坚果、鱼和小动物。",
+      "scene": "MEDIUM CLOSE of Bruno the little brown bear sitting on the fallen leaves in the centre of the frame with his body FACING LEFT: he is chewing a mouthful of small red berries with a heap of brown nuts and more berries lying beside his front paws on the leaves, dark berry juice on his pale tan muzzle, his round ears tipped forward and his small dark eyes happy. The shallow stream with rippling water runs on the LEFT side of the frame, the rocky slope with the den on the RIGHT. Warm golden autumn light from the LEFT, glossy berries catching the light.",
+      "motion": "Bruno chews two quick mouthfuls of berries, licks the juice off his muzzle, cracks one nut open with his paw and pops it in, then chews on. Only his head and paws move."
+    },
+    {
+      "id": "shot09",
+      "duration": 2.09,
+      "label": "溪边抬爪盯水面 / 水边低机位",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "WATER-LEVEL SHOT of the shallow stream: Bruno the little brown bear stands in the shallows in the centre of the frame with his body FACING LEFT, his head lowered and both small dark eyes fixed on the water, one big front paw raised high above the surface with the pale claws spread, ripples spreading out from his legs, and the rippled sandy stream bed showing through the clear water. The berry thicket is on the LEFT side of the frame, the rocky slope on the RIGHT. Warm golden autumn light from the LEFT, sparkling reflections on the water.",
+      "motion": "Bruno stands still in the shallows, watches the water, lifts his paw a little higher and flexes his claws, then freezes ready to strike. Only his paw and head move, and nothing else is visible in the water."
+    },
+    {
+      "id": "shot10",
+      "duration": 2.09,
+      "label": "拍下水面溅起水花 / 水边低机位",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "WATER-LEVEL SHOT of the shallow stream: Bruno the little brown bear slams his big front paw down into the water in the centre of the frame with his body FACING LEFT, a burst of white spray and droplets flying up around his paw, rings of ripples racing out across the surface, his wet shaggy fur dripping and his round head up. The berry thicket is on the LEFT side of the frame, the rocky slope on the RIGHT. Warm golden autumn light from the LEFT, bright glittering droplets in the air, nothing else visible in the water.",
+      "motion": "Bruno's paw smashes down into the water and throws up a burst of spray, he lifts the dripping paw and shakes it, then the ripples spread out and settle. Only his paw and the water move."
+    },
+    {
+      "id": "shot11",
+      "duration": 2.09,
+      "label": "舔爪抹嘴 / 中近景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM CLOSE of Bruno the little brown bear in the centre of the frame with his body FACING LEFT and his head turned towards the camera: he licks his wet paw with a small pink tongue, water dripping from his shaggy fur, his round head tilted, his small dark eyes half closed and content, berry juice still on his pale muzzle. The shallow stream is on the LEFT side of the frame, the rocky slope with the den on the RIGHT. Warm golden autumn light from the LEFT, soft rim light on his wet fur.",
+      "motion": "Bruno licks his paw twice, rubs it over his muzzle, gives one satisfied little grunt and lets his paw drop, then holds still. Only his paw and head move."
+    },
+    {
+      "id": "shot12",
+      "duration": 5.2,
+      "label": "秋日里大量进食 / 中景平视",
+      "sub_en": "Before hibernation, they eat a lot to store fat in their bodies.",
+      "sub_cn": "在冬眠之前，它们会大量进食，在体内储存脂肪。",
+      "scene": "MEDIUM SHOT of the forest clearing in golden autumn light: Bruno the little brown bear sits among the fallen leaves in the centre of the frame with his body FACING LEFT, eating fast with his muzzle down in a big heap of small red berries and brown nuts, more berries in a pile beside his paws, his shaggy brown fur dusted with leaves and his round body already plump. The berry thicket and the stream are on the LEFT side of the frame, the rocky slope with the den on the RIGHT. Warm golden autumn light from the LEFT, yellow leaves falling through the beams.",
+      "motion": "Bruno scoops up two big mouthfuls of berries and nuts, chews fast, tips his head back to swallow and dips down for more, then keeps eating. Only his head and paws move."
+    },
+    {
+      "id": "shot13",
+      "duration": 2.09,
+      "label": "圆滚滚的肚子 / 中近景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM CLOSE of Bruno's round belly in the centre of the frame with his body FACING LEFT: his plump furry tummy with paler tan fur bulging out, one front paw patting it, his round head above looking down at it with a pleased little smile, berry juice on his muzzle. The berry thicket is a soft blur on the LEFT side of the frame, the blurred rocky slope on the RIGHT. Warm golden autumn light from the LEFT, soft rim light along his fur.",
+      "motion": "Bruno pats his round belly twice with one paw, rubs it in a slow circle, then looks up with a contented blink. Only his paw and head move."
+    },
+    {
+      "id": "shot14",
+      "duration": 2.09,
+      "label": "打哈欠犯困 / 中景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT of Bruno the little brown bear in the golden forest in the centre of the frame with his body FACING LEFT: he yawns hugely with his mouth wide open and his small dark eyes squeezed shut, his two front paws stretched out in front of him, his shaggy brown fur ruffled, and a flurry of yellow leaves falling around him. The berry thicket is on the LEFT side of the frame, the rocky slope with the dark den mouth on the RIGHT. Warm golden late-afternoon light from the LEFT, long shadows on the leaves.",
+      "motion": "Bruno stretches both front paws out, yawns wide for a long moment, blinks heavily twice and rubs his eyes with one paw, then gets up slowly. Only Bruno moves."
+    },
+    {
+      "id": "shot15",
+      "duration": 2.09,
+      "label": "最后回头看一眼林间 / 中景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT of Bruno the little brown bear standing at the top of the clearing in the centre of the frame with his body FACING LEFT, his head turned back over his shoulder to look at the berry thicket and the stream on the LEFT side of the frame, one front paw lifted mid-step, his shaggy body heavy and drowsy, his round ears drooping a little. The rocky slope with the dark den mouth heaped with dry leaves is on the RIGHT side of the frame. Warm golden late-afternoon light from the LEFT, long shadows across the leaves.",
+      "motion": "Bruno stops, turns his head back to look at the berry thicket on the LEFT one last time, sniffs the air once, then lets his paw drop and holds still. Only his head moves."
+    },
+    {
+      "id": "shot16",
+      "duration": 2.09,
+      "label": "原地转身走向洞穴（全片唯一反向）/ 全身侧面",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "FULL-BODY SIDE VIEW of Bruno the little brown bear in the centre of the frame just after turning around: his body now FACES RIGHT with his short stubby tail pointing towards the LEFT, one hind paw lifted mid-step towards the dark den mouth on the RIGHT side of the frame, his round head up and his shaggy body swinging round, dry leaves kicked up around his paws. The berry thicket and the stream are on the LEFT side of the frame. Warm golden late-afternoon light from the LEFT, his long shadow stretching away to the left.",
+      "motion": "Bruno turns on the spot so his head and body swing from facing LEFT round to FACING RIGHT, then he plods two heavy steps towards the den on the RIGHT. Camera holds steady."
+    },
+    {
+      "id": "shot17",
+      "duration": 2.09,
+      "label": "钻进洞穴 / 中景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT at the foot of the rocky slope: Bruno the little brown bear pushes his way into the dark den mouth on the RIGHT side of the frame with his body FACING RIGHT, his shoulders and round rear still outside as he squeezes in, dry leaves and a little soil scattering around his paws, the den opening low and round with a lip of heaped leaves. The berry thicket and the stream are far on the LEFT side of the frame. Warm golden late-afternoon light from the LEFT, the den mouth in soft shadow.",
+      "motion": "Bruno lowers his head, squeezes his shoulders into the den mouth, pushes in with his hind paws and disappears into the dark while the dry leaves settle behind him. Camera holds steady."
+    },
+    {
+      "id": "shot18",
+      "duration": 3.04,
+      "label": "在洞里蜷起入睡 / 中近景平视",
+      "sub_en": "Brown bears like to sleep a lot during the winter.",
+      "sub_cn": "棕熊在冬天喜欢睡很久。",
+      "scene": "MEDIUM CLOSE inside the den: Bruno the little brown bear lies curled up on a bed of dry leaves and soft earth in the centre of the frame with his body FACING RIGHT, his round head tucked down onto his front paws and his small dark eyes closing, his shaggy brown fur rising and falling with slow breaths, and a little daylight coming in at the round den mouth on the RIGHT side of the frame. Warm dim light from the RIGHT, deep soft shadows around him.",
+      "motion": "Bruno curls tighter on the leaves, tucks his nose under one paw, lets out one long slow breath and closes his eyes, then lies still. Only Bruno moves."
+    },
+    {
+      "id": "shot19",
+      "duration": 2.8,
+      "label": "冬眠中（雪花飘进洞口）/ 面部特写",
+      "sub_en": "This is called hibernation.",
+      "sub_cn": "这被称为冬眠。",
+      "scene": "CLOSE-UP of Bruno's sleeping face inside the den in the centre of the frame with his head FACING RIGHT: his small dark eyes are shut, his big black nose is tucked against his furry paw, his shaggy brown fur and round ears are dusted with a few tiny snowflakes, and small snowflakes drift in through the round den mouth on the RIGHT side of the frame. Cool blue winter light from the RIGHT mixed with the warm dim den, soft shadows, gentle rim light on his fur.",
+      "motion": "Bruno sleeps with his fur rising and falling slowly, a snowflake settles on his ear and another drifts past his nose, then nothing else moves at all. Only the drifting snow moves."
+    },
+    {
+      "id": "shot20",
+      "duration": 2.09,
+      "label": "雪林拉远收束 / 大远景拉远",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "WIDE SHOT of the snowy forest in soft winter light: the bare berry thicket and the half-frozen stream stand on the LEFT side of the frame, and the rocky slope rises on the RIGHT side of the frame. Bruno the little brown bear lies curled up asleep in the centre of the frame on the open snow with his body FACING RIGHT, one small warm-brown furry shape with his two round ears showing. He is the ONLY animal in the frame - there is no second bear, no other animal and no human anywhere, and the dark den mouth on the RIGHT is empty. Cool blue winter light from the LEFT, soft snow falling, long blue shadows across the white ground.",
+      "motion": "Snow falls steadily over the quiet forest while Bruno sleeps curled up without moving and the camera slowly pulls back and up to reveal the whole white forest, then everything settles still. No other movement."
+    }
+  ]
+}

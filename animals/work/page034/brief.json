@@ -1,0 +1,123 @@
+{
+ "title": "小蝴蝶 Bella · 蝴蝶的生命周期（一）从卵到毛虫 / The life cycle of a butterfly (Part 1: From Egg to Caterpillar)",
+ "page": "page034",
+ "source_poster": "pages/page034/page034.png",
+ "script": "pages/page034/script_v3.md",
+ "target_duration": 52.41,
+ "max_duration": 60.0,
+ "screen_direction": "上篇（page034）：花园深处的花丛与巢叶（宽叶植物 + 白色小雏菊 + 红花，卵就产在这株植物的叶背上）恒在画面 LEFT，绿草地小径与远处阳光草坪恒在画面 RIGHT。S01 承接 p033 末镜的朝左方向（Bella 从白雏菊上飞起 → 朝左飞向宽叶植物）；S01–S10 全片朝左（出场 → 产卵 → 卵簇特写 → 毛虫出壳 → 取食 → 蜕皮 → 结蛹）。上篇末镜（结蛹）停在『蛹已成形、悬在枝下』，作为下篇（page034b）开场的接住点。",
+ "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Bright midday sunlight in a sunny garden, translucent green light through the broad leaves, crisp soft shadows on the grass, gentle rim light along the wings.",
+ "character": "Bella, a young cartoon monarch butterfly: bright orange wings with bold black veins and a wide black outer margin dotted with small white spots, both wing pairs rounded and soft-edged; a slim black fuzzy thorax and a striped black-and-white abdomen; two thin black antennae with tiny round clubs at the tips; six thin black legs; a small round head with two big friendly dark eyes. No accessories.",
+ "shots": [
+  {
+   "id": "shot01",
+   "duration": 7.4,
+   "label": "承接 p033 · 花园出场飞向宽叶植物 / 大远景平视缓慢推近",
+   "sub_en": "Hello kids! Today, let's learn about the wonderful life cycle of a butterfly.",
+   "sub_cn": "小朋友们好！今天，让我们来了解蝴蝶奇妙的生命周期。",
+   "guard": true,
+   "scene": "WIDE LANDSCAPE SHOT of the sunny garden at bright midday: a broad-leafed plant with a small cluster of pale green butterfly eggs on the underside of one leaf stands on the LEFT side of the frame together with a flower bed of white daisies and red blossoms; a green grass path runs away towards the sunlit lawn on the RIGHT side of the frame. Bella the little monarch butterfly is in mid-beat above the daisies in the centre of the frame, her body in profile FACING LEFT, both rounded orange-and-black wing pairs spread wide and her two thin antennae tilted forward. She is the only animal in the frame. Bright midday sunlight from the upper LEFT, crisp soft shadows on the grass, gentle rim light along her wings.",
+   "motion": "Bella beats her wings twice and lifts clear of the daisies, gliding leftwards across the garden towards the broad-leafed plant; she slows over the big leaves, settles down onto the edge of one broad leaf, folds her wings closed and holds still while her antennae twitch once. The garden settles still behind her. Very slow camera push-in over the garden, ending on the leaf. No other animal enters the frame at any moment.",
+   "prev_id": "shot01"
+  },
+  {
+   "id": "shot02",
+   "duration": 4.22,
+   "label": "停在叶缘 · 触角轻碰一小簇卵 / 中景平视",
+   "sub_en": "A butterfly starts its life as a very tiny egg.",
+   "sub_cn": "蝴蝶的生命始于一个非常小的卵。",
+   "guard": true,
+   "scene": "MEDIUM SHOT of Bella the little monarch butterfly perched on the edge of a broad green leaf on the LEFT side of the frame, her body FACING LEFT: both rounded orange-and-black wing pairs folded up over her back, six thin black legs gripping the leaf edge, a slim black fuzzy thorax and a striped black-and-white abdomen, two thin black antennae curved forward with one tip touching a small cluster of pale green eggs on the underside of the next leaf. The white daisies and red blossoms are a soft blur on the LEFT, the grass path and sunlit lawn on the RIGHT. Bright midday sunlight from the upper LEFT, leaf veins glowing translucent, gentle rim light along her wings.",
+   "motion": "Bella lowers her head and taps the cluster of eggs once with the tip of one antenna, then lifts her head and holds still. Only Bella moves; no other animal is in the frame.",
+   "prev_id": "shot02"
+  },
+  {
+   "id": "shot03",
+   "duration": 4.89,
+   "label": "一小簇淡绿色卵 / 微距极特写",
+   "sub_en": "It's so small that you might need to look very carefully to see it.",
+   "sub_cn": "它是如此之小，以至于你可能需要非常仔细地看才能看到它。",
+   "guard": false,
+   "scene": "EXTREME MACRO CLOSE-UP of a small cluster of pale green butterfly eggs sitting in a neat row on the underside of a broad green leaf in the centre of the frame: each egg is tiny, round and faintly ridged, catching one pinpoint of light; the fine leaf veins and soft leaf fuzz fill the background. The blurred flower bed of white daisies and red blossoms is on the LEFT side of the frame, the blurred grass path on the RIGHT. Bright midday sunlight from the upper LEFT, very shallow depth of field. No animal is in the frame at all - no butterfly, no caterpillar, no bird, no insect. This is a still-life nature shot: the frame contains ONLY plant matter, the egg or the chrysalis, and light - there is no person, no child, no fairy, no human, no animal and no creature of any kind in the image.",
+   "motion": "The leaf sways very slightly in the breeze and the sunlight glides across the tiny eggs, then everything holds still. The camera drifts a hair closer. No animal enters the frame at any moment.",
+   "prev_id": "shot03"
+  },
+  {
+   "id": "shot04",
+   "duration": 3.63,
+   "label": "卵微微颤动透光 / 微距极特写",
+   "sub_en": "Just like a little surprise waiting to hatch.",
+   "sub_cn": "就像一个等待孵化的小惊喜。",
+   "guard": false,
+   "scene": "This is a still-life nature shot of a plant only: no character, no child, no fairy, no person, no animal, no creature of any kind anywhere in the image. EXTREME MACRO CLOSE-UP of a small cluster of pale green butterfly eggs sitting in a neat row on the underside of a broad green leaf in the centre of the frame: the eggs shiver in place while a faint warm glow pulses from inside the nearest one, and a single tiny dewdrop hangs on the leaf edge. The blurred daisies and red blossoms are on the LEFT side of the frame, the blurred grass path on the RIGHT. Bright midday sunlight from the upper LEFT, very shallow depth of field.",
+   "motion": "The nearest egg shivers once, its faint inner glow brightens and fades, the dewdrop falls away, and the whole cluster holds still. No animal enters the frame at any moment.",
+   "prev_id": "shot04"
+  },
+  {
+   "id": "shot05",
+   "duration": 3.56,
+   "label": "卵壳裂开 · 小毛虫爬出 / 特写",
+   "sub_en": "Then, from the egg comes a caterpillar.",
+   "sub_cn": "然后，从卵里出来一只毛毛虫。",
+   "guard": false,
+   "scene": "EXACTLY ONE creature in the entire frame: a single tiny cartoon monarch caterpillar. No bird, no chick, no duck, no butterfly, no second creature, no human anywhere in the image. CLOSE-UP of the broad green leaf in the centre of the frame where one eggshell has just split open: the tiny caterpillar is crawling out of the broken shell, its head pointing to the LEFT side of the frame and FACING LEFT, its body ringed with bold black, lemon-yellow and white bands and two thin black filaments above the head, six small true legs gripping the leaf surface, the empty broken eggshell lying beside it. The blurred daisies and red blossoms are on the LEFT side of the frame, the blurred grass path on the RIGHT. Bright midday sunlight from the upper LEFT, very shallow depth of field.",
+   "motion": "The little caterpillar pushes its head clear of the shell, drags the rest of its striped body out onto the leaf and stops with its head lifted. No other creature enters the frame at any moment.",
+   "prev_id": "shot05"
+  },
+  {
+   "id": "shot06",
+   "duration": 6.22,
+   "label": "大口啃叶子 / 特写",
+   "sub_en": "The caterpillar is hungry all the time and it eats a lot of leaves.",
+   "sub_cn": "毛毛虫总是很饿，它吃很多叶子。",
+   "guard": false,
+   "scene": "CLOSE-UP of the big striped monarch caterpillar on the broad green leaf in the centre of the frame, its body FACING LEFT and arched into a chewing hump: bold black, lemon-yellow and white bands along its back, two thin black filaments above the head, six small true legs clamped on the leaf edge, its round mouth taking a bite out of the leaf, and several neat round holes already punched through the leaf beside it. The blurred daisies and red blossoms are on the LEFT side of the frame, the blurred grass path on the RIGHT. Bright midday sunlight from the upper LEFT, translucent leaf glowing green. This caterpillar is the only living creature in the frame - no butterfly, no second caterpillar, no bird.",
+   "motion": "The caterpillar crawls a short way along the leaf edge, bites several quick mouthfuls, chews with its head bobbing up and down, crawls forward a little more and takes another bite, then lifts its head and pauses. No other creature enters the frame at any moment.",
+   "prev_id": "shot06"
+  },
+  {
+   "id": "shot07",
+   "duration": 2.87,
+   "label": "长得越来越大 / 中景平视",
+   "sub_en": "It grows bigger and bigger.",
+   "sub_cn": "它长得越来越大。",
+   "guard": false,
+   "scene": "MEDIUM SHOT of the same striped monarch caterpillar on the broad green leaf on the LEFT side of the frame, its body FACING LEFT and much plumper now: bold black, lemon-yellow and white bands stretched wide around its thick middle, two thin black filaments on the head, six small true legs planted on the leaf, the chewed leaf with its round holes lying under it. The blurred daisies and red blossoms are on the LEFT side of the frame, the blurred grass path on the RIGHT. Bright midday sunlight from the upper LEFT, soft shadow under its body. This caterpillar is the only living creature in the frame - no butterfly, no second caterpillar, no bird.",
+   "motion": "The caterpillar stretches its body out long, then pulls itself together so that its striped middle swells visibly bigger, and settles. No other creature enters the frame at any moment.",
+   "prev_id": "shot07"
+  },
+  {
+   "id": "shot08",
+   "duration": 6.02,
+   "label": "弓身蜕皮 / 特写",
+   "sub_en": "Sometimes, the caterpillar even molts its skin because it's growing so fast.",
+   "sub_cn": "有时，毛毛虫因为长得太快甚至会蜕皮。",
+   "guard": false,
+   "scene": "CLOSE-UP of the big striped monarch caterpillar in the centre of the frame, its body FACING LEFT and arched into a tight hump as it molts: the loose old skin has split open behind its head and is sliding back along the body, uncovering the fresh bright black, lemon-yellow and white bands underneath, two thin black filaments above the head, six small true legs braced on the leaf. The blurred daisies and red blossoms are on the LEFT side of the frame, the blurred grass path on the RIGHT. Bright midday sunlight from the upper LEFT, shallow depth of field. This caterpillar is the only living creature in the frame - no butterfly, no second caterpillar, no bird.",
+   "motion": "The caterpillar arches and pushes, the old skin slips backwards down its body in one slow wave and gathers in a crumpled heap behind it; the caterpillar rests, then stretches its new skin smooth and settles. No other creature enters the frame at any moment.",
+   "prev_id": "shot08"
+  },
+  {
+   "id": "shot09",
+   "duration": 6.57,
+   "label": "黑黄白条纹微距 / 微距极特写",
+   "sub_en": "For example, a Monarch caterpillar has stripes and can be quite colorful.",
+   "sub_cn": "例如，帝王蝶的毛毛虫有条纹，而且可能色彩相当丰富。",
+   "guard": false,
+   "scene": "EXTREME MACRO CLOSE-UP of the striped back of the monarch caterpillar filling the centre of the frame: only the striped segments of its body are in frame, no head, no legs, no leaf, the head end pointing to the LEFT side of the frame; bold even rings of black, lemon-yellow and white run across the rounded segments, each band catching a glossy highlight. The blurred daisies and red blossoms are on the LEFT side of the frame, the blurred grass path on the RIGHT. Bright midday sunlight from the upper LEFT, very shallow depth of field. This caterpillar is the only living creature in the frame - no butterfly, no second caterpillar, no bird.",
+   "motion": "The striped body flexes once, the rings of colour ripple from left to right and the glossy highlights slide across the bands; the body flexes a second time and the stripes ripple back again, then the surface holds still. No other creature enters the frame at any moment.",
+   "prev_id": "shot09"
+  },
+  {
+   "id": "shot10",
+   "duration": 7.03,
+   "label": "吐丝结蛹 · 悬在枝下 / 中景平视",
+   "sub_en": "After some time, the caterpillar makes a special cocoon or chrysalis around itself.",
+   "sub_cn": "过了一段时间，毛毛虫会在自己周围做一个特殊的茧或蛹。",
+   "guard": false,
+   "scene": "MEDIUM SHOT of the striped monarch caterpillar hanging under a slim green branch on the LEFT side of the frame, its body FACING LEFT and bent into a J shape as it spins: fine white silk threads loop around its middle, a soft jade-green chrysalis casing is already half formed around the lower part of its body, one thin golden line runs down the new green surface, and the broad green leaves spread behind it on the LEFT. The grass path and sunlit lawn are on the RIGHT side of the frame. Bright midday sunlight from the upper LEFT, translucent green light through the leaves. This caterpillar is the only living creature in the frame - no butterfly, no second caterpillar, no bird.",
+   "motion": "The caterpillar rocks gently and loops strand after strand of white silk over itself, the jade-green casing slowly closes around its body, the last thread tightens, and the hanging shape settles still. No other creature enters the frame at any moment.",
+   "prev_id": "shot10"
+  }
+ ]
+}

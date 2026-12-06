@@ -1,0 +1,190 @@
+{
+  "title": "苹果 / Apple",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "apple orchard and fruit plants on LEFT; outdoor preparation table on RIGHT; child stays RIGHT and faces LEFT.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural sunlight, natural child-friendly colors, cinematic 16:9 frame. No text, no subtitles, no watermark.",
+  "character": "Exactly one recurring child from the reference image: about six years old, short dark brown bob haircut, round brown eyes, light yellow short-sleeve shirt, blue denim overalls, red canvas shoes. Consistent face, clothing and proportions. Fruit is realistic and never anthropomorphic.",
+  "shots": [
+    {
+      "id": "shot01",
+      "label": "开场",
+      "sub_en": "Today, let me tell you something about the apple.",
+      "sub_cn": "今天让我来给你们讲讲苹果。",
+      "scene": "Wide shot in the SAME apple orchard, near the same outdoor wooden table when fruit is prepared. 苹果树。画面主体：一颗红红的苹果挂在枝头。 No people, hands, faces or animals visible.",
+      "motion": "一颗红红的苹果挂在枝头。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot02",
+      "label": "出场",
+      "sub_en": "This is an apple.",
+      "sub_cn": "这是一个苹果。",
+      "scene": "Close-up in the SAME apple orchard, near the same outdoor wooden table when fruit is prepared. 苹果树。画面主体：镜头靠近，一颗红红的苹果清晰可见。 No people, hands, faces or animals visible.",
+      "motion": "镜头靠近，一颗红红的苹果清晰可见。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot03",
+      "label": "多种颜色",
+      "sub_en": "Apples can be red, yellow and green.",
+      "sub_cn": "苹果可以是红色、黄色和绿色的。",
+      "scene": "Medium shot in the SAME apple orchard, near the same outdoor wooden table when fruit is prepared. 苹果树下。画面主体：展示一排苹果，有红色的、黄色的，还有绿色的。 No people, hands, faces or animals visible.",
+      "motion": "展示一排苹果，有红色的、黄色的，还有绿色的。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot04",
+      "label": "挂在树上",
+      "sub_en": "They grow on apple trees.",
+      "sub_cn": "它们长在苹果树上。",
+      "scene": "Wide shot in the SAME apple orchard, near the same outdoor wooden table when fruit is prepared. 苹果树。画面主体：镜头拉高，展示苹果挂满枝头。 No people, hands, faces or animals visible.",
+      "motion": "镜头拉高，展示苹果挂满枝头。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot05",
+      "label": "摘苹果",
+      "sub_en": "Apples are very lovely fruits.",
+      "sub_cn": "苹果是非常可爱的水果。",
+      "scene": "Close-up in the SAME apple orchard, near the same outdoor wooden table when fruit is prepared. 苹果树。画面主体：一双手把苹果从枝头摘下来。 Only the same child from reference is visible, on the RIGHT and facing LEFT; no other people or animals.",
+      "motion": "一双手把苹果从枝头摘下来。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 3
+    },
+    {
+      "id": "shot06",
+      "label": "洗一洗",
+      "sub_en": "If you want to eat an apple, you should wash it first.",
+      "sub_cn": "如果你想吃一个苹果，你应该首先把它洗一下。",
+      "scene": "Close-up of a red apple under a gentle stream of clean water at the orchard-side wash station. No people or animals.",
+      "motion": "把苹果放在水龙头下冲洗，水珠在苹果上滚动。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot07",
+      "label": "削皮",
+      "sub_en": "You can peel the skin off with a peeler.",
+      "sub_cn": "你可以用削皮器削掉果皮。",
+      "scene": "Close-up of a washed apple with a neat curl of peel beside it on the outdoor orchard table. A peeler lies safely away; no people, hands or animals.",
+      "motion": "用削皮器削掉苹果皮，皮一圈圈掉下来。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot08",
+      "label": "切两半",
+      "sub_en": "Let's cut it in two.",
+      "sub_cn": "让我们把它切成两半。",
+      "scene": "Close-up of the same apple already cut into two halves on the outdoor table, knife safely resting far away. No people, hands or animals.",
+      "motion": "一把刀把苹果切成两半。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot09",
+      "label": "果核",
+      "sub_en": "Look, that is the core.",
+      "sub_cn": "看，那是果核。",
+      "scene": "Macro shot in the SAME apple orchard, near the same outdoor wooden table when fruit is prepared. 厨房。画面主体：特写苹果中心的果核。 No people, hands, faces or animals visible.",
+      "motion": "特写苹果中心的果核。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot10",
+      "label": "种子",
+      "sub_en": "The brown ones are seeds.",
+      "sub_cn": "棕色的那些是种子。",
+      "scene": "Macro shot in the SAME apple orchard, near the same outdoor wooden table when fruit is prepared. 厨房。画面主体：特写果核里棕色的种子。 No people, hands, faces or animals visible.",
+      "motion": "特写果核里棕色的种子。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot11",
+      "label": "咬一口",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up in the SAME apple orchard, near the same outdoor wooden table when fruit is prepared. 厨房。画面主体：拿起半个苹果，咬下一大口。 Only the same child from reference is visible, on the RIGHT and facing LEFT; no other people or animals.",
+      "motion": "拿起半个苹果，咬下一大口。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 2
+    },
+    {
+      "id": "shot12",
+      "label": "甜又美味",
+      "sub_en": "Take a bite, it is sweet and delicious.",
+      "sub_cn": "咬一口，它又甜又美味。",
+      "scene": "Close-up in the SAME apple orchard, near the same outdoor wooden table when fruit is prepared. 厨房。画面主体：苹果汁水在嘴里，甜美的表情，咔嚓咔嚓地嚼着。 Only the same child from reference is visible, on the RIGHT and facing LEFT; no other people or animals.",
+      "motion": "苹果汁水在嘴里，甜美的表情，咔嚓咔嚓地嚼着。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 3
+    },
+    {
+      "id": "shot13",
+      "label": "有益健康",
+      "sub_en": "Eating apples is good for our health.",
+      "sub_cn": "吃苹果对我们的健康有益。",
+      "scene": "Medium close shot of the same child at the apple orchard table holding a clean apple and smiling, no magical rays or medical symbols.",
+      "motion": "画面Q版展示，苹果变成能量小太阳，浑身充满元气（表示吃苹果有益健康）。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 3
+    },
+    {
+      "id": "shot14",
+      "label": "做苹果派",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close shot of apple pieces already placed in an unbaked pie crust on the SAME outdoor table. No people or animals.",
+      "motion": "把苹果切成小块，放进派皮里。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot15",
+      "label": "苹果派完成",
+      "sub_en": "This is an apple pie.",
+      "sub_cn": "这是一个苹果派。",
+      "scene": "Close-up of a finished golden apple pie on the SAME table. No people or animals.",
+      "motion": "展示烤好的苹果派，金黄酥脆。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot16",
+      "label": "做果汁",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up in the SAME apple orchard, near the same outdoor wooden table when fruit is prepared. 厨房。画面主体：把苹果块放进榨汁机，果汁流出来。 No people, hands, faces or animals visible.",
+      "motion": "把苹果块放进榨汁机，果汁流出来。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot17",
+      "label": "苹果汁",
+      "sub_en": "This is a cup of apple juice.",
+      "sub_cn": "这是一杯苹果汁。",
+      "scene": "Close-up in the SAME apple orchard, near the same outdoor wooden table when fruit is prepared. 厨房。画面主体：一杯黄澄澄的苹果汁摆在桌上，插着吸管。 No people, hands, faces or animals visible.",
+      "motion": "一杯黄澄澄的苹果汁摆在桌上，插着吸管。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot18",
+      "label": "温馨结尾",
+      "sub_en": "Should you wash an apple before eating it?",
+      "sub_cn": "吃苹果之前，你会先洗一洗苹果吗？",
+      "scene": "Wide golden-hour shot in the SAME apple orchard, the same child at RIGHT facing LEFT, fruit plants at LEFT. No other people or animals.",
+      "motion": "镜头拉远，夕阳下的苹果树，苹果挂满枝头。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 3
+    }
+  ]
+}

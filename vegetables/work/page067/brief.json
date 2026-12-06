@@ -1,0 +1,190 @@
+{
+  "title": "茄子 / Eggplant",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "eggplant garden and growing plants on LEFT; outdoor preparation table on RIGHT; child stays RIGHT and faces LEFT.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural sunlight, natural child-friendly colors, cinematic 16:9 frame. No text, no subtitles, no watermark.",
+  "character": "Exactly one recurring child from the reference image: about six years old, short dark brown bob haircut, round brown eyes, light yellow short-sleeve shirt, blue denim overalls, red canvas shoes. Consistent face, clothing and proportions. Fruit is realistic and never anthropomorphic.",
+  "shots": [
+    {
+      "id": "shot01",
+      "label": "开场",
+      "sub_en": "Today, let me tell you something about the eggplant.",
+      "sub_cn": "今天让我来给你们讲讲茄子。",
+      "scene": "Wide shot in the SAME eggplant garden, near the same outdoor wooden table when fruit is prepared. 茄子田。画面主体：一个紫色的茄子挂在植株上。 No people, hands, faces or animals visible.",
+      "motion": "一个紫色的茄子挂在植株上。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot02",
+      "label": "出场",
+      "sub_en": "This is an eggplant.",
+      "sub_cn": "这是一个茄子。",
+      "scene": "Close-up in the SAME eggplant garden, near the same outdoor wooden table when fruit is prepared. 茄子田。画面主体：镜头靠近，一颗紫色的茄子清晰可见。 No people, hands, faces or animals visible.",
+      "motion": "镜头靠近，一颗紫色的茄子清晰可见。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot03",
+      "label": "细长形状",
+      "sub_en": "Eggplants have a long and slender shape.",
+      "sub_cn": "茄子有着细长的形状。",
+      "scene": "Close-up in the SAME eggplant garden, near the same outdoor wooden table when fruit is prepared. 茄子田。画面主体：展示茄子细细长长的形状。 No people, hands, faces or animals visible.",
+      "motion": "展示茄子细细长长的形状。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot04",
+      "label": "光滑有光泽",
+      "sub_en": "Their skin is smooth and shiny, and it is usually purple.",
+      "sub_cn": "它们的表皮光滑且有光泽，通常是紫色的。",
+      "scene": "Macro shot in the SAME eggplant garden, near the same outdoor wooden table when fruit is prepared. 茄子田。画面主体：特写茄子光滑有光泽的外皮，像镜子一样反光。 No people, hands, faces or animals visible.",
+      "motion": "特写茄子光滑有光泽的外皮，像镜子一样反光。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot05",
+      "label": "紫色",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Macro shot in the SAME eggplant garden, near the same outdoor wooden table when fruit is prepared. 茄子田。画面主体：特写茄子漂亮的紫色，在阳光下闪闪发亮。 No people, hands, faces or animals visible.",
+      "motion": "特写茄子漂亮的紫色，在阳光下闪闪发亮。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot06",
+      "label": "长在植株上",
+      "sub_en": "Eggplants grow on the eggplant plant.",
+      "sub_cn": "茄子生长在茄子植株上。",
+      "scene": "Medium shot in the SAME eggplant garden, near the same outdoor wooden table when fruit is prepared. 茄子田。画面主体：镜头拉远，展示茄子长在绿色的植株上。 No people, hands, faces or animals visible.",
+      "motion": "镜头拉远，展示茄子长在绿色的植株上。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot07",
+      "label": "摘茄子",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot of the same child wearing garden gloves, gently picking a purple eggplant from its low plant in the SAME garden.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": true,
+      "duration": 2
+    },
+    {
+      "id": "shot08",
+      "label": "aubergine",
+      "sub_en": "In British English, eggplant is also called aubergine.",
+      "sub_cn": "在英式英语中，茄子也叫 aubergine。",
+      "scene": "Close-up of one glossy purple eggplant beside a simple illustrated picture book showing an eggplant, on the garden-side table; no words, faces or people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 4
+    },
+    {
+      "id": "shot09",
+      "label": "切碎",
+      "sub_en": "We can cut them up and make yummy eggplant dishes.",
+      "sub_cn": "我们可以把它们切碎并做成美味的茄子菜肴。",
+      "scene": "Close-up of an eggplant already cut into chunks by an offscreen adult on the garden-side table; knife safely away, no people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot10",
+      "label": "做菜肴",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up of finished cooked eggplant pieces in a bowl on the SAME table; no hot pan or people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot11",
+      "label": "烤茄子",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up of roasted eggplant slices on a baking tray on the SAME table; no hot oven, hands or people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot12",
+      "label": "烤茄子完成",
+      "sub_en": "This is a plate of roasted eggplant.",
+      "sub_cn": "这是一盘烤茄子。",
+      "scene": "Close-up of a finished plate of roasted eggplant on the SAME table, dark purple skin and golden flesh visible. No people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot13",
+      "label": "营养",
+      "sub_en": "Eggplants contain useful nutrients.",
+      "sub_cn": "茄子含有有益的营养。",
+      "scene": "Close-up of fresh purple eggplant beside cooked eggplant on the SAME table; no nutrition labels or people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot14",
+      "label": "强壮健康",
+      "sub_en": "Eggplant can be part of a healthy meal.",
+      "sub_cn": "茄子可以是一顿健康餐食的一部分。",
+      "scene": "Close-up of a balanced plate including roasted eggplant and other vegetables on the SAME table; no medical symbols or people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot15",
+      "label": "有益身体",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close shot of the same child giving a thumbs-up beside a plate of cooked eggplant on the SAME table.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": true,
+      "duration": 2
+    },
+    {
+      "id": "shot16",
+      "label": "卡通书里",
+      "sub_en": "And sometimes, we can even see eggplants in cartoons or storybooks!",
+      "sub_cn": "有时候，我们甚至能在卡通片或故事书里看到茄子！",
+      "scene": "Close-up of an open picture book with a simple realistic watercolor illustration of a purple eggplant, no face or text; no people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot17",
+      "label": "小朋友吃",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close shot of the same child enjoying a small piece of cooked roasted eggplant at the SAME table.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": true,
+      "duration": 2
+    },
+    {
+      "id": "shot18",
+      "label": "温馨结尾",
+      "sub_en": "Do you know another name for an eggplant?",
+      "sub_cn": "你知道茄子的另一个名字吗？",
+      "scene": "Wide golden-hour shot in the SAME eggplant garden, the same child at RIGHT facing LEFT, fruit plants at LEFT. No other people or animals.",
+      "motion": "镜头拉远，夕阳下的茄子田，茄子挂满植株。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 3
+    }
+  ]
+}

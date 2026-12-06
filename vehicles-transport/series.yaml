@@ -1,0 +1,12 @@
+# 系列档案：skill 靠它区分题材。字段含义见 kid-english/README.md §3.2
+name: vehicles-transport
+name_cn: 交通工具
+character_kind: human        # 待定：animal / human / object / letter
+qa_mode: default              # 待定：default / vehicle / …
+guard: "EXACTLY ONE character in the entire frame. No other characters, no humans."
+voice_ref: ""                 # 待定：G5 参考音 wav（≤12s），确定后填绝对路径
+voice_txt: ""                 # 待定：参考音对应的文本
+voice_tag: vehicles-transport             # 配音输出目录名 <page>_<voice_tag>
+source_index: ""              # 待定：看板的未开工页/类别来源（相对本分类目录）
+page_id: pageNNN
+share_subdir: vehicles-transport

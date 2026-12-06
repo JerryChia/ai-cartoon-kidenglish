@@ -1,0 +1,122 @@
+{
+  "title": "字母Y的毛线牦牛小屋 / Yoyo's Yak & Yarn Room",
+  "page": "page024",
+  "source_poster": "work/page024/page024.png",
+  "script": "work/page024/script.md",
+  "target_duration": 49.0,
+  "max_duration": 60.0,
+  "screen_direction": "统一梦幻字母舞台：Yarn（毛线球）与词1 恒在左，Yak（牦牛）与词2 恒在右，Yo-yo（悠悠球）与词3 居中偏前；角色 Yoyo 始终居中偏右面向镜头，S5 向左指、S6 向右指、S7 向前指均用转头交代（不超过90°）；S9 沿左→中→右依次指认（全片唯一横移段）；结尾回中央挥手。",
+  "style": "Stylised 2.5D cartoon animation frame. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Dreamy pastel letter world tinted in yarn yellow, soft rounded stage, fluffy white clouds, gentle sparkles, warm cheerful lighting.",
+  "character": "Yoyo, a personified uppercase letter Y: a chubby rounded capital letter Y in yarn yellow (#FFEB3B), two big round sparkling dark eyes with large white highlights, rosy pink cheeks, a small cheerful smiling mouth, two stubby little arms with round mitten hands, two short stubby legs with round feet, a tiny tail nub. Bouncy, friendly, always cheerful. No accessories, no clothes.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.8,
+      "label": "角色登场 · 中景，平视，轻微推近",
+      "sub_en": "Hi! I'm letter Y! I'm Yoyo!",
+      "sub_cn": "嗨！我是字母 Y！我叫 Yoyo！",
+      "scene": "A dreamy letter world: one soft rounded pastel ground curve, a few fluffy white clouds, gentle floating sparkles, everything softly tinted in yarn-yellow tones, warm cheerful soft light, clean simple background, cinematic 16:9. Yoyo, a chubby personified letter Y, bounces in from the centre of the frame, one mitten hand raised in a big friendly wave, bright sparkling eyes and rosy cheeks, standing slightly right of centre facing the camera.",
+      "motion": "Yoyo pops up in the centre of the frame with a springy little bounce, lands with both round feet planted, and raises one mitten hand in a big cheerful wave. No other movement."
+    },
+    {
+      "id": "shot02",
+      "duration": 3.8,
+      "label": "喊字母音 · 中景，正面，缓推",
+      "sub_en": "Y says /j/! /j/!",
+      "sub_cn": "字母 Y 发 /j/ 的音！/j/！",
+      "scene": "The same dreamy letter world in yarn-yellow tones. Yoyo still slightly right of centre facing the camera, leaning forward toward the lens, mouth shaped for /j/ (lips spread in a light smile gliding upward), two tiny golden sound-sparkles popping out from the mouth. Soft warm light, clean background.",
+      "motion": "Yoyo leans toward the camera, makes an exaggerated /j/ mouth shape with lips lightly spread in a smile, two little sparkles pop out of the mouth, then she giggles and bounces once in place."
+    },
+    {
+      "id": "shot03",
+      "duration": 4.2,
+      "label": "口型特写 · 极近特写，慢速",
+      "sub_en": "Watch my mouth! /j/ —",
+      "sub_cn": "看我的嘴巴！/j/——",
+      "scene": "Extreme close-up on Yoyo's face in the dreamy letter world: only her big sparkling eyes and her open mouth fill the frame, yarn-yellow tones softly blurred in the background with gentle sparkles. Shallow depth of field, warm soft key light on the face.",
+      "motion": "Extreme close-up: Yoyo's mouth shapes the /j/ sound very slowly and exaggeratedly, held briefly with a patient smile in the eyes, then relaxes slightly."
+    },
+    {
+      "id": "shot04",
+      "duration": 4.2,
+      "label": "音素重复 · 中近景，弹跳",
+      "sub_en": "/j/ /j/ /j/! Y-y-y-Yo-yo!",
+      "sub_cn": "/j/ /j/ /j/！Y-y-y-Yo-yo！",
+      "scene": "Medium close-up in the same yarn-yellow dreamy letter world. Yoyo bounces on the soft rounded ground, one bounce per sound, body springing up each time, rosy cheeks puffed, mouth shaping /j/ each bounce, a few sparkles flying up with each jump.",
+      "motion": "Yoyo bounces three times in place, one springy bounce for each /j/ sound, then lands and giggles, shaking her head happily as she says her catchphrase."
+    },
+    {
+      "id": "shot05",
+      "duration": 3.8,
+      "label": "词1 Yarn · 中景，角色指向左",
+      "sub_en": "Y is for Yarn!",
+      "sub_cn": "Y 是 Yarn（毛线球）！",
+      "scene": "The same dreamy letter world. On the LEFT side of the frame a big soft ball of warm-yellow yarn with a loose trailing strand, on a small round pastel pedestal with a soft sparkle - a simple non-personified prop. Yoyo stands slightly right of centre, head turned LEFT pointing at it with one mitten hand, delighted smile.",
+      "motion": "The big yarn ball on its pedestal pops in on the left with a sparkle; Yoyo turns her head to the left and points at it with her mitten hand, eyes wide with delight, bouncing once."
+    },
+    {
+      "id": "shot06",
+      "duration": 3.8,
+      "label": "词2 Yak · 中景，角色指向右",
+      "sub_en": "Y is for Yak!",
+      "sub_cn": "Y 是 Yak（牦牛）！",
+      "scene": "The same dreamy letter world. On the RIGHT side of the frame a quiet shaggy yak standing calmly on a small round patch of grass, long fur, natural pose, no cartoon face - a natural animal, non-personified. Yoyo stands slightly right of centre, head turned RIGHT pointing at it with her other mitten hand, curious smile.",
+      "motion": "The standing yak on the grass patch pops in on the right with a soft sparkle; Yoyo turns her head to the right and points at it, tilting her head curiously, one bounce of excitement."
+    },
+    {
+      "id": "shot07",
+      "duration": 3.8,
+      "label": "词3 Yo-yo · 中景，角色指向前",
+      "sub_en": "Y is for Yo-yo!",
+      "sub_cn": "Y 是 Yo-yo（悠悠球）！",
+      "scene": "The same dreamy letter world. In the CENTRE-front of the frame a little yo-yo hanging from its string on a small round pastel stand - a simple non-personified prop. Yoyo stands slightly right of centre, steps one bounce forward and points ahead at it with both mitten hands, surprised happy expression.",
+      "motion": "The hanging yo-yo on its stand pops in at the centre-front; Yoyo jumps one step forward and points at it with both hands, eyes sparkling."
+    },
+    {
+      "id": "shot08",
+      "duration": 4.2,
+      "label": "chant 词1 · 中景，角色与词1并排",
+      "sub_en": "Yarn! /j/ /j/ Yarn!",
+      "sub_cn": "Yarn！/j/ /j/ Yarn！",
+      "scene": "The same dreamy letter world. The big yarn ball on its pedestal is on the LEFT; Yoyo stands beside it on the right, turned slightly toward the yarn, clapping her mitten hands in a chant rhythm, mouth shaping /j/ twice then mouthing 'Yarn', sparkles dancing around them.",
+      "motion": "Yoyo claps twice in chant rhythm with the two /j/ sounds, then points at the yarn saying 'Yarn', doing one little dance step, the prop gently settling on its spot."
+    },
+    {
+      "id": "shot09",
+      "duration": 4.4,
+      "label": "chant 三词 · 全景，三道具一字排开",
+      "sub_en": "Y is for Yarn! Y is for Yak! Y is for Yo-yo! /j/ /j/ /j/!",
+      "sub_cn": "Y 是 Yarn！Y 是 Yak！Y 是 Yo-yo！/j/ /j/ /j/！",
+      "scene": "Wide shot of the whole dreamy letter world: the big yarn ball on its pedestal on the LEFT, the standing yak on the grass patch in the CENTRE, the hanging yo-yo on its stand on the RIGHT - all three word props lined up in one row. Yoyo runs along the row in front of them, pointing at each in turn.",
+      "motion": "Yoyo skips along the row from left to centre to right, pointing at the yarn, then the yak, then the yo-yo as she chants each name, ending with three springy bounces in the middle."
+    },
+    {
+      "id": "shot10",
+      "duration": 4.4,
+      "label": "首音拼读 · 中近景，角色指词1",
+      "sub_en": "Y says /j/, and Yarn starts with /j/!",
+      "sub_cn": "Y 发 /j/ 的音，Yarn 以 /j/ 开头！",
+      "scene": "Medium close-up in the same dreamy letter world. Yoyo stands slightly right of centre; on the LEFT the big yarn ball on its pedestal is softly in focus. Yoyo points first at her own mouth, then at the yarn, connecting the sound to the word, a small glowing arc linking her mouth to the yarn.",
+      "motion": "Yoyo points at her own mouth saying /j/, then turns to point at the yarn, a little glowing arc appearing between her mouth and the yarn, then she nods proudly."
+    },
+    {
+      "id": "shot11",
+      "duration": 4.2,
+      "label": "跟读预演 · 中景，对镜头",
+      "sub_en": "Now you! /j/ ... /j/ ... Yarn! Yay!",
+      "sub_cn": "轮到你了！/j/ …… /j/ …… Yarn！耶！",
+      "scene": "The same dreamy letter world, medium shot. Yoyo faces the camera directly, one mitten hand gesturing invitingly toward the lens, mouth shaping /j/ twice slowly, then mouthing 'Yarn' with a big encouraging smile, the big yarn ball on its pedestal softly visible on the left.",
+      "motion": "Yoyo makes an inviting gesture to the camera, mouths /j/ slowly twice, then mouths 'Yarn', and claps her mitten hands together on 'Yay!' with a big happy jump."
+    },
+    {
+      "id": "shot12",
+      "duration": 4.4,
+      "label": "结尾口号 · 全景，角色居中，彩带烟花",
+      "sub_en": "See it, Say it, Sound it out! Bye-bye!",
+      "sub_cn": "看一看，说一说，拼出来！拜拜！",
+      "scene": "Wide shot of the whole dreamy letter world: the three word props (the big yarn ball on its pedestal left, the standing yak on the grass patch centre, the hanging yo-yo on its stand right) softly present in the background row. Yoyo stands in the CENTRE of the frame facing the camera, jumping joyfully, colourful confetti ribbons and golden sparkles bursting around her.",
+      "motion": "Yoyo jumps up joyfully in the centre while confetti ribbons and sparkles burst around her, then lands and waves both mitten hands goodbye to the camera with a huge smile."
+    }
+  ],
+  "_note": "G1 简报：字母系列 6 拍结构（开场钩子/音素强化/代表词/押韵chant/拼读预演/结尾口号），page000=A … page025=Z；统一开场「Hi! I'm letter {X}!」、统一结尾「See it, Say it, Sound it out! Bye-bye!」；每页仅一个拟人字母角色。"
+}

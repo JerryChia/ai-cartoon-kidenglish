@@ -1,0 +1,190 @@
+{
+  "title": "芒果 / Mango",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "Orchard/plant LEFT, outdoor table RIGHT; child stays RIGHT and faces LEFT.",
+  "style": "Hand-painted 2D storybook animation with soft watercolor textures, gentle pencil outlines, warm natural sunlight, lush fruit garden foliage, natural child-friendly colors. Cinematic 16:9 frame. No text, no subtitles, no watermark.",
+  "character": "One cheerful young child, about six years old, short dark brown bob haircut, round brown eyes, light yellow short-sleeve shirt, blue denim overalls, red canvas shoes; consistent face, clothing and proportions in every shot. Only this child is the recurring character. Fruit is realistic, never anthropomorphic.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 4,
+      "label": "芒果树开场",
+      "sub_en": "Today, let me tell you something about the mango.",
+      "sub_cn": "今天让我来给你们讲讲芒果。",
+      "scene": "Wide shot of a sunny tropical mango orchard. One ripe golden mango hangs from a leafy tree branch near center. No people or animals.",
+      "motion": "Slow push toward the central fruit.",
+      "guard": false
+    },
+    {
+      "id": "shot02",
+      "duration": 3,
+      "label": "一颗芒果",
+      "sub_en": "This is a mango.",
+      "sub_cn": "这是一个芒果。",
+      "scene": "Close-up of the SAME golden mango hanging on its tree branch, green leaves around it. No people or animals.",
+      "motion": "Camera gently moves closer.",
+      "guard": false
+    },
+    {
+      "id": "shot03",
+      "duration": 3,
+      "label": "椭圆形状",
+      "sub_en": "It has an oval shape; it is very cute.",
+      "sub_cn": "它呈椭圆形，非常可爱。",
+      "scene": "Close-up showing the complete oval outline of the SAME golden mango on its branch, isolated against soft foliage. No people or animals.",
+      "motion": "Gentle camera drift around the oval fruit.",
+      "guard": false
+    },
+    {
+      "id": "shot04",
+      "duration": 5,
+      "label": "成熟颜色",
+      "sub_en": "Ripe mangoes have different colors, such as golden yellow, red and even green.",
+      "sub_cn": "成熟的芒果有不同的颜色，比如金黄色、红色甚至绿色。",
+      "scene": "Medium shot of THREE ripe mango varieties on one outdoor wooden table under the SAME tree: golden yellow at LEFT, red-blushed in CENTER, green-skinned at RIGHT. All are whole, similar size. No people or animals.",
+      "motion": "Camera pans left to right across the three skin colors.",
+      "guard": false
+    },
+    {
+      "id": "shot05",
+      "duration": 2,
+      "label": "挂在树上",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Low-angle wide shot up into the SAME mango tree canopy, several golden ripe mangoes hanging from branches. No people or animals.",
+      "motion": "Leaves sway gently.",
+      "guard": false
+    },
+    {
+      "id": "shot06",
+      "duration": 2,
+      "label": "采摘芒果",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot of the SAME child standing safely on ground at the RIGHT side of the tree, facing LEFT, holding one already-picked golden mango. Outdoor wooden table is nearby at RIGHT. No ladder.",
+      "motion": "Child brings the mango to the nearby table.",
+      "guard": true
+    },
+    {
+      "id": "shot07",
+      "duration": 5,
+      "label": "处理外皮",
+      "sub_en": "You should peel the skin of a mango if you want to eat it.",
+      "sub_cn": "如果你想吃芒果，你应该剥开它的外皮。",
+      "scene": "Close-up on the SAME wooden table of the ripe mango already partly peeled, golden flesh showing; peel curls beside it. A safe fruit knife rests far away. No humans, hands, faces or animals visible.",
+      "motion": "Still-life shot on the wooden table: the ripe mango rests perfectly still, already partly peeled with its golden flesh showing and a curl of peel lying beside it; the small fruit knife stays untouched far away at the edge of the table. Nothing else appears at any moment - no person, no child, no hand, no arm, no face, no animal, no glow, no light beam and no magic effect. Very slow camera push-in.",
+      "guard": false
+    },
+    {
+      "id": "shot08",
+      "duration": 3,
+      "label": "金黄果肉",
+      "sub_en": "The flesh is golden and soft.",
+      "sub_cn": "果肉是金黄色的且柔软。",
+      "scene": "Macro shot of soft golden mango flesh cut into neat cubes on a small plate on the SAME table. No people or animals.",
+      "motion": "Soft light glints on the fruit.",
+      "guard": false
+    },
+    {
+      "id": "shot09",
+      "duration": 2,
+      "label": "咬一口",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close shot of the SAME child seated at the tree-side table, facing LEFT, holding one safely prepared mango cube on a small fork near the mouth.",
+      "motion": "Child takes one bite.",
+      "guard": true
+    },
+    {
+      "id": "shot10",
+      "duration": 3,
+      "label": "甜又多汁",
+      "sub_en": "Take a bite, it is sweet and juicy.",
+      "sub_cn": "咬一口，它又甜又多汁。",
+      "scene": "Close-up of the SAME child smiling with a plate of golden mango cubes, one juicy piece visible, facing LEFT.",
+      "motion": "Child smiles and nods.",
+      "guard": true
+    },
+    {
+      "id": "shot11",
+      "duration": 4,
+      "label": "坚硬果核",
+      "sub_en": "Mango has a pit inside; it is very hard.",
+      "sub_cn": "芒果里面有个果核，它非常硬。",
+      "scene": "Close-up of one mango half on the SAME table, large flat fibrous hard pit clearly visible in the center, golden flesh around it. No people or animals.",
+      "motion": "Camera gently pushes toward the pit.",
+      "guard": false
+    },
+    {
+      "id": "shot12",
+      "duration": 3,
+      "label": "热带果园",
+      "sub_en": "Mango is a kind of tropical fruit.",
+      "sub_cn": "芒果是一种热带水果。",
+      "scene": "Wide establishing shot of the SAME lush mango orchard in warm sunlight, many trees receding into the distance. No people or animals.",
+      "motion": "Slow pan across the orchard.",
+      "guard": false
+    },
+    {
+      "id": "shot13",
+      "duration": 3,
+      "label": "制作果汁",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close shot of golden mango cubes in a clear blender jar on the SAME tree-side outdoor table, blender base safely out of child reach. No humans, hands or animals visible.",
+      "motion": "Mango blends into smooth yellow juice.",
+      "guard": false
+    },
+    {
+      "id": "shot14",
+      "duration": 3,
+      "label": "一杯芒果汁",
+      "sub_en": "This is a cup of mango juice.",
+      "sub_cn": "这是一杯芒果汁。",
+      "scene": "Close-up of one clear glass filled with golden mango juice and a paper straw on the SAME outdoor table, mango cubes beside it. No people or animals.",
+      "motion": "Juice surface gently settles.",
+      "guard": false
+    },
+    {
+      "id": "shot15",
+      "duration": 3,
+      "label": "制作冰激凌",
+      "sub_en": "You can make ice cream with mangoes.",
+      "sub_cn": "你可以用芒果做冰激凌。",
+      "scene": "Medium close shot of prepared golden mango ice cream mixture in a chilled metal bowl and a small finished scoop beside it on the SAME outdoor table; no machinery or hands visible. No people or animals.",
+      "motion": "Camera reveals the finished scoop beside the mixture.",
+      "guard": false
+    },
+    {
+      "id": "shot16",
+      "duration": 3,
+      "label": "芒果冰激凌",
+      "sub_en": "That must be extremely delicious.",
+      "sub_cn": "那一定美味极了。",
+      "scene": "Close-up of a finished scoop of golden mango ice cream in a small glass dessert bowl with mango cubes, on the SAME outdoor table. No people or animals.",
+      "motion": "Slow camera push toward the dessert.",
+      "guard": false
+    },
+    {
+      "id": "shot17",
+      "duration": 3,
+      "label": "小朋友品尝",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close shot of the SAME child seated at the outdoor table, facing LEFT, holding a spoonful of mango ice cream near the mouth; glass dessert bowl on table.",
+      "motion": "Child tastes one spoonful and smiles.",
+      "guard": true
+    },
+    {
+      "id": "shot18",
+      "duration": 3,
+      "label": "夕阳提问",
+      "sub_en": "What is hard inside a mango?",
+      "sub_cn": "芒果里面什么东西硬硬的？",
+      "scene": "Wide golden-hour shot of the SAME mango tree and outdoor table. The SAME child stands at RIGHT facing LEFT; on the table a cut mango half clearly shows its large pit.",
+      "motion": "Camera slowly pulls back into warm sunset.",
+      "guard": true
+    }
+  ]
+}

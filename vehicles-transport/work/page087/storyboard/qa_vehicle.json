@@ -1,0 +1,18 @@
+{
+ "subject": "wheel loader",
+ "sampled": [
+  "shot01",
+  "shot04",
+  "shot07",
+  "shot09",
+  "shot12",
+  "shot15",
+  "shot18"
+ ],
+ "same_vehicle": true,
+ "score": 9,
+ "issues": [
+  "图4中车辆前端更换了货叉属具（Forks），而其他图中为铲斗（Bucket），但这属于同一辆工程车的正常作业配置更换，不影响车辆本体的同一性判定。"
+ ],
+ "ok": true
+}

@@ -1,0 +1,190 @@
+{
+  "title": "胡萝卜 / Carrot",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "carrot garden and growing plants on LEFT; outdoor preparation table on RIGHT; child stays RIGHT and faces LEFT.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural sunlight, natural child-friendly colors, cinematic 16:9 frame. No text, no subtitles, no watermark.",
+  "character": "Exactly one recurring child from the reference image: about six years old, short dark brown bob haircut, round brown eyes, light yellow short-sleeve shirt, blue denim overalls, red canvas shoes. Consistent face, clothing and proportions. Fruit is realistic and never anthropomorphic.",
+  "shots": [
+    {
+      "id": "shot01",
+      "label": "开场",
+      "sub_en": "Today, let's talk about the carrot.",
+      "sub_cn": "今天，让我们来谈谈胡萝卜。",
+      "scene": "Wide shot in the SAME carrot garden: green carrot tops emerging from garden soil. No people, hands, faces or animals visible.",
+      "motion": "Green carrot tops rise from the garden soil and sway gently in the breeze. Very slow camera push-in, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot02",
+      "label": "出场",
+      "sub_en": "A carrot is a long, orange vegetable.",
+      "sub_cn": "胡萝卜是一种长长的、橙色的蔬菜。",
+      "scene": "Close-up in the SAME carrot garden: one long orange carrot on garden table. No people, hands, faces or animals visible.",
+      "motion": "One long orange carrot rests on the garden table, holding still. Very slow camera push-in, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot03",
+      "label": "长长的橙色",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up in the SAME carrot garden at the same outdoor wooden table: whole orange carrot with green top on table. No people, hands, faces or animals visible.",
+      "motion": "A whole orange carrot with its green top lies on the table, holding still. Very slow camera push-in, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 2.0
+    },
+    {
+      "id": "shot04",
+      "label": "长在地下",
+      "sub_en": "Carrots grow underground.",
+      "sub_cn": "胡萝卜生长在地下。",
+      "scene": "Macro shot in the SAME carrot garden at the same outdoor wooden table: soil cross-section showing orange carrot roots underground and green tops above. No people, hands, faces or animals visible.",
+      "motion": "The soil cross-section shows the orange carrot roots underground and the green tops above as the camera pans slowly down. Very slow camera push-in, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot05",
+      "label": "拔出来",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot in the SAME carrot garden: child gently lifting one carrot from loose garden soil. Exactly one recurring child from the reference, on RIGHT facing LEFT; no other people or animals.",
+      "motion": "The child gently lifts one carrot out of the loose garden soil. The same child stays fully visible on the RIGHT side of the frame, facing LEFT. Very slow camera push-in, finishing on a clear readable frame.",
+      "guard": true,
+      "duration": 2.0
+    },
+    {
+      "id": "shot06",
+      "label": "茎stem",
+      "sub_en": "These are the green carrot stems.",
+      "sub_cn": "这些是胡萝卜的绿色茎。",
+      "scene": "Macro shot in the SAME carrot garden: close-up of green stems above the carrot root. No people, hands, faces or animals visible.",
+      "motion": "Close-up on the green leafy stems above the carrot root, swaying very slightly in the breeze. Very slow camera push-in, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot07",
+      "label": "皮skin",
+      "sub_en": "skin",
+      "sub_cn": "皮",
+      "scene": "Macro shot in the SAME carrot garden at the same outdoor wooden table: macro of thin orange carrot skin. No people, hands, faces or animals visible.",
+      "motion": "Close-up on the thin orange carrot skin, its fine roots sharpening as the camera creeps closer. Very slow camera push-in, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot08",
+      "label": "生吃",
+      "sub_en": "We can eat washed carrots raw.",
+      "sub_cn": "我们可以生吃洗净的胡萝卜。",
+      "scene": "Close-up in the SAME carrot garden at the same outdoor wooden table: washed thin carrot sticks ready to eat. No people, hands, faces or animals visible.",
+      "motion": "Washed thin carrot sticks lie ready to eat on the table. Very slow camera push-in, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot09",
+      "label": "脆甜可口",
+      "sub_en": "They are crunchy and sweet.",
+      "sub_cn": "它们脆甜可口。",
+      "scene": "Medium shot in the SAME carrot garden at the same outdoor wooden table: child eating a small washed thin carrot stick. Exactly one recurring child from the reference, on RIGHT facing LEFT; no other people or animals.",
+      "motion": "The child eats a small washed carrot stick. The same child stays fully visible on the RIGHT side of the frame, facing LEFT. Very slow camera push-in, finishing on a clear readable frame.",
+      "guard": true,
+      "duration": 3.0
+    },
+    {
+      "id": "shot10",
+      "label": "β-胡萝卜素",
+      "sub_en": "Carrots contain beta-carotene, which our bodies can turn into vitamin A.",
+      "sub_cn": "胡萝卜含有β-胡萝卜素，身体可将其转化为维生素A。",
+      "scene": "Macro shot in the SAME carrot garden at the same outdoor wooden table: carrots beside varied colorful vegetables, no letter labels. No people, hands, faces or animals visible.",
+      "motion": "Carrots lie beside varied colourful vegetables on the table, holding still. Very slow camera push-in, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 7.17
+    },
+    {
+      "id": "shot11",
+      "label": "正常视力",
+      "sub_en": "Vitamin A helps our eyes work normally.",
+      "sub_cn": "维生素A有助于眼睛正常工作。",
+      "scene": "Close-up in the SAME carrot garden at the same outdoor wooden table: balanced meal with carrots under a normal evening lamp, no superhuman vision. No people, hands, faces or animals visible.",
+      "motion": "A balanced meal with carrots sits under a normal evening lamp. Very slow camera push-in, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot12",
+      "label": "切成小块",
+      "sub_en": "Sometimes, they are cut into small pieces.",
+      "sub_cn": "有时，它们会被切成小块。",
+      "scene": "Close-up in the SAME carrot garden at the same outdoor wooden table: carrot already cut into small pieces by adult, no knife. No people, hands, faces or animals visible.",
+      "motion": "The carrot already cut into small pieces rests on the table; no knife is present. Very slow camera push-in, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 3.04
+    },
+    {
+      "id": "shot13",
+      "label": "切片slices",
+      "sub_en": "carrot slices",
+      "sub_cn": "胡萝卜片",
+      "scene": "Close-up in the SAME carrot garden at the same outdoor wooden table: round carrot slices on a plate. No people, hands, faces or animals visible.",
+      "motion": "Round carrot slices rest on the plate. Very slow camera push-in, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot14",
+      "label": "切丝shreds",
+      "sub_en": "carrot shreds",
+      "sub_cn": "胡萝卜丝",
+      "scene": "Close-up in the SAME carrot garden at the same outdoor wooden table: fine carrot shreds on a plate. No people, hands, faces or animals visible.",
+      "motion": "Fine carrot shreds rest on the plate. Very slow camera push-in, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot15",
+      "label": "切丁dices",
+      "sub_en": "These are diced carrots.",
+      "sub_cn": "这些是胡萝卜丁。",
+      "scene": "Close-up in the SAME carrot garden at the same outdoor wooden table: small carrot cubes on a plate. No people, hands, faces or animals visible.",
+      "motion": "Small carrot cubes rest on the plate. Very slow camera push-in, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot16",
+      "label": "加进汤里",
+      "sub_en": "They are added to soups or stews.",
+      "sub_cn": "它们会被加到汤或炖菜里。",
+      "scene": "Close-up in the SAME carrot garden at the same outdoor wooden table: finished warm carrot soup in a bowl, no hot stove. No people, hands, faces or animals visible.",
+      "motion": "Warm carrot soup sits in the bowl with gentle steam rising. Very slow camera push-in, finishing on a clear readable frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot17",
+      "label": "小朋友吃",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot in the SAME carrot garden at the same outdoor wooden table: child eating a cooled small carrot piece. Exactly one recurring child from the reference, on RIGHT facing LEFT; no other people or animals.",
+      "motion": "The child eats a cooled small piece of carrot. The same child stays fully visible on the RIGHT side of the frame, facing LEFT. Very slow camera push-in, finishing on a clear readable frame.",
+      "guard": true,
+      "duration": 2.0
+    },
+    {
+      "id": "shot18",
+      "label": "温馨结尾",
+      "sub_en": "Where do carrots grow?",
+      "sub_cn": "胡萝卜长在哪里？",
+      "scene": "Wide shot in the SAME carrot garden: sunset carrot garden, green tops visible and child. Exactly one recurring child from the reference, on RIGHT facing LEFT; no other people or animals.",
+      "motion": "The camera pulls back over the carrot garden at sunset with the green tops visible as the child stands quietly. The same child stays fully visible on the RIGHT side of the frame, facing LEFT. Very slow camera push-in, finishing on a clear readable frame.",
+      "guard": true,
+      "duration": 3.0
+    }
+  ]
+}

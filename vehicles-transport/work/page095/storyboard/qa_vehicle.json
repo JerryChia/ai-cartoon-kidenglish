@@ -1,0 +1,18 @@
+{
+ "subject": "ice cream truck",
+ "sampled": [
+  "shot01",
+  "shot04",
+  "shot07",
+  "shot09",
+  "shot12",
+  "shot15",
+  "shot18"
+ ],
+ "same_vehicle": true,
+ "score": 9,
+ "issues": [
+  "图4中车身侧面的橙色瓶子图案缺失，与其他图片不一致"
+ ],
+ "ok": true
+}

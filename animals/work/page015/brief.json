@@ -1,0 +1,193 @@
+{
+  "title": "小牛犊 Clover 的农场一天 / Clover the Little Calf",
+  "page": "page015",
+  "source_poster": "pages/page015/page015.png",
+  "script": "pages/page015/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片单轴线：牧场深处（远处田野 / 山坡 / 干草捆 / 木栅栏 / 吃草的草地）恒在画面 LEFT，农场建筑与器物（红色谷仓 + 灰色筒仓 + 石墙 + 木门 + 金属奶桶）恒在画面 RIGHT。S01–S18 主角与视线统一朝左（朝牧场深处）；S19 是全片唯一一次反向，用『原地转身』明确交代，之后朝右走向谷仓；S20 承接 S19 的朝右方向，不再反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm golden afternoon sunlight, soft volumetric sunbeams, gentle rim light on the black-and-white fur.",
+  "character": "Clover, a chubby baby dairy calf: a round plump body with a soft white coat covered in big bold black patches, a pale pink muzzle with two small dark nostrils, two small pale rounded horn buds on top of his head, two small rounded ears, two big round dark eyes with bright white highlights, a short tufted tail with a black tip, and four short sturdy hooves. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.0,
+      "label": "农场牧场全景 / 大远景平视缓推",
+      "sub_en": "This one is a dairy cow.",
+      "sub_cn": "这一只是奶牛。",
+      "scene": "Wide landscape shot of a sunny green farm pasture in warm golden afternoon light: rolling green grass with a low wooden fence, scattered round hay bales and a soft green hill stretching away on the LEFT side of the frame, while a big red barn with a tall grey silo, a low stone wall and a small wooden gate stand on the RIGHT side of the frame. Clover the baby dairy calf stands small in the lower-centre of the frame on the grass, his chubby black-and-white body FACING LEFT toward the open field, head lifted, ears relaxed, tail hanging still.",
+      "motion": "Clover stands still on the grass, then lifts his head a little higher and sniffs the warm air with one small ear flicking. The tall grass sways slowly and a few hay seeds drift in the sunbeam. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot02",
+      "duration": 2.8,
+      "label": "站在草地上回头眨眼 / 中景平视",
+      "sub_en": "Today, let's talk about the cow.",
+      "sub_cn": "今天，让我们聊一聊牛。",
+      "scene": "Medium shot at the green pasture in warm golden light: a low wooden fence with round hay bales and the open sunlit field lie on the LEFT side of the frame, the big red barn with its tall grey silo and the low stone wall on the RIGHT side of the frame. Clover the baby dairy calf stands on the grass in the centre of the frame, his chubby body angled toward the LEFT while his head is turned back toward the camera with a friendly blink, small ears perked and warm rim light on his white-and-black coat.",
+      "motion": "Clover stands still on the grass, then turns his head slightly toward the camera and blinks once, one small ear twitching. The grass sways gently behind him. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot03",
+      "duration": 2.6,
+      "label": "正脸自我介绍 / 中近景平视",
+      "sub_en": "This is a cow.",
+      "sub_cn": "这是一只牛。",
+      "scene": "Medium close-up at the pasture in warm golden light: Clover the baby dairy calf stands in the centre of the frame, his pale pink muzzle and two big round dark eyes facing the camera while his body stays angled toward the LEFT, a friendly half-smile on his face, his bold black patches and white coat glowing in the sun. The sunlit open field with hay bales fills the LEFT side of the frame and the red barn wall the RIGHT side.",
+      "motion": "Clover holds still on the grass, blinks slowly once and gives a small friendly nod of his head, his ears lifting a little. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot04",
+      "duration": 3.0,
+      "label": "抬头哞哞叫 / 中景平视",
+      "sub_en": "The cow says Moo moo.",
+      "sub_cn": "牛叫起来是哞哞。",
+      "scene": "Medium shot at the pasture in warm golden light: the open green field with a low fence and round hay bales lies on the LEFT side of the frame, the red barn with its tall grey silo and the low stone wall on the RIGHT side of the frame. Clover the baby dairy calf stands on the grass in the centre of the frame, his chubby body FACING LEFT, head raised high with his pale pink muzzle opened in a happy low call, his throat soft and round, ears perked forward, warm sunbeams behind him.",
+      "motion": "Clover raises his head, opens his muzzle and lets out a happy low moo with his throat working, then closes his mouth and holds the pose with one slow blink. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot05",
+      "duration": 2.6,
+      "label": "两只小角芽 / 头部近景",
+      "sub_en": "The cow has two horns,",
+      "sub_cn": "这头牛有两只角、",
+      "scene": "Close-up at the pasture in warm golden light: Clover the baby dairy calf's head fills the frame with his two small pale rounded horn buds standing up on top of his head and catching the sunlight, his two big round dark eyes just below and his pale pink muzzle in the lower part of the frame, his body turned toward the camera. Blurred sunlit field with hay bales on the LEFT side of the frame, blurred red barn bokeh on the RIGHT side.",
+      "motion": "Clover's two small horn buds catch the warm light as he tips his head down a little, then lifts it back up and holds still, his ears twitching once. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot06",
+      "duration": 2.6,
+      "label": "两只小耳朵 / 头部近景",
+      "sub_en": "two ears,",
+      "sub_cn": "两只耳朵、",
+      "scene": "Close-up at the pasture in warm golden light: Clover the baby dairy calf's head is turned three-quarters toward the camera so his two small rounded ears stand out clearly on the sides of his head with soft white fur inside them, his two big round dark eyes and pale pink muzzle just below, his body angled toward the LEFT. Blurred sunlit grass and hay bales on the LEFT side of the frame, blurred red barn bokeh on the RIGHT side.",
+      "motion": "Clover's two small ears swivel forward, the left ear flicks outward twice, then both settle, a few strands of hay dust drifting past. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.6,
+      "label": "四只蹄子 / 低机位近景",
+      "sub_en": "four hooves",
+      "sub_cn": "四只蹄子",
+      "scene": "Low-angle close-up on the green pasture in warm golden light: Clover the baby dairy calf's four short sturdy hooves and his white lower legs fill the lower frame as he stands on the sunlit grass, small puffs of dust and a few grass blades around his hooves, his chubby body FACING LEFT. The open field with round hay bales lies on the LEFT side of the frame, the low stone wall and the red barn on the RIGHT side.",
+      "motion": "Clover shifts his weight and plants one front hoof, then the other, pressing down onto the grass so small puffs of dust rise, then all four hooves settle still. Very slow low-angle push-in."
+    },
+    {
+      "id": "shot08",
+      "duration": 2.6,
+      "label": "短尾巴 / 侧后方中近景",
+      "sub_en": "and a tail.",
+      "sub_cn": "和一条尾巴。",
+      "scene": "Medium close-up from a three-quarter rear angle at the pasture in warm golden light: Clover the baby dairy calf's round white rump and his short tufted tail with a black tip fill the centre of the frame, the tail flicking up in one small wag, his hind legs planted on the grass, his body FACING LEFT. The open green field with round hay bales on the LEFT side of the frame, the low stone wall and the red barn on the RIGHT side.",
+      "motion": "The short tufted tail flicks up once, wags twice from side to side and settles, the black tip brushing his white rump. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot09",
+      "duration": 3.0,
+      "label": "不同品种的道具暗示 / 中景横移",
+      "sub_en": "There are many different kinds of cows.",
+      "sub_cn": "牛有很多不同的品种。",
+      "scene": "Medium shot at the farm yard in warm golden light: a long row of empty wooden stall doors with different coloured feed buckets and hay nets hanging on them runs away along the LEFT side of the frame, while the red barn wall with its tall grey silo and a stack of hay bales stand on the RIGHT side of the frame. Clover the baby dairy calf walks along the stall row in the centre of the frame, his chubby black-and-white body FACING LEFT, ears perked, looking up at the buckets.",
+      "motion": "Clover walks slowly along the row of stall doors toward the LEFT, his short legs stepping one after another and his ears perked, then he stops and looks up at one bucket. Slow smooth camera tracking with him."
+    },
+    {
+      "id": "shot10",
+      "duration": 3.0,
+      "label": "栅栏里的农场动物 / 中景平视",
+      "sub_en": "They are farm animals.",
+      "sub_cn": "牛是农场动物。",
+      "scene": "Medium shot at the farm yard in warm golden light: the open green paddock with a low wooden fence and round hay bales stretches away on the LEFT side of the frame, the red barn with its tall grey silo and a small wooden gate on the RIGHT side of the frame. Clover the baby dairy calf stands in the centre of the frame inside the fenced paddock, his chubby black-and-white body FACING LEFT, head raised and ears perked, warm sunbeams and drifting hay dust behind him.",
+      "motion": "Clover stands inside the fenced paddock and looks toward the LEFT, then turns his head a little to look back over the fence and holds still with one slow blink. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot11",
+      "duration": 3.0,
+      "label": "吃干草青草和谷物 / 中景平视",
+      "sub_en": "They eat hay, grass and grain.",
+      "sub_cn": "牛吃干草、青草和谷物。",
+      "scene": "Medium shot on the green pasture in warm golden light: a wooden hay rack full of dry hay with loose golden grain spilled on the ground and tufts of green grass beside it lies on the LEFT side of the frame, the low stone wall and the red barn on the RIGHT side of the frame. Clover the baby dairy calf stands with his head lowered into the hay rack in the centre of the frame, chewing with a few straws sticking out of his mouth, his chubby body FACING LEFT.",
+      "motion": "Clover lowers his muzzle into the hay rack and chews twice, then lifts his head a little while still chewing, a few straws and grains sticking to his lips. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot12",
+      "duration": 3.0,
+      "label": "舔嘴角嚼谷物 / 近景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up on the green pasture in warm golden light: Clover the baby dairy calf's head fills the centre of the frame with a few golden grains and straws on his pale pink lips, his tongue curling out to lick the corner of his mouth, two big round dark eyes half closed with contentment, his body angled toward the LEFT. Blurred hay rack and green grass on the LEFT side of the frame, blurred low stone wall and red barn bokeh on the RIGHT side.",
+      "motion": "Clover chews the last grains, then licks the corner of his mouth with his tongue and blinks with one eye half closed, straws still stuck on his chin. Gentle camera follow on the head."
+    },
+    {
+      "id": "shot13",
+      "duration": 3.0,
+      "label": "发现小牛犊 / 大远景",
+      "sub_en": "Look, there is a cute baby cow,",
+      "sub_cn": "看，那里有一只可爱的牛宝宝，",
+      "scene": "Wide shot on the green pasture in warm golden light: the open sunlit field with round hay bales and a soft green hill stretches away on the LEFT side of the frame, the red barn with its tall grey silo and the low stone wall on the RIGHT side of the frame. Clover the baby dairy calf stands small in the centre of the frame beside a round hay bale, his chubby black-and-white body FACING LEFT, head up and ears perked as if just noticed, warm sunbeams sweeping across the grass.",
+      "motion": "Clover stands beside the hay bale and lifts his head quickly, ears perking up as he looks toward the LEFT, then holds the alert pose. Grass sways in the warm wind. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot14",
+      "duration": 3.0,
+      "label": "小牛犊点题 / 中近景平视",
+      "sub_en": "we call it calf.",
+      "sub_cn": "我们称之为小牛犊。",
+      "scene": "Medium close-up on the green pasture in warm golden light: Clover the baby dairy calf stands in the centre of the frame, his whole chubby body in view with big bold black patches on his soft white coat, his pale pink muzzle and two big round dark eyes facing the camera, his body angled slightly toward the LEFT and one small ear cocked. The open field with round hay bales lies on the LEFT side of the frame, blurred red barn bokeh on the RIGHT side.",
+      "motion": "Clover tips his head to one side and blinks at the camera, one small ear cocking, then straightens up with a small happy bounce of his head. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot15",
+      "duration": 3.0,
+      "label": "整个农场全景 / 大远景缓拉",
+      "sub_en": "Cows live on a farm.",
+      "sub_cn": "牛生活在农场里。",
+      "scene": "Wide landscape shot of the whole farm in warm golden light: the open green pasture with a low wooden fence, round hay bales and rolling green hills spreads away on the LEFT side of the frame, while the big red barn, the tall grey silo, the stone farmhouse and the wooden gate stand on the RIGHT side of the frame. Clover the baby dairy calf walks slowly in the lower-centre of the frame on the grass, his chubby black-and-white body FACING LEFT, head level and tufted tail swinging.",
+      "motion": "Clover walks slowly across the pasture toward the LEFT, his short legs stepping one after another and his tufted tail swinging, then he keeps the steady pace. The grass sways and hay dust drifts. Very slow smooth camera pull-back."
+    },
+    {
+      "id": "shot16",
+      "duration": 2.8,
+      "label": "黑白花斑 / 近景",
+      "sub_en": "It is black and white.",
+      "sub_cn": "它是黑白相间的。",
+      "scene": "Close-up on the green pasture in warm golden light: Clover the baby dairy calf's rounded flank fills the frame, his soft white coat broken by big bold black patches, short glossy fur and single white hairs catching the sunlight, the smooth curve of his belly and one hind leg at the edge of the frame, his body angled toward the LEFT. Blurred green grass on the LEFT side of the frame, blurred low stone wall and red barn bokeh on the RIGHT side.",
+      "motion": "Clover's flank rises and falls with one calm breath, a black patch shifting in the light as he turns slightly, then his coat settles still and the sun gleams on the white fur. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot17",
+      "duration": 3.0,
+      "label": "牛奶桶提供牛奶 / 中景平视",
+      "sub_en": "Dairy cows can provide us with milk.",
+      "sub_cn": "奶牛可以给我们提供牛奶。",
+      "scene": "Medium shot at the farm yard in warm golden light: the open green pasture with round hay bales lies on the LEFT side of the frame, the red barn wall with its tall grey silo and a tall shiny metal milk churn standing on the ground on the RIGHT side of the frame. Clover the baby dairy calf stands beside the milk churn in the centre of the frame with his chubby body FACING LEFT and his head turned toward the churn, fresh white milk brimming at the rim and glinting in the sun, a few drops shining on the grass.",
+      "motion": "Clover stands beside the metal milk churn and looks down at the brimming milk, then nudges the churn gently with his pale pink muzzle so the milk ripples at the rim, and holds still. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot18",
+      "duration": 2.6,
+      "label": "甩头抖耳 / 中近景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close-up on the green pasture in warm golden light: Clover the baby dairy calf shakes his head once from side to side, his two small ears flapping and a few straws and dust specks flying off his white-and-black coat, his chubby body angled toward the LEFT. The sunlit open field with round hay bales on the LEFT side of the frame, the low stone wall and the red barn on the RIGHT side.",
+      "motion": "Clover shakes his head once from side to side so his ears flap and loose straws fly off, then settles still with a small happy snort. Gentle camera follow."
+    },
+    {
+      "id": "shot19",
+      "duration": 2.8,
+      "label": "原地转身（唯一反向）/ 中景跟随",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT at the farm yard in warm golden light: Clover the baby dairy calf pivots in place on the grass, his chubby body swinging from facing LEFT round to FACE RIGHT toward the red barn, his tufted tail swinging outward, small puffs of dust rising around his hooves. The open green pasture with round hay bales lies on the LEFT side of the frame, the red barn with its tall grey silo and the wooden gate on the RIGHT side. The grass yard around him is open and empty.",
+      "motion": "Clover slowly turns in place on the grass, his chubby body swinging from facing LEFT to facing RIGHT, then he stands still and holds the pose. Gentle camera push-in."
+    },
+    {
+      "id": "shot20",
+      "duration": 3.0,
+      "label": "谷仓前安静收尾 / 中近景缓拉",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close-up at the farm yard in warm golden light: Clover the baby dairy calf stands on the grass in front of the red barn, his chubby body FACING RIGHT toward the wooden gate, head lowered and eyes half closed and calm, warm rim light along his white-and-black back and a few straws lying on the ground around his hooves. The open green pasture with round hay bales lies on the LEFT side of the frame, the red barn wall and the wooden gate on the RIGHT side.",
+      "motion": "Clover stands in front of the barn, lowers his head and lets his eyes half close, his breathing slow and calm, the grass swaying gently around his hooves. Very slow smooth camera pull-back."
+    }
+  ]
+}

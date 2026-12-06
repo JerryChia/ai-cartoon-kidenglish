@@ -1,0 +1,434 @@
+{
+  "brief": "pages/page032/brief.json",
+  "shots": {
+    "shot01": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 12:29:15"
+    },
+    "shot03": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "画面中未出现主角（蛋），导致无法检查外观一致性。",
+        "画面中未出现剧本要求的蛋壳裂缝及内部阴影细节。",
+        "画面中未出现剧本要求的左侧模糊花床和右侧模糊草径背景元素。"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-16 12:38:44"
+    },
+    "shot06": {
+      "ok": false,
+      "expected_facing": "left",
+      "guard": false,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "bad",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角外观严重不符，参考图是黑黄白条纹的帝王蝶幼虫，图 2 是绿底黑黄条纹且长有鸟喙的卡通生物。",
+        "主角面部特征错误，参考图是普通幼虫，图 2 主角长有巨大的卡通眼睛和橙色鸟喙。"
+      ],
+      "hard_issues": [
+        "空镜里出现了 1 只角色（应为 0）",
+        "角色外观与参考图严重不一致"
+      ],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "空镜里出现了 1 只角色（应为 0）",
+        "角色外观与参考图严重不一致",
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-16 12:29:14",
+      "accepted": true,
+      "accepted_at": "2026-10-16 14:37:03"
+    },
+    "shot07": {
+      "ok": false,
+      "expected_facing": "left",
+      "guard": false,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [
+        "空镜里出现了 1 只角色（应为 0）"
+      ],
+      "soft_issues": [],
+      "issues": [
+        "空镜里出现了 1 只角色（应为 0）"
+      ],
+      "checked_at": "2026-10-16 14:20:25",
+      "accepted": true,
+      "accepted_at": "2026-10-16 14:37:03"
+    },
+    "shot05": {
+      "ok": false,
+      "expected_facing": "left",
+      "guard": false,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "bad",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角外观与参考图严重不符，头部变成了鸟喙状且眼睛过大，身体花纹也不对。",
+        "主角身体姿态为平直爬行，未呈现剧本要求的“身体拱起呈浅环状（arched in a shallow loop）”。"
+      ],
+      "hard_issues": [
+        "空镜里出现了 1 只角色（应为 0）",
+        "角色外观与参考图严重不一致"
+      ],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "空镜里出现了 1 只角色（应为 0）",
+        "角色外观与参考图严重不一致",
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-16 12:29:39",
+      "accepted": true,
+      "accepted_at": "2026-10-16 14:37:03"
+    },
+    "shot09": {
+      "ok": false,
+      "expected_facing": "left",
+      "guard": false,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "minor",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角头部造型与参考图不符，参考图为普通毛毛虫，图 2 中主角长有类似鸟类的黄色喙部。",
+        "画面光线方向与剧本要求不符，剧本要求阳光从左侧射入，图 2 中阳光明显从右上方射入。"
+      ],
+      "hard_issues": [
+        "空镜里出现了 1 只角色（应为 0）"
+      ],
+      "soft_issues": [
+        "角色外观与参考图有轻微差异",
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "空镜里出现了 1 只角色（应为 0）",
+        "角色外观与参考图有轻微差异",
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-16 12:29:16",
+      "accepted": true,
+      "accepted_at": "2026-10-16 14:37:03"
+    },
+    "shot08": {
+      "ok": false,
+      "expected_facing": "left",
+      "guard": false,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [
+        "空镜里出现了 1 只角色（应为 0）"
+      ],
+      "soft_issues": [],
+      "issues": [
+        "空镜里出现了 1 只角色（应为 0）"
+      ],
+      "checked_at": "2026-10-16 12:29:15",
+      "accepted": true,
+      "accepted_at": "2026-10-16 14:37:03"
+    },
+    "shot11": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 12:29:16"
+    },
+    "shot12": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 12:29:16"
+    },
+    "shot13": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 12:29:17"
+    },
+    "shot14": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 12:29:17"
+    },
+    "shot15": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 12:29:18"
+    },
+    "shot16": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 12:29:18"
+    },
+    "shot17": {
+      "ok": true,
+      "expected_facing": "left",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 12:29:18"
+    },
+    "shot18": {
+      "ok": true,
+      "expected_facing": "right",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 12:29:19"
+    },
+    "shot19": {
+      "ok": true,
+      "expected_facing": "right",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 12:29:19"
+    },
+    "shot02": {
+      "ok": true,
+      "expected_facing": "",
+      "guard": false,
+      "count": 0,
+      "others": [],
+      "facing": "none",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [],
+      "soft_issues": [],
+      "issues": [],
+      "checked_at": "2026-10-16 12:39:34"
+    },
+    "shot10": {
+      "ok": false,
+      "expected_facing": "left",
+      "guard": false,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "ok",
+      "scene_match": "ok",
+      "text": false,
+      "model_issues": [],
+      "hard_issues": [
+        "空镜里出现了 1 只角色（应为 0）"
+      ],
+      "soft_issues": [],
+      "issues": [
+        "空镜里出现了 1 只角色（应为 0）"
+      ],
+      "checked_at": "2026-10-16 12:29:16",
+      "accepted": true,
+      "accepted_at": "2026-10-16 14:37:03"
+    },
+    "shot04": {
+      "ok": false,
+      "expected_facing": "left",
+      "guard": false,
+      "count": 1,
+      "others": [],
+      "facing": "left",
+      "consistency": "minor",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角头部造型与参考图不符，参考图为圆润的昆虫头部，图 2 中主角长有尖尖的鸟喙。",
+        "画面内容中要求蛋壳位于叶子中央，图 2 中蛋壳位于叶子左下方。"
+      ],
+      "hard_issues": [
+        "空镜里出现了 1 只角色（应为 0）"
+      ],
+      "soft_issues": [
+        "角色外观与参考图有轻微差异",
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "空镜里出现了 1 只角色（应为 0）",
+        "角色外观与参考图有轻微差异",
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-16 12:29:13",
+      "accepted": true,
+      "accepted_at": "2026-10-16 14:37:03"
+    },
+    "shot20": {
+      "ok": true,
+      "expected_facing": "right",
+      "guard": true,
+      "count": 1,
+      "others": [],
+      "facing": "right",
+      "consistency": "ok",
+      "scene_match": "weak",
+      "text": false,
+      "model_issues": [
+        "主角位于画面中央而非剧本要求的右侧中景",
+        "主角停在草地上而非剧本要求的白色雏菊上",
+        "主角头部抬起看向前方而非剧本要求的低头看翅膀"
+      ],
+      "hard_issues": [],
+      "soft_issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "issues": [
+        "画面内容与剧本只是大致相符"
+      ],
+      "checked_at": "2026-10-16 12:29:19"
+    }
+  },
+  "summary": {
+    "total": 20,
+    "pass": 13,
+    "fail": 0,
+    "unknown": 0,
+    "failed": [],
+    "unknown_shots": [],
+    "accepted": [
+      "shot04",
+      "shot05",
+      "shot06",
+      "shot07",
+      "shot08",
+      "shot09",
+      "shot10"
+    ]
+  },
+  "model": "qwen3-5-397b",
+  "checked_at": "2026-10-16 22:48:40"
+}

@@ -1,0 +1,195 @@
+{
+  "title": "小海龟 Shelly / Shelly the Little Sea Turtle",
+  "page": "page036",
+  "source_poster": "pages/page036/page036.png",
+  "script": "pages/page036/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片轴线：海（月光 · 浪 · 银白水面）恒在画面 LEFT，干沙滩与沙丘、蛋窝恒在画面 RIGHT。S01–S13 主角统一朝左（望向大海 → 爬向大海 → 游向深海）；S14 是全片唯一一次反向，用『在水里原地转身』明确交代，之后朝右回岸；S15–S20 承接 S14 的朝右方向（游回浅海 → 乘浪上岸 → 爬上沙滩 → 产下新一批蛋 → 用后鳍盖沙 → 月光拉远），不再反向。S01/S02 为无角色空镜，拖痕与蛋窝恒在画面 RIGHT、海恒在画面 LEFT，与全片轴线一致。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Cool silver moonlight over a quiet night beach, soft blue shadows, glittering foam and gentle rim light on the wet shell.",
+  "character": "Shelly, a little sea turtle (a hatchling): a small chubby rounded body with a glossy bright-green carapace patterned with darker green and amber scutes and a pale cream rim, a soft cream plastron and underside, one small round head with two huge round dark eyes with big white highlights, a tiny pale beak-like mouth, two big front flippers and two small rear flippers with pale undersides, and one tiny pointed tail. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.0,
+      "guard": false,
+      "label": "夜晚海滩空镜（拖痕与沙窝）/ 大远景平视缓慢推近",
+      "sub_en": "Today, let's talk about the sea turtle.",
+      "sub_cn": "今天，让我们聊一聊海龟。",
+      "scene": "WIDE LANDSCAPE SHOT of a quiet moonlit beach at night: the dark sea with silver moonlight and gentle sliding surf fills the LEFT side of the frame, and the dry pale sand with a low dune and a few tufts of beach grass rises on the RIGHT side of the frame. A long fresh flipper trail and a wide smooth drag mark run across the wet sand from the surf on the LEFT up to a half-dug hollow at the top of the beach on the RIGHT. NO animal is anywhere in the frame. Cool silver moonlight from the LEFT, long soft blue shadows, glittering foam along the waterline. This is a still-life nature shot: the frame contains ONLY plant matter, the egg or the chrysalis, and light - there is no person, no child, no fairy, no human, no animal and no creature of any kind in the image.",
+      "motion": "The surf slides up the sand and pulls back with glittering foam, moonlight ripples across the water, then the beach settles still. Very slow smooth camera push-in. No animal enters the frame at any moment."
+    },
+    {
+      "id": "shot02",
+      "duration": 6.31,
+      "guard": false,
+      "label": "沙窝里的蛋（母龟已回海）/ 中景平视",
+      "sub_en": "The mother sea turtle comes onto the beach at night to lay eggs.",
+      "sub_cn": "母海龟在夜间上岸产卵。",
+      "scene": "MEDIUM SHOT of a deep round nest hollow dug in the dry sand at the top of the beach on the RIGHT side of the frame: the hollow is packed with a clutch of smooth white leathery eggs glistening in the moonlight, the sand wall around them marked with broad flipper scrapes, and the dark sea with its silver surf lies on the LEFT side of the frame. NO animal is anywhere in the frame - the mother turtle has already gone back into the sea and she is not visible. Cool silver moonlight from the LEFT, soft blue shadows in the hollow, tiny grains of sand catching the light.",
+      "motion": "The white eggs glisten while fine sand trickles down the wall of the hollow, the surf breathes in and out on the LEFT, then everything holds still. Very slow smooth camera push-in. No animal ever appears in the frame."
+    },
+    {
+      "id": "shot03",
+      "duration": 3.0,
+      "label": "破壳而出 / 中近景平视",
+      "sub_en": "Baby sea turtles hatch from eggs.",
+      "sub_cn": "小海龟从蛋中孵化出来。",
+      "scene": "MEDIUM CLOSE of the sand nest on the moonlit beach: Shelly the little sea turtle pushes up out of a broken white eggshell in the centre of the frame with her body FACING LEFT, the split shell cap still resting on her head, wet sand grains stuck to her glossy bright-green carapace, her big round dark eyes opening for the first time, and the other smooth white eggs still whole around her. The dark sea with its silver surf lies on the LEFT side of the frame, the dry sand and the low dune on the RIGHT. Cool silver moonlight from the LEFT, soft rim light on her wet shell.",
+      "motion": "The eggshell splits with a soft crack, Shelly pushes her small head and one front flipper out of the shell, sand grains fall off her carapace, then she stops and blinks once. Only Shelly moves."
+    },
+    {
+      "id": "shot04",
+      "duration": 2.07,
+      "label": "抖掉沙子 · 第一次抬头 / 面部特写",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "CLOSE-UP of Shelly the little sea turtle's head on the moonlit beach in the centre of the frame, FACING LEFT with her head turned a little towards the camera: her big round dark eyes with bright white highlights, wet sand grains on her glossy green head, a tiny pale mouth line, and her two small front flippers resting on the broken eggshell below her. The dark sea with its silver surf lies on the LEFT side of the frame, the dry sand on the RIGHT. Cool silver moonlight from the LEFT, shallow depth of field.",
+      "motion": "Shelly blinks twice, shakes the wet sand off her head, then lifts her chin and looks towards the sea on the LEFT. Only her head and flippers move."
+    },
+    {
+      "id": "shot05",
+      "duration": 2.07,
+      "label": "沙滩高处望向大海 / 低机位",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "LOW-ANGLE SHOT of Shelly the little sea turtle standing at the top of the beach in the centre of the frame with her body FACING LEFT and her head lifted high: her four small flippers planted on the sand, her glossy bright-green carapace catching the moonlight, the moonlit sea with its silver surf stretching away on the LEFT side of the frame, the dry sand dune with grass tufts on the RIGHT. Cool silver moonlight from the LEFT, a soft long shadow of her small body on the sand.",
+      "motion": "Shelly lifts her head as high as she can and looks out at the sea on the LEFT, her tiny tail sways once, then she holds the pose. Only Shelly moves."
+    },
+    {
+      "id": "shot06",
+      "duration": 9.31,
+      "label": "快速爬向大海 / 贴地跟移",
+      "sub_en": "Once they come out of the eggs, they have to quickly find their way to the ocean.",
+      "sub_cn": "它们一旦从蛋里出来，就必须迅速找到去海洋的路。",
+      "scene": "GROUND-LEVEL SHOT of Shelly the little sea turtle scrambling down the wet sand in the centre of the frame with her body FACING LEFT: her two front flippers are digging into the sand and pulling her forward, her small rear flippers kicking behind her, her carapace low to the ground, a zigzag line of fresh flipper prints trailing behind her, and the moonlit surf with silver foam on the LEFT side of the frame. The dry sand and the dune are behind her on the RIGHT. Cool silver moonlight from the LEFT, fine wet sand spraying up around her flippers.",
+      "motion": "Shelly digs her front flippers in and pulls herself quickly towards the sea on the LEFT, her rear flippers kicking, then she slows down as the foam comes close. Gentle camera tracking at her speed."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.07,
+      "label": "小前鳍刨沙 / 贴地近景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "GROUND-LEVEL SHOT close on the sand: Shelly the little sea turtle in the centre of the frame with her body FACING LEFT, both front flippers pushed deep into the wet sand and sweeping back, her green head down and her carapace lifted a little, wet sand grains flying up around her flippers, and the moonlit foam of the surf just ahead on the LEFT side of the frame. The dry sand on the RIGHT. Cool silver moonlight from the LEFT, very shallow depth of field.",
+      "motion": "Shelly pushes with both front flippers, pulls herself one flipper-length forward, pushes again and sinks into the wet sand, then holds for a beat. Only her flippers and body move."
+    },
+    {
+      "id": "shot08",
+      "duration": 2.07,
+      "label": "浪花漫过全身 / 水边低机位",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "WATER-LEVEL SHOT at the edge of the surf: a small wave rushes up the sand and breaks over Shelly the little sea turtle in the centre of the frame, her body FACING LEFT, white foam swirling around her four flippers and her glossy green carapace half covered by the shallow water, bubbles and moonlight glittering on the foam. The dark sea stretches away on the LEFT side of the frame, the wet sand on the RIGHT. Cool silver moonlight from the LEFT, fine spray in the air.",
+      "motion": "The wave rushes up and breaks over Shelly so the foam lifts her a little, she holds her ground with her flippers spread, then the water drains back and leaves her shining. Camera holds steady."
+    },
+    {
+      "id": "shot09",
+      "duration": 2.07,
+      "label": "划进浪里 / 水边平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "WATER-LEVEL SHOT of Shelly the little sea turtle paddling out into the shallow water in the centre of the frame with her body FACING LEFT: her two big front flippers sweeping down through the water and her small head up above the surface, moonlight glittering on the ripples around her, the dark open sea with silver light on the LEFT side of the frame, the moonlit beach behind her on the RIGHT. Cool silver moonlight from the LEFT, rings of foam spreading around her flippers.",
+      "motion": "Shelly sweeps her front flippers twice, rides over the top of a small wave, then paddles out towards the open sea on the LEFT. Camera holds steady on the water line."
+    },
+    {
+      "id": "shot10",
+      "duration": 2.07,
+      "label": "潜入深海 / 水下平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "UNDERWATER SHOT of Shelly the little sea turtle swimming down into the open sea in the centre of the frame with her body FACING LEFT: her two big front flippers spread wide in mid-stroke, her small rear flippers trailing, her glossy bright-green carapace shining, moonlight shafts slanting down through the blue water from the LEFT, tiny bubbles rising beside her. The deep blue water opens away on the LEFT side of the frame. Cool blue underwater light from the LEFT, soft caustic patterns on her shell.",
+      "motion": "Shelly strokes her front flippers twice and glides deeper into the blue towards the LEFT, bubbles trailing up past her, then she levels out and keeps swimming. Only Shelly and the bubbles move."
+    },
+    {
+      "id": "shot11",
+      "duration": 4.93,
+      "label": "游向广阔深海（30 年）/ 水下大远景拉远",
+      "sub_en": "It takes a turtle about 30 years to reach adulthood.",
+      "sub_cn": "一只海龟大约需要 30 年才能成年。",
+      "scene": "UNDERWATER SHOT of the wide open sea: Shelly the little sea turtle swims steadily towards the LEFT in the centre of the frame with her body FACING LEFT, her front flippers in mid-stroke, and the vast blue water with drifting light rays opens out around her in every direction, with the faraway sunlit surface high above. Cool blue underwater light from the LEFT, soft light rays and drifting motes in the water, empty water in every other direction.",
+      "motion": "Shelly swims on steadily towards the LEFT while the camera slowly pulls back and back until she is only a tiny green speck in the wide blue water, then the water holds still. Only Shelly moves."
+    },
+    {
+      "id": "shot12",
+      "duration": 2.07,
+      "label": "上浮穿过光柱 / 水下仰拍",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "UNDERWATER SHOT seen from below: Shelly the little sea turtle glides up through the water in the centre of the frame with her body FACING LEFT, her front flippers sweeping, her pale cream underside and bright-green carapace lit from above, bright sunbeams slanting down through the surface on the LEFT side of the frame, small bubbles rising past her. Cool blue light with warm sunbeams from the LEFT, soft caustic patterns on her shell.",
+      "motion": "Shelly sweeps her front flippers and rises slowly towards the bright surface on the LEFT, bubbles streaming up past her, then she levels off near the top. Only Shelly and the bubbles move."
+    },
+    {
+      "id": "shot13",
+      "duration": 2.07,
+      "label": "浮出海面换气 / 水面平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "WATER-LEVEL SHOT of the open sea: Shelly the little sea turtle floats at the surface in the centre of the frame with her body FACING LEFT, only her small head and the top of her glossy green carapace above the water, ripples spreading in rings around her, the wide blue sea with glittering light stretching away on the LEFT side of the frame and a low bank of cloud on the RIGHT. Bright cool light from the LEFT, water droplets shining on her shell.",
+      "motion": "Shelly lifts her head, takes one long breath, lets the rings of water spread out around her, then lowers her head and floats still. Only her head and the water move."
+    },
+    {
+      "id": "shot14",
+      "duration": 2.07,
+      "label": "水里转身（全片唯一反向）/ 水下平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "UNDERWATER SHOT of Shelly the little sea turtle caught in the middle of turning around in the open water in the centre of the frame: her head is swinging round from the LEFT so that her body now FACES RIGHT, her two big front flippers spread wide in the middle of the turn, her small rear flippers swung out, swirls of disturbed water around her flippers, and the wide blue water opening away on the RIGHT side of the frame. Cool blue underwater light from the RIGHT, soft swirls of light on her shell.",
+      "motion": "Shelly turns in the water so her head and body swing from facing LEFT round to FACING RIGHT, her front flippers pushing against the water, then she levels out and starts swimming towards the RIGHT. Only Shelly moves."
+    },
+    {
+      "id": "shot15",
+      "duration": 2.07,
+      "label": "游回浅海（海底升高）/ 水下平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "UNDERWATER SHOT of the shallows: Shelly the little sea turtle swims towards the RIGHT in the centre of the frame with her body FACING RIGHT, her front flippers sweeping, and the sandy sea floor with rippled sand and a few small stones sloping up beneath her towards the bright shallows on the RIGHT side of the frame. Cool blue water light from the RIGHT, warm light filtering down from above, the water empty around her.",
+      "motion": "Shelly sweeps her front flippers and glides towards the RIGHT over the rising sandy floor, bands of light moving across the sand, then she rises a little towards the surface. Only Shelly moves."
+    },
+    {
+      "id": "shot16",
+      "duration": 2.07,
+      "label": "乘浪冲上浅滩 / 水边低机位",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "WATER-LEVEL SHOT in the surf: a wave carries Shelly the little sea turtle towards the shore in the centre of the frame with her body FACING RIGHT, her front flippers spread for balance on the foaming water, her glossy green carapace and small head lifted above the foam, white spray flying around her, and the wet sand of the beach rising on the RIGHT side of the frame with the dark sea behind her on the LEFT. Cool silver moonlight from the LEFT, glittering foam all around her.",
+      "motion": "The wave lifts Shelly and carries her towards the sand on the RIGHT, she rides the foam with her flippers spread, then the water drains away and leaves her on the wet sand. Camera holds steady."
+    },
+    {
+      "id": "shot17",
+      "duration": 2.07,
+      "label": "拖着身体爬上沙滩 / 中景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT of the moonlit beach: Shelly the little sea turtle hauls herself up out of the wet sand in the centre of the frame with her body FACING RIGHT, her two front flippers pulling her forward and her rear flippers pushing, a wide drag mark and fresh flipper prints running behind her towards the sea on the LEFT side of the frame, the dry sand and the low dune ahead on the RIGHT. Cool silver moonlight from the LEFT, wet sand shining on her shell.",
+      "motion": "Shelly pulls with her front flippers, drags her body up onto the dry sand towards the RIGHT, pushes with her rear flippers, then stops at the top of the beach. Only Shelly moves."
+    },
+    {
+      "id": "shot18",
+      "duration": 2.8,
+      "label": "产下新一批蛋（蛋为道具）/ 中近景平视",
+      "sub_en": "Then the female turtle will lay eggs again.",
+      "sub_cn": "然后母海龟会再次产卵。",
+      "scene": "MEDIUM CLOSE at the top of the beach: Shelly the little sea turtle rests over a fresh round hollow she has dug in the dry sand on the RIGHT side of the frame, her body FACING RIGHT with her rear flippers lowered into the hollow, and a cluster of smooth white eggs glistening in the hollow just beneath her; the moonlit sea with its silver surf lies on the LEFT side of the frame. Cool silver moonlight from the LEFT, soft blue shadows in the hollow, fine sand on her flippers.",
+      "motion": "Shelly lowers her rear into the hollow, the smooth white eggs settle into the sand one after another, then she lifts her head and holds still. Only Shelly moves."
+    },
+    {
+      "id": "shot19",
+      "duration": 3.04,
+      "label": "用后鳍把沙盖好 / 中景平视",
+      "sub_en": "The life cycle of a sea turtle has four stages.",
+      "sub_cn": "海龟的生命周期有四个阶段。",
+      "scene": "MEDIUM SHOT of the moonlit beach: Shelly the little sea turtle sweeps dry sand over the nest hollow with her two rear flippers in the centre of the frame, her body FACING RIGHT and her front flippers braced on the sand, the covered nest already smoothed flat under her, the moonlit sea with its silver surf on the LEFT side of the frame and the low dune with grass tufts on the RIGHT. Cool silver moonlight from the LEFT, fine sand falling through the light.",
+      "motion": "Shelly sweeps her rear flippers twice so the sand slides over the nest and the surface comes up smooth, then she settles her flippers flat and holds still. Only Shelly moves."
+    },
+    {
+      "id": "shot20",
+      "duration": 2.07,
+      "label": "月光海滩拉远收束 / 大远景拉远",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "WIDE SHOT of the whole moonlit beach at night: the dark sea with silver moonlight and gentle surf fills the LEFT side of the frame, and the dry sand with the low dune, the tufts of beach grass and the smoothed nest lie on the RIGHT side of the frame, where Shelly the little sea turtle rests quietly FACING RIGHT beside her nest, only a small dark-green shape. Cool silver moonlight from the LEFT, long soft blue shadows, glittering foam along the waterline.",
+      "motion": "Shelly rests quietly beside the smoothed nest without moving while the camera slowly pulls back and up to reveal the whole moonlit beach, then everything settles still. No other movement."
+    }
+  ]
+}

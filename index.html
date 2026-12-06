@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>幼儿英语启蒙 · 看板索引</title>
+<style>
+  :root{--ink:#2f2a25;--sub:#8a8078;--line:#ece5dd;--accent:#e8943e;--bg:#faf7f3}
+  *{box-sizing:border-box}
+  body{margin:0;padding:40px 28px 60px;background:var(--bg);color:var(--ink);
+       font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif}
+  h1{margin:0 0 6px;font-size:24px}
+  .sub{color:var(--sub);font-size:13px;margin-bottom:28px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;max-width:1100px}
+  a.card{display:block;padding:16px 18px;background:#fff;border:1px solid var(--line);border-radius:14px;
+         text-decoration:none;color:inherit;transition:.15s}
+  a.card:hover{border-color:var(--accent);box-shadow:0 4px 16px rgba(232,148,62,.12);transform:translateY(-1px)}
+  .name{font-weight:700;font-size:16px}
+  .meta{color:var(--sub);font-size:12.5px;margin-top:4px}
+  .bar{height:5px;background:#f1ece6;border-radius:3px;margin-top:10px;overflow:hidden}
+  .bar i{display:block;height:100%;background:var(--accent)}
+  .note{margin-top:30px;color:var(--sub);font-size:12.5px;max-width:900px}
+  code{background:#f3efe9;padding:1px 5px;border-radius:5px;font-size:12px}
+</style>
+</head>
+<body>
+<h1>幼儿英语启蒙 · 看板索引</h1>
+<div class="sub">每个系列一个看板：G1 剧本 → G2 角色 → G3 分镜 → G4 片段 → G5 成片，点进去可看逐页详情与成片播放</div>
+<div class="grid">
+  <a class="card" href="animals/index.html">
+    <div class="name">动物 Animals</div>
+    <div class="meta">47 页 · 成片 47 · 待补 4 页小缺口</div>
+    <div class="bar"><i style="width:91%"></i></div>
+  </a>
+  <a class="card" href="fruits/index.html">
+    <div class="name">水果 Fruits</div>
+    <div class="meta">27 页 · G1–G5 全部完成</div>
+    <div class="bar"><i style="width:100%"></i></div>
+  </a>
+  <a class="card" href="vegetables/index.html">
+    <div class="name">蔬菜 Vegetables</div>
+    <div class="meta">9 页 · G1–G5 全部完成</div>
+    <div class="bar"><i style="width:100%"></i></div>
+  </a>
+  <a class="card" href="vehicles-transport/index.html">
+    <div class="name">交通工具 Vehicles &amp; Transport</div>
+    <div class="meta">20 页 · 成片 20 · 6 页共 15 镜待补拍</div>
+    <div class="bar"><i style="width:70%"></i></div>
+  </a>
+  <a class="card" href="alphabet/index.html">
+    <div class="name">字母 Alphabet</div>
+    <div class="meta">26 页 · 仅 G1 剧本初稿</div>
+    <div class="bar"><i style="width:20%"></i></div>
+  </a>
+</div>
+<div class="note">
+  成片在 <code>tmp/&lt;系列&gt;/pageNNN/final/movie.mp4</code>，看板用相对路径 <code>../tmp/…</code> 引用，
+  所以静态服务根必须是 <code>kid-english/</code>（不是各系列目录）。
+  本机命令：<code>python3 -m http.server 8124 --bind 127.0.0.1 --directory kid-english</code>
+</div>
+</body>
+</html>

@@ -1,0 +1,197 @@
+{
+  "title": "水泥搅拌车 (cement mixer)",
+  "target_duration": 57.0,
+  "max_duration": 90.0,
+  "screen_direction": "水泥搅拌车 and work area LEFT; safe observer area RIGHT; boy stays RIGHT and faces LEFT.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural light, child-friendly colors, cinematic 16:9. No generated text, subtitles, labels or watermark in the image.",
+  "character": "Exactly one recurring six-year-old boy with short dark brown hair, round brown eyes, light yellow T-shirt, blue denim overalls and red canvas shoes. Keep his face, clothing and proportions consistent. He observes from a safe visitor or pedestrian area, never drives or operates equipment. Adults perform all professional work. No little girl.",
+  "character_refs": [
+    "character/ref.png"
+  ],
+  "refs": [
+    "vehicle/ref.png"
+  ],
+  "shots": [
+    {
+      "id": "shot01",
+      "label": "开场",
+      "sub_en": "Today, let's talk about the cement mixer",
+      "sub_cn": "今天，让我们来谈谈水泥搅拌车。",
+      "scene": "Wide shot. SAME white cement mixer truck: one big white mixing drum with a green and yellow diagonal stripe on the back, a white cab at the FRONT with black-framed windows and a small orange beacon on the cab roof, ONE slim grey-white horizontal cylindrical water tank with two metal straps, mounted LOW on the chassis directly between the cab and the drum, in front of the rear wheels, no wider than the truck body, six wheels, and a ladder and a chute at the rear, at the protected construction site. Visual subject: Opening scene. Visible action or detail: A cement mixer truck parked at a construction site, drum rotating slowly. Exactly one six-year-old HUMAN boy in yellow shirt, blue overalls and red shoes, on the RIGHT in a safe visitor area; three-quarter front view, head turned LEFT toward the vehicle. Normal human nose and mouth, no beak. No other child. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "A concrete mixer truck stands at the construction site with its drum turning slowly. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": true,
+      "duration": 3.04
+    },
+    {
+      "id": "shot02",
+      "label": "出场",
+      "sub_en": "This is a cement mixer",
+      "sub_cn": "这是一台水泥搅拌车。",
+      "scene": "Medium shot. SAME white cement mixer truck: one big white mixing drum with a green and yellow diagonal stripe on the back, a white cab at the FRONT with black-framed windows and a small orange beacon on the cab roof, ONE slim grey-white horizontal cylindrical water tank with two metal straps, mounted LOW on the chassis directly between the cab and the drum, in front of the rear wheels, no wider than the truck body, six wheels, and a ladder and a chute at the rear, at the protected construction site. Visual subject: Entering the scene. Visible action or detail: Camera zooms in on a cement mixer truck carrying a large rotating drum. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The camera moves closer: one concrete mixer truck is clearly visible carrying a big drum. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot03",
+      "label": "运送湿水泥",
+      "sub_en": "A concrete mixer truck carries wet concrete.",
+      "sub_cn": "混凝土搅拌车运送湿混凝土。",
+      "scene": "Medium shot. SAME white cement mixer truck: one big white mixing drum with a green and yellow diagonal stripe on the back, a white cab at the FRONT with black-framed windows and a small orange beacon on the cab roof, ONE slim grey-white horizontal cylindrical water tank with two metal straps, mounted LOW on the chassis directly between the cab and the drum, in front of the rear wheels, no wider than the truck body, six wheels, and a ladder and a chute at the rear, at the protected construction site. Visual subject: Transporting wet cement. Visible action or detail: Chibi style, a cement mixer transporting wet cement to a construction site. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "In a cute cartoon way, the mixer truck carries wet concrete to the construction site. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The truck keeps exactly the same shape, colours and proportions throughout the move.",
+      "guard": false,
+      "duration": 4.03
+    },
+    {
+      "id": "shot04",
+      "label": "大滚筒",
+      "sub_en": "There is a large drum on the back of the cement mixer truck",
+      "sub_cn": "在水泥搅拌车的背部有一个非常大的滚筒。",
+      "scene": "Close-up. SAME white cement mixer truck: one big white mixing drum with a green and yellow diagonal stripe on the back, a white cab at the FRONT with black-framed windows and a small orange beacon on the cab roof, ONE slim grey-white horizontal cylindrical water tank with two metal straps, mounted LOW on the chassis directly between the cab and the drum, in front of the rear wheels, no wider than the truck body, six wheels, and a ladder and a chute at the rear, at the protected construction site. Visual subject: Large roller. Visible action or detail: The cement mixer's massive rear drum. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The very big drum on the back of the mixer truck is shown. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 6.46
+    },
+    {
+      "id": "shot05",
+      "label": "搅拌桶drum",
+      "sub_en": "drum",
+      "sub_cn": "搅拌桶",
+      "scene": "Medium shot. SAME white cement mixer truck: one big white mixing drum with a green and yellow diagonal stripe on the back, a white cab at the FRONT with black-framed windows and a small orange beacon on the cab roof, ONE slim grey-white horizontal cylindrical water tank with two metal straps, mounted LOW on the chassis directly between the cab and the drum, in front of the rear wheels, no wider than the truck body, six wheels, and a ladder and a chute at the rear, at the protected construction site. Visual subject: Mixing drum. Visible action or detail: Close-up of roller drum, highlighting the component. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "Close-up on the drum, highlighting the part. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 2.0
+    },
+    {
+      "id": "shot06",
+      "label": "装水保湿",
+      "sub_en": "The drum holds and mixes wet concrete; the separate water tank holds water.",
+      "sub_cn": "滚筒装载并搅拌湿混凝土；独立水箱装水。",
+      "scene": "Medium shot. SAME white cement mixer truck with the big white mixing drum and the white cab. The slim grey-white water tank sits LOW on the chassis between the cab and the drum, in front of the rear wheels. The tank is SOLID OPAQUE grey-white painted metal with two metal straps; the water is sealed inside the tank. The drum behind it holds wet concrete. The water tank is always in this same position and always the same solid grey-white colour. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The camera slowly pushes in on the SOLID grey-white water tank; the tank stays a solid painted metal cylinder in the same low position between the cab and the drum; the drum rotates slowly behind it. Very slow camera push-in.",
+      "guard": false,
+      "duration": 8.22
+    },
+    {
+      "id": "shot07",
+      "label": "旋转搅拌",
+      "sub_en": "The drum turns to keep the concrete mixed.",
+      "sub_cn": "滚筒转动，使混凝土保持均匀。",
+      "scene": "Medium shot. SAME white cement mixer truck: one big white mixing drum with a green and yellow diagonal stripe on the back, a white cab at the FRONT with black-framed windows and a small orange beacon on the cab roof, ONE slim grey-white horizontal cylindrical water tank with two metal straps, mounted LOW on the chassis directly between the cab and the drum, in front of the rear wheels, no wider than the truck body, six wheels, and a ladder and a chute at the rear, at the protected construction site. Visual subject: Spinning and mixing. Visible action or detail: The drum rotates to mix wet concrete. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The drum turns, mixing the wet concrete. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot08",
+      "label": "轮子wheel",
+      "sub_en": "wheel",
+      "sub_cn": "轮子",
+      "scene": "Close-up. SAME white cement mixer truck: one big white mixing drum with a green and yellow diagonal stripe on the back, a white cab at the FRONT with black-framed windows and a small orange beacon on the cab roof, ONE slim grey-white horizontal cylindrical water tank with two metal straps, mounted LOW on the chassis directly between the cab and the drum, in front of the rear wheels, no wider than the truck body, six wheels, and a ladder and a chute at the rear, at the protected construction site. Visual subject: Wheel. Visible action or detail: Close-up of a mixer truck wheel, highlighting components. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "Close-up on a wheel of the mixer truck, highlighting the part. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot09",
+      "label": "水箱",
+      "sub_en": "The part in front of the drum is the water tank",
+      "sub_cn": "滚筒前面的部分是水箱。",
+      "scene": "Close-up. SAME white cement mixer truck: one big white mixing drum with a green and yellow diagonal stripe on the back, a white cab at the FRONT with black-framed windows and a small orange beacon on the cab roof, ONE slim grey-white horizontal cylindrical water tank with two metal straps, mounted LOW on the chassis directly between the cab and the drum, in front of the rear wheels, no wider than the truck body, six wheels, and a ladder and a chute at the rear, at the protected construction site. Visual subject: Water tank. Visible action or detail: The slim grey-white water tank mounted LOW on the chassis between the cab and the drum, in front of the rear wheels. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The water tank is always in this same position: LOW on the chassis between the cab and the drum, in front of the rear wheels; it is always the same slim grey-white cylinder and never moves higher, never sits behind the cab and never changes colour.",
+      "motion": "The water tank in front of the drum is shown. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The water tank stays in the same low position between the cab and the drum and never changes colour or shape.",
+      "guard": false,
+      "duration": 3.03
+    },
+    {
+      "id": "shot10",
+      "label": "水箱water tank",
+      "sub_en": "water tank",
+      "sub_cn": "水箱",
+      "scene": "Close-up. SAME white cement mixer truck: one big white mixing drum with a green and yellow diagonal stripe on the back, a white cab at the FRONT with black-framed windows and a small orange beacon on the cab roof, ONE slim grey-white horizontal cylindrical water tank with two metal straps, mounted LOW on the chassis directly between the cab and the drum, in front of the rear wheels, no wider than the truck body, six wheels, and a ladder and a chute at the rear, at the protected construction site. Visual subject: Water tank. Visible action or detail: The water tank is a slim grey-white horizontal cylinder mounted LOW on the chassis directly between the cab and the mixing drum, in front of the rear wheels, in line with the body and no wider than the chassis. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The tank is a slim grey-white horizontal cylinder mounted LOW between the cab and the drum, flush with the body. It never sticks out to the side, never covers the cab, never sits higher and never changes the clean outline of the truck. The water tank is always in this same position: LOW on the chassis between the cab and the drum, in front of the rear wheels; it is always the same slim grey-white cylinder and never moves higher, never sits behind the cab and never changes colour.",
+      "motion": "Close-up on the water tank, highlighting the part. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The water tank stays a slim horizontal cylinder along the chassis and the truck keeps exactly the same shape and proportions. The water tank stays in the same low position between the cab and the drum and never changes colour or shape.",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot11",
+      "label": "驾驶室cab",
+      "sub_en": "cab",
+      "sub_cn": "驾驶室",
+      "scene": "Close-up. SAME white cement mixer truck: one big white mixing drum with a green and yellow diagonal stripe on the back, a white cab at the FRONT with black-framed windows and a small orange beacon on the cab roof, ONE slim grey-white horizontal cylindrical water tank with two metal straps, mounted LOW on the chassis directly between the cab and the drum, in front of the rear wheels, no wider than the truck body, six wheels, and a ladder and a chute at the rear, at the protected construction site. Visual subject: Cabcab. Visible action or detail: The cement mixer cab with highlighted components. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The cab of the mixer truck is shown, highlighting its parts. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot12",
+      "label": "开到交付点",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot. SAME white cement mixer truck: one big white mixing drum with a green and yellow diagonal stripe on the back, a white cab at the FRONT with black-framed windows and a small orange beacon on the cab roof, ONE slim grey-white horizontal cylindrical water tank with two metal straps, mounted LOW on the chassis directly between the cab and the drum, in front of the rear wheels, no wider than the truck body, six wheels, and a ladder and a chute at the rear, at the protected construction site. Visual subject: Driving to the delivery point. Visible action or detail: The mixer truck drives to the pouring site. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The mixer truck drives up to the pouring spot. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The truck keeps exactly the same shape, colours and proportions throughout the move.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot13",
+      "label": "斜槽倾倒",
+      "sub_en": "Wet concrete flows down the chute at the delivery site.",
+      "sub_cn": "湿混凝土沿斜槽流向浇筑地点。",
+      "scene": "Close-up. SAME white cement mixer truck: one big white mixing drum with a green and yellow diagonal stripe on the back, a white cab at the FRONT with black-framed windows and a small orange beacon on the cab roof, ONE slim grey-white horizontal cylindrical water tank with two metal straps, mounted LOW on the chassis directly between the cab and the drum, in front of the rear wheels, no wider than the truck body, six wheels, and a ladder and a chute at the rear, at the protected construction site. Visual subject: Tilting chute to dump. Visible action or detail: Wet concrete flows down the chute to the pouring site. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The discharge chute is at the very BACK of the truck, behind the mixing drum and behind the last axle; the wet concrete flows out of the chute at the rear of the truck, never from the middle and never between the axles. The truck body stays clean and its outline never changes.",
+      "motion": "Wet concrete flows down the chute towards the pouring spot. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The truck keeps exactly the same shape, colours and proportions throughout the move. The concrete comes out only at the very rear of the truck and the truck keeps exactly the same shape, colours and proportions throughout the move.",
+      "guard": false,
+      "duration": 5.44
+    },
+    {
+      "id": "shot14",
+      "label": "修道路",
+      "sub_en": "Cement mixers are very helpful in building roads",
+      "sub_cn": "水泥搅拌机在修建道路方面非常有帮助。",
+      "scene": "Medium shot. SAME white cement mixer truck: one big white mixing drum with a green and yellow diagonal stripe on the back, a white cab at the FRONT with black-framed windows and a small orange beacon on the cab roof, ONE slim grey-white horizontal cylindrical water tank with two metal straps, mounted LOW on the chassis directly between the cab and the drum, in front of the rear wheels, no wider than the truck body, six wheels, and a ladder and a chute at the rear, at the protected construction site. Visual subject: Repairing roads. Visible action or detail: Chibi style, cement being used to build a new road. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "In a cute cartoon way, the cement is used to build a new road. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.04
+    },
+    {
+      "id": "shot15",
+      "label": "修房屋",
+      "sub_en": "Cement mixers are very helpful in building houses",
+      "sub_cn": "水泥搅拌机在修建房屋方面非常有帮助。",
+      "scene": "Medium shot. SAME white cement mixer truck: one big white mixing drum with a green and yellow diagonal stripe on the back, a white cab at the FRONT with black-framed windows and a small orange beacon on the cab roof, ONE slim grey-white horizontal cylindrical water tank with two metal straps, mounted LOW on the chassis directly between the cab and the drum, in front of the rear wheels, no wider than the truck body, six wheels, and a ladder and a chute at the rear, at the protected construction site. Visual subject: Repairing houses. Visible action or detail: Chibi style, cement being used to build houses. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "In a cute cartoon way, the cement is used to build a house. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.04
+    },
+    {
+      "id": "shot16",
+      "label": "修建筑",
+      "sub_en": "Cement mixers are very helpful in building roads, houses and buildings",
+      "sub_cn": "水泥搅拌机在修建道路、房屋和建筑物方面非常有帮助。",
+      "scene": "Medium shot. SAME white cement mixer truck: one big white mixing drum with a green and yellow diagonal stripe on the back, a white cab at the FRONT with black-framed windows and a small orange beacon on the cab roof, ONE slim grey-white horizontal cylindrical water tank with two metal straps, mounted LOW on the chassis directly between the cab and the drum, in front of the rear wheels, no wider than the truck body, six wheels, and a ladder and a chute at the rear, at the protected construction site. Visual subject: Repairing buildings. Visible action or detail: Chibi style, cement being used to construct tall buildings. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The discharge chute is at the very BACK of the truck, behind the mixing drum and behind the last axle. No concrete comes out of the middle of the truck and the truck keeps exactly the same clean outline as in the other shots.",
+      "motion": "In a cute cartoon way, the cement is used to build a tall building. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The truck keeps exactly the same shape, colours and proportions throughout the move. No concrete comes out of the middle of the truck and the truck keeps exactly the same shape, colours and proportions throughout the move.",
+      "guard": false,
+      "duration": 7.71
+    },
+    {
+      "id": "shot17",
+      "label": "小朋友看",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot. SAME white cement mixer truck: one big white mixing drum with a green and yellow diagonal stripe on the back, a white cab at the FRONT with black-framed windows and a small orange beacon on the cab roof, ONE slim grey-white horizontal cylindrical water tank with two metal straps, mounted LOW on the chassis directly between the cab and the drum, in front of the rear wheels, no wider than the truck body, six wheels, and a ladder and a chute at the rear, at the protected construction site. Visual subject: Child watching. Visible action or detail: A little boy standing by a construction site, curiously watching the mixer truck work. Exactly one six-year-old HUMAN boy in yellow shirt, blue overalls and red shoes, on the RIGHT in a safe visitor area; three-quarter front view, head turned LEFT toward the vehicle. Normal human nose and mouth, no beak. No other child. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The little boy stands beside the site, watching the mixer truck work with curiosity. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": true,
+      "duration": 2.0
+    },
+    {
+      "id": "shot18",
+      "label": "温馨结尾",
+      "sub_en": "What turns on a concrete mixer truck?",
+      "sub_cn": "混凝土搅拌车上什么会转动？",
+      "scene": "Wide shot. SAME white cement mixer truck: one big white mixing drum with a green and yellow diagonal stripe on the back, a white cab at the FRONT with black-framed windows and a small orange beacon on the cab roof, ONE slim grey-white horizontal cylindrical water tank with two metal straps, mounted LOW on the chassis directly between the cab and the drum, in front of the rear wheels, no wider than the truck body, six wheels, and a ladder and a chute at the rear, at the protected construction site. Visual subject: Warm ending. Visible action or detail: Camera pulls back to reveal a construction site at sunset with a cement mixer parked quietly. Exactly one six-year-old HUMAN boy in yellow shirt, blue overalls and red shoes, on the RIGHT in a safe visitor area; three-quarter front view, head turned LEFT toward the vehicle. Normal human nose and mouth, no beak. No other child. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The camera pulls back on the site at sunset, the mixer truck standing quietly. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": true,
+      "duration": 3.0
+    }
+  ],
+  "qa_mode": "vehicle_storyboard"
+}

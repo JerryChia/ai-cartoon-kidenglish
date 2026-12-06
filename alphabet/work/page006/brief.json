@@ -1,0 +1,122 @@
+{
+  "title": "字母G的葡萄山 / Gabby's Grape Mountain",
+  "page": "page006",
+  "source_poster": "work/page006/page006.png",
+  "script": "work/page006/script.md",
+  "target_duration": 49.0,
+  "max_duration": 60.0,
+  "screen_direction": "统一梦幻字母舞台：左侧山羊与词1 恒在左，右侧葡萄串与词2 恒在右，中央大猩猩岩石与词3 居中偏前；角色 Gabby 始终居中偏右面向镜头，S5 向左指、S6 向右指、S7 向前指均用转头交代（不超过90°）；S9 沿左→中→右依次指认（全片唯一横移段）；结尾回中央挥手。",
+  "style": "Stylised 2.5D cartoon animation frame. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Dreamy pastel letter world tinted in grape purple, soft rounded stage, fluffy white clouds, gentle sparkles, warm cheerful lighting.",
+  "character": "Gabby, a personified uppercase letter G: a chubby rounded capital letter G in grape purple (#9C27B0), two big round sparkling dark eyes with large white highlights, rosy pink cheeks, a small cheerful smiling mouth, two stubby little arms with round mitten hands, two short stubby legs with round feet, a tiny tail nub. Bouncy, friendly, always cheerful. No accessories, no clothes.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.8,
+      "label": "角色登场 · 中景，平视，轻微推近",
+      "sub_en": "Hi! I'm letter G! I'm Gabby!",
+      "sub_cn": "嗨！我是字母 G！我叫 Gabby！",
+      "scene": "A dreamy letter world: one soft rounded pastel ground curve, a few fluffy white clouds, gentle floating sparkles, everything softly tinted in grape-purple tones, warm cheerful soft light, clean simple background, cinematic 16:9. Gabby, a chubby personified letter G, bounces in from the centre of the frame, one mitten hand raised in a big friendly wave, bright sparkling eyes and rosy cheeks, standing slightly right of centre facing the camera.",
+      "motion": "Gabby pops up in the centre of the frame with a springy little bounce, lands with both round feet planted, and raises one mitten hand in a big cheerful wave. No other movement."
+    },
+    {
+      "id": "shot02",
+      "duration": 3.8,
+      "label": "喊字母音 · 中景，正面，缓推",
+      "sub_en": "G says /g/! /g/!",
+      "sub_cn": "字母 G 发 /g/ 的音！/g/！",
+      "scene": "The same dreamy letter world in grape-purple tones. Gabby still slightly right of centre facing the camera, leaning forward toward the lens, mouth shaped for /g/ (back of the tongue raised, a brief open release), two tiny golden sound-sparkles popping out from the mouth. Soft warm light, clean background.",
+      "motion": "Gabby leans toward the camera, makes a /g/ mouth shape with the back of the tongue tapping softly and releasing, two little sparkles pop out of the mouth, then she giggles and bounces once in place."
+    },
+    {
+      "id": "shot03",
+      "duration": 4.2,
+      "label": "口型特写 · 极近特写，慢速",
+      "sub_en": "Watch my mouth! /g/ —",
+      "sub_cn": "看我的嘴巴！/g/——",
+      "scene": "Extreme close-up on Gabby's face in the dreamy letter world: only her big sparkling eyes and her mouth fill the frame, grape-purple tones softly blurred in the background with gentle sparkles. Shallow depth of field, warm soft key light on the face.",
+      "motion": "Extreme close-up: Gabby's mouth opens briefly, back of the tongue rises and releases in the /g/ shape slowly, held briefly with a patient smile in the eyes, then relaxes slightly."
+    },
+    {
+      "id": "shot04",
+      "duration": 4.2,
+      "label": "音素重复 · 中近景，弹跳",
+      "sub_en": "/g/ /g/ /g/! G-g-g-Grapes!",
+      "sub_cn": "/g/ /g/ /g/！G-g-g-Grapes！",
+      "scene": "Medium close-up in the same grape-purple dreamy letter world. Gabby bounces on the soft rounded ground, one bounce per sound, body springing up each time, rosy cheeks puffed, mouth tapping /g/ each bounce, a few sparkles flying up with each jump.",
+      "motion": "Gabby bounces three times in place, one springy bounce for each /g/ sound, then lands and giggles, shaking her head happily as she says her catchphrase."
+    },
+    {
+      "id": "shot05",
+      "duration": 3.8,
+      "label": "词1 Goat · 中景，角色指向左",
+      "sub_en": "G is for Goat!",
+      "sub_cn": "G 是 Goat（山羊）！",
+      "scene": "The same dreamy letter world. On the LEFT side of the frame a small cream-coloured goat stands calmly on a small round grassy patch, horns curved gently - a natural animal, no cartoon face, non-personified. Gabby stands slightly right of centre, head turned LEFT pointing at the goat with one mitten hand, delighted smile.",
+      "motion": "The goat pops in on the left with a sparkle; Gabby turns her head to the left and points at it with her mitten hand, eyes wide with delight, bouncing once."
+    },
+    {
+      "id": "shot06",
+      "duration": 3.8,
+      "label": "词2 Grapes · 中景，角色指向右",
+      "sub_en": "G is for Grapes!",
+      "sub_cn": "G 是 Grapes（葡萄）！",
+      "scene": "The same dreamy letter world. On the RIGHT side of the frame a big bunch of plump purple grapes on a small stem pops up on a small round pastel pedestal - a simple non-personified prop. Gabby stands slightly right of centre, head turned RIGHT pointing at the grapes with her other mitten hand, curious smile.",
+      "motion": "The grapes pops in on the right with a soft sparkle; Gabby turns her head to the right and points at it, tilting her head curiously, one bounce of excitement."
+    },
+    {
+      "id": "shot07",
+      "duration": 3.8,
+      "label": "词3 Gorilla · 中景，角色指向前",
+      "sub_en": "G is for Gorilla!",
+      "sub_cn": "G 是 Gorilla（大猩猩）！",
+      "scene": "The same dreamy letter world. In the CENTRE-front of the frame a small grey gorilla sits calmly on a smooth round rock, hands resting on its knees - a natural animal, no cartoon face, non-personified. Gabby stands slightly right of centre, steps one bounce forward and points ahead at the gorilla with both mitten hands, surprised happy expression.",
+      "motion": "The gorilla pops in at the centre-front; Gabby jumps one step forward and points at it with both hands, eyes sparkling."
+    },
+    {
+      "id": "shot08",
+      "duration": 4.2,
+      "label": "chant 词1 · 中景，角色与词1并排",
+      "sub_en": "Goat! /g/ /g/ Goat!",
+      "sub_cn": "Goat！/g/ /g/ Goat！",
+      "scene": "The same dreamy letter world. The little goat on its grassy patch is on the LEFT; Gabby stands beside it on the right, turned slightly toward the goat, clapping her mitten hands in a chant rhythm, tapping /g/ twice then mouthing 'Goat', sparkles dancing around them.",
+      "motion": "Gabby claps twice in chant rhythm with the two /g/ sounds, then points at the goat saying 'Goat', doing one little dance step, the goat quietly shifting on the grass."
+    },
+    {
+      "id": "shot09",
+      "duration": 4.4,
+      "label": "chant 三词 · 全景，三道具一字排开",
+      "sub_en": "G is for Goat! G is for Grapes! G is for Gorilla! /g/ /g/ /g/!",
+      "sub_cn": "G 是 Goat！G 是 Grapes！G 是 Gorilla！/g/ /g/ /g/！",
+      "scene": "Wide shot of the whole dreamy letter world: the goat on its grassy patch on the LEFT, the bunch of purple grapes on its stem in the CENTRE, the grey gorilla on its rock on the RIGHT - all three word props lined up in one row. Gabby runs along the row in front of them, pointing at each in turn.",
+      "motion": "Gabby skips along the row from left to centre to right, pointing at the goat, then the grapes, then the gorilla as she chants each name, ending with three springy bounces in the middle."
+    },
+    {
+      "id": "shot10",
+      "duration": 4.4,
+      "label": "首音拼读 · 中近景，角色指词1",
+      "sub_en": "G says /g/, and Goat starts with /g/!",
+      "sub_cn": "G 发 /g/ 的音，Goat 以 /g/ 开头！",
+      "scene": "Medium close-up in the same dreamy letter world. Gabby stands slightly right of centre; on the LEFT the goat is softly in focus. Gabby points first at her own mouth, then at the goat, connecting the sound to the word, a small glowing arc linking her mouth to the goat.",
+      "motion": "Gabby points at her own mouth saying /g/, then turns to point at the goat, a little glowing arc appearing between her mouth and the goat, then she nods proudly."
+    },
+    {
+      "id": "shot11",
+      "duration": 4.2,
+      "label": "跟读预演 · 中景，对镜头",
+      "sub_en": "Now you! /g/ ... /g/ ... Goat! Yay!",
+      "sub_cn": "轮到你了！/g/ …… /g/ …… Goat！耶！",
+      "scene": "The same dreamy letter world, medium shot. Gabby faces the camera directly, one mitten hand gesturing invitingly toward the lens, tapping /g/ twice slowly, then mouthing 'Goat' with a big encouraging smile, the goat softly visible on the left.",
+      "motion": "Gabby makes an inviting gesture to the camera, mouths /g/ slowly twice, then mouths 'Goat', and claps her mitten hands together on 'Yay!' with a big happy jump."
+    },
+    {
+      "id": "shot12",
+      "duration": 4.4,
+      "label": "结尾口号 · 全景，角色居中，彩带烟花",
+      "sub_en": "See it, Say it, Sound it out! Bye-bye!",
+      "sub_cn": "看一看，说一说，拼出来！拜拜！",
+      "scene": "Wide shot of the whole dreamy letter world: the three word props (goat left, grapes centre, gorilla right) softly present in the background row. Gabby stands in the CENTRE of the frame facing the camera, jumping joyfully, colourful confetti ribbons and golden sparkles bursting around her.",
+      "motion": "Gabby jumps up joyfully in the centre while confetti ribbons and sparkles burst around her, then lands and waves both mitten hands goodbye to the camera with a huge smile."
+    }
+  ],
+  "_note": "G1 简报：字母系列 6 拍结构（开场钩子/音素强化/代表词/押韵chant/拼读预演/结尾口号），page000=A … page025=Z；统一开场「Hi! I'm letter {X}!」、统一结尾「See it, Say it, Sound it out! Bye-bye!」；每页仅一个拟人字母角色。"
+}

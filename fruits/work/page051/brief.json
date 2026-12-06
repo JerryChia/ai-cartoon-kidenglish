@@ -1,0 +1,190 @@
+{
+  "title": "葡萄 / Grape",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "vineyard and fruit plants on LEFT; outdoor preparation table on RIGHT; child stays RIGHT and faces LEFT.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural sunlight, natural child-friendly colors, cinematic 16:9 frame. No text, no subtitles, no watermark.",
+  "character": "Exactly one recurring child from the reference image: about six years old, short dark brown bob haircut, round brown eyes, light yellow short-sleeve shirt, blue denim overalls, red canvas shoes. Consistent face, clothing and proportions. Fruit is realistic and never anthropomorphic.",
+  "shots": [
+    {
+      "id": "shot01",
+      "label": "开场",
+      "sub_en": "Today, let me tell you something about the grape.",
+      "sub_cn": "今天让我来给你们讲讲葡萄。",
+      "scene": "Wide shot in the SAME vineyard, near the same outdoor wooden table when fruit is prepared. 葡萄园。画面主体：一串紫色的葡萄挂在藤上。 No people, hands, faces or animals visible.",
+      "motion": "一串紫色的葡萄挂在藤上。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 4
+    },
+    {
+      "id": "shot02",
+      "label": "出场",
+      "sub_en": "This is a cluster of grapes.",
+      "sub_cn": "这是一串葡萄。",
+      "scene": "Close-up of one purple CLUSTER OF GRAPES hanging from a grape vine. No people or animals.",
+      "motion": "镜头靠近，一串圆圆的葡萄清晰可见。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot03",
+      "label": "小圆球",
+      "sub_en": "They look like small, round balls.",
+      "sub_cn": "它们看起来像小小的、圆圆的球。",
+      "scene": "Macro shot in the SAME vineyard, near the same outdoor wooden table when fruit is prepared. 葡萄园。画面主体：特写一颗颗葡萄，像小小的、圆圆的球。 No people, hands, faces or animals visible.",
+      "motion": "特写一颗颗葡萄，像小小的、圆圆的球。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot04",
+      "label": "多种颜色",
+      "sub_en": "They come in different colors, like purple, green and red.",
+      "sub_cn": "它们有不同的颜色，比如紫色、绿色和红色。",
+      "scene": "Medium shot in the SAME vineyard, near the same outdoor wooden table when fruit is prepared. 葡萄园。画面主体：展示一排葡萄，有紫色的、绿色的，还有红色的。 No people, hands, faces or animals visible.",
+      "motion": "展示一排葡萄，有紫色的、绿色的，还有红色的。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot05",
+      "label": "挂在藤上",
+      "sub_en": "Grapes grow on vines.",
+      "sub_cn": "葡萄长在藤蔓上。",
+      "scene": "Medium shot in the SAME vineyard, near the same outdoor wooden table when fruit is prepared. 葡萄园。画面主体：镜头拉高，展示葡萄挂在弯弯的藤蔓上。 No people, hands, faces or animals visible.",
+      "motion": "镜头拉高，展示葡萄挂在弯弯的藤蔓上。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot06",
+      "label": "一串串",
+      "sub_en": "You can see big bunches of grapes hanging there.",
+      "sub_cn": "你可以看到一串串大葡萄挂在那里。",
+      "scene": "Wide shot in the SAME vineyard, near the same outdoor wooden table when fruit is prepared. 葡萄园。画面主体：镜头拉远，展示一串串大葡萄挂在那里，密密麻麻。 No people, hands, faces or animals visible.",
+      "motion": "镜头拉远，展示一串串大葡萄挂在那里，密密麻麻。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 4
+    },
+    {
+      "id": "shot07",
+      "label": "每串许多",
+      "sub_en": "Each bunch has many grapes together.",
+      "sub_cn": "每一串都有许多葡萄在一起。",
+      "scene": "Close-up in the SAME vineyard, near the same outdoor wooden table when fruit is prepared. 葡萄园。画面主体：特写一串葡萄，一嘟噜一嘟噜挤在一起。 No people, hands, faces or animals visible.",
+      "motion": "特写一串葡萄，一嘟噜一嘟噜挤在一起。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot08",
+      "label": "摘一颗",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up in the SAME vineyard, near the same outdoor wooden table when fruit is prepared. 葡萄园。画面主体：一双手轻轻摘下一颗紫色的葡萄。 Only the same child from reference is visible, on the RIGHT and facing LEFT; no other people or animals.",
+      "motion": "一双手轻轻摘下一颗紫色的葡萄。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 2
+    },
+    {
+      "id": "shot09",
+      "label": "吃一颗",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close shot of the same child seated at the vineyard table, facing LEFT, holding one HALVED grape between fingers near the mouth; a small bowl of halved grapes is on the table. No whole grapes near the mouth.",
+      "motion": "把葡萄放进嘴里，嚼一嚼。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 2
+    },
+    {
+      "id": "shot10",
+      "label": "甜甜美味",
+      "sub_en": "Grapes taste really sweet and delicious.",
+      "sub_cn": "葡萄尝起来非常甜且美味。",
+      "scene": "Close-up in the SAME vineyard, near the same outdoor wooden table when fruit is prepared. 葡萄园。画面主体：甜美的表情，眼睛眯成一条缝，回味无穷。 Only the same child from reference is visible, on the RIGHT and facing LEFT; no other people or animals.",
+      "motion": "甜美的表情，眼睛眯成一条缝，回味无穷。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 3
+    },
+    {
+      "id": "shot11",
+      "label": "多汁健康",
+      "sub_en": "They are very juicy and good for your health.",
+      "sub_cn": "它们多汁且对健康有益。",
+      "scene": "Macro shot in the SAME vineyard, near the same outdoor wooden table when fruit is prepared. 葡萄园。画面主体：捏一下葡萄，汁水四溢，在阳光下晶莹剔透。 No people, hands, faces or animals visible.",
+      "motion": "捏一下葡萄，汁水四溢，在阳光下晶莹剔透。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 4
+    },
+    {
+      "id": "shot12",
+      "label": "可爱小水果",
+      "sub_en": "This is a single grape. Grapes are these lovely little fruits.",
+      "sub_cn": "这是一颗葡萄。葡萄是可爱的小水果。",
+      "scene": "Macro shot of ONE SINGLE purple grape resting on the outdoor wooden table, separate from its bunch. No people or animals.",
+      "motion": "展示一颗饱满的单颗葡萄，晶莹可爱。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot13",
+      "label": "做果汁",
+      "sub_en": "We can also make juice from grapes.",
+      "sub_cn": "我们也可以用葡萄来制作果汁。",
+      "scene": "Medium close shot of purple grapes already in a clear blender jar on the SAME outdoor table under the vine arbor. No people, hands or animals.",
+      "motion": "把葡萄放进榨汁机，紫色的果汁流出来。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot14",
+      "label": "葡萄汁",
+      "sub_en": "This is a cup of grape juice.",
+      "sub_cn": "这是一杯葡萄汁。",
+      "scene": "Close-up in the SAME vineyard, near the same outdoor wooden table when fruit is prepared. 厨房。画面主体：一杯紫色的葡萄汁摆在桌上，插着吸管。 No people, hands, faces or animals visible.",
+      "motion": "一杯紫色的葡萄汁摆在桌上，插着吸管。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot15",
+      "label": "一定美味",
+      "sub_en": "That must be very delicious.",
+      "sub_cn": "那一定非常美味。",
+      "scene": "Medium close shot of the same child seated at the vineyard table, facing LEFT, holding a cup of purple grape juice with both hands and smiling in anticipation. No whole grape near the mouth.",
+      "motion": "一只手端起来，靠近嘴边，一脸期待。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 3
+    },
+    {
+      "id": "shot16",
+      "label": "小朋友喝",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up in the SAME vineyard, near the same outdoor wooden table when fruit is prepared. 葡萄园。画面主体：小朋友喝了一大口葡萄汁，开心地笑起来。 Only the same child from reference is visible, on the RIGHT and facing LEFT; no other people or animals.",
+      "motion": "小朋友喝了一大口葡萄汁，开心地笑起来。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 2
+    },
+    {
+      "id": "shot17",
+      "label": "葡萄架下",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Wide shot in the SAME vineyard, near the same outdoor wooden table when fruit is prepared. 葡萄架下。画面主体：镜头拉远，小朋友坐在葡萄架下，头顶挂满葡萄。 Only the same child from reference is visible, on the RIGHT and facing LEFT; no other people or animals.",
+      "motion": "镜头拉远，小朋友坐在葡萄架下，头顶挂满葡萄。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 2
+    },
+    {
+      "id": "shot18",
+      "label": "温馨结尾",
+      "sub_en": "What colors are grapes?",
+      "sub_cn": "葡萄都有哪些颜色？",
+      "scene": "Wide golden-hour shot in the SAME vineyard, the same child at RIGHT facing LEFT, fruit plants at LEFT. No other people or animals.",
+      "motion": "镜头继续拉远，夕阳下的葡萄园，葡萄挂满藤架。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 3
+    }
+  ]
+}

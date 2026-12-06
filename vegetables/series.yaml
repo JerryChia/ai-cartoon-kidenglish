@@ -1,0 +1,12 @@
+# 系列档案：skill 靠它区分题材。字段含义见 kid-english/README.md §3.2
+name: vegetables
+name_cn: 蔬菜
+character_kind: animal
+qa_mode: default                # 车辆类页在各自 brief.json 里写 qa_mode: vehicle_storyboard
+guard: "EXACTLY ONE character in the entire frame. No other characters, no humans."
+voice_ref: kid-english/_env/tts/ref/clone/ref_ant.wav    # F5 克隆基准参考音
+voice_txt: kid-english/_env/tts/ref/clone/ref_ant.txt
+voice_tag: ant_slow             # 配音输出目录 = <tts 根>/out/f5/<pageNNN>_ant_slow
+source_index: ""                # 未开工页索引（本系列已全量开工）
+page_id: pageNNN
+share_subdir: vegetables

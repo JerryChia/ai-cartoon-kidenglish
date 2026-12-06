@@ -1,0 +1,190 @@
+{
+  "title": "柠檬 / Lemon",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "lemon orchard and fruit plants on LEFT; outdoor preparation table on RIGHT; child stays RIGHT and faces LEFT.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural sunlight, natural child-friendly colors, cinematic 16:9 frame. No text, no subtitles, no watermark.",
+  "character": "Exactly one recurring child from the reference image: about six years old, short dark brown bob haircut, round brown eyes, light yellow short-sleeve shirt, blue denim overalls, red canvas shoes. Consistent face, clothing and proportions. Fruit is realistic and never anthropomorphic.",
+  "shots": [
+    {
+      "id": "shot01",
+      "label": "开场",
+      "sub_en": "Today, let me tell you something about the lemon.",
+      "sub_cn": "今天让我来给你们讲讲柠檬。",
+      "scene": "Wide shot in the SAME lemon orchard, near the same outdoor wooden table when fruit is prepared. 柠檬树。画面主体：一颗鲜黄的柠檬挂在枝头。 No people, hands, faces or animals visible.",
+      "motion": "一颗鲜黄的柠檬挂在枝头。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot02",
+      "label": "出场",
+      "sub_en": "This is a lemon.",
+      "sub_cn": "这是一个柠檬。",
+      "scene": "Close-up in the SAME lemon orchard, near the same outdoor wooden table when fruit is prepared. 柠檬树。画面主体：镜头靠近，一颗鲜黄的柠檬清晰可见。 No people, hands, faces or animals visible.",
+      "motion": "镜头靠近，一颗鲜黄的柠檬清晰可见。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot03",
+      "label": "鲜艳黄色",
+      "sub_en": "The outside of a lemon is bright yellow.",
+      "sub_cn": "柠檬的外面是鲜艳的黄色。",
+      "scene": "Macro shot in the SAME lemon orchard, near the same outdoor wooden table when fruit is prepared. 柠檬树。画面主体：特写柠檬鲜艳的黄色外皮，在阳光下泛着光泽。 No people, hands, faces or animals visible.",
+      "motion": "特写柠檬鲜艳的黄色外皮，在阳光下泛着光泽。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 4.0
+    },
+    {
+      "id": "shot04",
+      "label": "小椭圆形",
+      "sub_en": "They are usually small and oval in shape.",
+      "sub_cn": "它们通常很小且呈椭圆形。",
+      "scene": "Close-up in the SAME lemon orchard, near the same outdoor wooden table when fruit is prepared. 柠檬树。画面主体：镜头拉回，展示柠檬小小的椭圆形轮廓。 No people, hands, faces or animals visible.",
+      "motion": "镜头拉回，展示柠檬小小的椭圆形轮廓。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot05",
+      "label": "清新气味",
+      "sub_en": "Lemons have a very special smell, which is very fresh.",
+      "sub_cn": "柠檬有一种非常特别的气味，很清新。",
+      "scene": "Close-up in the SAME lemon orchard, near the same outdoor wooden table when fruit is prepared. 柠檬树。画面主体：凑近柠檬闻一闻，清新的香气让人精神一振（画面飘起小气泡）。 Only the same child from reference is visible, on the RIGHT and facing LEFT; no other people or animals.",
+      "motion": "凑近柠檬闻一闻，清新的香气让人精神一振（画面飘起小气泡）。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 5.0
+    },
+    {
+      "id": "shot06",
+      "label": "挂在树上",
+      "sub_en": "Lemons are a kind of fruit.",
+      "sub_cn": "柠檬是一种水果。",
+      "scene": "Wide shot in the SAME lemon orchard, near the same outdoor wooden table when fruit is prepared. 柠檬树。画面主体：镜头拉高，展示柠檬挂满枝头，绿叶黄果。 No people, hands, faces or animals visible.",
+      "motion": "镜头拉高，展示柠檬挂满枝头，绿叶黄果。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot07",
+      "label": "摘柠檬",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up in the SAME lemon orchard, near the same outdoor wooden table when fruit is prepared. 柠檬树。画面主体：一双手把柠檬从枝头摘下来。 Only the same child from reference is visible, on the RIGHT and facing LEFT; no other people or animals.",
+      "motion": "一双手把柠檬从枝头摘下来。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 2.0
+    },
+    {
+      "id": "shot08",
+      "label": "切开",
+      "sub_en": "When you cut a lemon open, you can see a lot of juice inside.",
+      "sub_cn": "当你切开一个柠檬，你可以看到里面有很多汁水。",
+      "scene": "Close-up of a lemon already cut in half on the outdoor orchard table, juicy pulp visible. A knife rests safely at the far edge; no people, hands or animals.",
+      "motion": "一把刀把柠檬切成两半。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot09",
+      "label": "很多汁水",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Macro shot in the SAME lemon orchard, near the same outdoor wooden table when fruit is prepared. 木桌。画面主体：特写切开的柠檬，果肉里满满的汁水，晶莹剔透。 No people, hands, faces or animals visible.",
+      "motion": "特写切开的柠檬，果肉里满满的汁水，晶莹剔透。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 2.0
+    },
+    {
+      "id": "shot10",
+      "label": "尝一口",
+      "sub_en": "Taste the lemon, it is very sour.",
+      "sub_cn": "尝尝柠檬，它非常酸。",
+      "scene": "Close-up in the SAME lemon orchard, near the same outdoor wooden table when fruit is prepared. 木桌。画面主体：拿起一片柠檬尝一口。 Only the same child from reference is visible, on the RIGHT and facing LEFT; no other people or animals.",
+      "motion": "拿起一片柠檬尝一口。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 3.0
+    },
+    {
+      "id": "shot11",
+      "label": "非常酸",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up in the SAME lemon orchard, near the same outdoor wooden table when fruit is prepared. 木桌。画面主体：酸得眯起眼睛，五官皱成一团（画面Q版夸张）。 Only the same child from reference is visible, on the RIGHT and facing LEFT; no other people or animals.",
+      "motion": "酸得眯起眼睛，五官皱成一团（画面Q版夸张）。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 2.0
+    },
+    {
+      "id": "shot12",
+      "label": "酸酸甜甜",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up in the SAME lemon orchard, near the same outdoor wooden table when fruit is prepared. 木桌。画面主体：慢慢松开眉头，回味一下，酸里带着一点甜。 Only the same child from reference is visible, on the RIGHT and facing LEFT; no other people or animals.",
+      "motion": "慢慢松开眉头，回味一下，酸里带着一点甜。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 2.0
+    },
+    {
+      "id": "shot13",
+      "label": "做柠檬水",
+      "sub_en": "We can use lemon juice to make drinks.",
+      "sub_cn": "我们可以用柠檬汁来制作饮料。",
+      "scene": "Close-up of lemon halves beside a clear glass of water and a spoon on the SAME orchard table. No people, hands or animals.",
+      "motion": "把柠檬汁挤进杯子里，加水和糖，搅拌。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot14",
+      "label": "柠檬水",
+      "sub_en": "This is a cup of lemonade.",
+      "sub_cn": "这是一杯柠檬水。",
+      "scene": "Close-up in the SAME lemon orchard, near the same outdoor wooden table when fruit is prepared. 厨房。画面主体：一杯柠檬水摆在桌上，黄澄澄的，插着吸管和一片柠檬。 No people, hands, faces or animals visible.",
+      "motion": "一杯柠檬水摆在桌上，黄澄澄的，插着吸管和一片柠檬。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot15",
+      "label": "受欢迎",
+      "sub_en": "For example, lemonade is a very popular drink.",
+      "sub_cn": "例如，柠檬水是一种非常受欢迎的饮料。",
+      "scene": "Medium shot of several glasses of lemonade neatly arranged on the SAME orchard table. No people or animals.",
+      "motion": "The scene changes to the garden cafe table where a tall pitcher and several glasses of fresh lemonade are neatly arranged with cut lemons and mint leaves; gentle push-in; finish on a clear view of the lemonade.",
+      "guard": false,
+      "duration": 3.04
+    },
+    {
+      "id": "shot16",
+      "label": "小朋友喝",
+      "sub_en": "It tastes sour and sweet.",
+      "sub_cn": "柠檬水尝起来酸酸甜甜。",
+      "scene": "Close-up in the SAME lemon orchard, near the same outdoor wooden table when fruit is prepared. 饮品店。画面主体：小朋友端起柠檬水，吸了一大口，开心地笑起来。 Only the same child from reference is visible, on the RIGHT and facing LEFT; no other people or animals.",
+      "motion": "小朋友端起柠檬水，吸了一大口，开心地笑起来。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 3.0
+    },
+    {
+      "id": "shot17",
+      "label": "柠檬籽",
+      "sub_en": "These are lemon seeds.",
+      "sub_cn": "这些是柠檬籽。",
+      "scene": "Close-up in the SAME lemon orchard, near the same outdoor wooden table when fruit is prepared. 厨房木桌。画面主体：展示切开的柠檬里的籽，一粒一粒。 No people, hands, faces or animals visible.",
+      "motion": "展示切开的柠檬里的籽，一粒一粒。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot18",
+      "label": "温馨结尾",
+      "sub_en": "Is a lemon sweet or sour?",
+      "sub_cn": "柠檬是甜的还是酸的？",
+      "scene": "Wide golden-hour shot in the SAME lemon orchard, the same child at RIGHT facing LEFT, fruit plants at LEFT. No other people or animals.",
+      "motion": "镜头拉远，夕阳下的柠檬树，黄澄澄的柠檬挂满枝头。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 3.0
+    }
+  ]
+}

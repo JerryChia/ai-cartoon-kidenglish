@@ -1,0 +1,28 @@
+{
+  "title": "小猫咪的午后大冒险 / Momo's Afternoon Adventure",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "室内窗外恒在左；花园家在右；追逐段统一从右往左",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm golden afternoon sunlight, soft volumetric sunbeams, gentle rim light on the fur.",
+  "character": "Momo, a 4-month-old silver tabby kitten: round face, huge round emerald-green eyes with big white highlights, small pink nose, pink inner ears, long upright white whiskers, soft silver-grey fur with darker grey tabby stripes, white chest, four white paws like socks, long tail with a pale tip. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.4,
+      "label": "蜷在小窝熟睡 / 中远景缓推",
+      "sub_en": "Today, let's talk about the cat.",
+      "sub_cn": "今天我们来聊聊猫。",
+      "scene": "Cosy living room interior: a round woven basket bed, a wooden cat tree, a ceramic food bowl, warm wooden floorboards. A tall French window with an OPENED sash and a drifting sheer white curtain is on the LEFT side of the frame; the room interior is on the RIGHT side. Momo is curled into a tight sleeping ball inside the woven basket bed on the left-centre of the frame, eyes closed, tail wrapped around its body, breathing softly. Medium-wide eye-level composition, the kitten in the lower-left third.",
+      "motion": "The kitten sleeps curled up in the woven basket, breathing softly with only tiny gentle movement, warm sunbeams drifting, very slow smooth camera push-in."
+    },
+    {
+      "id": "shot14",
+      "duration": 2.6,
+      "label": "蝴蝶从右飞入、压低蓄势 / 低机位特写",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Sunny garden: bright green grass, tiny wildflowers, a low stone wall far in the distance on the LEFT, a big leafy tree on the LEFT. Low side close-up on the grass: Momo crouched very low, head up, eyes huge with dilated pupils, hindquarters wiggling ready to pounce. A blue-purple butterfly with motion blur enters the frame from the RIGHT. Blades of grass in the foreground, shallow depth of field.",
+      "motion": "The kitten raises its head as a blue-purple butterfly flutters in from the right, its pupils dilate, it crouches low and wiggles its hindquarters, ready to pounce."
+    }
+  ]
+}

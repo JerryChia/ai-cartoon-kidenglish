@@ -1,0 +1,16 @@
+{
+ "subject": "car parts",
+ "sampled": [
+  "shot01",
+  "shot04",
+  "shot07",
+  "shot09",
+  "shot12",
+  "shot15",
+  "shot18"
+ ],
+ "same_vehicle": true,
+ "score": 10,
+ "issues": [],
+ "ok": true
+}

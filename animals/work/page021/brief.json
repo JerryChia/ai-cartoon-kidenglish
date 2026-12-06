@@ -1,0 +1,202 @@
+{
+  "title": "熊猫宝宝 Bao 的竹林四季 / Bao the Little Panda",
+  "page": "page021",
+  "source_poster": "pages/page021/page021.png",
+  "script": "pages/page021/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片单轴线：竹林深处（高大竹丛 + 粗壮树干 + 远山雾气 + 积雪竹林）恒在画面 LEFT，开阔草地（圆石 + 干草落叶堆 + 冬季向阳干草窝）恒在画面 RIGHT。S01–S18 主角与视线统一朝左（朝竹林深处）；S19 是全片唯一一次反向，用『雪地原地转身』明确交代（头从左摆到右），之后朝右走向向阳干草窝；S20–S21 承接 S19 的朝右方向，不再反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm golden afternoon sunlight, soft volumetric sunbeams, gentle rim light on the thick fluffy fur.",
+  "character": "Bao, a chubby baby giant panda: a round plump body with soft cream-white fur, a broad black band across his shoulders and black hind legs, a big round head with two round black ears on top, two large black eye patches around big round dark eyes with bright white highlights, a small black button nose and a wide friendly mouth, thick fluffy fur, a short stubby black tail, and four sturdy black paws. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.0,
+      "label": "雾竹林全景 + 主角坐在竹筐旁 / 大远景平视缓推",
+      "sub_en": "They are China's national treasures.",
+      "sub_cn": "他们那是中国的国宝。",
+      "scene": "Wide landscape shot of a misty Chinese mountain bamboo forest in warm golden light: tall dense bamboo stalks with pale green leaves and a soft haze of drifting mist rise on the LEFT side of the frame, while the open grassy clearing with a smooth grey boulder and a low heap of dry bamboo leaves lies on the RIGHT side of the frame. Bao the baby panda sits small in the lower-centre of the frame beside a woven bamboo basket holding two fresh bamboo shoots, his round body FACING LEFT toward the deep bamboo grove, head up and ears perked, warm sunbeams falling through the leaves onto his fur.",
+      "motion": "Bao sits still beside the basket, then lifts his head and sniffs the warm air with one round ear flicking. Mist drifts slowly between the bamboo stalks. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot02",
+      "duration": 2.8,
+      "label": "坐着啃竹叶 / 中景",
+      "sub_en": "Pandas love to eat bamboo shoots and leaves,",
+      "sub_cn": "熊猫喜欢吃竹笋和叶子，",
+      "scene": "Medium shot in the misty bamboo forest in warm golden light: tall bamboo stalks and a thick tree trunk on the LEFT side of the frame, the open grass clearing with a grey boulder and fallen bamboo leaves on the RIGHT side of the frame. Bao the baby panda sits on the grass holding a leafy bamboo branch in both front paws, his chubby body FACING LEFT, his round head tipped down as he bites the green leaves, black eye patches and white muzzle catching the warm light.",
+      "motion": "Bao bites off a bamboo leaf and chews twice, then tears a second leaf from the branch with his teeth. His little black ears twitch once. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot03",
+      "duration": 2.6,
+      "label": "叼着一颗红果子 / 近景",
+      "sub_en": "and also fruit.",
+      "sub_cn": "也喜欢吃水果。",
+      "scene": "Close-up in the misty bamboo forest in warm golden light: Bao the baby panda's head fills the centre of the frame with one round red fruit held between his lips, juice shining on his white muzzle, his black eye patches and small black nose in view, his body angled toward the LEFT. Blurred bamboo stalks and mist on the LEFT side of the frame, sunlit grass bokeh and a woven bamboo basket on the RIGHT side.",
+      "motion": "Bao picks the round fruit up from his paw, holds it between his lips, then chews with his eyes half closing. Gentle camera follow on his head."
+    },
+    {
+      "id": "shot04",
+      "duration": 2.4,
+      "label": "抱住大竹笋 / 中景（无字幕动作镜）",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot in the misty bamboo forest in warm golden light: Bao the baby panda reaches both front paws around a thick green bamboo shoot on the grass, the tall bamboo stalks and the big tree trunk on the LEFT side of the frame, the open clearing with the grey boulder and the woven bamboo basket on the RIGHT side of the frame, his chubby body FACING LEFT and his round head tipped toward the shoot.",
+      "motion": "Bao wraps both front paws around the thick bamboo shoot, hugs it against his chest, then rocks back onto his haunches with the shoot held tight. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot05",
+      "duration": 3.0,
+      "label": "雾中山林远景 / 大远景缓拉",
+      "sub_en": "They live in misty mountain forests of China.",
+      "sub_cn": "它们生活在中国雾蒙蒙的山林中。",
+      "scene": "Wide landscape shot of misty Chinese mountain forests in warm golden light: layered mountain ridges wrapped in soft white mist and tall bamboo groves rise on the LEFT side of the frame, while the grassy slope with the grey boulder and a low line of bushes falls away on the RIGHT side of the frame. Bao the baby panda stands tiny on the grass in the lower-right third of the frame, his round body FACING LEFT toward the misty peaks, head raised and ears perked.",
+      "motion": "Bao stands still on the slope, raises his head toward the misty peaks, then turns his head slightly and blinks. Mist rolls slowly between the ridges. Very slow smooth camera pull-back."
+    },
+    {
+      "id": "shot06",
+      "duration": 2.8,
+      "label": "坐直回头看镜头 / 中景",
+      "sub_en": "Today, let's talk about the panda.",
+      "sub_cn": "今天，让我们聊一聊熊猫。",
+      "scene": "Medium shot in the misty bamboo forest in warm golden light: tall bamboo stalks with drifting mist on the LEFT side of the frame, the open grass clearing with the grey boulder on the RIGHT side of the frame. Bao the baby panda sits upright on the grass in the centre of the frame, his chubby body angled toward the LEFT but his round face turned back toward the camera, two round black ears perked and black eye patches bright in the warm light.",
+      "motion": "Bao sits upright and turns his head back toward the camera, blinks once, then gives a small friendly nod. A bamboo leaf drifts down past his shoulder. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.6,
+      "label": "正脸自我介绍 / 中近景",
+      "sub_en": "This is a panda.",
+      "sub_cn": "这是一只熊猫。",
+      "scene": "Medium close-up in the misty bamboo forest in warm golden light: Bao the baby panda's round head and chest fill the centre of the frame as he faces the camera, his two round black ears standing up, black eye patches around big round dark eyes with white highlights, white muzzle and small black nose in view, his body angled slightly toward the LEFT. Blurred bamboo and mist on the LEFT side of the frame, sunlit grass bokeh on the RIGHT side.",
+      "motion": "Bao faces the camera and holds still, then blinks slowly once and tips his round head to one side. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot08",
+      "duration": 2.6,
+      "label": "圆圆的头 / 头部近景",
+      "sub_en": "The panda has a round head,",
+      "sub_cn": "熊猫有一个圆圆的头，",
+      "scene": "Close-up in the misty bamboo forest in warm golden light: Bao the baby panda's head fills the frame with the big round shape of his head the clearest thing in shot, soft cream-white fur and black eye patches around two big round dark eyes, his body turned toward the camera. Blurred bamboo stalks and mist on the LEFT side of the frame, warm sunlit grass bokeh on the RIGHT side.",
+      "motion": "Bao's round head tilts one way then the other, one round ear flicking as he shows off his round face, then he holds still. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot09",
+      "duration": 2.6,
+      "label": "两只圆耳朵 / 头部近景",
+      "sub_en": "two round ears,",
+      "sub_cn": "两只圆圆的耳朵，",
+      "scene": "Close-up in the misty bamboo forest in warm golden light: Bao the baby panda's head fills the frame with his two round black ears standing up at the top of his head the most prominent part of the shot, white fur between them, his black eye patches and small black nose just below, his body turned toward the camera. Blurred bamboo and mist on the LEFT side of the frame, sunlit grass bokeh on the RIGHT side.",
+      "motion": "The two round black ears prick up, the left ear swivels and flicks twice, then both settle back down. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot10",
+      "duration": 2.8,
+      "label": "胖乎乎的身体 / 中景",
+      "sub_en": "and a chubby body.",
+      "sub_cn": "和一个胖乎乎的身体。",
+      "scene": "Medium shot in the misty bamboo forest in warm golden light: Bao the baby panda sits on the grass in the centre of the frame showing his chubby round body, the black band across his shoulders and black hind legs against his soft cream-white belly, his body FACING LEFT. Tall bamboo stalks and mist on the LEFT side of the frame, the open clearing with the grey boulder and the woven basket on the RIGHT side.",
+      "motion": "Bao sits up and puffs out his round belly, pats it once with a front paw, then settles back down with a small bounce. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot11",
+      "duration": 3.0,
+      "label": "站直像一头小熊 / 低机位仰拍中景",
+      "sub_en": "Pandas are a type of bear.",
+      "sub_cn": "熊猫是熊的一种。",
+      "scene": "Low-angle shot in the misty bamboo forest in warm golden light: Bao the baby panda stands up on his hind legs on the grass, seen from below so his chubby body and round head look tall and sturdy against the bright sky, his black shoulders and white chest catching the light, his body FACING LEFT. Tall bamboo and the big tree trunk on the LEFT side of the frame, the sunlit clearing and grey boulder on the RIGHT side.",
+      "motion": "Bao pushes himself up onto his hind legs and stretches to full height, holds the proud stance, then blinks once. Dust motes drift in the sunbeam. Very slow low-angle camera push-in."
+    },
+    {
+      "id": "shot12",
+      "duration": 2.6,
+      "label": "又厚又软的毛 / 近景",
+      "sub_en": "Panda's fur is thick and soft.",
+      "sub_cn": "大熊猫的皮毛又厚又软。",
+      "scene": "Close-up in the misty bamboo forest in warm golden light: Bao the baby panda's thick fluffy fur fills the frame, the soft cream-white fur on his chest with the black fur of his shoulder beside it, single hairs catching a warm rim light, one black paw brushing slowly across the fur, his body angled toward the LEFT. Blurred bamboo and mist on the LEFT side of the frame, sunlit grass bokeh on the RIGHT side.",
+      "motion": "Bao drags one black paw slowly through the thick fur on his chest so the hairs spring back, then he holds still as the rim light ripples over the fur. Gentle camera follow."
+    },
+    {
+      "id": "shot13",
+      "duration": 2.6,
+      "label": "从竹丛后探出头 / 大远景",
+      "sub_en": "Look, there is a cute baby panda,",
+      "sub_cn": "看，那里有一只可爱的熊猫宝宝，",
+      "scene": "Wide shot in the misty bamboo forest in warm golden light: tall bamboo stalks and drifting mist on the LEFT side of the frame, the open grassy clearing with the grey boulder and the woven bamboo basket on the RIGHT side of the frame. Bao the baby panda peeks out from behind a bamboo stalk in the centre of the frame, only his round head, black ears and one front paw visible, his tiny body FACING LEFT with his round face turned toward the camera.",
+      "motion": "Bao peeks out from behind the bamboo stalk, leans his round head out a little further, then waves one black paw. A bamboo leaf drifts down. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot14",
+      "duration": 2.4,
+      "label": "举起小爪子（幼崽）/ 中近景",
+      "sub_en": "we call it cub.",
+      "sub_cn": "我们称之为幼崽。",
+      "scene": "Medium close-up in the misty bamboo forest in warm golden light: Bao the baby panda sits up on the grass in the centre of the frame with his round head raised and his two round black ears perked, big round dark eyes looking up toward the camera, one front paw lifted, his chubby body angled toward the LEFT. Blurred bamboo and mist on the LEFT side of the frame, sunlit grass and the woven basket on the RIGHT side.",
+      "motion": "Bao lifts one black paw and holds it up, then blinks and gives a small proud nod of his round head. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot15",
+      "duration": 2.8,
+      "label": "黑白毛色对比 / 近景",
+      "sub_en": "The panda is black and white.",
+      "sub_cn": "大熊猫是黑白色的。",
+      "scene": "Close-up in the misty bamboo forest in warm golden light: Bao the baby panda's face and shoulders fill the frame, the clear contrast of his glossy black ears, black eye patches and black shoulder band against his soft cream-white fur, two big round dark eyes with bright white highlights, his body angled toward the LEFT. Blurred bamboo and mist on the LEFT side of the frame, sunlit grass bokeh on the RIGHT side.",
+      "motion": "Bao turns his head slowly so the light sweeps from the white fur onto the black fur, blinks once, then holds still. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot16",
+      "duration": 2.6,
+      "label": "在草地上打滚 / 中景（无字幕动作镜）",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot on the grassy clearing in warm golden light: tall bamboo stalks and the big tree trunk on the LEFT side of the frame, the open grass with the grey boulder and scattered dry bamboo leaves on the RIGHT side of the frame. Bao the baby panda rolls on his back in the grass in the centre of the frame, four black paws up in the air, his round body mid-roll and his head tipped back, dry leaves flying around him.",
+      "motion": "Bao flops onto his back and rolls once across the grass with his paws in the air, then comes to rest on his side in a puff of dust and leaves. Gentle camera follow."
+    },
+    {
+      "id": "shot17",
+      "duration": 3.0,
+      "label": "抱住树干往上爬 / 中景跟随上摇",
+      "sub_en": "They are great climbers.",
+      "sub_cn": "它们是很棒的攀爬者。",
+      "scene": "Medium shot in the misty bamboo forest in warm golden light: a thick tree trunk with rough bark and tall bamboo stalks on the LEFT side of the frame, the open grass clearing with the grey boulder far below on the RIGHT side of the frame. Bao the baby panda clings to the tree trunk in the centre of the frame, both front paws gripping the bark and both hind paws braced, his round body FACING LEFT and pressed against the trunk, round head lifted.",
+      "motion": "Bao grips the trunk, pulls himself up one paw at a time, then pauses to look down over his shoulder. Leaves drift past him. Very slow smooth camera tilt up."
+    },
+    {
+      "id": "shot18",
+      "duration": 2.4,
+      "label": "坐在枝头啃竹叶 / 中景（无字幕动作镜）",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot high in the bamboo forest in warm golden light: a thick horizontal branch and tall bamboo stalks on the LEFT side of the frame, the open clearing far below with the grey boulder on the RIGHT side of the frame. Bao the baby panda sits astride the branch in the centre of the frame with a leafy bamboo branch in his front paws, his chubby body FACING LEFT, round head tipped down as he chews.",
+      "motion": "Bao settles astride the branch, takes a leafy bamboo branch in his paws and chews two bites, then licks his lips. Very slow smooth camera pull-back."
+    },
+    {
+      "id": "shot19",
+      "duration": 3.0,
+      "label": "雪地原地转身（唯一反向）/ 中景",
+      "sub_en": "They just find a warm place in winter.",
+      "sub_cn": "它们在冬天只是找到一个温暖的地方。",
+      "scene": "Medium shot in a snowy bamboo forest in warm golden winter light: snow-dusted bamboo stalks and soft mist on the LEFT side of the frame, the sheltering grey boulder with a sun-warmed nest of dry grass on the RIGHT side of the frame. Bao the baby panda pivots in place on the snow in the centre of the frame, his chubby body swinging from FACING LEFT round to FACE RIGHT toward the dry grass nest, snow puffing up around his paws and flakes settling on his black ears.",
+      "motion": "Bao pivots in place on the snow, his body swinging from facing LEFT to facing RIGHT, snow puffing up around his paws, then he takes two slow steps toward the dry grass nest. Gentle camera follow."
+    },
+    {
+      "id": "shot20",
+      "duration": 3.0,
+      "label": "冬天不冬眠（睁眼抬头）/ 近景",
+      "sub_en": "Pandas don't hibernate in winter.",
+      "sub_cn": "熊猫在冬天不冬眠。",
+      "scene": "Close-up in the snowy bamboo forest in warm golden winter light: snow-dusted bamboo stalks and mist on the LEFT side of the frame, the sun-warmed grey boulder and dry grass nest on the RIGHT side of the frame. Bao the baby panda lies in the nest in the centre of the frame, his body FACING RIGHT toward the warm rock, round head raised, big round dark eyes wide open and bright, a small puff of warm breath in the cold air, snowflakes on his black ears.",
+      "motion": "Bao lifts his round head out of the nest, opens his eyes wide and blinks, then sniffs the cold air with a small puff of breath. Snowflakes drift down. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot21",
+      "duration": 2.4,
+      "label": "蜷在暖窝里收尾 / 中近景缓拉（无字幕）",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close-up in the snowy bamboo forest in warm golden winter light: snow-dusted bamboo stalks and mist on the LEFT side of the frame, the sun-warmed grey boulder and the dry grass nest on the RIGHT side of the frame. Bao the baby panda lies curled in the nest in the centre of the frame, his round body FACING RIGHT, round head resting on his front paws, eyes slowly half closing, warm rim light on his fur and snow falling softly.",
+      "motion": "Bao tucks his round head down onto his front paws, lets his eyes half close and breathes slowly, snowflakes settling on his black ears. Very slow smooth camera pull-back."
+    }
+  ]
+}

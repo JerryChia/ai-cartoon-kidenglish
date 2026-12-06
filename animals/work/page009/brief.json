@@ -1,0 +1,203 @@
+{
+  "title": "小黄鸭 Dilly 的池塘一天 / Dilly's Day at the Pond",
+  "page": "page009",
+  "source_poster": "pages/page009/page009.png",
+  "script": "pages/page009/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片单轴线：水面深处 / 湖面 / 河的上游 / 农场空地（食盆 + 远处谷仓）恒在画面 LEFT；岸边 / 芦苇丛 / 草窝 / 木栅栏 + 干草堆恒在画面 RIGHT。身体朝向与游动方向全片锁定朝左（朝水的深处与开阔水面），啄食时食物也恒在左侧水面或左侧地面。S02 / S03 / S20 机位绕到正面，Dilly 面对镜头但身体仍偏左，不算反向。S18 是全片唯一一次反向，用『原地转身』明确交代，之后朝右游来；S19–S21 承接 S18 的朝右方向，不再反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm golden afternoon sunlight, soft volumetric sunbeams and sparkling water reflections, gentle rim light on the down.",
+  "character": "Dilly, a cute little yellow duckling: soft fluffy bright-yellow down, a flat rounded orange beak, big round dark eyes, tiny wings held close to the body, a small upturned tail, and two orange webbed feet. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.2,
+      "label": "池塘大远景 + 游动尾迹 / 大远景平视缓慢推近",
+      "sub_en": "Today, let's talk about the duck.",
+      "sub_cn": "今天，让我们聊一聊鸭子。",
+      "scene": "Wide landscape shot of a sunlit pond in warm golden light: the open water with lily pads, a distant reed bed and the far bank stretch away on the LEFT side of the frame, while the near shore with green grass, reeds and a dry hay nest lies on the RIGHT side of the frame. Dilly the little duckling floats small in the centre of the frame on the open water, his body FACING LEFT, a V-shaped wake trailing behind him toward the RIGHT.",
+      "motion": "Dilly floats on the open water, then paddles forward toward the LEFT and pulls a widening V-shaped wake behind him. The water surface ripples gently. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot02",
+      "duration": 2.8,
+      "label": "游到近处回头看镜头 / 中景平视正面偏左",
+      "sub_en": "This is a duck.",
+      "sub_cn": "这是一只鸭子。",
+      "scene": "Medium shot on the sunlit pond in warm golden light: the open water and distant reeds lie on the LEFT side of the frame, the near shore with green grass and a dry hay nest on the RIGHT side. Dilly the little duckling floats in the centre of the frame with his body angled toward the LEFT and his head turned toward the camera, blinking once, bright-yellow down and orange beak glistening, small water rings around him.",
+      "motion": "Dilly paddles twice toward the LEFT, then stops paddling and turns his head toward the camera, blinking once. Water rings spread around him. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot03",
+      "duration": 2.6,
+      "label": "嘎嘎叫 / 近景正脸",
+      "sub_en": "The duck says quack quack.",
+      "sub_cn": "鸭子说嘎嘎。",
+      "scene": "Close-up on the sunlit pond in warm golden light: Dilly the little duckling's head fills the centre of the frame with his body angled toward the LEFT, his flat rounded orange beak opening, big round dark eyes with bright highlights, soft fluffy bright-yellow down. Blurred open water on the LEFT side of the frame, blurred reeds and grass on the RIGHT side.",
+      "motion": "Dilly opens his beak and quacks twice with a small nod of his head, then closes his beak and blinks. Gentle camera follow on the head."
+    },
+    {
+      "id": "shot04",
+      "duration": 2.2,
+      "label": "抖动绒毛甩水 / 中近景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close-up on the sunlit pond in warm golden light: Dilly the little duckling floats in the centre of the frame with his body FACING LEFT, his fluffy bright-yellow down fluffed up, water droplets flying off his feathers, his small upturned tail lifted. The open water with lily pads on the LEFT side of the frame, the grassy bank with reeds on the RIGHT side.",
+      "motion": "Dilly shakes his whole body so the water droplets fly off his down, then settles still with his tail lifted a little. Water rings spread outward. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot05",
+      "duration": 2.6,
+      "label": "扁嘴 / 微距特写",
+      "sub_en": "The duck has a yellow bill,",
+      "sub_cn": "鸭子有一个黄色的嘴，",
+      "scene": "Close-up on the sunlit pond in warm golden light: Dilly the little duckling's round head fills the frame with his flat rounded orange-yellow bill in the centre, the bill slightly open at the tip, two big round dark eyes with bright highlights, fine fluffy bright-yellow down around the base of the bill. Blurred sparkling water on the LEFT side of the frame, blurred green reeds on the RIGHT side.",
+      "motion": "Dilly's bill opens slightly, the tip trembles twice, then it closes into a soft smiling line. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot06",
+      "duration": 2.6,
+      "label": "长脖子 / 中近景侧面",
+      "sub_en": "a long neck,",
+      "sub_cn": "一个长脖子，",
+      "scene": "Medium close-up in profile on the sunlit pond in warm golden light: Dilly the little duckling stretches his neck up and forward toward the LEFT, the soft bright-yellow down of his neck catching the warm light, his body FACING LEFT on the water. The open water and distant reeds on the LEFT side of the frame, the grassy bank on the RIGHT side.",
+      "motion": "Dilly stretches his neck up and forward toward the LEFT, holds the tallest pose for a moment, then relaxes a little while still looking toward the LEFT. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.6,
+      "label": "两个翅膀 / 中近景侧面",
+      "sub_en": "two wings,",
+      "sub_cn": "两个翅膀，",
+      "scene": "Medium close-up in profile on the sunlit pond in warm golden light: Dilly the little duckling flaps his two tiny wings out from his body, small splashes of water rising around him, his body FACING LEFT on the water. The open water with lily pads on the LEFT side of the frame, the reeds and grassy bank on the RIGHT side.",
+      "motion": "Dilly lifts both tiny wings away from his body, flaps them twice so small water splashes rise, then folds them back against his sides. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot08",
+      "duration": 2.6,
+      "label": "防水羽毛 / 背部近景俯侧",
+      "sub_en": "waterproof feathers,",
+      "sub_cn": "防水的羽毛，",
+      "scene": "Close-up from a high side angle on the sunlit pond in warm golden light: Dilly the little duckling's back fills the centre of the frame, round water droplets rolling off his glossy bright-yellow down, the feathers fluffing up dry and light, his body FACING LEFT. The open water on the LEFT side of the frame, the grassy bank with reeds on the RIGHT side.",
+      "motion": "Dilly's back feathers shiver once so the round water droplets roll off and fall back into the pond, then the down fluffs up dry and light. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot09",
+      "duration": 2.6,
+      "label": "小尾巴 / 特写侧后方",
+      "sub_en": "a tail",
+      "sub_cn": "一个尾巴",
+      "scene": "Close-up from a three-quarter rear angle on the sunlit pond in warm golden light: Dilly the little duckling's small upturned tail sits in the centre of the frame, flicking from side to side, the fluffy bright-yellow down and the water surface around him, his body FACING LEFT. The open water on the LEFT side of the frame, the reeds and bank on the RIGHT side.",
+      "motion": "The small tail sways twice from side to side, lifts a little higher, then settles in a perky upturned curve. Water rings spread around him. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot10",
+      "duration": 2.6,
+      "label": "脚蹼（水下）/ 水下微距",
+      "sub_en": "and two webbed feet.",
+      "sub_cn": "和两只脚蹼。",
+      "scene": "Underwater close-up in warm golden light: Dilly the little duckling's two orange webbed feet fill the centre of the frame below the surface, the webs spread wide as they push back through the water, tiny bubbles and drifting pond plants around them, the rest of the duckling's body out of frame above. The dimmer open water on the LEFT side of the frame, the sunlit shallows on the RIGHT side.",
+      "motion": "The two webbed feet spread wide and push back through the water, then fold and glide forward again. Tiny bubbles drift up and the pond plants sway. Very slow smooth underwater camera follow."
+    },
+    {
+      "id": "shot11",
+      "duration": 2.8,
+      "label": "平稳划水 / 中景侧面同速跟拍",
+      "sub_en": "The ducks are good at swimming.",
+      "sub_cn": "它们擅长游泳。",
+      "scene": "Medium shot in profile on the sunlit pond in warm golden light: Dilly the little duckling glides steadily across the water in the centre of the frame, his body FACING LEFT with his head level and still, a long V-shaped wake trailing behind him toward the RIGHT. The open water and the distant reed bed on the LEFT side of the frame, the grassy bank with a hay nest on the RIGHT side.",
+      "motion": "Dilly paddles steadily toward the LEFT with his head level and still, a long V-shaped wake stretching behind him. The water ripples in time with his paddling. Smooth camera tracking alongside at the same speed."
+    },
+    {
+      "id": "shot12",
+      "duration": 2.6,
+      "label": "穿过荷叶 / 中景跟拍",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium tracking shot on the sunlit pond in warm golden light: Dilly the little duckling slips between two big round lily pads in the centre of the frame, small splashes rising onto the leaves, his body FACING LEFT. The open water and more lily pads on the LEFT side of the frame, the grassy bank with reeds on the RIGHT side.",
+      "motion": "Dilly glides toward the LEFT between the two lily pads so small splashes rise onto the leaves, and the lily pads bob upright again behind him. Smooth camera tracking at the same speed."
+    },
+    {
+      "id": "shot13",
+      "duration": 3.2,
+      "label": "游向更宽的湖面 / 大远景向左横移",
+      "sub_en": "They love to swim in lakes, ponds and rivers.",
+      "sub_cn": "它们喜欢在湖泊、池塘和河流里游泳。",
+      "scene": "Medium shot at the shallow water's edge in warm golden light: Dilly the little duckling stands in the shallow water in the centre of the frame with his body angled toward the LEFT and his head turned toward the camera, water rings spreading around his orange webbed feet, the lake with lily pads and reeds stretching away on the LEFT side of the frame, the sunlit sandy bank with green grass on the RIGHT side.",
+      "motion": "Dilly stands still in the shallow water, turns his head slowly from the camera toward the LEFT while ripples spread around his webbed feet, then holds the pose. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot14",
+      "duration": 2.8,
+      "label": "啄谷物与菜叶 / 低机位水面近景",
+      "sub_en": "The ducks like to eat grains, vegetables,",
+      "sub_cn": "鸭子喜欢吃谷物、蔬菜，",
+      "scene": "Low water-level close-up on the sunlit pond in warm golden light: Dilly the little duckling's head dips down in the centre of the frame with his bill touching the water surface, small grains and green vegetable leaves floating on the water on the LEFT side of the frame, his body FACING LEFT. The open water on the LEFT side of the frame, the grassy bank with reeds on the RIGHT side.",
+      "motion": "Dilly dips his head down, pecks twice at the floating grains and leaves with his bill in the water, then lifts his head with one grain held at the tip of his bill. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot15",
+      "duration": 2.6,
+      "label": "叼起小虾与虫子 / 水面微距",
+      "sub_en": "worms, shrimps and insects.",
+      "sub_cn": "虫子、虾和昆虫。",
+      "scene": "Water-level close-up on the sunlit pond in warm golden light: Dilly the little duckling's head is lowered near the water surface with his orange bill dipping into the shallow water, small bits of food floating on the surface beside his bill, his fluffy bright-yellow body above the water behind him. Blurred reeds and open water on the LEFT side of the frame, the sunlit bank on the RIGHT side.",
+      "motion": "Dilly dips his bill into the shallow water and pecks twice at the food floating on the surface, then lifts his head a little. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot16",
+      "duration": 2.8,
+      "label": "蹼足发力加速 / 侧面近景水线机位同速跟拍",
+      "sub_en": "Their webbed feet help them swim fast.",
+      "sub_cn": "它们的蹼足帮助它们游得很快。",
+      "scene": "Water-level close-up in profile on the sunlit pond in warm golden light: Dilly the little duckling pushes his body forward through the water in the centre of the frame, his chest cutting a small bow wave and his two orange webbed feet kicking under the surface behind him, his body FACING LEFT. The open water on the LEFT side of the frame, the grassy bank and reeds on the RIGHT side.",
+      "motion": "Dilly's two webbed feet kick hard twice with the webs spread wide, so he surges forward and a small splash rises at his chest, then he settles into a fast glide. Smooth camera tracking alongside at the same speed."
+    },
+    {
+      "id": "shot17",
+      "duration": 2.2,
+      "label": "脚蹼大划一次（水下）/ 水下同速跟拍",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Underwater tracking shot in warm golden light: Dilly the little duckling's two orange webbed feet fill the centre of the frame below the surface, the webs spreading wide on one big push back through the water, tiny bubbles trailing behind them, the rest of the duckling's body out of frame above. The dimmer open water on the LEFT side of the frame, the sunlit shallows on the RIGHT side.",
+      "motion": "The two webbed feet spread wide and push back once with the full webs open, then fold and glide forward again. Tiny bubbles trail behind them. Smooth underwater camera tracking at the same speed."
+    },
+    {
+      "id": "shot18",
+      "duration": 3.4,
+      "label": "转身朝右游来（唯一反向）/ 中景正面偏右",
+      "sub_en": "Look, there is a baby duck swimming in the river.",
+      "sub_cn": "瞧，有一只小鸭子在河里游泳。",
+      "scene": "Medium shot on the sunlit pond in warm golden light: Dilly the little duckling turns around on the water so his body swings round to FACE RIGHT, swimming toward the near shore with his long wake dragging to the LEFT behind him, then he stops and floats facing the camera. The open water and the river mouth on the LEFT side of the frame, the grassy bank with a wooden fence and a hay nest on the RIGHT side.",
+      "motion": "Dilly pivots in place on the water, his body swinging from facing LEFT round to facing RIGHT, then he swims two strokes toward the shore and stops floating while facing the camera. Water rings spread around him. Gentle camera follow."
+    },
+    {
+      "id": "shot19",
+      "duration": 2.8,
+      "label": "啄食盆里的谷物 / 中景平视",
+      "sub_en": "We often keep ducks on a farm.",
+      "sub_cn": "我们一般会在农场饲养鸭子。",
+      "scene": "Medium shot on the dry bank of the pond in warm golden light: Dilly the little duckling stands on the dry grass in the centre of the frame beside a shallow clay food dish, his head lowered and his bill dipping into the dish, grains and green leaves scattered around it, his body FACING LEFT. The open farm yard with a distant red-roofed barn and a hay stack on the LEFT side of the frame, a wooden fence and a dry hay nest on the RIGHT side.",
+      "motion": "Dilly pecks twice at the grains and leaves in the clay dish, lifts his head to swallow, then dips his bill back into the dish. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot20",
+      "duration": 2.6,
+      "label": "回头眨眼 / 中景平视正面偏左",
+      "sub_en": "A baby duck is called a duckling.",
+      "sub_cn": "小鸭子叫做 duckling。",
+      "scene": "Medium shot at the shallow water's edge in warm golden light: Dilly the little duckling stands in the shallow water in the centre of the frame with his body angled toward the LEFT and his head facing the camera, water sparkling around his orange webbed feet. The open water and lily pads on the LEFT side of the frame, the sunlit grassy bank with reeds on the RIGHT side.",
+      "motion": "Dilly stands in the shallow water, tilts his head toward the camera and blinks once while the water sparkles around his feet. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot21",
+      "duration": 2.8,
+      "label": "在草窝边安静下来 / 中景缓慢推近",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot at the water's edge in warm golden light: Dilly the little duckling floats beside a dry hay nest on the bank in the centre of the frame, his body low in the water with his bill tucked into his chest and his eyes half closed, the last water rings fading around him. The open water and reeds on the LEFT side of the frame, the grassy bank with the hay nest and a wooden fence on the RIGHT side.",
+      "motion": "The last ripples fade outward, Dilly sinks lower in the water and tucks his bill into his chest, his eyes half closing as he settles quietly. Very slow smooth camera push-in."
+    }
+  ],
+  "_note": "本文件的 scene/motion 于 2026-10-15 13:21 被误覆盖后，依 pages/page009/script_v2.md 的分镜表逐镜重建（时长、字幕、无字幕镜、屏幕方向均与剧本逐条对齐）。其中 shot05 / shot13 / shot15 / shot20 四镜的 scene/motion 按**实际已出图并已通过 C6 人工复核的画面**改写（原意图与模型实际出图有差距，如 shot05 的「嘴部极特写」实际出图为头部近景）；分镜图未重出，qa.json 已用 `--force` 复验。"
+}

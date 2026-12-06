@@ -1,0 +1,193 @@
+{
+  "title": "老鹰 Aero / Aero the Eagle",
+  "page": "page044",
+  "source_poster": "pages/page044/page044.png",
+  "script": "pages/page044/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片轴线：远处的雪线山脊与太阳方向恒在画面 LEFT，Aero 栖息的崖壁巢台岩石恒在画面 RIGHT。S01–S16 全片朝左（出场 → 体格 → 强壮的翅膀 → 高空飞翔 → 眼睛 → 看得远 → 羽毛 → 深褐色羽 → 喙 → 爪 → 捕捉食物 → 猎手 → 疾飞 → 俯冲锁定 → 勇敢自信 → 盘旋爬升）；S17 是全片唯一一次反向，用『落回崖壁巢台后原地转身』明确交代，之后朝右；S18–S20 承接 S17 的朝右方向（收翅站定 → 目光收束 → 大远景拉远），不再反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Bright golden sunlight and crisp blue sky, soft volumetric sunbeams through thin high clouds, gentle rim light along the feathers, cool thin-air shadows under the wings.",
+  "character": "Aero, a bald eagle: deep chocolate-brown feathers across the body, back and wings, a pure white head and neck, a short white wedge tail, two huge round golden-yellow eyes with black pupils and bright catch-lights, a large hooked golden-yellow beak, two broad wings with a wide wingspan and long dark brown flight feathers, two thick bright yellow legs ending in strong yellow toes with long curved sharp black talons. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.2,
+      "label": "高山出场 / 大远景平视缓慢推近",
+      "sub_en": "Today, let's talk about the eagle.",
+      "sub_cn": "今天，让我们聊一聊老鹰。",
+      "scene": "WIDE LANDSCAPE SHOT of a high mountain range in the morning: the distant snow-capped ridge line and the bright sun sit on the LEFT side of the frame, a rocky cliff ledge with a big stick nest sits on the RIGHT side of the frame, and blue sky with thin white clouds fills the middle. Aero the eagle stands small in the centre of the frame on the cliff ledge in profile with his body FACING LEFT, his deep chocolate-brown body and pure white head and tail catching the sunlight. He is the only animal in the frame. Bright golden sunlight from the LEFT, cool thin-air haze over the far peaks.",
+      "motion": "A few thin clouds drift across the peaks, Aero stands still with only his white head turning once in the wind, then the whole mountain range settles. Very slow camera push-in. No other animal enters the frame at any moment."
+    },
+    {
+      "id": "shot02",
+      "duration": 3.0,
+      "label": "大而有力的体格 / 中景平视",
+      "sub_en": "An eagle is a very large and powerful bird.",
+      "sub_cn": "老鹰是一种非常大且有力的鸟。",
+      "scene": "MEDIUM SHOT of Aero standing on the rocky cliff ledge in the centre of the frame with his body FACING LEFT and his chest pushed out: his deep chocolate-brown body is big and solid, the pure white head held level, both huge round golden-yellow eyes calm, the large hooked golden-yellow beak closed, and both broad wings folded neatly against his sides showing how wide his back is. He is the only animal in the frame. The distant snow ridge and the sun are on the LEFT side of the frame, the dark rock of the nest ledge on the RIGHT. Bright golden sunlight from the LEFT, soft rim light along his back.",
+      "motion": "Aero draws himself up tall, spreads his chest once so the big body looks even larger, then stands rock still. Very slow camera push-in. Only Aero moves."
+    },
+    {
+      "id": "shot03",
+      "duration": 3.0,
+      "label": "强壮的翅膀 / 翅膀微距",
+      "sub_en": "It has strong wings",
+      "sub_cn": "它有强壮的翅膀，",
+      "scene": "MACRO CLOSE-UP of a wide outstretched wing filling the frame: long deep chocolate-brown flight feathers fanned out with the paler shoulder coverts above them, every feather thick and firm with a glossy highlight along its shaft, and the wing tip reaching towards the LEFT of the frame. Only the wing is in the frame - no eyes, no beak, no head, no body, no talons. Bright golden sunlight from the LEFT, very shallow depth of field.",
+      "motion": "Aero sweeps the wing forward once, the long flight feathers fanning open and cupping the air, then the wing locks wide and steady. Only the wing moves."
+    },
+    {
+      "id": "shot04",
+      "duration": 3.2,
+      "label": "高空飞翔 / 大远景缓慢上摇",
+      "sub_en": "that allow it to fly high in the sky.",
+      "sub_cn": "这使它能够在高空飞翔。",
+      "scene": "WIDE LANDSCAPE SHOT of the open sky above the mountain range: the distant snow ridge line and the sun are low on the LEFT side of the frame, the rocky cliff face is on the RIGHT side of the frame, and Aero soars in the centre of the frame high up with both broad wings spread level and his body FACING LEFT, his pure white head and tail bright against the deep chocolate-brown wings. He is the only animal in the frame. Bright golden sunlight from the LEFT, soft volumetric sunbeams through thin high clouds, blue sky everywhere.",
+      "motion": "Aero holds both wings spread and rises slowly on the warm air towards the LEFT without a single wingbeat, then he levels out and hangs high in the sky. Very slow camera drift upwards. No other animal enters the frame."
+    },
+    {
+      "id": "shot05",
+      "duration": 2.6,
+      "label": "敏锐的眼睛 / 眼睛极微距",
+      "sub_en": "Eagles have sharp eyes",
+      "sub_cn": "老鹰有敏锐的眼睛，",
+      "scene": "EXTREME MACRO CLOSE-UP of Aero's huge round eye filling the centre of the frame, FACING LEFT: a wide golden-yellow iris around a big black pupil, a thin dark eyelid edge above it, a ring of tiny pale feathers around the eye, and one small bright white catch-light. Only the eye and the feathers right around it are inside the frame; no beak, no head, no body, no wings, no talons, no tail. The blurred white of his head feathers is on the LEFT of the frame, the brown neck feathers on the RIGHT. Bright golden sunlight from the LEFT, very shallow depth of field.",
+      "motion": "The pupil narrows as the eye fixes on something far away to the LEFT, the skin around the eye tightens, then the stare holds perfectly still. Only the eye moves."
+    },
+    {
+      "id": "shot06",
+      "duration": 2.8,
+      "label": "看得很远 / 中近景平视",
+      "sub_en": "that can see things from far away.",
+      "sub_cn": "能够从很远的地方看到东西。",
+      "scene": "MEDIUM CLOSE of Aero's head and shoulders in the centre of the frame with his body FACING LEFT, his head turned towards the LEFT and tipped slightly forward: both huge round golden-yellow eyes narrowed and locked on something far away, the pure white head feathers smooth and flat, the large hooked golden-yellow beak closed, and the deep chocolate-brown feathers of his shoulders steady behind him. He is the only animal in the frame. The distant snow ridge and the sun are on the LEFT side of the frame, the blurred cliff rock on the RIGHT. Bright golden sunlight from the LEFT, shallow depth of field.",
+      "motion": "Aero tips his head down and forward towards the LEFT, his pupils tightening as he picks out one far-off point, then he holds the stare without moving. Only his head moves."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.63,
+      "label": "羽毛质感 / 微距",
+      "sub_en": "The feathers of an eagle are usually",
+      "sub_cn": "老鹰的羽毛通常是",
+      "scene": "MACRO CLOSE-UP of the feathers on Aero's back and folded wing filling the centre of the frame: thick overlapping deep chocolate-brown feathers laid in neat rows, each with a glossy highlight along its edge, a few paler-edged feathers near the shoulder, and the pure white base of his neck just at the top edge of the frame. Only the feathers of his back and folded wing are inside the frame; no eyes, no beak, no head, no body, no talons, no tail. His body is FACING LEFT. The blurred blue sky is on the LEFT of the frame, the dark rock on the RIGHT. Bright golden sunlight from the LEFT, very shallow depth of field.",
+      "motion": "A puff of wind lifts the feather tips and lays them back down in one ripple, the glossy highlights sliding along the rows, then the plumage lies flat and still. Only the feathers move."
+    },
+    {
+      "id": "shot08",
+      "duration": 2.8,
+      "label": "深褐色羽毛 / 全身侧面",
+      "sub_en": "dark brown or black.",
+      "sub_cn": "深棕色或黑色的。",
+      "scene": "FULL-BODY SIDE VIEW of Aero perched on the rocky cliff ledge in the centre of the frame with his body FACING LEFT: his deep chocolate-brown back, wings and body feathers all reading as one dark mass in the sunlight, the pure white head, neck and short wedge tail glowing bright against them, both broad wings folded over his back, and his thick yellow legs braced on the rock. He is the only animal in the frame. The distant snow ridge and the sun are on the LEFT side of the frame, the dark nest ledge rock on the RIGHT. Bright golden sunlight from the LEFT, soft rim light along his white head and tail.",
+      "motion": "Aero ruffles his deep brown feathers once from head to tail, the dark plumage lifting and settling, then he stands still in profile. Very slow camera drift. Only Aero moves."
+    },
+    {
+      "id": "shot09",
+      "duration": 2.6,
+      "label": "锋利的喙 / 喙部极微距",
+      "sub_en": "Eagles have a sharp beak",
+      "sub_cn": "老鹰有锋利的喙",
+      "scene": "EXTREME MACRO CLOSE-UP of Aero's large hooked beak filling the centre of the frame, his head FACING LEFT: a bright golden-yellow beak with a deep downward hook at the tip, a sharp cutting edge along the lower mandible, a dark nostril at the base, and a few fine white feathers where the beak meets the head. Only the beak and the feathers at its base are inside the frame; no eyes, no head, no body, no wings, no talons, no tail. The white head feathers are on the LEFT of the frame, the brown neck feathers on the RIGHT. Bright golden sunlight from the LEFT, very shallow depth of field.",
+      "motion": "Aero opens the hooked beak a little, the sharp edges parting so the sun catches the tip, then he claps it shut and holds. Only the beak moves."
+    },
+    {
+      "id": "shot10",
+      "duration": 2.8,
+      "label": "强壮的爪子 / 爪部极微距",
+      "sub_en": "and strong talons.",
+      "sub_cn": "和强壮的爪子。",
+      "scene": "EXTREME MACRO CLOSE-UP of Aero's talons gripping the rocky ledge filling the centre of the frame: thick bright yellow toes wrapped tight around the stone, each toe ending in a long curved sharp black claw dug into the rock, fine dust and grit scattered on the surface. Only the talons and the rock are inside the frame; no eyes, no beak, no head, no body, no wings, no tail. His body is FACING LEFT. The blurred sunlit sky is on the LEFT of the frame, the dark rock on the RIGHT. Bright golden sunlight from the LEFT, very shallow depth of field.",
+      "motion": "Aero's toes clench hard on the stone so the black claws bite in, a little grit crumbling away, then the grip locks rock still. Only the talons move."
+    },
+    {
+      "id": "shot11",
+      "duration": 2.8,
+      "label": "利爪前伸锁定下方 / 中近景俯视",
+      "sub_en": "These help them catch their food.",
+      "sub_cn": "这些帮助它们捕捉食物。",
+      "scene": "MEDIUM CLOSE of Aero's head and shoulders in the centre of the frame with his body FACING LEFT, leaning forward and down: both huge round golden-yellow eyes fixed hard on the ground far below and to the LEFT, the hooked golden-yellow beak slightly open, both talons raised and spread in front of his chest with the black claws open and ready, and his broad wings half lifted. He is the only animal in the frame - no rabbit, no mouse and no other animal appears anywhere. The rocky ground far below is on the LEFT side of the frame, the blurred cliff face on the RIGHT. Bright golden sunlight from the LEFT, shallow depth of field.",
+      "motion": "Aero leans forward and down, opens both talons wide and flexes them once, then freezes with the claws spread and his eyes locked downward. Only Aero moves."
+    },
+    {
+      "id": "shot12",
+      "duration": 2.8,
+      "label": "出色的猎手守望 / 中景平视",
+      "sub_en": "Eagles are very good hunters.",
+      "sub_cn": "老鹰是非常出色的猎手。",
+      "scene": "MEDIUM SHOT of Aero standing alert on the highest point of the cliff ledge on the RIGHT side of the frame with his body FACING LEFT: his deep chocolate-brown body held low and ready, the pure white head turned to scan the valley, both huge round golden-yellow eyes wide and bright, both broad wings folded tight, and his talons gripping the rock. He is the only animal in the frame. The wide valley, the distant snow ridge and the sun are on the LEFT side of the frame. Bright golden sunlight from the LEFT, soft rim light along his shoulders.",
+      "motion": "Aero turns his white head slowly from far left to near left and back again, both eyes wide open, then he stands frozen and alert. Very slow camera drift. Only Aero moves."
+    },
+    {
+      "id": "shot13",
+      "duration": 3.2,
+      "label": "疾飞破云 / 全身侧面跟移",
+      "sub_en": "They can fly very fast",
+      "sub_cn": "它们能飞得很快，",
+      "scene": "FULL-BODY SIDE VIEW of Aero diving fast through the air in the centre of the frame with his body FACING LEFT: both broad wings swept back and half closed against his sides, his body tilted forward in a steep line, the pure white head stretched out ahead and the white wedge tail streaming behind him, and thin streaks of cloud blurring past. He is the only animal in the frame. The snow ridge and the sun are on the LEFT side of the frame, the cliff face on the RIGHT. Bright golden sunlight from the LEFT, soft motion streaks in the air, blue sky behind.",
+      "motion": "Aero tucks both wings back and drops into a fast glide towards the LEFT, the clouds streaking past him, then he holds the line and shoots forward out of the frame on the left. Camera tracks alongside him."
+    },
+    {
+      "id": "shot14",
+      "duration": 4.26,
+      "label": "俯冲、利爪前伸锁定下方 / 高机位俯视",
+      "sub_en": "and catch small animals like rabbits and mice.",
+      "sub_cn": "并捕捉像兔子和老鼠这样的小动物。",
+      "scene": "HIGH-ANGLE SHOT looking down past Aero as he drops with both talons stretched forward and down in the centre of the frame, his body FACING LEFT and tilted steeply: both thick yellow legs reaching down with the black claws open wide, the broad wings swept back above him, the pure white head tipped down with both huge round golden-yellow eyes locked hard on the ground below. He is the only animal in the frame - no rabbit, no mouse and no other animal appears anywhere. The rocky slopes far below are on the LEFT side of the frame, the blurred cliff edge on the RIGHT. Bright golden sunlight from the LEFT, shallow depth of field.",
+      "motion": "Aero folds his wings tighter and drops straight down, both talons reaching out and opening wide towards the ground, then he freezes mid-drop with the claws spread. Only Aero moves."
+    },
+    {
+      "id": "shot15",
+      "duration": 2.93,
+      "label": "勇敢自信挺胸站定 / 中景平视",
+      "sub_en": "They are also very brave and confident.",
+      "sub_cn": "它们也非常勇敢和自信。",
+      "scene": "MEDIUM SHOT of Aero standing tall on the cliff ledge in the centre of the frame with his body FACING LEFT, chest forward and pure white head held high: both huge round golden-yellow eyes bright and calm looking straight ahead, the large hooked golden-yellow beak closed, both broad wings folded square against his sides, and his talons planted wide on the rock. He is the only animal in the frame. The wide valley and the distant snow ridge are on the LEFT side of the frame, the dark rock on the RIGHT. Bright golden sunlight from the LEFT, strong rim light along his white head.",
+      "motion": "Aero plants his talons, lifts his chest and raises his white head high, then stands perfectly still looking ahead to the LEFT. Very slow camera push-in. Only Aero moves."
+    },
+    {
+      "id": "shot16",
+      "duration": 2.6,
+      "label": "高空盘旋爬升 / 大远景缓慢上摇",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "WIDE LANDSCAPE SHOT of the open sky over the mountains: the distant snow ridge and the sun sit on the LEFT side of the frame, the cliff face on the RIGHT, and Aero circles in the centre of the frame with both broad wings spread wide and banked, his body FACING LEFT and tipped into the turn, the pure white head and tail catching the light. He is the only animal in the frame. Bright golden sunlight from the LEFT, soft sunbeams through thin clouds, blue sky everywhere.",
+      "motion": "Aero banks into a slow circle and climbs towards the LEFT, his wing tips tilting as he rides the rising air, then he levels out and holds high in the sky. Very slow camera drift. Only Aero moves."
+    },
+    {
+      "id": "shot17",
+      "duration": 2.8,
+      "label": "落回崖台并原地转身（唯一反向）/ 全身侧面",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "FULL-BODY SIDE VIEW of Aero in the centre of the frame just after landing back on the rocky cliff ledge, his body turned and now FACING RIGHT with his short white wedge tail pointing towards the LEFT: both broad wings still half open above his back, his talons locked on the rock, both huge round golden-yellow eyes looking ahead to the RIGHT, and a puff of dust knocked off the ledge. He is the only animal in the frame. The distant snow ridge and the sun are on the LEFT side of the frame. Bright golden sunlight from the LEFT, his long shadow falling across the rock to the left.",
+      "motion": "Aero drops onto the ledge, grips with both feet and pivots on the spot so his white head swings from left to right, then he folds both wings halfway and faces right. Camera holds steady. Only Aero moves."
+    },
+    {
+      "id": "shot18",
+      "duration": 2.6,
+      "label": "朝右站定收翅 / 中景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT of Aero standing on the rocky cliff ledge on the RIGHT side of the frame with his body FACING RIGHT: both broad wings folding neatly down against his sides, the pure white head carried level, both huge round golden-yellow eyes calm, and the white wedge tail hanging down behind him towards the LEFT. He is the only animal in the frame. The distant snow ridge and the sun are on the LEFT side of the frame, softly blurred. Bright golden sunlight from the LEFT, soft rim light along his back.",
+      "motion": "Aero folds both broad wings down tight against his body, shifts his talons once on the rock, then stands tall and still. Only Aero moves."
+    },
+    {
+      "id": "shot19",
+      "duration": 2.6,
+      "label": "目光收束 / 中近景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM CLOSE of Aero's head and shoulders on the cliff ledge on the RIGHT side of the frame with his body FACING RIGHT: both huge round golden-yellow eyes calm and half narrowed in the strong light, the pure white head feathers smooth, the large hooked golden-yellow beak closed, and the deep chocolate-brown feathers of his shoulders settled. He is the only animal in the frame. The wide valley and the distant snow ridge are on the LEFT side of the frame and softly blurred. Bright golden sunlight from the LEFT, gentle rim light along his white head.",
+      "motion": "Aero blinks once, turns his head a little to look out over the valley, then settles and holds perfectly still. Only his head moves."
+    },
+    {
+      "id": "shot20",
+      "duration": 2.95,
+      "label": "整片山脉大远景拉远（收尾）",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "WIDE LANDSCAPE SHOT of the whole mountain range in the late golden light: the distant snow-capped ridge line and the low sun sit on the LEFT side of the frame, and the rocky cliff ledge with Aero standing on it, FACING RIGHT, is a small bright shape on the RIGHT side of the frame, blue sky and thin clouds opening out above. He is the only animal in the frame. Bright golden sunlight from the LEFT, soft sunbeams over the peaks, cool thin-air shadows in the valleys.",
+      "motion": "Aero stands still on the ledge with his white head swaying once in the wind while the camera slowly pulls back and up to show the whole mountain range, a few clouds drifting past the peaks, then everything settles quiet. No other movement."
+    }
+  ]
+}

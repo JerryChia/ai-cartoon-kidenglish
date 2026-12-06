@@ -1,0 +1,190 @@
+{
+  "title": "榴莲 / Durian",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "durian orchard and growing plants on LEFT; outdoor preparation table on RIGHT; child stays RIGHT and faces LEFT.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural sunlight, natural child-friendly colors, cinematic 16:9 frame. No text, no subtitles, no watermark.",
+  "character": "Exactly one recurring child from the reference image: about six years old, short dark brown bob haircut, round brown eyes, light yellow short-sleeve shirt, blue denim overalls, red canvas shoes. Consistent face, clothing and proportions. Fruit is realistic and never anthropomorphic.",
+  "shots": [
+    {
+      "id": "shot01",
+      "label": "开场",
+      "sub_en": "Today, let me tell you something about the durian.",
+      "sub_cn": "今天让我来给你们讲讲榴莲。",
+      "scene": "Wide shot in the SAME durian orchard, near the same outdoor wooden table when fruit is prepared. 榴莲树。画面主体：一个带刺的大榴莲挂在枝头。 No people, hands, faces or animals visible.",
+      "motion": "一个带刺的大榴莲挂在枝头。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot02",
+      "label": "出场",
+      "sub_en": "This is a durian.",
+      "sub_cn": "这是一个榴莲。",
+      "scene": "Close-up in the SAME durian orchard, near the same outdoor wooden table when fruit is prepared. 榴莲树。画面主体：镜头靠近，一颗大大的榴莲清晰可见。 No people, hands, faces or animals visible.",
+      "motion": "镜头靠近，一颗大大的榴莲清晰可见。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot03",
+      "label": "大刺猬",
+      "sub_en": "It looks like a big hedgehog.",
+      "sub_cn": "它看起来像一只大刺猬。",
+      "scene": "Close-up of ONE spiky durian hanging on its tree, hedgehog-like outline but no actual hedgehog or other animal.",
+      "motion": "Slow push-in on a single spiky durian hanging on its branch, the round spiky outline filling the frame. The fruit stays still; finish on a clear readable view.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot04",
+      "label": "坚硬外壳",
+      "sub_en": "It looks big and has a hard shell with sharp spikes on it.",
+      "sub_cn": "它看起来很大，有一个带尖锐刺的坚硬外壳。",
+      "scene": "Macro shot in the SAME durian orchard, near the same outdoor wooden table when fruit is prepared. 榴莲树。画面主体：特写榴莲坚硬的外壳，上面长满尖锐的刺。 No people, hands, faces or animals visible.",
+      "motion": "特写榴莲坚硬的外壳，上面长满尖锐的刺。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 5.17
+    },
+    {
+      "id": "shot05",
+      "label": "高高树上",
+      "sub_en": "Durians grow on high trees.",
+      "sub_cn": "榴莲长在高高的树上。",
+      "scene": "Wide shot in the SAME durian orchard, near the same outdoor wooden table when fruit is prepared. 榴莲树。画面主体：镜头拉远，榴莲挂在很高的树上。 No people, hands, faces or animals visible.",
+      "motion": "镜头拉远，榴莲挂在很高的树上。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot06",
+      "label": "摘榴莲难",
+      "sub_en": "Picking durians takes care and skill.",
+      "sub_cn": "采摘榴莲需要小心和技巧。",
+      "scene": "Wide view of high durian tree with a secure harvest net catching one ripe durian; adult harvesters are offscreen. No people or animals visible.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot07",
+      "label": "摘下来",
+      "sub_en": "Durian is a very special fruit.",
+      "sub_cn": "榴莲是一种很特别的水果。",
+      "scene": "Close-up of one harvested durian resting safely inside a thick basket below the tree. No people or animals.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot08",
+      "label": "打开",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up of a durian ALREADY opened by an offscreen adult on the orchard-side table; cream-yellow flesh visible, spiky shell safely away. No knife, hands or people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 2.0
+    },
+    {
+      "id": "shot09",
+      "label": "柔软果肉",
+      "sub_en": "Inside a durian is soft, sweet flesh.",
+      "sub_cn": "榴莲里面是柔软香甜的果肉。",
+      "scene": "Macro shot of soft golden-yellow durian flesh inside the already opened shell on the SAME orchard-side table. No people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot10",
+      "label": "甜美果肉",
+      "sub_en": "The taste of durian is very unique.",
+      "sub_cn": "榴莲的味道非常独特。",
+      "scene": "Macro shot in the SAME durian orchard, near the same outdoor wooden table when fruit is prepared. 木桌。画面主体：特写金黄色的果肉，柔软细腻，泛着光泽。 No people, hands, faces or animals visible.",
+      "motion": "特写金黄色的果肉，柔软细腻，泛着光泽。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot11",
+      "label": "味道独特",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close shot of the same child smelling a small prepared piece of durian on a plate, not touching the spiky shell.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": true,
+      "duration": 2.0
+    },
+    {
+      "id": "shot12",
+      "label": "有人喜欢",
+      "sub_en": "Some people love it very much because it's so sweet and delicious.",
+      "sub_cn": "有些人非常喜欢它，因为它是如此的甜美和美味。",
+      "scene": "Medium close shot of the same child tasting one small spoonful of soft durian flesh, spiky shell far away.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": true,
+      "duration": 5.17
+    },
+    {
+      "id": "shot13",
+      "label": "浓烈气味",
+      "sub_en": "But some people don't like it because it has a very strong smell.",
+      "sub_cn": "但有些人不喜欢它，因为它有非常浓烈的气味。",
+      "scene": "Close-up of durian flesh on a plate with gentle scent wisps, suggesting its strong smell. No people, faces or animals.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 5.17
+    },
+    {
+      "id": "shot14",
+      "label": "有人不喜欢",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up of durian flesh and its spiky shell on separate plates; scent wisps hint that some people dislike the smell. No people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 2.0
+    },
+    {
+      "id": "shot15",
+      "label": "做披萨",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up of prepared durian flesh and cheese arranged on an unbaked pizza crust on the SAME outdoor table; no oven, hands or people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 2.0
+    },
+    {
+      "id": "shot16",
+      "label": "披萨完成",
+      "sub_en": "This is a durian pizza.",
+      "sub_cn": "这是一个榴莲披萨。",
+      "scene": "Close-up of a finished golden durian pizza on the SAME outdoor table. No people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot17",
+      "label": "一起分享",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot of the same child smiling at a slice of finished durian pizza at the orchard-side table; spiky fruit is far away.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": true,
+      "duration": 2.0
+    },
+    {
+      "id": "shot18",
+      "label": "温馨结尾",
+      "sub_en": "Do you like the smell of durian?",
+      "sub_cn": "你喜欢榴莲的气味吗？",
+      "scene": "Wide golden-hour durian orchard, fruit high in the trees and the same child at RIGHT on the ground, safely away from falling fruit.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": true,
+      "duration": 3.0
+    }
+  ]
+}

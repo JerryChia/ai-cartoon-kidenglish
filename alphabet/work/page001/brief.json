@@ -1,0 +1,122 @@
+{
+  "title": "字母B的蹦蹦球派对 / Benny's Bouncy Ball Party",
+  "page": "page001",
+  "source_poster": "work/page001/page001.png",
+  "script": "work/page001/script.md",
+  "target_duration": 49.0,
+  "max_duration": 60.0,
+  "screen_direction": "统一梦幻字母舞台：皮球与词1 恒在左，香蕉与词2 恒在右，小熊与词3 居中偏前；角色 Benny 始终居中偏右面向镜头，S5 向左指、S6 向右指、S7 向前指均用转头交代（不超过90°）；S9 沿左→中→右依次指认（全片唯一横移段）；结尾回中央挥手。",
+  "style": "Stylised 2.5D cartoon animation frame. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Dreamy pastel letter world tinted in ball blue, soft rounded stage, fluffy white clouds, gentle sparkles, warm cheerful lighting.",
+  "character": "Benny, a personified uppercase letter B: a chubby rounded capital letter B in ball blue (#2979FF), two big round sparkling dark eyes with large white highlights, rosy pink cheeks, a small cheerful smiling mouth, two stubby little arms with round mitten hands, two short stubby legs with round feet, a tiny tail nub. Bouncy, friendly, always cheerful. No accessories, no clothes.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.8,
+      "label": "角色登场 · 中景，平视，轻微推近",
+      "sub_en": "Hi! I'm letter B! I'm Benny!",
+      "sub_cn": "嗨！我是字母 B！我叫 Benny！",
+      "scene": "A dreamy letter world: one soft rounded pastel ground curve, a few fluffy white clouds, gentle floating sparkles, everything softly tinted in ball-blue tones, warm cheerful soft light, clean simple background, cinematic 16:9. Benny, a chubby personified letter B, bounces in from the centre of the frame, one mitten hand raised in a big friendly wave, bright sparkling eyes and rosy cheeks, standing slightly right of centre facing the camera.",
+      "motion": "Benny pops up in the centre of the frame with a springy little bounce, lands with both round feet planted, and raises one mitten hand in a big cheerful wave. No other movement."
+    },
+    {
+      "id": "shot02",
+      "duration": 3.8,
+      "label": "喊字母音 · 中景，正面，缓推",
+      "sub_en": "B says /b/! /b/!",
+      "sub_cn": "字母 B 发 /b/ 的音！/b/！",
+      "scene": "The same dreamy letter world in ball-blue tones. Benny still slightly right of centre facing the camera, leaning forward toward the lens, mouth stretched wide open in an exaggerated /b/ mouth shape (lips pressed then popped open), two tiny golden sound-sparkles popping out from the mouth. Soft warm light, clean background.",
+      "motion": "Benny leans toward the camera, makes an exaggerated /b/ mouth shape with a little lip-pop, two little sparkles pop out of the mouth, then he giggles and bounces once in place."
+    },
+    {
+      "id": "shot03",
+      "duration": 4.2,
+      "label": "口型特写 · 极近特写，慢速",
+      "sub_en": "Watch my mouth! /b/ —",
+      "sub_cn": "看我的嘴巴！/b/——",
+      "scene": "Extreme close-up on Benny's face in the dreamy letter world: only his big sparkling eyes and his lips fill the frame, ball-blue tones softly blurred in the background with gentle sparkles. Shallow depth of field, warm soft key light on the face.",
+      "motion": "Extreme close-up: Benny's lips press together slowly, then pop open with a soft /b/ release, held briefly with a patient smile in the eyes, then relax slightly."
+    },
+    {
+      "id": "shot04",
+      "duration": 4.2,
+      "label": "音素重复 · 中近景，弹跳",
+      "sub_en": "/b/ /b/ /b/! B-b-b-Ball!",
+      "sub_cn": "/b/ /b/ /b/！B-b-b-Ball！",
+      "scene": "Medium close-up in the same ball-blue dreamy letter world. Benny bounces on the soft rounded ground, one bounce per sound, body springing up each time, rosy cheeks puffed, lips popping /b/ each bounce, a few sparkles flying up with each jump.",
+      "motion": "Benny bounces three times in place, one springy bounce for each /b/ sound, then lands and giggles, shaking his head happily as he says his catchphrase."
+    },
+    {
+      "id": "shot05",
+      "duration": 3.8,
+      "label": "词1 Ball · 中景，角色指向左",
+      "sub_en": "B is for Ball!",
+      "sub_cn": "B 是 Ball（皮球）！",
+      "scene": "The same dreamy letter world. On the LEFT side of the frame a big round blue-and-white-striped ball pops up on a small round pastel pedestal with a soft sparkle - a simple non-personified prop. Benny stands slightly right of centre, head turned LEFT pointing at the ball with one mitten hand, delighted smile.",
+      "motion": "The blue-striped ball pops in on the left with a sparkle; Benny turns his head to the left and points at it with his mitten hand, eyes wide with delight, bouncing once."
+    },
+    {
+      "id": "shot06",
+      "duration": 3.8,
+      "label": "词2 Banana · 中景，角色指向右",
+      "sub_en": "B is for Banana!",
+      "sub_cn": "B 是 Banana（香蕉）！",
+      "scene": "The same dreamy letter world. On the RIGHT side of the frame a big bright yellow banana with a small leaf pops up on a small stem - a simple non-personified prop. Benny stands slightly right of centre, head turned RIGHT pointing at the banana with his other mitten hand, curious smile.",
+      "motion": "The yellow banana pops in on the right with a soft sparkle; Benny turns his head to the right and points at it, tilting his head curiously, one bounce of excitement."
+    },
+    {
+      "id": "shot07",
+      "duration": 3.8,
+      "label": "词3 Bear · 中景，角色指向前",
+      "sub_en": "B is for Bear!",
+      "sub_cn": "B 是 Bear（小熊）！",
+      "scene": "The same dreamy letter world. In the CENTRE-front of the frame a little brown bear sits quietly on the soft ground on a small round patch of grass, ears up, looking calm - a natural animal, no cartoon face, non-personified. Benny stands slightly right of centre, steps one bounce forward and points ahead at the bear with both mitten hands, surprised happy expression.",
+      "motion": "The little brown bear pops in sitting at the centre-front; Benny jumps one step forward and points at it with both hands, eyes sparkling."
+    },
+    {
+      "id": "shot08",
+      "duration": 4.2,
+      "label": "chant 词1 · 中景，角色与词1并排",
+      "sub_en": "Ball! /b/ /b/ Ball!",
+      "sub_cn": "Ball！/b/ /b/ Ball！",
+      "scene": "The same dreamy letter world. The blue-and-white-striped ball on its pedestal is on the LEFT; Benny stands beside it on the right, turned slightly toward the ball, clapping his mitten hands in a chant rhythm, lips popping /b/ twice then mouthing 'Ball', sparkles dancing around them.",
+      "motion": "Benny claps twice in chant rhythm with the two /b/ sounds, then points at the ball saying 'Ball', doing one little dance step, the ball slightly wobbling on its pedestal."
+    },
+    {
+      "id": "shot09",
+      "duration": 4.4,
+      "label": "chant 三词 · 全景，三道具一字排开",
+      "sub_en": "B is for Ball! B is for Banana! B is for Bear! /b/ /b/ /b/!",
+      "sub_cn": "B 是 Ball！B 是 Banana！B 是 Bear！/b/ /b/ /b/！",
+      "scene": "Wide shot of the whole dreamy letter world: the ball on its pedestal on the LEFT, the banana on its stem in the CENTRE, the little bear on its grass patch on the RIGHT - all three word props lined up in one row. Benny runs along the row in front of them, pointing at each in turn.",
+      "motion": "Benny skips along the row from left to centre to right, pointing at the ball, then the banana, then the bear as he chants each name, ending with three springy bounces in the middle."
+    },
+    {
+      "id": "shot10",
+      "duration": 4.4,
+      "label": "首音拼读 · 中近景，角色指词1",
+      "sub_en": "B says /b/, and Ball starts with /b/!",
+      "sub_cn": "B 发 /b/ 的音，Ball 以 /b/ 开头！",
+      "scene": "Medium close-up in the same dreamy letter world. Benny stands slightly right of centre; on the LEFT the blue-and-white-striped ball on its pedestal is softly in focus. He points first at his own mouth, then at the ball, connecting the sound to the word, a small glowing arc linking his mouth to the ball.",
+      "motion": "Benny points at his own mouth saying /b/, then turns to point at the ball, a little glowing arc appearing between his mouth and the ball, then he nods proudly."
+    },
+    {
+      "id": "shot11",
+      "duration": 4.2,
+      "label": "跟读预演 · 中景，对镜头",
+      "sub_en": "Now you! /b/ ... /b/ ... Ball! Yay!",
+      "sub_cn": "轮到你了！/b/ …… /b/ …… Ball！耶！",
+      "scene": "The same dreamy letter world, medium shot. Benny faces the camera directly, one mitten hand gesturing invitingly toward the lens, lips popping /b/ twice slowly, then mouthing 'Ball' with a big encouraging smile, the ball softly visible on the left.",
+      "motion": "Benny makes an inviting gesture to the camera, mouths /b/ slowly twice, then mouths 'Ball', and claps his mitten hands together on 'Yay!' with a big happy jump."
+    },
+    {
+      "id": "shot12",
+      "duration": 4.4,
+      "label": "结尾口号 · 全景，角色居中，彩带烟花",
+      "sub_en": "See it, Say it, Sound it out! Bye-bye!",
+      "sub_cn": "看一看，说一说，拼出来！拜拜！",
+      "scene": "Wide shot of the whole dreamy letter world: the three word props (ball left, banana centre, bear right) softly present in the background row. Benny stands in the CENTRE of the frame facing the camera, jumping joyfully, colourful confetti ribbons and golden sparkles bursting around him.",
+      "motion": "Benny jumps up joyfully in the centre while confetti ribbons and sparkles burst around him, then lands and waves both mitten hands goodbye to the camera with a huge smile."
+    }
+  ],
+  "_note": "G1 简报：字母系列 6 拍结构（开场钩子/音素强化/代表词/押韵chant/拼读预演/结尾口号），page000=A … page025=Z；统一开场「Hi! I'm letter {X}!」、统一结尾「See it, Say it, Sound it out! Bye-bye!」；每页仅一个拟人字母角色。"
+}

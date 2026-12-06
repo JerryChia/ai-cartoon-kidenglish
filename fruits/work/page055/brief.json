@@ -1,0 +1,190 @@
+{
+  "title": "菠萝 / Pineapple",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "pineapple field and fruit plants on LEFT; outdoor preparation table on RIGHT; child stays RIGHT and faces LEFT.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural sunlight, natural child-friendly colors, cinematic 16:9 frame. No text, no subtitles, no watermark.",
+  "character": "Exactly one recurring child from the reference image: about six years old, short dark brown bob haircut, round brown eyes, light yellow short-sleeve shirt, blue denim overalls, red canvas shoes. Consistent face, clothing and proportions. Fruit is realistic and never anthropomorphic.",
+  "shots": [
+    {
+      "id": "shot01",
+      "label": "开场",
+      "sub_en": "Today, let me tell you something about the pineapple.",
+      "sub_cn": "今天让我来给你们讲讲菠萝。",
+      "scene": "Wide shot of a sunny PINEAPPLE FIELD. One ripe golden pineapple with a green leafy crown grows from the center of a low spiky plant at ground level. NO tree. No people or animals.",
+      "motion": "Slow push-in on a single ripe yellow pineapple growing from the centre of a low pineapple plant close to the ground, its long spiky green leaves spread out in a rosette around the base of the fruit. The leaves sway gently in the breeze; finish on a clear view of the fruit and its low plant.",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot02",
+      "label": "出场",
+      "sub_en": "This is a pineapple.",
+      "sub_cn": "这是一个菠萝。",
+      "scene": "Close-up of one ripe golden pineapple with green leafy crown growing from a LOW GROUND PLANT. NO tree. No people or animals.",
+      "motion": "镜头靠近，一个黄色的菠萝清晰可见，顶着绿色的冠部。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot03",
+      "label": "黄色",
+      "sub_en": "The pineapple is usually yellow.",
+      "sub_cn": "菠萝通常是黄色的。",
+      "scene": "Macro shot in the SAME pineapple field, near the same outdoor wooden table when fruit is prepared. 菠萝树。画面主体：特写菠萝黄色的外皮，一格一格的纹理。 No people, hands, faces or animals visible.",
+      "motion": "特写菠萝黄色的外皮，一格一格的纹理。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot04",
+      "label": "绿色冠部",
+      "sub_en": "The green part is called the crown.",
+      "sub_cn": "绿色的部分叫冠部。",
+      "scene": "Macro shot in the SAME pineapple field, near the same outdoor wooden table when fruit is prepared. 菠萝树。画面主体：特写菠萝顶上的绿色冠部，像一顶小皇冠。 No people, hands, faces or animals visible.",
+      "motion": "特写菠萝顶上的绿色冠部，像一顶小皇冠。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot05",
+      "label": "挂在树上",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Wide shot of many pineapple plants growing LOW TO THE GROUND in straight rows, each plant holding one fruit above its leaves. NO pineapple trees. No people or animals.",
+      "motion": "Aerial wide shot rising above straight rows of pineapple plants growing low to the ground, each plant holding one ripe fruit above its long spiky leaves, the rows running to the horizon in warm afternoon light. The plants sway gently; finish on a clear view of the low plants in their rows.",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot06",
+      "label": "摘菠萝",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot of the same child wearing safe garden gloves at the RIGHT of one low pineapple plant, facing LEFT, looking at a ripe pineapple. NO tree.",
+      "motion": "A pair of gloved hands gently twists a ripe pineapple away from the spiky leaves of its low plant and lifts it up. The hands stay in frame; slow push-in; finish on a clear view of the fruit held in the gloved hands.",
+      "guard": true,
+      "duration": 2
+    },
+    {
+      "id": "shot07",
+      "label": "坚硬外皮",
+      "sub_en": "The skin of pineapple is hard and spiky.",
+      "sub_cn": "菠萝的外皮坚硬且多刺。",
+      "scene": "Macro shot in the SAME pineapple field, near the same outdoor wooden table when fruit is prepared. 木桌。画面主体：特写菠萝坚硬的外皮，一格一格带小刺。 No people, hands, faces or animals visible.",
+      "motion": "特写菠萝坚硬的外皮，一格一格带小刺。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot08",
+      "label": "切开",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up of pineapple already sliced by an offscreen adult on the outdoor field-side table; knife safely far away. No people, hands or animals.",
+      "motion": "用刀切开菠萝，露出金黄的果肉。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot09",
+      "label": "直接吃",
+      "sub_en": "You can eat pineapple directly.",
+      "sub_cn": "你可以直接吃菠萝。",
+      "scene": "Medium close shot of the same child at the outdoor field-side table, facing LEFT, holding one peeled and cored pineapple chunk near the mouth; spiky skin is far away.",
+      "motion": "拿起一块菠萝，直接放进嘴里吃。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 3
+    },
+    {
+      "id": "shot10",
+      "label": "甜中带酸",
+      "sub_en": "The taste is sweet and a little bit sour.",
+      "sub_cn": "味道是甜的且有一点酸。",
+      "scene": "Close-up in the SAME pineapple field, near the same outdoor wooden table when fruit is prepared. 木桌。画面主体：甜甜的又带一点点酸，表情很满足又有趣。 Only the same child from reference is visible, on the RIGHT and facing LEFT; no other people or animals.",
+      "motion": "甜甜的又带一点点酸，表情很满足又有趣。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 5
+    },
+    {
+      "id": "shot11",
+      "label": "美味多汁",
+      "sub_en": "It is a delicious and juicy fruit.",
+      "sub_cn": "它是一种美味多汁的水果。",
+      "scene": "Macro shot in the SAME pineapple field, near the same outdoor wooden table when fruit is prepared. 木桌。画面主体：菠萝汁水在阳光下闪闪发亮，美味多汁。 No people, hands, faces or animals visible.",
+      "motion": "菠萝汁水在阳光下闪闪发亮，美味多汁。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot12",
+      "label": "做果汁",
+      "sub_en": "It can also be made into pineapple juice and pineapple cakes.",
+      "sub_cn": "它也可以被制成菠萝汁和菠萝蛋糕。",
+      "scene": "Close-up in the SAME pineapple field, near the same outdoor wooden table when fruit is prepared. 厨房。画面主体：把菠萝果肉放进榨汁机，黄色的果汁流出来。 No people, hands, faces or animals visible.",
+      "motion": "把菠萝果肉放进榨汁机，黄色的果汁流出来。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot13",
+      "label": "菠萝汁",
+      "sub_en": "This is a cup of pineapple juice.",
+      "sub_cn": "这是一杯菠萝果汁。",
+      "scene": "Close-up in the SAME pineapple field, near the same outdoor wooden table when fruit is prepared. 厨房。画面主体：一杯黄色的菠萝汁摆在桌上，插着吸管。 No people, hands, faces or animals visible.",
+      "motion": "一杯黄色的菠萝汁摆在桌上，插着吸管。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot14",
+      "label": "做蛋糕",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up in the SAME pineapple field, near the same outdoor wooden table when fruit is prepared. 厨房。画面主体：把菠萝块摆在蛋糕上，做成菠萝蛋糕。 No people, hands, faces or animals visible.",
+      "motion": "Pieces of golden pineapple are arranged on top of a cream cake on the wooden table, the last piece settling into place. Slow push-in; finish on a clear view of the finished pineapple cake.",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot15",
+      "label": "强壮健康",
+      "sub_en": "Pineapple contains useful nutrients.",
+      "sub_cn": "菠萝含有有益的营养。",
+      "scene": "Medium shot of the same child smiling beside a bowl of fresh pineapple pieces at the outdoor table; no medical icons or magical powers.",
+      "motion": "The same child sits at the outdoor table smiling beside a bowl of fresh pineapple pieces and lifts one piece up beside her cheek. She stays in place; gentle push-in; finish on a clear happy pose.",
+      "guard": true,
+      "duration": 3
+    },
+    {
+      "id": "shot16",
+      "label": "小朋友吃",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up in the SAME pineapple field, near the same outdoor wooden table when fruit is prepared. 厨房。画面主体：小朋友拿起一块菠萝，开心地咬了一口。 Only the same child from reference is visible, on the RIGHT and facing LEFT; no other people or animals.",
+      "motion": "小朋友拿起一块菠萝，开心地咬了一口。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 2
+    },
+    {
+      "id": "shot17",
+      "label": "菠萝派对",
+      "sub_en": "We can share pineapple with friends.",
+      "sub_cn": "我们可以和朋友分享菠萝。",
+      "scene": "Medium shot of the same child at RIGHT arranging separate plates of peeled pineapple chunks, pineapple cake and juice for sharing on the outdoor field-side table. No other people or animals.",
+      "motion": "桌上摆着菠萝汁、菠萝蛋糕和菠萝块，大家一起分享。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 3
+    },
+    {
+      "id": "shot18",
+      "label": "温馨结尾",
+      "sub_en": "How does pineapple skin feel?",
+      "sub_cn": "菠萝的外皮摸起来怎么样？",
+      "scene": "Wide golden-hour shot of a PINEAPPLE FIELD with many low ground plants and the same child at RIGHT. NO trees.",
+      "motion": "Wide golden-hour shot of the pineapple field at sunset, the same child standing among the low pineapple plants with ripe fruit rising above their spiky leaves; gentle push-in; finish on a clear view of the child and the field.",
+      "guard": true,
+      "duration": 3
+    }
+  ]
+}

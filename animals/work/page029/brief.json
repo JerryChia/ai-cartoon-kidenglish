@@ -1,0 +1,193 @@
+{
+  "title": "小海豚 Dolly / Dolly the Little Dolphin",
+  "page": "page029",
+  "source_poster": "pages/page029/page029.png",
+  "script": "pages/page029/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片轴线：开阔大洋与远处海岸线恒在画面 LEFT，珊瑚礁与浅滩海床恒在画面 RIGHT。S01–S16 全片朝左游动（出场 → 展示身体 → 跃出水面 → 觅食）；S17 是全片唯一一次反向，用『原地转身』明确交代，之后朝右游回珊瑚礁；S18–S20 承接 S17 的朝右方向（游回礁石 → 在礁边停住 → 镜头拉远），不再反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Bright ocean sunlight with soft underwater volumetric light shafts, gentle rim light on the smooth skin. Dolly is always in the water: her body stays below the waterline in every shot, she never stands or floats in the air above the surface, and the camera is underwater or right at the water line.",
+  "character": "Dolly, a young bottlenose dolphin: smooth blue-grey streamlined body with a pale cream belly, one curved dorsal fin on her back, two side flippers, a crescent-shaped tail fluke, a blowhole on the top of her head, big round friendly dark eyes with bright highlights, and a long smiling beak. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.0,
+      "label": "空海空镜 / 水下大远景",
+      "sub_en": "Today, let's talk about the dolphin.",
+      "sub_cn": "今天，让我们聊一聊海豚。",
+      "scene": "UNDERWATER SHOT of the open ocean: clear turquoise water fills the frame with long sunbeams slanting down from the surface, a pale sandy seabed with a few coral rocks and green seaweed lies on the RIGHT side of the frame, and the open blue water deepens away on the LEFT side of the frame. Dolly the little dolphin glides in the centre of the frame in profile with her body FACING LEFT, her blue-grey back and pale cream belly catching the sunlight, her small dorsal fin up and her tail fluke trailing behind. She is the only animal in the frame. Bright sunlight from the upper LEFT, drifting plankton sparkles floating in the beams.",
+      "motion": "Light rays ripple slowly across the sand, a few strands of seaweed wave, tiny bubbles drift upwards, then the water settles still. Very slow camera drift to the left through the empty water. No animal enters the frame at any moment."
+    },
+    {
+      "id": "shot02",
+      "duration": 2.6,
+      "label": "Dolly 破水而出 / 水面平视",
+      "sub_en": "This is a dolphin.",
+      "sub_cn": "这是一只海豚。",
+      "scene": "WATER-LEVEL SHOT at the sea surface: Dolly's head and the top of her back break the surface in the centre of the frame facing LEFT while her whole body stays under the water below the waterline, water streaming off her blue-grey back, the curved dorsal fin just behind her head, her blowhole open with a fine mist of spray above it, one big round dark eye bright at the water line. The far coastline and the open sea lie on the LEFT side of the frame, the coral reef and shallow turquoise water on the RIGHT. Bright morning sunlight from the LEFT, glittering water droplets in the air.",
+      "motion": "Dolly rises smoothly out of the water until her head and back are clear, blows one short misty spout from her blowhole, then slides forward and down again. Only Dolly and the water move."
+    },
+    {
+      "id": "shot03",
+      "duration": 3.2,
+      "label": "海豚群（单只 + 水面涟漪道具）/ 中景水下",
+      "sub_en": "Dolphins live in big groups, called pods.",
+      "sub_cn": "海豚生活在大群体中，称为群体。",
+      "scene": "MEDIUM SHOT underwater: Dolly swims in the centre of the frame facing LEFT with her whole body in view, blue-grey back and pale belly glowing in the light shafts, dorsal fin upright, two flippers angled mid-stroke, tail fluke sweeping. Above her the water surface carries a wide ring of spreading ripple rings with a row of small spray plumes and drifting bubbles rising from it, and the open deep blue water runs away on the LEFT side of the frame while the coral reef sits on the RIGHT. EXACTLY ONE dolphin is in the entire frame - the ripple rings and spray plumes above her are only the marks left on the water, and no second dolphin and no other animal of any kind appears anywhere in the water. Bright sunlight from the upper LEFT, drifting plankton sparkles.",
+      "motion": "Dolly glides forward towards the LEFT with slow powerful tail strokes while the ripple rings and spray plumes on the surface above her keep spreading, then she levels out and holds her glide. No second dolphin ever enters the frame."
+    },
+    {
+      "id": "shot04",
+      "duration": 2.4,
+      "label": "呼吸孔喷水 / 特写",
+      "sub_en": "The dolphin has a blow hole,",
+      "sub_cn": "海豚有一个呼吸孔、",
+      "scene": "UNDERWATER CLOSE-UP just below the water surface: the crown of Dolly's head fills the centre of the frame with her body completely under the water and facing LEFT, the round blowhole at the top of her head just at the bright rippling surface line with a fine silver spray bursting up through the surface and falling back as droplets, smooth wet blue-grey skin glistening in the light, no eyes, no beak and no body in frame. The deep blue water and drifting sunbeams fill the LEFT side of the frame, the shallow reef water the RIGHT. She stays in the water the whole time.",
+      "motion": "The blowhole opens wide and blows out a burst of silver spray, the droplets scatter and fall back, then the blowhole closes. Only the blowhole, the spray and the water move."
+    },
+    {
+      "id": "shot05",
+      "duration": 3.0,
+      "label": "背鳍 / 水下侧面近景",
+      "sub_en": "a dorsal fin,",
+      "sub_cn": "一个背鳍、",
+      "scene": "UNDERWATER SIDE SHOT of Dolly the little dolphin swimming in the centre of the frame with her body FACING LEFT: her tall curved blue-grey dorsal fin stands up from her back with a pale trailing edge, sunlight glinting along its curve and water streaming past it, her head, eye and tail fluke all in view as she glides forward. The open deep blue water on the LEFT side of the frame, the bright turquoise coral reef on the RIGHT. Bright light from the upper LEFT, drifting plankton.",
+      "motion": "The dorsal fin cuts smoothly forward towards the LEFT through the water with a small wake of bubbles trailing behind it, then it tilts slightly and holds steady. Only the fin and the water move."
+    },
+    {
+      "id": "shot06",
+      "duration": 2.8,
+      "label": "两个鳍状肢 / 水下中近景",
+      "sub_en": "two flippers",
+      "sub_cn": "两个鳍状肢",
+      "scene": "UNDERWATER MEDIUM CLOSE of Dolly the little dolphin in the centre of the frame with her body angled FACING LEFT: her two smooth blue-grey flippers are spread out to the sides mid-stroke, the pale cream belly catching the light and water flowing over them, her head, eye and tail fluke still in view. The open deep blue water on the LEFT side of the frame, the turquoise coral reef on the RIGHT. Bright light shafts from the upper LEFT, tiny bubbles along the flipper edges.",
+      "motion": "Both flippers sweep down and back once in a slow powerful stroke, then spread out to the sides again and hold. Only the flippers and the water move."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.6,
+      "label": "尾鳍 / 水下侧面近景",
+      "sub_en": "and a tail.",
+      "sub_cn": "和一条尾巴。",
+      "scene": "UNDERWATER SIDE SHOT of Dolly the little dolphin swimming in the centre of the frame with her body FACING LEFT: her head and eye are on the LEFT side of the frame and her crescent-shaped blue-grey tail fluke sweeps behind her on the RIGHT side of the frame with a silver sheet of bubbles curling off its edges, her two flippers in view below. The open deep water on the LEFT side of the frame, the bright coral reef on the RIGHT. Bright light from the upper LEFT, plankton sparkles.",
+      "motion": "The tail fluke beats down once with a burst of silver bubbles, then lifts and holds still for a moment. Only the tail and the bubbles move."
+    },
+    {
+      "id": "shot08",
+      "duration": 3.0,
+      "label": "浮上水面呼吸（哺乳动物）/ 中景水面",
+      "sub_en": "Dolphins are mammals.",
+      "sub_cn": "海豚是哺乳动物。",
+      "scene": "MEDIUM SHOT at the water surface: Dolly swims just under the surface in the centre of the frame facing LEFT with only her back and blowhole breaking the water while her whole body stays under the surface, warm sunlight striking her wet blue-grey skin, a soft mist of breath spray hanging above her head, her round dark eye just at the water line, dorsal fin clear of the water behind her. The far coastline and the open sea are on the LEFT side of the frame, the shallow reef water on the RIGHT. Warm golden sunlight from the LEFT, sparkling water everywhere. Dolly stays in the water - her body is under the waterline and she never stands or floats in the air above the surface.",
+      "motion": "Dolly lifts her blowhole clear of the water, breathes out a soft misty spout, breathes in again and sinks a little lower, then glides forward. Only Dolly and the water move."
+    },
+    {
+      "id": "shot09",
+      "duration": 2.4,
+      "label": "用呼吸孔呼吸 / 中近景水面",
+      "sub_en": "They breathe through their blowholes.",
+      "sub_cn": "它们通过呼吸孔呼吸。",
+      "scene": "MEDIUM CLOSE of Dolly's head in the centre of the frame facing LEFT at the surface: the blowhole on the crown of her head is open with a soft mist of spray drifting away, her long smiling beak just at the water line, one big round dark eye bright with highlights, wet blue-grey skin shining, her body under the water below the surface. The open sea and the far coastline are on the LEFT side of the frame, the reef water on the RIGHT. Warm sunlight from the LEFT, sparkling droplets in the air. Dolly stays in the water - her body is under the waterline and she never stands or floats in the air above the surface.",
+      "motion": "Dolly breathes out a slow misty spout through the blowhole, closes it, breathes in while her eye stays level with the water line, then she blinks. Only her head, the blowhole and the spray move."
+    },
+    {
+      "id": "shot10",
+      "duration": 2.8,
+      "label": "很聪明（顶着海绵）/ 特写",
+      "sub_en": "They are very smart.",
+      "sub_cn": "它们非常聪明。",
+      "scene": "CLOSE-UP of Dolly's head in the centre of the frame facing LEFT with a clever bright expression: one big round dark eye with a sharp white highlight, the long beak curved in a smile, and a small round sea sponge resting neatly on the tip of her beak like a little tool, a thin stream of bubbles rising past her cheek. The open blue water on the LEFT side of the frame, the coral reef softly blurred on the RIGHT. Bright light from the upper LEFT, shallow depth of field.",
+      "motion": "Dolly balances the little sponge on the tip of her beak, tilts her head to look at it, then flips it up once and catches it again. Only her head and the sponge move."
+    },
+    {
+      "id": "shot11",
+      "duration": 2.8,
+      "label": "大洋大远景 / 大远景",
+      "sub_en": "Most dolphins live in oceans.",
+      "sub_cn": "大多数海豚生活在海洋中。",
+      "scene": "WIDE LANDSCAPE SHOT above the water at midday: the open ocean stretches to the horizon on the LEFT side of the frame with the far coastline and a line of small waves, while the bright turquoise coral reef with white sand lies on the RIGHT side of the frame, and Dolly's small dark dorsal fin cuts the surface in the middle distance facing LEFT with her whole body hidden under the water. Bright blue sky, warm sunlight from the LEFT, glittering sea everywhere.",
+      "motion": "Dolly's fin glides slowly forward towards the LEFT across the wide water while the small waves roll in, then the surface smooths and the fin holds its line. Very slow camera drift. Only the water and the fin move."
+    },
+    {
+      "id": "shot12",
+      "duration": 2.4,
+      "label": "河里也有海豚 / 中景水面",
+      "sub_en": "Some dolphins live in rivers.",
+      "sub_cn": "有些海豚生活在河流中。",
+      "scene": "MEDIUM SHOT at the surface of a wide river: green riverbanks with tall reeds and overhanging leafy branches are on the RIGHT side of the frame, the river curves away into the distance on the LEFT side of the frame, and Dolly swims in the centre of the frame facing LEFT with only her head and dorsal fin just breaking the brown-green water while her whole body stays under the surface, her round dark eye bright at the water line. Warm afternoon sunlight from the LEFT, ripples spreading around her. Dolly stays in the water - her body is under the waterline and she never stands or floats in the air above the surface.",
+      "motion": "Dolly swims slowly forward towards the LEFT along the river with gentle tail strokes, then slows and holds her line while the ripples spread out behind her. Only Dolly and the water move."
+    },
+    {
+      "id": "shot13",
+      "duration": 2.8,
+      "label": "高高跃出水面 / 大远景",
+      "sub_en": "Dolphins can jump very high.",
+      "sub_cn": "海豚能跳得很高。",
+      "scene": "WIDE SHOT at the sea surface: Dolly is high in the air above the water in the centre of the frame, her whole body arcing in a jump facing LEFT with her tail fluke still trailing a silver sheet of water, the open ocean and the far coastline on the LEFT side of the frame, the coral reef and white sand on the RIGHT, bright blue sky above. She is the only animal in the frame. Bright sunlight from the LEFT, glittering water droplets all around her.",
+      "motion": "Dolly bursts up out of the water, arcs through the air with her body curving, then falls forward and slices back into the sea with a white splash. Only Dolly and the water move."
+    },
+    {
+      "id": "shot14",
+      "duration": 3.0,
+      "label": "在海底找吃的 / 中景水下",
+      "sub_en": "They eat fish, squid, octopuses and crabs.",
+      "sub_cn": "它们吃鱼类、鱿鱼、章鱼和螃蟹。",
+      "scene": "MEDIUM SHOT underwater above a pale sandy seabed: Dolly hovers in the centre of the frame facing LEFT with her beak slightly open and a cloud of fine bubbles drifting from it, her two flippers held out for balance, and below her on the RIGHT side of the frame a small empty pink crab shell and a few broken white shells lie on the sand among short seaweed. The deep blue open water on the LEFT side of the frame, the coral reef on the RIGHT. Bright light shafts from the upper LEFT, sand sparkles.",
+      "motion": "Dolly hovers over the seabed, snaps her beak shut on a small mouthful with a puff of bubbles, then turns slightly and glides forward towards the LEFT. Only Dolly, the bubbles and the drifting sand move."
+    },
+    {
+      "id": "shot15",
+      "duration": 2.8,
+      "label": "深水滑翔 / 水下中景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "UNDERWATER SHOT of Dolly gliding through deep blue water in the centre of the frame facing LEFT, her whole streamlined body in view, dorsal fin upright, flippers tucked, tail fluke sweeping, a trail of tiny bubbles streaming from her beak. The open deep water on the LEFT side of the frame fades to darker blue, the bright reef wall on the RIGHT is lit turquoise. Bright light shafts from the upper LEFT, plankton sparkles.",
+      "motion": "Dolly glides forward towards the LEFT with three slow powerful tail strokes, then levels out and holds her glide through the light shafts. Camera drifts alongside slowly."
+    },
+    {
+      "id": "shot16",
+      "duration": 3.2,
+      "label": "从下方掠过的腹部 / 水下低机位仰拍",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "LOW-ANGLE SHOT from below: Dolly's pale cream belly and the undersides of her two flippers fill the centre of the frame as she glides overhead facing LEFT, the sun shining down through the water behind her as a bright halo, her tail fluke trailing out to the right of frame, her head out of frame at the top left. The open water on the LEFT side of the frame is bright with sunlight, the reef shadow on the RIGHT. Strong backlight from the upper LEFT, glittering bubbles.",
+      "motion": "Dolly glides overhead towards the LEFT with her flippers sweeping slowly, the bright sun halo sliding across her belly, then she tilts away and holds the glide. Only Dolly and the bubbles move."
+    },
+    {
+      "id": "shot17",
+      "duration": 3.0,
+      "label": "转身游回礁石（唯一反向）/ 水下中景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT underwater of Dolly in the centre of the frame just after turning around, her body now facing RIGHT with her tail fluke pointing towards the LEFT, her head angled towards the bright coral reef on the RIGHT side of the frame, flippers spread mid-turn, a swirl of bubbles curling around her. The deep open water on the LEFT side of the frame, the lit reef wall on the RIGHT. Bright light shafts from the upper LEFT, plankton sparkles.",
+      "motion": "Dolly turns on the spot so her head swings from left to right, then swims a few smooth strokes towards the reef on the right. Camera holds steady as the reef grows nearer."
+    },
+    {
+      "id": "shot18",
+      "duration": 3.2,
+      "label": "游回礁石减速停住 / 水下中景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT underwater: Dolly swims towards the RIGHT in the centre of the frame facing RIGHT as the bright coral reef with purple fan corals and green seaweed fills the RIGHT side of the frame, her body slowing with both flippers spread out to brake, tail fluke angled down, a few rising bubbles around her. The deep blue open water on the LEFT side of the frame is dark. Bright light from the upper LEFT, the reef colours glowing.",
+      "motion": "Dolly swims two slow strokes towards the RIGHT, spreads her flippers to brake and slows to a hover beside the reef, then holds still with gentle tail flicks. Only Dolly and the bubbles move."
+    },
+    {
+      "id": "shot19",
+      "duration": 3.0,
+      "label": "在礁边安静停住 / 水下中近景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM CLOSE underwater of Dolly hovering quietly beside the coral reef on the RIGHT side of the frame, her body facing RIGHT, one big round dark eye half closed, beak relaxed, both flippers hanging gently, the purple fan corals and green seaweed glowing behind her, a last warm light shaft slanting down from the upper LEFT, drifting plankton like sparks.",
+      "motion": "Dolly hovers almost still with only a slow flick of her tail and one soft blink, then settles a little lower beside the reef. No other movement."
+    },
+    {
+      "id": "shot20",
+      "duration": 3.0,
+      "label": "夕阳海面拉远收束 / 大远景拉远",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM CLOSE SHOT above the water at sunset: Dolly the little dolphin floats quietly at the surface in the centre of the frame right beside the dark coral reef, only her head, her small blue-grey dorsal fin and the top of her back are above the water with her whole body under the water and her body FACING RIGHT, gentle rings spreading out across the orange water. Exactly one dolphin is in the frame - no second dolphin anywhere. The open ocean and the low sun are on the LEFT side of the frame in orange and pink. Warm golden sunset light from the LEFT, long glittering reflections.",
+      "motion": "Dolly rests at the surface with only a tiny drift of her fin and one slow blink, then the camera drifts back a little and settles still. No other movement."
+    }
+  ]
+}

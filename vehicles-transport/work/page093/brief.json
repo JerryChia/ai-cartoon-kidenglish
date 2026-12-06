@@ -1,0 +1,197 @@
+{
+  "title": "洒水车 (water truck)",
+  "target_duration": 57.0,
+  "max_duration": 90.0,
+  "screen_direction": "洒水车 and work area LEFT; safe observer area RIGHT; boy stays RIGHT and faces LEFT.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural light, child-friendly colors, cinematic 16:9. No generated text, subtitles, labels or watermark in the image.",
+  "character": "Exactly one recurring six-year-old boy with short dark brown hair, round brown eyes, light yellow T-shirt, blue denim overalls and red canvas shoes. Keep his face, clothing and proportions consistent. He observes from a safe visitor or pedestrian area, never drives or operates equipment. Adults perform all professional work. No little girl.",
+  "character_refs": [
+    "character/ref.png"
+  ],
+  "refs": [
+    "vehicle/ref.png"
+  ],
+  "shots": [
+    {
+      "id": "shot01",
+      "label": "开场",
+      "sub_en": "Today, let's talk about the water truck",
+      "sub_cn": "今天，让我们来谈谈洒水车。",
+      "scene": "Wide shot. SAME A blue water tanker truck with a horizontal orange stripe along the tank, featuring a front grille, rectangular headlights, amber turn signals, a black bumper, side mirrors, roof-mounted amber warning lights, a cylindrical tank with a circular emblem on the side, rear dual wheels, and a single front axle with two wheels. Visual subject: Opening scene. Visible action or detail: A water sprinkler truck driving slowly, spraying water. Exactly one six-year-old HUMAN boy in yellow shirt, blue overalls and red shoes, on the RIGHT in a safe visitor area; three-quarter front view, head turned LEFT toward the vehicle. Normal human nose and mouth, no beak. No other child. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. All doors stay fully closed while the vehicle is moving and no person climbs on board.",
+      "motion": "A water truck drives slowly along the street, spraying water. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": true,
+      "duration": 3.0
+    },
+    {
+      "id": "shot02",
+      "label": "出场",
+      "sub_en": "This is a sprinkler truck",
+      "sub_cn": "这是一辆洒水车。",
+      "scene": "Medium shot. SAME A blue water tanker truck with a horizontal orange stripe along the tank, featuring a front grille, rectangular headlights, amber turn signals, a black bumper, side mirrors, roof-mounted amber warning lights, a cylindrical tank with a circular emblem on the side, rear dual wheels, and a single front axle with two wheels. Visual subject: Entering the scene. Visible action or detail: Camera zooms in on a blue water sprinkler truck with a water tank on top. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. All doors stay fully closed while the vehicle is moving and no person climbs on board.",
+      "motion": "The camera moves closer: one blue water truck is clearly visible with a water tank on top. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot03",
+      "label": "道路清洁机器",
+      "sub_en": "It's like a big cleaning machine for the road",
+      "sub_cn": "它就像道路的一个大型清洁机器。",
+      "scene": "Medium side shot of the SAME blue municipal WATER SPRINKLER TRUCK as the reference, carrying one large sealed blue water tank with a horizontal orange stripe along the tank. A small spray pipe beneath the side releases a gentle fan of water onto the road. It has four wheels and no rotating street-sweeper brushes. Cab windows are dark reflective glass. No people.",
+      "motion": "In a cute cartoon way, the blue water truck washes the road clean. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 2.99
+    },
+    {
+      "id": "shot04",
+      "label": "非常大",
+      "sub_en": "It looks very big",
+      "sub_cn": "它看起来非常大。",
+      "scene": "Medium shot. SAME A blue water tanker truck with a horizontal orange stripe along the tank, featuring a front grille, rectangular headlights, amber turn signals, a black bumper, side mirrors, roof-mounted amber warning lights, a cylindrical tank with a circular emblem on the side, rear dual wheels, and a single front axle with two wheels. Visual subject: Extremely large. Visible action or detail: Chibi style, a water truck compared to a car, showing the water truck is much larger. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "In a cute cartoon way, the water truck is shown beside a small car and is much bigger. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot05",
+      "label": "带水箱",
+      "sub_en": "It has a tank on it",
+      "sub_cn": "它上面有一个水箱。",
+      "scene": "Close-up. SAME A blue water tanker truck with a horizontal orange stripe along the tank, featuring a front grille, rectangular headlights, amber turn signals, a black bumper, side mirrors, roof-mounted amber warning lights, a cylindrical tank with a circular emblem on the side, rear dual wheels, and a single front axle with two wheels. Visual subject: Equipped with a water tank. Visible action or detail: The water truck's large top tank. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The large water tank on top of the water truck is shown. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 2.0
+    },
+    {
+      "id": "shot06",
+      "label": "水箱water tank",
+      "sub_en": "water tank",
+      "sub_cn": "水箱",
+      "scene": "Close-up. SAME A blue water tanker truck with a horizontal orange stripe along the tank, featuring a front grille, rectangular headlights, amber turn signals, a black bumper, side mirrors, roof-mounted amber warning lights, a cylindrical tank with a circular emblem on the side, rear dual wheels, and a single front axle with two wheels. Visual subject: Water tankwater tank. Visible action or detail: Close-up of a water tank, highlighting components. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "Close-up on the water tank, highlighting the part. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot07",
+      "label": "装满水",
+      "sub_en": "The tank is filled with water",
+      "sub_cn": "水箱装满了水。",
+      "scene": "Close-up of the side of the blue water tanker's cylindrical tank while the truck stands parked at the depot: the clean blue tank with its orange stripe and the round emblem on the side, filled and ready. The outside of the tank and the whole truck are completely dry and clean: no water flows, no water splashes, no water jet and no water comes out of the tank at any time. Vehicle, equipment and environment are the focus. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The camera moves very slowly along the side of the clean blue tank. The truck stands still and the outside stays completely dry. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot08",
+      "label": "轮子wheel",
+      "sub_en": "wheel",
+      "sub_cn": "轮子",
+      "scene": "Close-up. SAME A blue water tanker truck with a horizontal orange stripe along the tank, featuring a front grille, rectangular headlights, amber turn signals, a black bumper, side mirrors, roof-mounted amber warning lights, a cylindrical blue tank, rear dual wheels, and a single front axle with two wheels. Visual subject: Wheel. Visible action or detail: Close-up of one water truck wheel: a matte black tyre with a plain silver hubcap, softly and evenly lit. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The camera holds on the wheel of the water truck; the tyre and hubcap stay clean and evenly lit. Very slow camera push-in or slight pan, keeping the wheel clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot09",
+      "label": "驾驶室cab",
+      "sub_en": "cab",
+      "sub_cn": "驾驶室",
+      "scene": "Close-up of the EMPTY cab of the SAME blue water sprinkler truck with the horizontal orange stripe. Steering wheel visible through reflective windshield, no person or child inside. Large blue water tank behind cab is partially visible.",
+      "motion": "The cab of the water truck is shown, highlighting its parts. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot10",
+      "label": "喷洒水",
+      "sub_en": "It sprays water onto the road",
+      "sub_cn": "它将水喷洒到道路上。",
+      "scene": "Medium shot. SAME A blue water tanker truck with a horizontal orange stripe along the tank, featuring a front grille, rectangular headlights, amber turn signals, a black bumper, side mirrors, roof-mounted amber warning lights, a cylindrical tank with a circular emblem on the side, rear dual wheels, and a single front axle with two wheels. Visual subject: Spraying water. Visible action or detail: The water truck sprays water onto the road through pipes. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The water truck sprays water onto the road through its pipes. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot11",
+      "label": "灰尘沉降",
+      "sub_en": "It makes the dust settle down",
+      "sub_cn": "它使灰尘沉降下来。",
+      "scene": "Medium shot. SAME A blue water tanker truck with a horizontal orange stripe along the tank, featuring a front grille, rectangular headlights, amber turn signals, a black bumper, side mirrors, roof-mounted amber warning lights, a cylindrical tank with a circular emblem on the side, rear dual wheels, and a single front axle with two wheels. Visual subject: Dust settling. Visible action or detail: Chibi style, water droplets falling as dust slowly settles down. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "In a cute cartoon way, water droplets fall and the dust slowly settles down. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot12",
+      "label": "空气清洁",
+      "sub_en": "Spraying water can reduce dust near the road.",
+      "sub_cn": "洒水可以减少道路附近的扬尘。",
+      "scene": "Medium shot. SAME A blue water tanker truck with a horizontal orange stripe along the tank, featuring a front grille, rectangular headlights, amber turn signals, a black bumper, side mirrors, roof-mounted amber warning lights, a cylindrical tank with a circular emblem on the side, rear dual wheels, and a single front axle with two wheels. Visual subject: Clean air. Visible action or detail: Water spraying reduces dust near the road. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The water spray reduces the dust near the road. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot13",
+      "label": "干燥天气",
+      "sub_en": "When the weather is dry and the road is dusty, the sprinkler truck comes out to work",
+      "sub_cn": "当天气干燥且道路布满灰尘时，洒水车就会出来工作。",
+      "scene": "Medium shot. SAME A blue water tanker truck with a horizontal orange stripe along the tank, featuring a front grille, rectangular headlights, amber turn signals, a black bumper, side mirrors, roof-mounted amber warning lights, a cylindrical tank with a circular emblem on the side, rear dual wheels, and a single front axle with two wheels. Visual subject: Dry weather. Visible action or detail: Chibi style scene showing dry weather with bright sun and dusty roads. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The truck keeps exactly the same wheels in every frame: one front axle with two wheels and one rear axle with two pairs of dual wheels; the number and the position of the wheels never change. The road is dry and dusty with no water, no mud and no wet splash.",
+      "motion": "In a cute cartoon way, the weather is dry, the sun is hot and dust lies on the road. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The number and position of the wheels never change and the road stays dry and dusty.",
+      "guard": false,
+      "duration": 9.04
+    },
+    {
+      "id": "shot14",
+      "label": "出来工作",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot. SAME A blue water tanker truck with a horizontal orange stripe along the tank, featuring a front grille, rectangular headlights, amber turn signals, a black bumper, side mirrors, roof-mounted amber warning lights, a cylindrical tank with a circular emblem on the side, rear dual wheels, and a single front axle with two wheels. Visual subject: Coming out to work. Visible action or detail: The water truck drives out and begins spraying water. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The water truck comes out and starts its spraying work. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot15",
+      "label": "特殊管道",
+      "sub_en": "The sprinkler truck can spray water out through its special pipes",
+      "sub_cn": "洒水车可以通过其特殊的管道将水喷出。",
+      "scene": "Medium shot. SAME A blue water tanker truck with a horizontal orange stripe along the tank, featuring a front grille, rectangular headlights, amber turn signals, a black bumper, side mirrors, roof-mounted amber warning lights, a cylindrical tank with a circular emblem on the side, rear dual wheels, and a single front axle with two wheels. Visual subject: Special pipe. Visible action or detail: Water spraying from the water truck's special pipes. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The water truck sprays water out through its special pipes. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 6.98
+    },
+    {
+      "id": "shot16",
+      "label": "城市美丽干净",
+      "sub_en": "The water truck helps keep dusty roads cleaner.",
+      "sub_cn": "洒水车帮助减少道路扬尘。",
+      "scene": "Close-up of the clean street after the washing: smooth wet asphalt reflecting the blue sky and the pale buildings, a few small puddles along the kerb and green street trees. The blue water tanker truck stands parked at the far side of the street with all its water valves shut. No water comes out of the truck at any time. Vehicle, equipment and environment are the focus. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The camera moves very slowly over the clean wet street that reflects the sky. The truck stands parked at the side and nothing comes out of it. The picture stays sharp and steady, with no ghosting and no motion blur.",
+      "guard": false,
+      "duration": 3.04
+    },
+    {
+      "id": "shot17",
+      "label": "小朋友看",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot. SAME A blue water tanker truck with a horizontal orange stripe along the tank, featuring a front grille, rectangular headlights, amber turn signals, a black bumper, side mirrors, roof-mounted amber warning lights, a cylindrical tank with a circular emblem on the side, rear dual wheels, and a single front axle with two wheels. Visual subject: Child watching. Visible action or detail: A little boy standing by the roadside, happily watching a water sprinkler truck spray water. Exactly one six-year-old HUMAN boy in yellow shirt, blue overalls and red shoes, on the RIGHT in a safe visitor area; three-quarter front view, head turned LEFT toward the vehicle. Normal human nose and mouth, no beak. No other child. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The little boy stands by the roadside, happily watching the water truck spray water. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": true,
+      "duration": 2.0
+    },
+    {
+      "id": "shot18",
+      "label": "温馨结尾",
+      "sub_en": "What does a sprinkler truck spray on the road?",
+      "sub_cn": "洒水车往道路上喷洒什么？",
+      "scene": "Wide shot. SAME A blue water tanker truck with a horizontal orange stripe along the tank, featuring a front grille, rectangular headlights, amber turn signals, a black bumper, side mirrors, roof-mounted amber warning lights, a cylindrical tank with a circular emblem on the side, rear dual wheels, and a single front axle with two wheels. Visual subject: Warm ending. Visible action or detail: Camera pulls back to reveal city roads at sunset as a water sprinkler truck drives away. Exactly one six-year-old HUMAN boy in yellow shirt, blue overalls and red shoes, on the RIGHT in a safe visitor area; three-quarter front view, head turned LEFT toward the vehicle. Normal human nose and mouth, no beak. No other child. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. All doors stay fully closed while the vehicle is moving and no person climbs on board.",
+      "motion": "The camera pulls back on the city road at sunset as the water truck drives off. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": true,
+      "duration": 3.04
+    }
+  ],
+  "qa_mode": "vehicle_storyboard"
+}

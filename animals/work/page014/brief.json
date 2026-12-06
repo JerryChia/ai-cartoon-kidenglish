@@ -1,0 +1,194 @@
+{
+  "title": "小犀牛的草原泥塘 / Rocco the Little Rhino",
+  "page": "page014",
+  "source_poster": "pages/page014/page014.png",
+  "script": "pages/page014/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片单轴线：泥塘 / 泥浆坑 / 金合欢树丛（阴凉侧）恒在画面 LEFT，开阔草原 + 远山 + 烈日方向恒在画面 RIGHT；动物园段沿用同一语义（木栅栏 + 石砌饮水槽 + 遮阴树恒在 LEFT，开阔草坡 + 树冠恒在 RIGHT）。S01–S17 主角与视线统一朝左；S18 是全片唯一一次反向，用『原地转身』明确交代，之后朝右走向开阔草原；S19–S20 承接 S18 的朝右方向，不再反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm golden afternoon sunlight, soft volumetric sunbeams, gentle rim light on the dusty grey hide.",
+  "character": "Rocco, a chubby baby rhino: a small rounded slate-grey body with thick wrinkled hide and a softer lighter belly, one short rounded horn on the tip of his snout with a tiny second horn bump just behind it, two small upright tube-shaped ears, two small round dark eyes with bright white highlights, a wide square mouth, a short thin tail with a small tuft, and four short sturdy legs that end in plain smooth rounded grey feet - no toes, no fingers, no claws, no paws, no hands and no arms anywhere on his body. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.0,
+      "label": "草原初见全景 / 大远景平视缓推",
+      "sub_en": "Today, let's talk about the rhino.",
+      "sub_cn": "今天，让我们聊一聊犀牛。",
+      "scene": "Wide landscape shot of the golden African savanna in warm afternoon light: flat green grassland with dry golden tufts, a few low leafy bushes and a distant flat-topped acacia tree on the LEFT side of the frame, while the wide open plain with a far-off low hill and the dusty haze of the hot sun lies on the RIGHT side of the frame. Rocco the baby rhino stands small in the lower-centre of the frame, his chubby body FACING LEFT toward the bushes, head lifted and small ears perked.",
+      "motion": "Rocco stands still in the wide grassland, then lifts his head a little higher and sniffs the warm air with one small ear flicking. Dry grass sways and warm dust drifts across the plain. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot02",
+      "duration": 2.8,
+      "label": "回头自我介绍 / 中景平视",
+      "sub_en": "This is a rhino.",
+      "sub_cn": "这是一头犀牛。",
+      "scene": "FULL-BODY SIDE VIEW of Rocco the baby rhino standing in profile on the dry savanna grass, his body FACING LEFT and his head and horn seen from the side: his rounded belly above four short sturdy legs, the two front legs and the two hind legs clearly visible and clearly separated from each other, all four plain smooth rounded grey feet planted flat on the ground. One short rounded horn on the tip of his snout with a tiny second horn bump just behind it, two small upright tube-shaped ears, two small round dark eyes, a short thin tail with a small tuft. Low leafy bushes and a flat-topped acacia tree on the LEFT side of the frame, the open sunlit grass and the far low hill on the RIGHT side. Warm golden light.",
+      "motion": "Rocco stands still in profile on all four legs and blinks once, his little ears perking up. Warm light glints on his horn. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot03",
+      "duration": 2.6,
+      "label": "鼻尖上的角 / 头部近景",
+      "sub_en": "The rhino has one or two horns,",
+      "sub_cn": "犀牛有一到两个角，",
+      "scene": "Close-up at the savanna in warm golden light: Rocco the baby rhino's head fills the frame with the short rounded horn on the tip of his snout in the centre of the frame, the tiny second horn bump just behind it, fine wrinkles in the dusty grey hide and his two small dark eyes above, his face turned towards the camera. Blurred green bushes on the LEFT side of the frame, blurred sunlit grass on the RIGHT side of the frame.",
+      "motion": "Rocco's head turns slightly so the horn catches the light, then he lifts his snout a little and holds still. A warm highlight travels along the horn. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot04",
+      "duration": 2.6,
+      "label": "两只小耳朵 / 头部近景",
+      "sub_en": "two ears,",
+      "sub_cn": "两只耳朵，",
+      "scene": "Close-up at the savanna in warm golden light: Rocco the baby rhino's head fills the frame with his two small upright tube-shaped ears standing at the top of his head, warm light glowing through the thin ear edges, his short rounded horn and two small dark eyes just below. Blurred green bushes on the LEFT side of the frame, blurred sunlit grass on the RIGHT side of the frame. His body angled toward the LEFT, face turned toward the camera.",
+      "motion": "The two small tube ears swivel forward, the left ear flicks outward twice, then both settle. Dust motes drift through the warm light. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot05",
+      "duration": 2.8,
+      "label": "一张宽嘴巴 / 中近景",
+      "sub_en": "one wide mouth,",
+      "sub_cn": "一张大嘴巴，",
+      "scene": "Medium close-up at the savanna in warm golden light: Rocco the baby rhino's head sits in the centre of the frame with his wide square muzzle closed in a small contented smile, the broad pale mouth line curving across his face and his round nostrils flaring once. Blurred green bushes on the LEFT side of the frame, blurred sunlit grass on the RIGHT side of the frame. His body angled toward the LEFT.",
+      "motion": "Rocco's wide square muzzle stretches into a small contented smile, his nostrils flare once, then he licks the corner of his mouth. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot06",
+      "duration": 2.8,
+      "label": "四条短粗腿 / 低机位",
+      "sub_en": "four legs",
+      "sub_cn": "四条腿",
+      "scene": "FULL-BODY SIDE VIEW of Rocco the baby rhino standing in profile on the dry savanna grass, his body FACING LEFT, all FOUR short sturdy legs clearly visible and clearly separated from each other, all four plain smooth rounded grey feet planted flat on the ground - no toes, no fingers, no claws, no hands, no arms anywhere on his body. One short rounded horn on the tip of his snout with a tiny second horn bump behind it, two small upright tube-shaped ears, a short thin tail with a small tuft. Tall dry grass and a low leafy bush on the LEFT side of the frame, the open sunlit plain on the RIGHT side. Warm golden light.",
+      "motion": "Rocco stands completely still on all four legs, only his ears twitch and his short tail flicks once. All four legs stay visible and planted on the ground the whole time; no front leg ever lifts, bends or reaches like an arm. Very slow gentle camera push-in."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.6,
+      "label": "一条小尾巴 / 侧后方中近景",
+      "sub_en": "and a tail.",
+      "sub_cn": "和一条尾巴。",
+      "scene": "Medium close-up from a three-quarter rear angle at the savanna in warm golden light: Rocco the baby rhino's rounded grey rump and short thin tail with a small tuft fill the centre of the frame, the tail swinging up in one small wag, his hind legs planted on the dry grass, the body FACING LEFT. Low leafy bushes and the acacia tree on the LEFT side of the frame, sunlit open grass on the RIGHT side of the frame.",
+      "motion": "The short thin tail flicks up once, wags twice from side to side and settles against his rump. Dust drifts in the warm light. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot08",
+      "duration": 3.0,
+      "label": "动物园围栏 / 中景",
+      "sub_en": "You may see a rhino in the zoo.",
+      "sub_cn": "你可能会在动物园看到犀牛。",
+      "scene": "Medium shot at a sunny grassy zoo enclosure in warm golden light: a low wooden fence with a stone water trough and a leafy shade tree on the LEFT side of the frame, an open sunlit grass slope with a rounded green hedge on the RIGHT side of the frame, the enclosure quiet and empty. Rocco the baby rhino stands on the grass in the centre of the frame, his body FACING LEFT toward the trough, head lifted and small ears perked.",
+      "motion": "Rocco stands calmly in the enclosure, takes one slow step toward the stone trough and dips his snout, then lifts his head and blinks. Warm light glints on the water. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot09",
+      "duration": 3.0,
+      "label": "草原行走 / 大远景",
+      "sub_en": "Rhinos live on the grassland.",
+      "sub_cn": "犀牛生活在草原上。",
+      "scene": "Wide landscape shot of the open African grassland in warm golden light: a line of flat-topped acacia trees and a low rocky outcrop on the LEFT side of the frame, the wide flat plain stretching away with dry golden grass and a distant low hill on the RIGHT side of the frame. Rocco the baby rhino walks across the grass in the lower-centre of the frame, his body FACING LEFT, short legs mid-step and small ears perked.",
+      "motion": "Rocco walks slowly across the grassland toward the LEFT, his short legs stepping one after another, then he keeps the steady pace. Dry grass sways and warm dust drifts. Slow smooth camera push-in."
+    },
+    {
+      "id": "shot10",
+      "duration": 3.0,
+      "label": "啃食树叶灌木 / 中景",
+      "sub_en": "They love to eat leaves, grass and bushes.",
+      "sub_cn": "它们喜欢吃树叶、草和灌木丛。",
+      "scene": "Medium shot on the grassland in warm golden light: a leafy low bush with broad green leaves on the LEFT side of the frame, dry golden grass tufts on the RIGHT side of the frame. Rocco the baby rhino stands with his head lowered into the bush, chewing, a few green leaves sticking out of the side of his wide square mouth, his body FACING LEFT and his short horn brushing the leaves.",
+      "motion": "Rocco lowers his muzzle into the leafy bush and chews twice, then lifts his head slightly while still chewing, a few green leaves sticking out of his mouth. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot11",
+      "duration": 2.6,
+      "label": "满口树叶咀嚼（无字幕）/ 近景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up on the grassland in warm golden light: Rocco the baby rhino's head in the centre of the frame, muzzle lifted with a mouthful of green leaves and grass blades, juice shining on his dusty grey hide and his short rounded horn catching the light. Blurred leafy bush on the LEFT side of the frame, blurred dry grass on the RIGHT side of the frame. His body angled toward the LEFT.",
+      "motion": "Rocco lifts his head with a mouthful of leaves and chews slowly, one eye half closing in contentment, then he swallows and licks his lips. Gentle camera follow on the head."
+    },
+    {
+      "id": "shot12",
+      "duration": 2.8,
+      "label": "灰色厚皮 / 中景",
+      "sub_en": "Rhinos are grey.",
+      "sub_cn": "犀牛是灰色的。",
+      "scene": "Medium shot on the grassland in warm golden light: a big flat-topped acacia tree and the low rocky outcrop on the LEFT side of the frame, the open sunlit grass and the distant low hill on the RIGHT side of the frame. Rocco the baby rhino stands broadside in the centre of the frame with his dusty slate-grey wrinkled hide filling the frame, his body FACING LEFT, head raised and warm rim light running along his back.",
+      "motion": "Rocco stands still and turns his head a little so the warm light sweeps across his grey hide, his small ears perking, then he holds the pose. Dust motes drift in the sunbeam. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot13",
+      "duration": 3.0,
+      "label": "泥壳挡烈日 / 中景",
+      "sub_en": "Mud can protect them from the hot sun.",
+      "sub_cn": "泥土可以保护它们免受烈日的伤害。",
+      "scene": "Medium shot on the grassland in warm golden light: a patch of drying mud crust and a shallow cracked mud pool on the LEFT side of the frame, the open sunlit plain with strong slanting sunbeams on the RIGHT side of the frame. Rocco the baby rhino stands with thick dried mud caked over his shoulders and flanks, his body FACING LEFT, head raised, warm sunbeams striking his muddy back.",
+      "motion": "Rocco stands in the strong sunlight with the dried mud crust on his back, then lifts his head and blinks slowly while the hot sunbeams shimmer around him. Dust drifts. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot14",
+      "duration": 2.8,
+      "label": "快速奔跑 / 中景跟随",
+      "sub_en": "Rhinos can run very fast.",
+      "sub_cn": "犀牛可以跑得非常快。",
+      "scene": "Medium shot tracking on the grassland in warm golden light: a line of low bushes streaking past on the LEFT side of the frame, dry golden grass whipping on the RIGHT side of the frame. Rocco the baby rhino runs across the frame with his short legs stretched out mid-stride, dust flying up from his toes, his body FACING LEFT and his small ears pinned back.",
+      "motion": "Rocco breaks into a fast run toward the LEFT, his short legs pounding the dry grass and dust flying up from his toes, then he keeps the sprint going. Smooth camera tracking alongside him."
+    },
+    {
+      "id": "shot15",
+      "duration": 2.8,
+      "label": "泥里打滚 / 中景",
+      "sub_en": "Rhinos like to roll in mud.",
+      "sub_cn": "犀牛喜欢在泥里打滚。",
+      "scene": "Medium shot at the mud pool in warm golden light: a wide shallow mud pool with glossy brown mud on the LEFT side of the frame, the grassy bank with dry golden grass on the RIGHT side of the frame. Rocco the baby rhino lies half sunk in the mud on his side, his short legs kicking gently in the air and thick mud sliding over his grey hide, his head toward the LEFT.",
+      "motion": "Rocco rolls over in the mud pool, his short legs waving in the air and thick mud sloshing over his hide, then he settles onto his side with a contented blink. Mud ripples spread out. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot16",
+      "duration": 3.0,
+      "label": "跑太久喘气 / 中景",
+      "sub_en": "But they are too big to run for long.",
+      "sub_cn": "但它们体型太大，不能跑太久。",
+      "scene": "Medium shot on the grassland in warm golden light: the glossy mud pool glinting behind him on the LEFT side of the frame, the open sunlit plain on the RIGHT side of the frame. Rocco the baby rhino stands with his chest heaving, head hanging low and heavy sides pumping, his body FACING LEFT and his small ears drooping.",
+      "motion": "Rocco slows to a stop, his chest heaving and his head hanging low, then he lets out one long puff of breath and holds still. Warm dust drifts around his legs. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot17",
+      "duration": 2.8,
+      "label": "起身甩泥（无字幕）/ 中近景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close-up at the mud pool in warm golden light: glossy brown mud and tall reeds on the LEFT side of the frame, the dry grassy bank on the RIGHT side of the frame. Rocco the baby rhino stands at the edge of the mud pool with thick mud dripping off his shoulders and flanks, his body FACING LEFT, head up and small ears perked.",
+      "motion": "Rocco stands up out of the mud pool with thick mud dripping off his shoulders, then shakes his heavy head once so droplets fly off, then settles still. Gentle camera follow."
+    },
+    {
+      "id": "shot18",
+      "duration": 3.0,
+      "label": "泥塘边原地转身（唯一反向）/ 中景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot at the mud pool in warm golden light: the glossy mud pool and tall reeds on the LEFT side of the frame, the open grassy bank on the RIGHT side of the frame. Rocco the baby rhino pivots in place on the muddy bank, his heavy body swinging from the LEFT round to FACE RIGHT toward the open grass, the turn caught mid-way with mud droplets flying off his hide and his short tail swinging outward.",
+      "motion": "Rocco pivots in place on the muddy bank, his heavy body swinging from facing LEFT to facing RIGHT, mud droplets flying off his hide, then he takes two slow steps toward the grass. Gentle camera follow."
+    },
+    {
+      "id": "shot19",
+      "duration": 3.0,
+      "label": "走向夕阳（无字幕）/ 中景跟随",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot on the grassland in warm golden light: a flat-topped acacia tree silhouetted on the LEFT side of the frame, the open golden plain and the glow of the low setting sun on the RIGHT side of the frame. Rocco the baby rhino walks slowly toward the RIGHT across the grass, his body FACING RIGHT, head low and mud crust flaking off his hide, warm rim light running along his back.",
+      "motion": "Rocco plods slowly toward the RIGHT across the golden grass, one short leg after another, mud crust flaking off his hide, then he keeps the slow steady pace. Grass sways in the warm wind. Very slow smooth camera tracking alongside him."
+    },
+    {
+      "id": "shot20",
+      "duration": 3.0,
+      "label": "夕阳半闭眼收尾 / 中近景缓拉",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close-up on the grassland at sunset in warm golden light: the acacia tree and low bushes on the LEFT side of the frame, the wide golden plain with the low sun glow on the RIGHT side of the frame. Rocco the baby rhino stands with his body FACING RIGHT toward the sunset, head lifted and eyes half closed and calm, warm golden rim light on his dusty grey hide and dried mud on his shoulders.",
+      "motion": "Rocco stands still in the golden light, lifts his head and lets his eyes half close, his breathing slow and calm, then he holds the pose. Warm dust drifts and the low sun glows. Very slow smooth camera pull-back."
+    }
+  ],
+  "_note": "海报 raw_text 无缺失句，全片不新增任何补充句；S01 用的就是海报顶部主句。无字幕镜 5 个（S11 / S17 / S18 / S19 / S20）。"
+}

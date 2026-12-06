@@ -1,0 +1,184 @@
+{
+  "title": "小章鱼 Ollie 的海底一天 / Ollie the Little Octopus",
+  "page": "page019",
+  "source_poster": "pages/page019/page019.png",
+  "script": "pages/page019/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片单轴线：开阔深海 / 水面透下的光柱 / 沙坡恒在画面 LEFT，珊瑚礁（粉色珊瑚头 + 深色岩石 + 绿色海草丛）恒在画面 RIGHT。S01–S16 主角与视线统一朝左（朝开阔深海）；S17 是全片唯一一次反向，用『海底原地转身』明确交代，之后朝右爬回珊瑚礁；S18–S19 承接 S17 的朝右方向，不再反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm golden afternoon sunlight, soft volumetric sunbeams slanting through the water, gentle rim light on the soft wet skin.",
+  "character": "Ollie, a chubby baby octopus: a small round soft body with a big rounded head, smooth coral-orange skin with pale pink speckles, two big round dark eyes with bright white highlights, eight short curly tentacles, and rows of tiny pale round suckers on the undersides of his tentacles. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.0,
+      "label": "海底沙坡全景 · 大远景缓推",
+      "sub_en": "Today, let's talk about the octopus.",
+      "sub_cn": "今天，让我们聊一聊章鱼。",
+      "scene": "Wide landscape shot of the sunlit ocean floor in warm golden light: the open deep water with drifting plankton and a broad rippled sand slope on the LEFT side of the frame, bright sunbeams slanting down through the blue water also on the LEFT; the coral reef with rounded pink and orange coral heads, dark rocks and tufts of green seagrass on the RIGHT side of the frame. Ollie the baby octopus rests on the sand in the lower-right third of the frame, his round soft body FACING LEFT toward the open water, eight short tentacles curled under him.",
+      "motion": "Ollie rests on the sand, then lifts his round head and lets two of his short tentacles unfurl slowly while drifting plankton sparkles. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot02",
+      "duration": 3.0,
+      "label": "自我介绍 · 中景",
+      "sub_en": "This is an octopus.",
+      "sub_cn": "这是一只章鱼。",
+      "scene": "Medium shot on the sunlit ocean floor in warm golden light: Ollie the baby octopus sits on a flat rock in the centre of the frame, his round soft coral-orange body angled toward the LEFT while his head turns three-quarters toward the camera, two big round dark eyes blinking. The open deep water with drifting plankton fills the LEFT side of the frame, the coral reef with rounded pink coral heads the RIGHT side.",
+      "motion": "Ollie holds still on the flat rock, blinks slowly once and gives a small friendly nod while two of his tentacles curl and uncurl. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot03",
+      "duration": 2.8,
+      "label": "圆脑袋 · 近景",
+      "sub_en": "The octopus has a round head,",
+      "sub_cn": "章鱼有一个圆脑袋，",
+      "scene": "Close-up on the sunlit ocean floor in warm golden light: Ollie the baby octopus's big round soft head fills the centre of the frame, his smooth coral-orange skin with pale pink speckles stretching and relaxing, his two big round eyes just at the lower edge of the frame. Blurred open water with drifting plankton on the LEFT side of the frame, blurred coral reef bokeh on the RIGHT side.",
+      "motion": "Ollie's round soft head puffs up and then relaxes slightly, the pale pink speckles shifting slowly across his skin. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot04",
+      "duration": 2.8,
+      "label": "两只眼睛 · 近景正脸偏左",
+      "sub_en": "two eyes,",
+      "sub_cn": "两只眼睛，",
+      "scene": "Close-up on the sunlit ocean floor in warm golden light: Ollie the baby octopus's face turned three-quarters toward the LEFT so both of his big round dark eyes with bright white highlights sit in the centre of the frame, a soft coral-orange brow ridge above them. Blurred open water and drifting plankton on the LEFT side of the frame, warm coral reef bokeh on the RIGHT side.",
+      "motion": "Ollie's big round eyes blink slowly once, then his pupils widen in the warm light as he looks toward the LEFT. Gentle camera follow on his face."
+    },
+    {
+      "id": "shot05",
+      "duration": 3.0,
+      "label": "八条触手 · 中近景",
+      "sub_en": "eight tentacles",
+      "sub_cn": "八条触手",
+      "scene": "Medium close-up on the sunlit ocean floor in warm golden light: Ollie the baby octopus's eight short curly tentacles spread out across the frame like a flower, each one tipped with a pale curl, his round coral-orange body above them angled toward the LEFT. Blurred open water with drifting plankton on the LEFT side of the frame, blurred coral reef and green seagrass on the RIGHT side.",
+      "motion": "Ollie's eight short tentacles spread outward and curl at the tips, then roll back in one after another. Gentle camera follow on the tentacles."
+    },
+    {
+      "id": "shot06",
+      "duration": 3.0,
+      "label": "许多吸盘 · 近景",
+      "sub_en": "and many suckers.",
+      "sub_cn": "和许多吸盘。",
+      "scene": "Close-up on the sunlit ocean floor in warm golden light: the undersides of Ollie the baby octopus's tentacles fill the frame, rows of tiny pale round suckers opening and closing in the warm light, his coral-orange skin glistening wet and his round body angled toward the LEFT. Blurred open water on the LEFT side of the frame, coral reef bokeh on the RIGHT side.",
+      "motion": "The rows of tiny round suckers on the undersides of Ollie's tentacles open and close in sequence, gripping the rock below. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot07",
+      "duration": 3.0,
+      "label": "皮肤变色（无字幕） · 中近景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close-up on the sunlit ocean floor in warm golden light: Ollie the baby octopus's smooth coral-orange skin fills the centre of the frame as waves of colour ripple across it, shifting from warm orange to soft pink and back while the pale speckles darken and lighten, his round body angled toward the LEFT. Blurred open water with drifting plankton on the LEFT side of the frame, coral reef bokeh on the RIGHT side.",
+      "motion": "Waves of colour ripple across Ollie's smooth skin from warm orange to soft pink and back, the pale speckles darkening and lightening, then his skin settles still. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot08",
+      "duration": 3.0,
+      "label": "软体动物 · 中景",
+      "sub_en": "Octopuses are mollusks.",
+      "sub_cn": "章鱼是软体动物。",
+      "scene": "Medium shot on the sunlit ocean floor in warm golden light: Ollie the baby octopus sits in the centre of the frame with his eight short tentacles gathered around a single smooth pale empty shell lying on the sand beside him, his round coral-orange body angled toward the LEFT. The open deep water with drifting plankton on the LEFT side of the frame, the coral reef with dark rocks and green seagrass on the RIGHT side.",
+      "motion": "Ollie gathers his eight tentacles around the smooth pale empty shell on the sand, then lifts it slightly and sets it down again. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot09",
+      "duration": 3.2,
+      "label": "柔软无骨的身体 · 中近景",
+      "sub_en": "Mollusks have soft bodies and no bones.",
+      "sub_cn": "软体动物身体柔软，没有骨头。",
+      "scene": "Medium close-up on the sunlit ocean floor in warm golden light: Ollie the baby octopus squeezes his soft body through a narrow gap between two dark rocks on the RIGHT side of the frame, his round head squashing and stretching like soft dough, his body angled toward the LEFT. The open water with drifting plankton on the LEFT side of the frame, the coral reef rocks and green seagrass on the RIGHT side.",
+      "motion": "Ollie squeezes his soft boneless body through the narrow gap between the two dark rocks, squashing and stretching, then he pops out on the far side. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot10",
+      "duration": 3.0,
+      "label": "生活在海洋里 · 大远景",
+      "sub_en": "Octopuses live in the ocean.",
+      "sub_cn": "章鱼生活在海洋中。",
+      "scene": "Wide landscape shot of the sunlit ocean in warm golden light: the open blue water column with bright sunbeams slanting down and drifting plankton on the LEFT side of the frame, the rocky reef wall with pink and orange coral heads, dark rocks and green seagrass on the RIGHT side of the frame. Ollie the baby octopus floats small in the centre of the frame with his tentacles trailing, his round body FACING LEFT toward the open water.",
+      "motion": "Ollie drifts slowly with his tentacles trailing, rising a little in the water column and turning his head toward the open water. Very slow smooth camera pull-back."
+    },
+    {
+      "id": "shot11",
+      "duration": 3.0,
+      "label": "沿海底爬行 · 中景跟拍",
+      "sub_en": "They like to crawl along the ocean floor.",
+      "sub_cn": "它们喜欢沿着海底爬行。",
+      "scene": "Medium shot on the sunlit ocean floor in warm golden light: Ollie the baby octopus crawls across the rippled sand in the centre of the frame, pulling himself forward with his front tentacles one after another and raising small puffs of sand under them, his round body FACING LEFT. The open sand slope and drifting plankton on the LEFT side of the frame, the coral reef with dark rocks and green seagrass on the RIGHT side.",
+      "motion": "Ollie crawls across the rippled sand toward the LEFT, pulling himself forward with his front tentacles one after another and raising small puffs of sand. Slow smooth camera tracking alongside him."
+    },
+    {
+      "id": "shot12",
+      "duration": 2.8,
+      "label": "沙上的吸盘印（无字幕） · 近景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up on the sunlit ocean floor in warm golden light: the rippled sand fills the frame behind Ollie the baby octopus as his tentacle tips press down and leave a neat line of tiny round sucker prints in the sand, his coral-orange body just at the top edge of the frame angled toward the LEFT. The open sand slope on the LEFT side of the frame, blurred coral reef on the RIGHT side.",
+      "motion": "Ollie's tentacle tips press into the sand and leave a neat line of tiny round sucker prints as he crawls out of frame toward the LEFT. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot13",
+      "duration": 3.0,
+      "label": "八条手臂 · 中近景",
+      "sub_en": "They have eight arms.",
+      "sub_cn": "它们有八条手臂。",
+      "scene": "Medium close-up on the sunlit ocean floor in warm golden light: Ollie the baby octopus's eight short arms fan out around his round coral-orange body in the centre of the frame, each arm reaching a different way and curling at the tip with pale suckers catching the light, his body angled toward the LEFT. Blurred open water on the LEFT side of the frame, coral reef bokeh on the RIGHT side.",
+      "motion": "Ollie's eight short arms fan out and reach in different directions, then curl back in one after another. Gentle camera follow on his arms."
+    },
+    {
+      "id": "shot14",
+      "duration": 3.2,
+      "label": "长出新手臂 · 近景",
+      "sub_en": "If they lose an arm, they can grow a new one.",
+      "sub_cn": "如果它们失去一条手臂，它们可以长出一条新的。",
+      "scene": "Medium close-up on the sunlit ocean floor in warm golden light: Ollie the baby octopus hovers in the centre of the frame with his round coral-orange body and all of his arms in view, one arm reaching down with its tip in the middle of the frame and a tiny pale new arm bud pushing out from his body beside it, glowing softly in the warm light while his skin ripples, his two dark eyes turned towards the camera. Blurred open water on the LEFT side of the frame, coral reef bokeh on the RIGHT side.",
+      "motion": "A tiny pale new arm bud pushes out from Ollie's round body and slowly lengthens beside his other arms, glowing softly, then holds the pose. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot15",
+      "duration": 3.0,
+      "label": "吸盘抓东西 · 中近景",
+      "sub_en": "Their suckers can grab things.",
+      "sub_cn": "它们的吸盘可以抓住东西。",
+      "scene": "Medium close-up on the sunlit ocean floor in warm golden light: Ollie the baby octopus reaches one arm forward and wraps it around a small smooth pale empty shell on the sand, tiny round suckers gripping its surface as the shell lifts clear of the sand, his round body angled toward the LEFT. The open sand slope on the LEFT side of the frame, the coral reef with dark rocks on the RIGHT side.",
+      "motion": "Ollie reaches one arm forward, wraps it around the small pale shell and lifts it clear of the sand with the tiny suckers gripping tight, then he tucks it under his body. Gentle camera follow on the arm."
+    },
+    {
+      "id": "shot16",
+      "duration": 3.0,
+      "label": "蛤蜊与螃蟹壳 · 中近景",
+      "sub_en": "They like to eat clams and crabs.",
+      "sub_cn": "它们喜欢吃蛤蜊和螃蟹。",
+      "scene": "Medium close-up on the sunlit ocean floor in warm golden light: Ollie the baby octopus sits on the sand beside two empty shells, a pale ridged clam shell and a curved orange crab shell, his tentacles curling around the clam shell and turning it over, his round body angled toward the LEFT. The open sand slope with drifting plankton on the LEFT side of the frame, the coral reef with dark rocks and green seagrass on the RIGHT side.",
+      "motion": "Ollie curls his tentacles around the empty clam shell and turns it over, then taps the curved crab shell beside him while his eyes blink once. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot17",
+      "duration": 3.0,
+      "label": "海底原地转身（唯一反向） · 中景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot on the sunlit ocean floor in warm golden light: Ollie the baby octopus pivots in place on the rippled sand, his round body swinging from the LEFT round to FACE RIGHT toward the coral reef, the turn caught mid-way with his eight arms swinging outward and sand lifting around him. The open sand slope and drifting plankton on the LEFT side of the frame, the coral reef with rounded pink coral heads on the RIGHT side.",
+      "motion": "Ollie pivots in place on the sand, his round body swinging from facing LEFT to facing RIGHT with his eight arms swinging outward and sand lifting, then he reaches two arms toward the reef. Gentle camera follow."
+    },
+    {
+      "id": "shot18",
+      "duration": 3.2,
+      "label": "爬回珊瑚礁（无字幕） · 中景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot on the sunlit ocean floor in warm golden light: Ollie the baby octopus crawls toward the coral reef on the RIGHT side of the frame, pulling himself onto a flat rock beside a rounded pink coral head, his round body FACING RIGHT with his arms curling around the rock. The open water with drifting plankton on the LEFT side of the frame, the coral reef with dark rocks and green seagrass on the RIGHT side.",
+      "motion": "Ollie crawls toward the coral reef and pulls himself onto the flat rock beside the pink coral head, his arms curling around the rock, then he settles still. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot19",
+      "duration": 3.0,
+      "label": "珊瑚旁安静收尾 · 中近景缓拉",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close-up on the sunlit ocean floor in warm golden light: Ollie the baby octopus rests on the flat rock beside the coral head, his round body FACING RIGHT with his eight arms folded under him and his big round eyes half closed and calm, warm sunbeams swaying over his coral-orange skin. The open water with drifting plankton on the LEFT side of the frame, the coral reef and green seagrass on the RIGHT side.",
+      "motion": "Ollie rests on the flat rock with his arms folded under him and his eyes half closing while the sunbeams sway slowly over his skin. Very slow smooth camera pull-back."
+    }
+  ]
+}

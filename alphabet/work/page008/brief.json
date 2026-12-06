@@ -1,0 +1,122 @@
+{
+  "title": "字母I的冰屋乐园 / Iggy's Ice-cool Igloo",
+  "page": "page008",
+  "source_poster": "work/page008/page008.png",
+  "script": "work/page008/script.md",
+  "target_duration": 49.0,
+  "max_duration": 60.0,
+  "screen_direction": "统一梦幻字母舞台：左侧墨水瓶与词1 恒在左，右侧冰屋雪地与词2 恒在右，中央瓢虫叶子与词3 居中偏前；角色 Iggy 始终居中偏右面向镜头，S5 向左指、S6 向右指、S7 向前指均用转头交代（不超过90°）；S9 沿左→中→右依次指认（全片唯一横移段）；结尾回中央挥手。",
+  "style": "Stylised 2.5D cartoon animation frame. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Dreamy pastel letter world tinted in ink indigo, soft rounded stage, fluffy white clouds, gentle sparkles, warm cheerful lighting.",
+  "character": "Iggy, a personified uppercase letter I: a chubby rounded capital letter I in ink indigo (#3F51B5), two big round sparkling dark eyes with large white highlights, rosy pink cheeks, a small cheerful smiling mouth, two stubby little arms with round mitten hands, two short stubby legs with round feet, a tiny tail nub. Bouncy, friendly, always cheerful. No accessories, no clothes.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.8,
+      "label": "角色登场 · 中景，平视，轻微推近",
+      "sub_en": "Hi! I'm letter I! I'm Iggy!",
+      "sub_cn": "嗨！我是字母 I！我叫 Iggy！",
+      "scene": "A dreamy letter world: one soft rounded pastel ground curve, a few fluffy white clouds, gentle floating sparkles, everything softly tinted in ink-indigo tones, warm cheerful soft light, clean simple background, cinematic 16:9. Iggy, a chubby personified letter I, bounces in from the centre of the frame, one mitten hand raised in a big friendly wave, bright sparkling eyes and rosy cheeks, standing slightly right of centre facing the camera.",
+      "motion": "Iggy pops up in the centre of the frame with a springy little bounce, lands with both round feet planted, and raises one mitten hand in a big cheerful wave. No other movement."
+    },
+    {
+      "id": "shot02",
+      "duration": 3.8,
+      "label": "喊字母音 · 中景，正面，缓推",
+      "sub_en": "I says /ɪ/! /ɪ/!",
+      "sub_cn": "字母 I 发 /ɪ/ 的音！/ɪ/！",
+      "scene": "The same dreamy letter world in ink-indigo tones. Iggy still slightly right of centre facing the camera, leaning forward toward the lens, mouth slightly open in the relaxed /ɪ/ shape (tongue high at the front), two tiny golden sound-sparkles popping out from the mouth. Soft warm light, clean background.",
+      "motion": "Iggy leans toward the camera, makes the short relaxed /ɪ/ mouth shape with the tongue high at the front, two little sparkles pop out of the mouth, then he giggles and bounces once in place."
+    },
+    {
+      "id": "shot03",
+      "duration": 4.2,
+      "label": "口型特写 · 极近特写，慢速",
+      "sub_en": "Watch my mouth! /ɪ/ —",
+      "sub_cn": "看我的嘴巴！/ɪ/——",
+      "scene": "Extreme close-up on Iggy's face in the dreamy letter world: only his big sparkling eyes and his mouth fill the frame, ink-indigo tones softly blurred in the background with gentle sparkles. Shallow depth of field, warm soft key light on the face.",
+      "motion": "Extreme close-up: Iggy's mouth settles slowly into the short relaxed /ɪ/ shape (slightly open, tongue high front), held briefly with a patient smile in the eyes, then relaxes slightly."
+    },
+    {
+      "id": "shot04",
+      "duration": 4.2,
+      "label": "音素重复 · 中近景，弹跳",
+      "sub_en": "/ɪ/ /ɪ/ /ɪ/! I-i-i-Ink!",
+      "sub_cn": "/ɪ/ /ɪ/ /ɪ/！I-i-i-Ink！",
+      "scene": "Medium close-up in the same ink-indigo dreamy letter world. Iggy bounces on the soft rounded ground, one bounce per sound, body springing up each time, rosy cheeks puffed, mouth short relaxed /ɪ/ each bounce, a few sparkles flying up with each jump.",
+      "motion": "Iggy bounces three times in place, one springy bounce for each /ɪ/ sound, then lands and giggles, shaking his head happily as he says his catchphrase."
+    },
+    {
+      "id": "shot05",
+      "duration": 3.8,
+      "label": "词1 Ink · 中景，角色指向左",
+      "sub_en": "I is for Ink!",
+      "sub_cn": "I 是 Ink（墨水）！",
+      "scene": "The same dreamy letter world. On the LEFT side of the frame a small glass ink bottle of indigo ink pops up on a small round pastel pedestal, with a tiny quill resting beside it - a simple non-personified prop. Iggy stands slightly right of centre, head turned LEFT pointing at the ink bottle with one mitten hand, delighted smile.",
+      "motion": "The ink bottle pops in on the left with a sparkle; Iggy turns his head to the left and points at it with his mitten hand, eyes wide with delight, bouncing once."
+    },
+    {
+      "id": "shot06",
+      "duration": 3.8,
+      "label": "词2 Igloo · 中景，角色指向右",
+      "sub_en": "I is for Igloo!",
+      "sub_cn": "I 是 Igloo（冰屋）！",
+      "scene": "The same dreamy letter world. On the RIGHT side of the frame a small rounded snow-block igloo stands on a soft white snow patch, round entrance facing forward - a simple non-personified prop. Iggy stands slightly right of centre, head turned RIGHT pointing at the igloo with his other mitten hand, curious smile.",
+      "motion": "The igloo pops in on the right with a soft sparkle; Iggy turns his head to the right and points at it, tilting his head curiously, one bounce of excitement."
+    },
+    {
+      "id": "shot07",
+      "duration": 3.8,
+      "label": "词3 Insect · 中景，角色指向前",
+      "sub_en": "I is for Insect!",
+      "sub_cn": "I 是 Insect（昆虫）！",
+      "scene": "The same dreamy letter world. In the CENTRE-front of the frame a small red ladybug with black spots rests calmly on a green leaf at the centre-front - a natural animal, no cartoon face, non-personified. Iggy stands slightly right of centre, steps one bounce forward and points ahead at the ladybug with both mitten hands, surprised happy expression.",
+      "motion": "The ladybug pops in at the centre-front; Iggy jumps one step forward and points at it with both hands, eyes sparkling."
+    },
+    {
+      "id": "shot08",
+      "duration": 4.2,
+      "label": "chant 词1 · 中景，角色与词1并排",
+      "sub_en": "Ink! /ɪ/ /ɪ/ Ink!",
+      "sub_cn": "Ink！/ɪ/ /ɪ/ Ink！",
+      "scene": "The same dreamy letter world. The ink bottle on its pedestal is on the LEFT; Iggy stands beside it on the right, turned slightly toward the ink bottle, clapping his mitten hands in a chant rhythm, short relaxed /ɪ/ twice then mouthing 'Ink', sparkles dancing around them.",
+      "motion": "Iggy claps twice in chant rhythm with the two /ɪ/ sounds, then points at the ink bottle saying 'Ink', doing one little dance step, the ink bottle gently glinting on its pedestal."
+    },
+    {
+      "id": "shot09",
+      "duration": 4.4,
+      "label": "chant 三词 · 全景，三道具一字排开",
+      "sub_en": "I is for Ink! I is for Igloo! I is for Insect! /ɪ/ /ɪ/ /ɪ/!",
+      "sub_cn": "I 是 Ink！I 是 Igloo！I 是 Insect！/ɪ/ /ɪ/ /ɪ/！",
+      "scene": "Wide shot of the whole dreamy letter world: the ink bottle on its pedestal on the LEFT, the small igloo on its snow patch in the CENTRE, the ladybug on its leaf on the RIGHT - all three word props lined up in one row. Iggy runs along the row in front of them, pointing at each in turn.",
+      "motion": "Iggy skips along the row from left to centre to right, pointing at the ink bottle, then the igloo, then the ladybug as he chants each name, ending with three springy bounces in the middle."
+    },
+    {
+      "id": "shot10",
+      "duration": 4.4,
+      "label": "首音拼读 · 中近景，角色指词1",
+      "sub_en": "I says /ɪ/, and Ink starts with /ɪ/!",
+      "sub_cn": "I 发 /ɪ/ 的音，Ink 以 /ɪ/ 开头！",
+      "scene": "Medium close-up in the same dreamy letter world. Iggy stands slightly right of centre; on the LEFT the ink bottle is softly in focus. Iggy points first at his own mouth, then at the ink bottle, connecting the sound to the word, a small glowing arc linking his mouth to the ink bottle.",
+      "motion": "Iggy points at his own mouth saying /ɪ/, then turns to point at the ink bottle, a little glowing arc appearing between his mouth and the ink bottle, then he nods proudly."
+    },
+    {
+      "id": "shot11",
+      "duration": 4.2,
+      "label": "跟读预演 · 中景，对镜头",
+      "sub_en": "Now you! /ɪ/ ... /ɪ/ ... Ink! Yay!",
+      "sub_cn": "轮到你了！/ɪ/ …… /ɪ/ …… Ink！耶！",
+      "scene": "The same dreamy letter world, medium shot. Iggy faces the camera directly, one mitten hand gesturing invitingly toward the lens, short relaxed /ɪ/ twice slowly, then mouthing 'Ink' with a big encouraging smile, the ink bottle softly visible on the left.",
+      "motion": "Iggy makes an inviting gesture to the camera, mouths /ɪ/ slowly twice, then mouths 'Ink', and claps his mitten hands together on 'Yay!' with a big happy jump."
+    },
+    {
+      "id": "shot12",
+      "duration": 4.4,
+      "label": "结尾口号 · 全景，角色居中，彩带烟花",
+      "sub_en": "See it, Say it, Sound it out! Bye-bye!",
+      "sub_cn": "看一看，说一说，拼出来！拜拜！",
+      "scene": "Wide shot of the whole dreamy letter world: the three word props (ink left, igloo centre, insect right) softly present in the background row. Iggy stands in the CENTRE of the frame facing the camera, jumping joyfully, colourful confetti ribbons and golden sparkles bursting around him.",
+      "motion": "Iggy jumps up joyfully in the centre while confetti ribbons and sparkles burst around him, then lands and waves both mitten hands goodbye to the camera with a huge smile."
+    }
+  ],
+  "_note": "G1 简报：字母系列 6 拍结构（开场钩子/音素强化/代表词/押韵chant/拼读预演/结尾口号），page000=A … page025=Z；统一开场「Hi! I'm letter {X}!」、统一结尾「See it, Say it, Sound it out! Bye-bye!」；每页仅一个拟人字母角色。"
+}

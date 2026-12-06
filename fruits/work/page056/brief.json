@@ -1,0 +1,190 @@
+{
+  "title": "猕猴桃 / Kiwi Fruit",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "kiwi vine arbor and fruit plants on LEFT; outdoor preparation table on RIGHT; child stays RIGHT and faces LEFT.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural sunlight, natural child-friendly colors, cinematic 16:9 frame. No text, no subtitles, no watermark.",
+  "character": "Exactly one recurring child from the reference image: about six years old, short dark brown bob haircut, round brown eyes, light yellow short-sleeve shirt, blue denim overalls, red canvas shoes. Consistent face, clothing and proportions. Fruit is realistic and never anthropomorphic.",
+  "shots": [
+    {
+      "id": "shot01",
+      "label": "开场",
+      "sub_en": "Today, let me tell you something about the kiwi fruit.",
+      "sub_cn": "今天让我来给你们讲讲猕猴桃。",
+      "scene": "Wide shot in the SAME kiwi vine arbor, near the same outdoor wooden table when fruit is prepared. 猕猴桃树。画面主体：几个褐色的猕猴桃挂在藤上。 No people, hands, faces or animals visible.",
+      "motion": "几个褐色的猕猴桃挂在藤上。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 4
+    },
+    {
+      "id": "shot02",
+      "label": "出场",
+      "sub_en": "This is a kiwi fruit.",
+      "sub_cn": "这是一个猕猴桃。",
+      "scene": "Close-up in the SAME kiwi vine arbor, near the same outdoor wooden table when fruit is prepared. 猕猴桃树。画面主体：镜头靠近，一颗褐色的猕猴桃清晰可见。 No people, hands, faces or animals visible.",
+      "motion": "镜头靠近，一颗褐色的猕猴桃清晰可见。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot03",
+      "label": "褐色薄皮",
+      "sub_en": "The skin of kiwi fruit is thin, fuzzy and brown.",
+      "sub_cn": "猕猴桃的果皮褐色的，很薄，毛茸茸的。",
+      "scene": "Macro shot in the SAME kiwi vine arbor, near the same outdoor wooden table when fruit is prepared. 猕猴桃树。画面主体：特写猕猴桃褐色的外皮，很薄。 No people, hands, faces or animals visible.",
+      "motion": "特写猕猴桃褐色的外皮，很薄。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 4
+    },
+    {
+      "id": "shot04",
+      "label": "毛茸茸",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Macro shot in the SAME kiwi vine arbor, near the same outdoor wooden table when fruit is prepared. 猕猴桃树。画面主体：特写猕猴桃表面的小绒毛，毛茸茸的。 No people, hands, faces or animals visible.",
+      "motion": "特写猕猴桃表面的小绒毛，毛茸茸的。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot05",
+      "label": "挂在树上",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Wide shot of kiwi fruits hanging from a climbing VINE ARBOR, not a tree. No people or animals.",
+      "motion": "镜头拉高，展示猕猴桃挂在藤蔓上，一个挨着一个。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot06",
+      "label": "摘猕猴桃",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up in the SAME kiwi vine arbor, near the same outdoor wooden table when fruit is prepared. 猕猴桃树。画面主体：一双手把猕猴桃从藤上摘下来。 Only the same child from reference is visible, on the RIGHT and facing LEFT; no other people or animals.",
+      "motion": "一双手把猕猴桃从藤上摘下来。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 2
+    },
+    {
+      "id": "shot07",
+      "label": "剥皮",
+      "sub_en": "If you want to eat a kiwi fruit, you should peel off the skin.",
+      "sub_cn": "如果你想吃一个猕猴桃，你应该剥去果皮。",
+      "scene": "Close-up of a kiwi fruit partly peeled on the outdoor arbor-side table, thin brown fuzzy peel curled beside green flesh. No people, hands or animals.",
+      "motion": "用小刀或手把猕猴桃的薄皮剥开。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot08",
+      "label": "果肉露出",
+      "sub_en": "Then the flesh will be exposed, and you can take a bite.",
+      "sub_cn": "然后果肉就会露出来，咬一口。",
+      "scene": "Macro shot in the SAME kiwi vine arbor, near the same outdoor wooden table when fruit is prepared. 木桌。画面主体：果肉一点点露出来，鲜嫩多汁。 No people, hands, faces or animals visible.",
+      "motion": "果肉一点点露出来，鲜嫩多汁。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot09",
+      "label": "绿色果肉",
+      "sub_en": "The flesh of kiwi fruit is green or yellow, and very juicy.",
+      "sub_cn": "猕猴桃的果肉是绿色或者黄色的，而且非常多汁。",
+      "scene": "Macro shot in the SAME kiwi vine arbor, near the same outdoor wooden table when fruit is prepared. 木桌。画面主体：展示猕猴桃绿色的果肉，中间有黑色的小籽。 No people, hands, faces or animals visible.",
+      "motion": "展示猕猴桃绿色的果肉，中间有黑色的小籽。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 4
+    },
+    {
+      "id": "shot10",
+      "label": "黄色果肉",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up in the SAME kiwi vine arbor, near the same outdoor wooden table when fruit is prepared. 木桌。画面主体：旁边展示另一种黄色果肉的猕猴桃（颜色对比）。 No people, hands, faces or animals visible.",
+      "motion": "旁边展示另一种黄色果肉的猕猴桃（颜色对比）。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot11",
+      "label": "咬一口",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up in the SAME kiwi vine arbor, near the same outdoor wooden table when fruit is prepared. 木桌。画面主体：咬下一口猕猴桃，满足地嚼着。 Only the same child from reference is visible, on the RIGHT and facing LEFT; no other people or animals.",
+      "motion": "咬下一口猕猴桃，满足地嚼着。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 2
+    },
+    {
+      "id": "shot12",
+      "label": "甜中带酸",
+      "sub_en": "It tastes sweet and a little bit sour.",
+      "sub_cn": "它尝起来是甜的且有一点酸。",
+      "scene": "Close-up in the SAME kiwi vine arbor, near the same outdoor wooden table when fruit is prepared. 木桌。画面主体：甜甜的又带一点点酸，表情很有趣。 Only the same child from reference is visible, on the RIGHT and facing LEFT; no other people or animals.",
+      "motion": "甜甜的又带一点点酸，表情很有趣。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 3
+    },
+    {
+      "id": "shot13",
+      "label": "维生素C和K",
+      "sub_en": "It is rich in vitamin C and vitamin K.",
+      "sub_cn": "它富含维生素C 和维生素K。",
+      "scene": "Close-up of green and golden kiwi halves side by side on the same table, showing small black seeds; no vitamin labels or text.",
+      "motion": "画面Q版展示，猕猴桃冒出维生素C和维生素K的标签小气泡。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 4
+    },
+    {
+      "id": "shot14",
+      "label": "强壮健康",
+      "sub_en": "Kiwi fruits have nutrients that help our bodies stay healthy.",
+      "sub_cn": "猕猴桃含有帮助身体保持健康的营养。",
+      "scene": "Medium close shot of the same child smiling while holding a prepared slice of kiwi, with green and golden kiwi halves on the table. No medical symbols.",
+      "motion": "画面Q版展示，吃了猕猴桃后身体变得强壮有力。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 4
+    },
+    {
+      "id": "shot15",
+      "label": "做果汁",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up in the SAME kiwi vine arbor, near the same outdoor wooden table when fruit is prepared. 厨房。画面主体：把猕猴桃果肉放进榨汁机，绿色的果汁流出来。 No people, hands, faces or animals visible.",
+      "motion": "把猕猴桃果肉放进榨汁机，绿色的果汁流出来。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot16",
+      "label": "猕猴桃汁",
+      "sub_en": "This is a cup of kiwi fruit juice.",
+      "sub_cn": "这是一杯猕猴桃汁。",
+      "scene": "Close-up in the SAME kiwi vine arbor, near the same outdoor wooden table when fruit is prepared. 厨房。画面主体：一杯绿色的猕猴桃汁摆在桌上，插着吸管。 No people, hands, faces or animals visible.",
+      "motion": "一杯绿色的猕猴桃汁摆在桌上，插着吸管。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot17",
+      "label": "小朋友喝",
+      "sub_en": "Kiwi fruit is also good for your health.",
+      "sub_cn": "猕猴桃对你的健康也有好处。",
+      "scene": "Close-up in the SAME kiwi vine arbor, near the same outdoor wooden table when fruit is prepared. 果园。画面主体：小朋友端起猕猴桃汁，吸了一口，开心地笑起来。 Only the same child from reference is visible, on the RIGHT and facing LEFT; no other people or animals.",
+      "motion": "小朋友端起猕猴桃汁，吸了一口，开心地笑起来。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 3
+    },
+    {
+      "id": "shot18",
+      "label": "温馨结尾",
+      "sub_en": "What color can kiwi flesh be?",
+      "sub_cn": "猕猴桃的果肉可以是什么颜色？",
+      "scene": "Wide golden-hour shot of kiwi fruit hanging from the VINE ARBOR, the same child on the RIGHT. No kiwi tree.",
+      "motion": "镜头拉远，夕阳下的猕猴桃树，猕猴桃挂满藤蔓。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 3
+    }
+  ]
+}

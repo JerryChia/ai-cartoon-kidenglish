@@ -1,0 +1,197 @@
+{
+  "title": "汽车部件 (car parts)",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "汽车部件 and work area LEFT; safe observer area RIGHT; boy stays RIGHT and faces LEFT.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural light, child-friendly colors, cinematic 16:9. No generated text, subtitles, labels or watermark in the image.",
+  "character": "Exactly one recurring six-year-old boy with short dark brown hair, round brown eyes, light yellow T-shirt, blue denim overalls and red canvas shoes. Keep his face, clothing and proportions consistent. He observes from a safe visitor or pedestrian area, never drives or operates equipment. Adults perform all professional work. No little girl.",
+  "character_refs": [
+    "character/ref.png"
+  ],
+  "refs": [
+    "vehicle/ref.png"
+  ],
+  "shots": [
+    {
+      "id": "shot01",
+      "label": "开场",
+      "sub_en": "Today, let's get to know the car parts",
+      "sub_cn": "今天，让我们来认识汽车部件。",
+      "scene": "Wide shot. SAME A red four-door sedan with no stripes or decals, featuring rectangular headlights and a small front bumper at the front, rectangular taillights and a smooth trunk lid at the rear, and four black tires with silver hubcaps. No bus, no minibus, no van, no tram. at the same city setting. Visual subject: Opening scene. Visible action or detail: A car parked by the roadside. Exactly one six-year-old HUMAN boy in yellow shirt, blue overalls and red shoes, on the RIGHT in a safe visitor area; three-quarter front view, head turned LEFT toward the vehicle. Normal human nose and mouth, no beak. No other child. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The lighting is simple and even: one soft shadow under the car, no overlapping shadows and no clutter. The bumpers and the taillights stay attached to the car body in their correct places.",
+      "motion": "A car is parked at the roadside. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": true,
+      "duration": 3
+    },
+    {
+      "id": "shot02",
+      "label": "出场",
+      "sub_en": "This is a car",
+      "sub_cn": "这是一辆汽车。",
+      "scene": "Medium shot. SAME A red four-door sedan with no stripes or decals, featuring rectangular headlights and a small front bumper at the front, rectangular taillights and a smooth trunk lid at the rear, and four black tires with silver hubcaps. No bus, no minibus, no van, no tram. at the same city setting. Visual subject: Entering the scene. Visible action or detail: Camera zooms in on a red car. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The lighting is simple and even: one soft shadow under the car, no overlapping shadows and no clutter. The bumpers and the taillights stay attached to the car body in their correct places.",
+      "motion": "The camera moves closer: one red car is clearly visible. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot03",
+      "label": "认识部件",
+      "sub_en": "Let's get to know the car parts!",
+      "sub_cn": "让我们来认识汽车部件！",
+      "scene": "Wide clean side profile of a compact red FOUR DOOR sedan parked at curb, exactly TWO wheels visible on this side: one front, one rear. Short hood and separate rear trunk. No extra wheels, no bus, no people. The lighting is simple and even: one soft shadow under the car, no overlapping shadows and no clutter. The bumpers and the taillights stay attached to the car body in their correct places.",
+      "motion": "In a cute cartoon way, the parts all over the car light up in turn. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot04",
+      "label": "挡风玻璃windshield与雨刷",
+      "sub_en": "windshield",
+      "sub_cn": "挡风玻璃，windshield wipers 挡风玻璃雨刷",
+      "scene": "Medium shot. SAME A red four-door sedan with no stripes or decals, featuring rectangular headlights and a small front bumper at the front, rectangular taillights and a smooth trunk lid at the rear, and four black tires with silver hubcaps. No bus, no minibus, no van, no tram. at the same city setting. Visual subject: Windshield and wipers. Visible action or detail: Close-up of the front windshield and wipers, highlighting components. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The lighting is simple and even: one soft shadow under the car, no overlapping shadows and no clutter. The bumpers and the taillights stay attached to the car body in their correct places. The car body is a smooth plain red surface with no glowing lines, no light streaks, no drawn reflections and no white outline curves anywhere. Only one soft even light and one soft shadow under the car. Exactly two wiper arms rest at the bottom of the windscreen.",
+      "motion": "Close-up on the windscreen and wipers at the front of the car, highlighting the parts. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The car body stays smooth and plain red with no glowing lines and no light streaks.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot05",
+      "label": "引擎盖hood",
+      "sub_en": "hood",
+      "sub_cn": "引擎盖",
+      "scene": "Medium shot. SAME A red four-door sedan with no stripes or decals, featuring rectangular headlights and a small front bumper at the front, rectangular taillights and a smooth trunk lid at the rear, and four black tires with silver hubcaps. No bus, no minibus, no van, no tram. at the same city setting. Visual subject: Hood. Visible action or detail: Close-up of the front car hood, highlighting components. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The lighting is simple and even: one soft shadow under the car, no overlapping shadows and no clutter. The bumpers and the taillights stay attached to the car body in their correct places. The car body is plain glossy red, the hood is a smooth red panel, and the front badge area is plain red. The license plate is a plain white rectangle with a thin blue border, smooth and blank.",
+      "motion": "Close-up on the hood at the front of the car, highlighting the part. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot06",
+      "label": "轮胎tire与车轮毂",
+      "sub_en": "tire; wheel cover",
+      "sub_cn": "轮胎；轮毂罩",
+      "scene": "Medium shot. SAME A red four-door sedan with no stripes or decals, featuring rectangular headlights and a small front bumper at the front, rectangular taillights and a smooth trunk lid at the rear, and four black tires with silver hubcaps. No bus, no minibus, no van, no tram. at the same city setting. Visual subject: Tire and wheel hub. Visible action or detail: Close-up of car tire and hubcap, highlighting the component. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The lighting is simple and even: one soft shadow under the car, no overlapping shadows and no clutter. The bumpers and the taillights stay attached to the car body in their correct places.",
+      "motion": "Close-up on a tyre and its wheel hub, highlighting the parts. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot07",
+      "label": "车前灯headlight",
+      "sub_en": "headlight",
+      "sub_cn": "车前灯",
+      "scene": "Close-up. SAME A red four-door sedan with no stripes or decals, featuring rectangular headlights and a small front bumper at the front, rectangular taillights and a smooth trunk lid at the rear, and four black tires with silver hubcaps. No bus, no minibus, no van, no tram. at the same city setting. Visual subject: Headlight. Visible action or detail: Close-up of car headlights, highlighting the component, lights shining brightly. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The lighting is simple and even: one soft shadow under the car, no overlapping shadows and no clutter. The bumpers and the taillights stay attached to the car body in their correct places.",
+      "motion": "Close-up on the headlight, highlighting the part, its light shining brightly. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot08",
+      "label": "车侧后视镜",
+      "sub_en": "side-view mirror",
+      "sub_cn": "车侧后视镜",
+      "scene": "Close-up. SAME A red four-door sedan with no stripes or decals, featuring rectangular headlights and a small front bumper at the front, rectangular taillights and a smooth trunk lid at the rear, and four black tires with silver hubcaps. No bus, no minibus, no van, no tram. at the same city setting. Visual subject: Side mirror. Visible action or detail: Close-up of side mirror on the car door, highlighting the component. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The lighting is simple and even: one soft shadow under the car, no overlapping shadows and no clutter. The bumpers and the taillights stay attached to the car body in their correct places. The side mirror is mounted at the front lower corner of the front door window, on a small triangular base next to the A-pillar, at the height of the window sill. There is exactly ONE mirror on this door: no second mirror and no extra bracket. Very tight close-up that fills the frame with the side mirror and the front corner of the front door window; the rest of the car stays outside the frame. The red paint of the car body is completely plain: no flowers, no hearts, no pictures, no patterns and no decals anywhere on the car.",
+      "motion": "Close-up on the side mirror on the car door, highlighting the part. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The mirror stays in its correct place at the front corner of the door window, and no second mirror appears.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot09",
+      "label": "转向指示灯",
+      "sub_en": "turn signal",
+      "sub_cn": "转向指示灯",
+      "scene": "Close-up. SAME A red four-door sedan with no stripes or decals, featuring rectangular headlights and a small front bumper at the front, rectangular taillights and a smooth trunk lid at the rear, and four black tires with silver hubcaps. No bus, no minibus, no van, no tram. at the same city setting. Visual subject: Turn signal light. Visible action or detail: Close-up of turn signal light, highlighting the component, lights flashing. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The lighting is simple and even: one soft shadow under the car, no overlapping shadows and no clutter. The bumpers and the taillights stay attached to the car body in their correct places. The car body is plain glossy red, the hood is a smooth red panel, and the front badge area is plain red. The license plate is a plain white rectangle with a thin blue border, smooth and blank.",
+      "motion": "Close-up on the indicator light, highlighting the part, its light blinking. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot10",
+      "label": "保险杠bumper",
+      "sub_en": "bumper",
+      "sub_cn": "保险杠",
+      "scene": "Close-up. SAME A red four-door sedan with no stripes or decals, featuring rectangular headlights and a small front bumper at the front, rectangular taillights and a smooth trunk lid at the rear, and four black tires with silver hubcaps. No bus, no minibus, no van, no tram. at the same city setting. Visual subject: Bumper. Visible action or detail: Close-up of front and rear car bumpers, highlighting components. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The lighting is simple and even: one soft shadow under the car, no overlapping shadows and no clutter. The bumpers and the taillights stay attached to the car body in their correct places. The car body is plain glossy red, the hood is a smooth red panel, and the front badge area is plain red. The license plate is a plain white rectangle with a thin blue border, smooth and blank.",
+      "motion": "Close-up on the bumpers at the front and back of the car, highlighting the parts. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot11",
+      "label": "车牌",
+      "sub_en": "license plate",
+      "sub_cn": "汽车牌照",
+      "scene": "Close-up of rear of compact red sedan, plain EMPTY WHITE rectangular license plate centered between taillights. No characters, letters, numbers, symbols or logos. Exactly two rear wheels under normal fenders. The lighting is simple and even: one soft shadow under the car, no overlapping shadows and no clutter. The bumpers and the taillights stay attached to the car body in their correct places.",
+      "motion": "Close-up on the licence plate, highlighting the part. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot12",
+      "label": "后备箱trunk",
+      "sub_en": "trunk",
+      "sub_cn": "后备箱",
+      "scene": "Medium shot. SAME A red four-door sedan with no stripes or decals, featuring rectangular headlights and a small front bumper at the front, rectangular taillights and a smooth trunk lid at the rear, and four black tires with silver hubcaps. No bus, no minibus, no van, no tram. at the same city setting. Visual subject: Trunk. Visible action or detail: Close-up of the car trunk, highlighting components, with the door open. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The lighting is simple and even: one soft shadow under the car, no overlapping shadows and no clutter. The bumpers and the taillights stay attached to the car body in their correct places.",
+      "motion": "Close-up on the trunk of the car, highlighting the part, its lid open. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot13",
+      "label": "尾灯taillight",
+      "sub_en": "taillight",
+      "sub_cn": "尾灯",
+      "scene": "Close-up. SAME A red four-door sedan with no stripes or decals, featuring rectangular headlights and a small front bumper at the front, rectangular taillights and a smooth trunk lid at the rear, and four black tires with silver hubcaps. No bus, no minibus, no van, no tram. at the same city setting. Visual subject: taillight. Visible action or detail: Close-up of car taillights, highlighting the component, lights glowing. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The lighting is simple and even: one soft shadow under the car, no overlapping shadows and no clutter. The bumpers and the taillights stay attached to the car body in their correct places.",
+      "motion": "Close-up on the taillight, highlighting the part, its light switching on. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot14",
+      "label": "刹车灯brake light",
+      "sub_en": "brake light",
+      "sub_cn": "刹车灯",
+      "scene": "Close-up. SAME A red four-door sedan with no stripes or decals, featuring rectangular headlights and a small front bumper at the front, rectangular taillights and a smooth trunk lid at the rear, and four black tires with silver hubcaps. No bus, no minibus, no van, no tram. at the same city setting. Visual subject: Brake light. Visible action or detail: Close-up of brake lights, highlighting components, glowing when braking. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The lighting is simple and even: one soft shadow under the car, no overlapping shadows and no clutter. The bumpers and the taillights stay attached to the car body in their correct places.",
+      "motion": "Close-up on the brake light, highlighting the part, lighting up when braking. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot15",
+      "label": "排气管tailpipe",
+      "sub_en": "tailpipe",
+      "sub_cn": "排气管",
+      "scene": "EXTREME CLOSE-UP of the exhaust pipe at the REAR of the red sedan: the round metal tailpipe under the rear bumper fills the frame, with the plain red bumper above it and the ground below. The pipe is smooth plain metal, evenly lit. The wheels and the rest of the car are outside the frame. Vehicle, equipment and environment are the focus. No letters, labels or captions in image.",
+      "motion": "The camera holds on the round metal tailpipe filling the frame; the pipe stays smooth and evenly lit. Very slow camera push-in or slight pan, keeping the tailpipe clearly in frame.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot16",
+      "label": "消音器muffler与油箱",
+      "sub_en": "muffler",
+      "sub_cn": "消音器，gas tank 油箱",
+      "scene": "Close-up. SAME A red four-door sedan with no stripes or decals, featuring rectangular headlights and a small front bumper at the front, rectangular taillights and a smooth trunk lid at the rear, and four black tires with silver hubcaps. No bus, no minibus, no van, no tram. at the same city setting. Visual subject: Muffler and fuel tank. Visible action or detail: Close-up of muffler and fuel tank under the car, highlighting the component. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The lighting is simple and even: one soft shadow under the car, no overlapping shadows and no clutter. The bumpers and the taillights stay attached to the car body in their correct places. The exhaust pipe and the muffler are smooth plain metal with clean evenly lit surfaces.",
+      "motion": "Close-up on the muffler and fuel tank under the car, highlighting the parts. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot17",
+      "label": "小朋友看",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot. Compact red four-door sedan PARKED at curb, all doors closed. Exactly one six-year-old boy matching reference stands safely on SIDEWALK one full step away from car, looking at the car's headlight. Hands at his sides; no crouching, no touching tire, no child in road. The lighting is simple and even: one soft shadow under the car, no overlapping shadows and no clutter. The bumpers and the taillights stay attached to the car body in their correct places.",
+      "motion": "The little boy stands on the sidewalk one full step away from the parked car and points at the car's headlight; he stays upright and does not touch the car. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the boy and the car clearly in frame.",
+      "guard": true,
+      "duration": 2
+    },
+    {
+      "id": "shot18",
+      "label": "温馨结尾",
+      "sub_en": "Can you find the headlight on the car?",
+      "sub_cn": "你能找出汽车上的车前灯吗？",
+      "scene": "Wide shot. SAME A red four-door sedan with no stripes or decals, featuring rectangular headlights and a small front bumper at the front, rectangular taillights and a smooth trunk lid at the rear, and four black tires with silver hubcaps. No bus, no minibus, no van, no tram. at the same city setting. Visual subject: Warm ending. Visible action or detail: Camera pulls back to reveal a road at sunset with a car parked quietly. Exactly one six-year-old HUMAN boy in yellow shirt, blue overalls and red shoes, on the RIGHT in a safe visitor area; three-quarter front view, head turned LEFT toward the vehicle. Normal human nose and mouth, no beak. No other child. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The lighting is simple and even: one soft shadow under the car, no overlapping shadows and no clutter. The bumpers and the taillights stay attached to the car body in their correct places.",
+      "motion": "The camera pulls back on the road at sunset, with the car standing still. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": true,
+      "duration": 3
+    }
+  ],
+  "qa_mode": "vehicle_storyboard"
+}

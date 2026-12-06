@@ -1,0 +1,197 @@
+{
+  "title": "垃圾车 (garbage truck)",
+  "target_duration": 57.0,
+  "max_duration": 90.0,
+  "screen_direction": "垃圾车 and work area LEFT; safe observer area RIGHT; boy stays RIGHT and faces LEFT.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural light, child-friendly colors, cinematic 16:9. No generated text, subtitles, labels or watermark in the image.",
+  "character": "Exactly one recurring six-year-old boy with short dark brown hair, round brown eyes, light yellow T-shirt, blue denim overalls and red canvas shoes. Keep his face, clothing and proportions consistent. He observes from a safe visitor or pedestrian area, never drives or operates equipment. Adults perform all professional work. No little girl.",
+  "character_refs": [
+    "character/ref.png"
+  ],
+  "refs": [
+    "vehicle/ref.png"
+  ],
+  "shots": [
+    {
+      "id": "shot01",
+      "label": "开场",
+      "sub_en": "Today, let's talk about the garbage truck",
+      "sub_cn": "今天，让我们来谈谈垃圾车。",
+      "scene": "Wide shot. SAME A white cab-over-engine garbage truck with a blue rear compactor body, featuring a red horizontal stripe along the lower cab and body sides, six black wheels (two front, four rear duals), amber roof-mounted warning lights, large side mirrors, rectangular headlights and fog lights on the front bumper, and a visible hydraulic arm mechanism at the rear for lifting bins. EXACTLY ONE garbage truck in the entire frame; no other truck anywhere in the background. Visual subject: Opening scene. Visible action or detail: A garbage truck driving slowly towards the camera. Exactly one six-year-old HUMAN boy in yellow shirt, blue overalls and red shoes, on the RIGHT in a safe visitor area; three-quarter front view, head turned LEFT toward the vehicle. Normal human nose and mouth, no beak. No other child. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. All doors stay fully closed while the vehicle is moving and no person climbs on board.",
+      "motion": "A garbage truck drives slowly along the street. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": true,
+      "duration": 3.0
+    },
+    {
+      "id": "shot02",
+      "label": "出场",
+      "sub_en": "This is a garbage truck",
+      "sub_cn": "这是一辆垃圾车。",
+      "scene": "Medium shot. SAME A white cab-over-engine garbage truck with a blue rear compactor body, featuring a red horizontal stripe along the lower cab and body sides, six black wheels (two front, four rear duals), amber roof-mounted warning lights, large side mirrors, rectangular headlights and fog lights on the front bumper, and a visible hydraulic arm mechanism at the rear for lifting bins. EXACTLY ONE garbage truck in the entire frame; no other truck anywhere in the background. Visual subject: Entering the scene. Visible action or detail: Camera zooms in on a garbage truck with a large rear container. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. All doors stay fully closed while the vehicle is moving and no person climbs on board.",
+      "motion": "The camera moves closer: one garbage truck is clearly visible with a large container at the back. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot03",
+      "label": "收集运输垃圾",
+      "sub_en": "It is designed to collect and transport garbage",
+      "sub_cn": "它被设计用于收集和运输垃圾。",
+      "scene": "Medium shot. SAME A white cab-over-engine garbage truck with a blue rear compactor body, featuring a red horizontal stripe along the lower cab and body sides, six black wheels (two front, four rear duals), amber roof-mounted warning lights, large side mirrors, rectangular headlights and fog lights on the front bumper, and a visible hydraulic arm mechanism at the rear for lifting bins. EXACTLY ONE garbage truck in the entire frame; no other truck anywhere in the background. Visual subject: Collecting and transporting trash. Visible action or detail: Chibi style scene showing a garbage truck loading trash from bins into the vehicle. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The truck is stopped beside ONE green bin; the rear arm tips the bin and the rubbish falls INSIDE the rear hopper. No person, no second bin and no rubbish on the ground.",
+      "motion": "The rear arm lifts the single bin and tips it over the hopper; the rubbish falls INSIDE the truck; no rubbish falls on the ground. Very slow camera push-in or slight pan, keeping the truck and the bin clearly in frame.",
+      "guard": false,
+      "duration": 4.14
+    },
+    {
+      "id": "shot04",
+      "label": "又脏又臭",
+      "sub_en": "The garbage truck takes away all the dirty and smelly garbage",
+      "sub_cn": "垃圾车带走所有又脏又臭的垃圾。",
+      "scene": "Medium-wide shot from the rear three-quarter angle. The garbage truck drives AWAY from the camera along the street; its rear compactor container is CLOSED with smooth blue metal panels and the loading hopper is closed. The road in the foreground is empty clean asphalt with lane markings. EXACTLY ONE garbage truck in the frame; no other truck. Cab windows dark and reflective. No letters, labels or captions in image.",
+      "motion": "The garbage truck drives forward away from the camera in one continuous shot; the rear container stays closed; the road behind the truck is empty clean asphalt. No zoom, no cut and no second angle. Very slow camera push-in or slight pan, keeping the whole truck clearly in frame.",
+      "guard": false,
+      "duration": 5.97
+    },
+    {
+      "id": "shot05",
+      "label": "大容器",
+      "sub_en": "It has a large container on the back to hold all the garbage",
+      "sub_cn": "它在后面有一个大容器来装所有的垃圾。",
+      "scene": "CLOSE-UP filling the frame with the rear compactor container: the blue steel container dominates the image, the loading hopper at the bottom, and a small part of the white cab visible at the left edge. The container is CLOSED and full of garbage. No rubbish on the ground, no open door and no spilling. No letters, labels or captions in image.",
+      "motion": "The camera slowly pushes in on the CLOSED rear container filling the frame; the container stays closed and nothing falls out. Very slow camera push-in or slight pan.",
+      "guard": false,
+      "duration": 5.81
+    },
+    {
+      "id": "shot06",
+      "label": "垃圾收集箱",
+      "sub_en": "garbage container",
+      "sub_cn": "垃圾收集箱",
+      "scene": "EXTREME CLOSE-UP filling the frame with the rear compactor container: the blue steel container and its loading mechanism dominate the image, and the white cab is outside the frame. The container is closed. No letters, labels or captions in image.",
+      "motion": "The camera holds on the large collection container filling the frame; the container stays closed. Very slow camera push-in or slight pan, keeping the container clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot07",
+      "label": "轮子wheel",
+      "sub_en": "wheel",
+      "sub_cn": "轮子",
+      "scene": "EXTREME CLOSE-UP filling the frame with ONE REAR wheel of the garbage truck: the rear axle carries a pair of two black tyres side by side, the outer black tyre and its silver hub dominate the image, with a small part of the blue compactor body visible above. The FRONT of the truck is completely outside the frame: no front steering wheel, no cab, no headlights, no bumper visible. SAME garbage truck. Vehicle, equipment and environment are the focus. No letters, labels or captions in image.",
+      "motion": "The camera holds on the rear dual wheel filling the frame; the tyre stays clean and evenly lit. Very slow camera push-in or slight pan, keeping the wheel clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot08",
+      "label": "驾驶室cab",
+      "sub_en": "cab",
+      "sub_cn": "驾驶室",
+      "scene": "MEDIUM CLOSE-UP filling the frame with the cab: the white cab with black-framed windows dominates the image, with a small part of the blue compactor body behind, and the rear wheels outside the frame. SAME garbage truck. Vehicle, equipment and environment are the focus. No letters, labels or captions in image.",
+      "motion": "The camera holds on the cab filling most of the frame; the cab stays still and evenly lit. Very slow camera push-in or slight pan, keeping the cab clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot09",
+      "label": "清晨起床",
+      "sub_en": "They have to get up early in the morning and drive around to collect all the garbage",
+      "sub_cn": "他们必须在清晨起床并四处行驶去收集所有垃圾。",
+      "scene": "Medium shot. SAME A white cab-over-engine garbage truck with a blue rear compactor body, featuring a red horizontal stripe along the lower cab and body sides, six black wheels (two front, four rear duals), amber roof-mounted warning lights, large side mirrors, rectangular headlights and fog lights on the front bumper, and a visible hydraulic arm mechanism at the rear for lifting bins. EXACTLY ONE garbage truck in the entire frame; no other truck anywhere in the background. Visual subject: Waking up early morning. Visible action or detail: Chibi style scene showing dawn breaking as the driver sets off in the garbage truck. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. All doors stay fully closed while the vehicle is moving and no person climbs on board.",
+      "motion": "In a cute cartoon way, dawn breaks and the driver is already out with the garbage truck. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": false,
+      "duration": 9.33
+    },
+    {
+      "id": "shot10",
+      "label": "四处收集",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM CLOSE-UP filling the frame with the rear loading hopper and ONE green wheelie bin: the hydraulic arm, the single bin and the falling rubbish are the main subject; the white cab is outside the frame. The rubbish falls INSIDE the hopper. No person, no second bin and no rubbish on the ground. No letters, labels or captions in image.",
+      "motion": "The rear arm lifts the single bin and tips it into the hopper; the rubbish falls INSIDE the truck; the truck stays still; one continuous shot with no cut and no second angle. Very slow camera push-in or slight pan, keeping the hopper and bin clearly in frame.",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot11",
+      "label": "城市到处行驶",
+      "sub_en": "The garbage truck drives around the city to pick up the garbage from different places",
+      "sub_cn": "垃圾车在城市里到处行驶，从不同的地方收集垃圾。",
+      "scene": "Medium shot. SAME A white cab-over-engine garbage truck with a blue rear compactor body, featuring a red horizontal stripe along the lower cab and body sides, six black wheels (two front, four rear duals), amber roof-mounted warning lights, large side mirrors, rectangular headlights and fog lights on the front bumper, and a visible hydraulic arm mechanism at the rear for lifting bins. EXACTLY ONE garbage truck in the entire frame; no other truck anywhere in the background. Visual subject: Driving throughout the city. Visible action or detail: A garbage truck traveling through the city, collecting from various locations. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. All doors stay fully closed while the vehicle is moving and no person climbs on board. The truck is fully visible on a clear city street: no tree, no pole and no foreground object blocks the view of the truck.",
+      "motion": "The garbage truck drives slowly forward along the clear street; the camera follows it with the truck fully visible; no tree or pole blocks the view. One continuous shot.",
+      "guard": false,
+      "duration": 9.43
+    },
+    {
+      "id": "shot12",
+      "label": "司机勤劳",
+      "sub_en": "The driver of the garbage truck is very hardworking",
+      "sub_cn": "垃圾车的司机非常勤劳。",
+      "scene": "Medium shot of the cab from the front-left. ONE adult driver in a blue uniform is visible inside the cab through the side window, both hands on the steering wheel, driving carefully. The truck is moving along the street. No other person. No letters, labels or captions in image.",
+      "motion": "The adult driver steers the truck forward; the truck moves slowly along the street; one continuous shot with no cut and no second angle. Very slow camera push-in or slight pan.",
+      "guard": false,
+      "duration": 4.56
+    },
+    {
+      "id": "shot13",
+      "label": "保持环境干净",
+      "sub_en": "It is very important to keep our environment clean",
+      "sub_cn": "它对于保持我们的环境干净是非常重要的。",
+      "scene": "Medium shot. SAME A white cab-over-engine garbage truck with a blue rear compactor body, featuring a red horizontal stripe along the lower cab and body sides, six black wheels (two front, four rear duals), amber roof-mounted warning lights, large side mirrors, rectangular headlights and fog lights on the front bumper, and a visible hydraulic arm mechanism at the rear for lifting bins. EXACTLY ONE garbage truck in the entire frame; no other truck anywhere in the background. Visual subject: Clean environment. Visible action or detail: Chibi style scene showing the street becoming clean after the garbage is taken away. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "In a cute cartoon way, the street is spotless after the rubbish has been taken away. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 4.66
+    },
+    {
+      "id": "shot14",
+      "label": "干净城市",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot. SAME A white cab-over-engine garbage truck with a blue rear compactor body, featuring a red horizontal stripe along the lower cab and body sides, six black wheels (two front, four rear duals), amber roof-mounted warning lights, large side mirrors, rectangular headlights and fog lights on the front bumper, and a visible hydraulic arm mechanism at the rear for lifting bins. EXACTLY ONE garbage truck in the entire frame; no other truck anywhere in the background. Visual subject: Clean city. Visible action or detail: Chibi style scene showing a clean and tidy city with happy people. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "In a cute cartoon way, the city is clean and tidy and people are happy. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot15",
+      "label": "小朋友挥手",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium-wide shot of the SAME garbage truck parked at curb on LEFT with engine off. EXACTLY ONE six-year-old boy matching the reference, yellow shirt, blue denim overalls, red shoes, stands on RIGHT sidewalk behind a low curb, waving from a safe distance. Three-quarter front view, normal human nose. No other children. All doors stay fully closed while the vehicle is moving and no person climbs on board.",
+      "motion": "The little boy waves at the garbage-truck driver from the roadside. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": true,
+      "duration": 3.0
+    },
+    {
+      "id": "shot16",
+      "label": "感谢司机",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot of the SAME stopped garbage truck on LEFT. EXACTLY ONE six-year-old boy matching reference, yellow shirt, blue denim overalls and red shoes, stays on RIGHT sidewalk and waves thanks to an ADULT sanitation worker standing beside the truck. Clear pedestrian distance, no child in front of the truck. No other children. All doors stay fully closed while the vehicle is moving and no person climbs on board.",
+      "motion": "In a cute cartoon way, the little boy gives the driver a thumbs-up. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": true,
+      "duration": 3.0
+    },
+    {
+      "id": "shot17",
+      "label": "小朋友看",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot. SAME A white cab-over-engine garbage truck with a blue rear compactor body, featuring a red horizontal stripe along the lower cab and body sides, six black wheels (two front, four rear duals), amber roof-mounted warning lights, large side mirrors, rectangular headlights and fog lights on the front bumper, and a visible hydraulic arm mechanism at the rear for lifting bins. EXACTLY ONE garbage truck in the entire frame; no other truck anywhere in the background. Visual subject: Child watching. Visible action or detail: A little boy watching the garbage truck drive away, smiling happily. Exactly one six-year-old HUMAN boy in yellow shirt, blue overalls and red shoes, on the RIGHT in a safe visitor area; three-quarter front view, head turned LEFT toward the vehicle. Normal human nose and mouth, no beak. No other child. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. All doors stay fully closed while the vehicle is moving and no person climbs on board.",
+      "motion": "The little boy watches the garbage truck drive away, smiling happily. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": true,
+      "duration": 2.0
+    },
+    {
+      "id": "shot18",
+      "label": "温馨结尾",
+      "sub_en": "Who takes away our garbage?",
+      "sub_cn": "谁带走我们的垃圾？",
+      "scene": "Wide shot at sunset. EXACTLY ONE garbage truck drives AWAY from the camera down the street, seen from the REAR; its rear compactor is visible. The six-year-old boy stands on the RIGHT sidewalk and waves. No second truck anywhere in the frame and no other vehicle following. No letters, labels or captions in image.",
+      "motion": "The truck drives forward away from the camera and we see its REAR as it goes; the boy stays on the RIGHT sidewalk and waves. ONE truck only, no other vehicle. One continuous shot with no cut and no direction change. Very slow camera pull-back.",
+      "guard": true,
+      "duration": 3.0
+    }
+  ],
+  "qa_mode": "vehicle_storyboard"
+}

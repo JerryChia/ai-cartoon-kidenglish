@@ -1,0 +1,184 @@
+{
+  "title": "小蚊子 Mo 的夏日花园 / Mo the Little Mosquito",
+  "page": "page020",
+  "source_poster": "pages/page020/page020.png",
+  "script": "pages/page020/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片单轴线：夏日水塘 / 睡莲 / 湿润草丛恒在画面 LEFT，花园木篱 + 低石墙 + 屋檐恒在画面 RIGHT。S01–S16 主角与视线统一朝左（朝水塘）；S17 是全片唯一一次反向，用『空中原地转身』明确交代，之后朝右飞回木篱；S18–S19 承接 S17 的朝右方向，不再反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm golden afternoon sunlight, soft volumetric sunbeams and drifting pollen sparkles, gentle rim light on the fuzzy body.",
+  "character": "Mo, a tiny cute baby mosquito: a small round fuzzy body with a soft brown thorax and a pale cream and grey striped abdomen, a thin long proboscis, two feathery antennae, two big round dark eyes with bright white highlights, two pairs of translucent shimmering wings, and six slender legs. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.0,
+      "label": "夏日花园全景 · 大远景缓推",
+      "sub_en": "Today, let's talk about the mosquito.",
+      "sub_cn": "今天，让我们聊一聊蚊子。",
+      "scene": "Wide landscape shot of a sunny summer garden in warm golden light: the garden pond with round lily pads, wet reeds and a low stone edge on the LEFT side of the frame, warm sunbeams and drifting pollen sparkling above it also on the LEFT; the garden's wooden fence, a low stone wall and the eaves of a house on the RIGHT side of the frame. Mo the baby mosquito hovers in the lower-right third of the frame, his tiny fuzzy body FACING LEFT toward the pond with his translucent wings blurring.",
+      "motion": "Mo hovers in place above the garden with his translucent wings blurring, then drifts a little toward the pond. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot02",
+      "duration": 3.0,
+      "label": "自我介绍 · 中景",
+      "sub_en": "This is a mosquito.",
+      "sub_cn": "这是一只蚊子。",
+      "scene": "Medium shot in the sunny summer garden in warm golden light: Mo the baby mosquito hovers in the centre of the frame, his tiny fuzzy body angled toward the LEFT while his round head turns three-quarters toward the camera, two big round dark eyes blinking and two feathery antennae swaying. The garden pond with lily pads fills the LEFT side of the frame, the wooden fence and low stone wall the RIGHT side.",
+      "motion": "Mo hovers in the centre of the frame, blinks slowly once and sways his two feathery antennae while his wings hum. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot03",
+      "duration": 2.8,
+      "label": "长嘴 · 近景",
+      "sub_en": "The mosquito has a proboscis,",
+      "sub_cn": "蚊子有一个长嘴，",
+      "scene": "Close-up in the sunny summer garden in warm golden light: Mo the baby mosquito's thin long proboscis points down through the centre of the frame like a fine needle with a soft sheen, his fuzzy round head just above it and his feathery antennae curving to either side. Blurred garden pond and lily pads on the LEFT side of the frame, sunlit fence bokeh on the RIGHT side.",
+      "motion": "Mo's thin long proboscis lowers and straightens with a tiny drop of dew sliding off its tip, then it tucks back up. Gentle camera follow on the proboscis."
+    },
+    {
+      "id": "shot04",
+      "duration": 2.8,
+      "label": "两根触角 · 近景",
+      "sub_en": "two antennas,",
+      "sub_cn": "两根触角，",
+      "scene": "Close-up in the sunny summer garden in warm golden light: Mo the baby mosquito's two feathery antennae fill the upper centre of the frame, each one feathered and curving outward and swaying in the warm air, his two big round eyes just below them. Blurred pond water and wet reeds on the LEFT side of the frame, warm sunlit bokeh on the RIGHT side.",
+      "motion": "Mo's two feathery antennae sway and tilt toward the LEFT, then spring back with a small bounce. Gentle camera follow on the antennae."
+    },
+    {
+      "id": "shot05",
+      "duration": 3.0,
+      "label": "胸部 · 近景",
+      "sub_en": "a thorax,",
+      "sub_cn": "一个胸部，",
+      "scene": "Close-up in the sunny summer garden in warm golden light: Mo the baby mosquito's soft brown rounded thorax fills the centre of the frame with tiny fuzzy hairs catching the warm sun and his two pairs of translucent wings folded over it, his body angled toward the LEFT. Blurred garden pond on the LEFT side of the frame, sunlit fence bokeh on the RIGHT side.",
+      "motion": "Mo's soft brown thorax rises and falls with his breathing while his two pairs of translucent wings lift slightly, then they settle again. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot06",
+      "duration": 3.0,
+      "label": "腹部 · 近景",
+      "sub_en": "an abdomen",
+      "sub_cn": "一个腹部",
+      "scene": "Close-up in the sunny summer garden in warm golden light: Mo the baby mosquito's small striped abdomen fills the centre of the frame, pale cream and soft grey bands circling it and tapering to a rounded tip, the fuzzy surface catching the light, his small wings folded along his back. Blurred pond water on the LEFT side of the frame, sunlit bokeh on the RIGHT side.",
+      "motion": "Mo's striped abdomen stretches and narrows as he breathes, the pale cream and grey bands shifting, then it settles. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot07",
+      "duration": 3.0,
+      "label": "六条腿 · 中近景",
+      "sub_en": "and six legs.",
+      "sub_cn": "和六条腿。",
+      "scene": "Medium close-up in the sunny summer garden in warm golden light: Mo the baby mosquito's six slender legs reach out around his small fuzzy body, three on each side, each one thin with a tiny hooked tip catching the light, his body angled toward the LEFT. Blurred garden pond with lily pads on the LEFT side of the frame, sunlit fence and stone wall bokeh on the RIGHT side.",
+      "motion": "Mo's six slender legs stretch out and then fold up one after another with the tiny hooked tips catching the light. Gentle camera follow on his legs."
+    },
+    {
+      "id": "shot08",
+      "duration": 2.8,
+      "label": "搓腿梳理（无字幕） · 中近景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close-up in the sunny summer garden in warm golden light: Mo the baby mosquito sits on a broad green leaf and rubs his front pair of legs together over his head like a tiny grooming motion, his fuzzy body angled toward the LEFT. The garden pond with lily pads on the LEFT side of the frame, the sunlit wooden fence on the RIGHT side.",
+      "motion": "Mo rubs his front pair of legs together over his head twice like a tiny grooming motion, then shakes his two pairs of translucent wings. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot09",
+      "duration": 3.0,
+      "label": "小型飞虫 · 大远景",
+      "sub_en": "Mosquitoes are small flying insects.",
+      "sub_cn": "蚊子是小型飞虫。",
+      "scene": "Wide landscape shot of the sunny summer garden in warm golden light: the pond with lily pads and wet reeds on the LEFT side of the frame with tall flower stems and drifting pollen above, the wooden fence, low stone wall and house eaves on the RIGHT side of the frame. Mo the baby mosquito flies small in the centre of the frame against the bright sky, his fuzzy body FACING LEFT with his translucent wings glinting.",
+      "motion": "Mo flies small across the open garden with his translucent wings glinting, rising a little and holding a steady path toward the LEFT. Very slow smooth camera pull-back."
+    },
+    {
+      "id": "shot10",
+      "duration": 3.2,
+      "label": "夏天有很多蚊子 · 大远景",
+      "sub_en": "There are many mosquitoes in summer.",
+      "sub_cn": "夏天有很多蚊子。",
+      "scene": "Wide shot of the sunny summer garden in warm golden light: the pond with lily pads and wet reeds on the LEFT side of the frame with warm sunbeams and hundreds of tiny floating dandelion seeds drifting through the air, the wooden fence and low stone wall on the RIGHT side of the frame. Mo the baby mosquito hovers in the centre of the frame, his fuzzy body FACING LEFT with his translucent wings humming fast.",
+      "motion": "Mo hovers in the centre of the warm summer air while tiny dandelion seeds drift past him and his wings hum fast, then he drifts a little toward the LEFT. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot11",
+      "duration": 3.04,
+      "label": "吸血（红露珠暗示） · 近景",
+      "sub_en": "They can suck blood from humans and animals.",
+      "sub_cn": "它们可以从人类和动物身上吸血。",
+      "scene": "Close-up in the sunny summer garden in warm golden light: Mo the baby mosquito's thin proboscis lowers toward a single glossy red dew drop resting on a broad green leaf in the centre of the frame, the drop glowing warm red in the sunlight, his fuzzy round head just above it. Blurred pond water on the LEFT side of the frame, sunlit fence bokeh on the RIGHT side.",
+      "motion": "Mo's thin proboscis lowers slowly toward the glossy red dew drop on the leaf, touches it so the drop trembles, then he lifts away. Gentle camera follow on the proboscis."
+    },
+    {
+      "id": "shot12",
+      "duration": 3.04,
+      "label": "痒痒的红包 · 中近景",
+      "sub_en": "If you get a mosquito bite, it will be so itchy.",
+      "sub_cn": "如果你被蚊子叮咬，就会非常痒。",
+      "scene": "Medium close-up in the sunny summer garden in warm golden light: Mo the baby mosquito stands on a leaf and scratches a tiny round red bump on his own middle leg with his front legs, his fuzzy body wobbling with the effort and his big round eyes squinting, his body angled toward the LEFT. The garden pond with lily pads on the LEFT side of the frame, the sunlit wooden fence on the RIGHT side.",
+      "motion": "Mo scratches the tiny round red bump on his own middle leg with his front legs, his body wobbling and his eyes squinting, then he stops and shakes that leg. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot13",
+      "duration": 3.0,
+      "label": "涂止痒膏 · 中近景",
+      "sub_en": "You can put on some bite cream.",
+      "sub_cn": "你可以涂一些止痒膏。",
+      "scene": "Medium close-up in the sunny summer garden in warm golden light: Mo the baby mosquito squeezes a small soft white tube held by two of his legs so a tiny blob of pale cream lands on the little red bump on his middle leg, his fuzzy body held steady with his small wings folded. The garden pond and lily pads on the LEFT side of the frame, the sunlit low stone wall and wooden fence on the RIGHT side.",
+      "motion": "Mo squeezes the small soft white tube with two of his legs so a tiny blob of pale cream lands on the red bump on his middle leg, then he pats it in. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot14",
+      "duration": 3.2,
+      "label": "嗡嗡的振翅声 · 近景",
+      "sub_en": "Hey, I can hear the buzzing noise.",
+      "sub_cn": "嘿，我能听到嗡嗡的响声。",
+      "scene": "Close-up in the sunny summer garden in warm golden light: Mo the baby mosquito's two pairs of translucent wings fill the centre of the frame, blurred with speed and glowing in the warm sun, faint shimmering rings rippling outward from them through the air. Blurred garden pond and wet reeds on the LEFT side of the frame, sunlit fence bokeh on the RIGHT side.",
+      "motion": "Mo's two pairs of translucent wings blur with speed and faint shimmering rings ripple outward from them, then he tilts his whole body toward the LEFT. Gentle camera follow on his wings."
+    },
+    {
+      "id": "shot15",
+      "duration": 3.0,
+      "label": "落在花茎上 · 中近景",
+      "sub_en": "It is a mosquito.",
+      "sub_cn": "那是一只蚊子。",
+      "scene": "Medium close-up in the sunny summer garden in warm golden light: Mo the baby mosquito lands on the tip of a tall flower stem in the centre of the frame, his six legs gripping it and his two pairs of translucent wings folding flat along his back, his fuzzy body FACING LEFT. The garden pond with lily pads on the LEFT side of the frame, the sunlit wooden fence and low stone wall on the RIGHT side.",
+      "motion": "Mo lands on the flower stem and folds his translucent wings flat along his back, then turns his head to look toward the LEFT. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot16",
+      "duration": 3.06,
+      "label": "电子灭蚊拍 · 中景",
+      "sub_en": "Let's get it with an electric mosquito swatter.",
+      "sub_cn": "让我们用电子灭蚊拍抓住它吧。",
+      "scene": "Medium shot in the sunny summer garden in warm golden light: a small blue electric swatter with a fine mesh grid leans against the low stone wall on the RIGHT side of the frame with its mesh glowing faintly blue, dry grass and a wooden fence post beside it. Mo the baby mosquito hovers just in front of it in the centre of the frame, his fuzzy body FACING LEFT toward the pond. The garden pond with lily pads on the LEFT side of the frame.",
+      "motion": "Mo hovers in front of the blue electric swatter with his wings humming, glances at it and drifts quickly toward the LEFT away from it. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot17",
+      "duration": 3.0,
+      "label": "空中原地转身（唯一反向） · 中景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot in the sunny summer garden in warm golden light: Mo the baby mosquito pivots in mid-air, his tiny fuzzy body swinging from the LEFT round to FACE RIGHT toward the garden fence, the turn caught mid-way with his six legs trailing and pollen grains swirling around him. The garden pond with lily pads and wet reeds on the LEFT side of the frame, the sunlit wooden fence and low stone wall on the RIGHT side.",
+      "motion": "Mo pivots in mid-air with his tiny fuzzy body swinging from facing LEFT to facing RIGHT and pollen grains swirling around him, then he darts two quick strokes toward the fence. Gentle camera follow."
+    },
+    {
+      "id": "shot18",
+      "duration": 3.2,
+      "label": "落在篱笆上（无字幕） · 中近景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close-up in the sunny summer garden in warm golden light: Mo the baby mosquito lands on the top rail of the wooden fence on the RIGHT side of the frame, his six legs gripping the warm wood and his translucent wings folding flat, his fuzzy body FACING RIGHT with the low stone wall and house eaves behind him. The garden pond with lily pads and wet reeds on the LEFT side of the frame.",
+      "motion": "Mo lands on the top rail of the wooden fence and folds his translucent wings flat, his feathery antennae swaying once, then he settles still. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot19",
+      "duration": 3.0,
+      "label": "傍晚安静收尾 · 中近景缓拉",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close-up in the sunny summer garden in warm golden light: Mo the baby mosquito rests on the warm fence rail on the RIGHT side of the frame, his tiny fuzzy body FACING RIGHT with his translucent wings folded and his big round eyes half closed and calm, warm golden sunbeams and drifting pollen around him. The garden pond with lily pads on the LEFT side of the frame, the low stone wall and house eaves on the RIGHT side.",
+      "motion": "Mo rests on the warm fence rail with his translucent wings folded and his eyes half closing while the golden sunbeams and drifting pollen move slowly around him. Very slow smooth camera pull-back."
+    }
+  ]
+}

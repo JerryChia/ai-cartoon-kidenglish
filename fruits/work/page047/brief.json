@@ -1,0 +1,190 @@
+{
+  "title": "香蕉 / Banana",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "Banana grove and growing fruit LEFT; outdoor table and child RIGHT. Child stays on RIGHT facing LEFT. Spoiled banana stays in separate discard basket away from the child.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural sunlight, natural child-friendly colors, cinematic 16:9 frame. No text, no subtitles, no watermark.",
+  "character": "Exactly one recurring child from the reference image: about six years old, short dark brown bob haircut, round brown eyes, light yellow short-sleeve shirt, blue denim overalls, red canvas shoes. Consistent face, clothing and proportions. Bananas are realistic fruit and never anthropomorphic.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 4,
+      "label": "开场香蕉园",
+      "sub_en": "Today, let me tell you something about bananas.",
+      "sub_cn": "今天让我来给你们讲讲香蕉。",
+      "scene": "Wide shot of the SAME tropical banana grove in warm morning sunlight: broad green banana leaves and a hanging bunch of ripe yellow bananas on LEFT, outdoor wooden table on RIGHT. No people, hands, faces or animals visible.",
+      "motion": "Slow push toward the hanging bunch; leaves sway gently.",
+      "guard": false
+    },
+    {
+      "id": "shot02",
+      "duration": 3,
+      "label": "一根香蕉",
+      "sub_en": "This is a banana.",
+      "sub_cn": "这是一根香蕉。",
+      "scene": "Close-up of exactly ONE whole ripe yellow banana, long and slightly curved, on the orchard-side wooden table. No other fruit or people. No people, hands, faces or animals visible.",
+      "motion": "Gentle push toward the single banana.",
+      "guard": false
+    },
+    {
+      "id": "shot03",
+      "duration": 3,
+      "label": "一串香蕉",
+      "sub_en": "This is a bunch of bananas.",
+      "sub_cn": "这是一串香蕉。",
+      "scene": "Medium shot of ONE whole bunch of plain yellow bananas hanging naturally from a banana plant on LEFT; no faces, limbs or people. No people, hands, faces or animals visible.",
+      "motion": "Camera tilts up slightly along the hanging bunch.",
+      "guard": false
+    },
+    {
+      "id": "shot04",
+      "duration": 3,
+      "label": "长而弯的形状",
+      "sub_en": "Bananas have a long and curved shape.",
+      "sub_cn": "香蕉形状又长又弯。",
+      "scene": "Overhead close-up looking straight down at exactly one intact yellow banana placed DIAGONALLY across the SAME OUTDOOR wooden table in the open-air banana grove; both ends and its long crescent curve clearly visible, green leaf shadows across the boards. DISTINCT camera angle from shot02. NO indoor walls, windows, cabinets or roof. No people or other fruit. No people, hands, faces or animals visible.",
+      "motion": "Camera traces the crescent curve in a short slow slide.",
+      "guard": false
+    },
+    {
+      "id": "shot05",
+      "duration": 3,
+      "label": "成熟黄色果皮",
+      "sub_en": "The peel is yellow when ripe.",
+      "sub_cn": "成熟时，果皮是黄色的。",
+      "scene": "Macro shot of the smooth bright-yellow peel of one ripe whole banana on the SAME table, banana grove softly behind. No people. No people, hands, faces or animals visible.",
+      "motion": "Slow push toward the yellow peel texture.",
+      "guard": false
+    },
+    {
+      "id": "shot06",
+      "duration": 4,
+      "label": "未熟绿色果皮",
+      "sub_en": "When it is not ripe, its peel is green.",
+      "sub_cn": "当它还没熟时，它的果皮是绿色的。",
+      "scene": "Close-up of one unripe GREEN banana beside one ripe YELLOW banana on the SAME OUTDOOR wooden table in the open-air banana grove, clearly separated for comparison. Green leaves and blue sky behind; NO indoor walls, windows, cabinets or roof. No people. No people, hands, faces or animals visible.",
+      "motion": "Camera settles from the yellow banana onto the green banana.",
+      "guard": false
+    },
+    {
+      "id": "shot07",
+      "duration": 4,
+      "label": "薄皮易剥",
+      "sub_en": "The peel is thin and easy to peel.",
+      "sub_cn": "果皮很薄，容易剥开。",
+      "scene": "Medium close shot of the same child seated at RIGHT facing LEFT at the orchard-side table, holding one ripe banana with its peel already opened into three thin strips; no knife. Exactly one recurring child from reference; no other humans or animals.",
+      "motion": "Child gently lowers one peel strip and reveals the edible fruit.",
+      "guard": true
+    },
+    {
+      "id": "shot08",
+      "duration": 2,
+      "label": "乳白果肉",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Macro shot of pale creamy banana flesh exposed inside the opened thin yellow peel on a plate on the SAME OUTDOOR wooden table in the open-air banana grove. Green leaves and blue sky softly behind; NO indoor walls, windows, cabinets or roof. No people or other food. No people, hands, faces or animals visible.",
+      "motion": "Gentle push to the soft pale fruit flesh.",
+      "guard": false
+    },
+    {
+      "id": "shot09",
+      "duration": 4,
+      "label": "柔软香甜",
+      "sub_en": "The flesh of a banana is soft and sweet.",
+      "sub_cn": "香蕉的果肉柔软又香甜。",
+      "scene": "Medium close shot of the same child at RIGHT facing LEFT, smiling at a small ripe banana piece on a plate at the SAME OUTDOOR wooden table in the open-air banana grove; peel rests separately nearby. Green leaves and blue sky behind; NO indoor walls, windows, cabinets or roof. Exactly one recurring child from reference; no other humans or animals.",
+      "motion": "Child tastes one small ripe banana piece and smiles.",
+      "guard": true
+    },
+    {
+      "id": "shot10",
+      "duration": 2,
+      "label": "品尝香蕉",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up of the same child's happy face and one small banana piece in hand at the orchard-side table, no other people. Exactly one recurring child from reference; no other humans or animals.",
+      "motion": "Child finishes chewing and gives a small satisfied nod.",
+      "guard": true
+    },
+    {
+      "id": "shot11",
+      "duration": 3,
+      "label": "热带水果",
+      "sub_en": "Bananas are a kind of tropical fruit.",
+      "sub_cn": "香蕉是一种热带水果。",
+      "scene": "Wide shot of the SAME lush banana grove in warm tropical sunlight, with a distant blue sea visible beyond the plants on RIGHT. No people, signs or maps. No people, hands, faces or animals visible.",
+      "motion": "Slow pan from banana leaves to the sunlit tropical horizon.",
+      "guard": false
+    },
+    {
+      "id": "shot12",
+      "duration": 3,
+      "label": "长在香蕉树上",
+      "sub_en": "They grow on banana trees.",
+      "sub_cn": "它们生长在香蕉树上。",
+      "scene": "Low-angle view looking up ONE banana plant in the SAME grove: large green leaves above and a bunch of bananas hanging from its stalk. No people. No people, hands, faces or animals visible.",
+      "motion": "Camera gently tilts from trunk to hanging bunch.",
+      "guard": false
+    },
+    {
+      "id": "shot13",
+      "duration": 2,
+      "label": "香蕉树与果串",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up of an intact bunch of bananas hanging under broad banana leaves on the SAME plant; plain fruit without faces or arms. No people. No people, hands, faces or animals visible.",
+      "motion": "Leaves sway once; hanging fruit remains still.",
+      "guard": false
+    },
+    {
+      "id": "shot14",
+      "duration": 5,
+      "label": "受欢迎的水果",
+      "sub_en": "Bananas are one of the most popular fruits in the world.",
+      "sub_cn": "香蕉是世界上最受欢迎的水果之一。",
+      "scene": "Medium-wide view of a small produce stand beside the SAME banana grove, baskets neatly filled with ordinary ripe bananas; no customers, signs or people. No people, hands, faces or animals visible.",
+      "motion": "Slow push toward the plentiful ripe bananas.",
+      "guard": false
+    },
+    {
+      "id": "shot15",
+      "duration": 4,
+      "label": "发现坏香蕉",
+      "sub_en": "Look, there is a rotten banana over there.",
+      "sub_cn": "看，那边有一根腐烂的香蕉。",
+      "scene": "Medium shot at the SAME produce stand: one clearly spoiled banana with dark, shriveled, collapsed peel lies ALONE in a separate discard basket on LEFT, away from fresh bananas on RIGHT. No people, no mould or insects. No people, hands, faces or animals visible.",
+      "motion": "Camera moves from fresh fruit to the separate spoiled banana.",
+      "guard": false
+    },
+    {
+      "id": "shot16",
+      "duration": 2,
+      "label": "坏香蕉特写",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up of the SAME spoiled banana alone in its discard basket: dark brown-black soft collapsed peel and dull surface, visibly spoiled rather than normal small ripening freckles. No mould, insects, people or other fruit. No people, hands, faces or animals visible.",
+      "motion": "Slow close push, then hold for recognition.",
+      "guard": false
+    },
+    {
+      "id": "shot17",
+      "duration": 3,
+      "label": "不吃坏香蕉",
+      "sub_en": "We never eat rotten bananas.",
+      "sub_cn": "我们从不吃腐烂的香蕉。",
+      "scene": "Medium shot of the same child at RIGHT facing LEFT at the SAME OUTDOOR wooden table in the open-air banana grove. She points clearly toward ONE dark shriveled rotten banana isolated in a discard basket on the LEFT side of the table, shaking her head at THAT fruit without touching it; her other hand holds a small clean fresh peeled banana piece near her chest. A separate fresh banana plate stays on RIGHT. Green leaves and blue sky behind; NO indoor walls, windows, cabinets or roof. Exactly one recurring child from reference; no other humans or animals.",
+      "motion": "Child shakes her head at the distant rotten banana, then turns to the fresh prepared piece in her other hand.",
+      "guard": true
+    },
+    {
+      "id": "shot18",
+      "duration": 3,
+      "label": "温馨结尾",
+      "sub_en": "Do you like bananas?",
+      "sub_cn": "你喜欢香蕉吗？",
+      "scene": "Wide golden-hour shot of the SAME banana grove with a ripe bunch on LEFT and the same child at RIGHT beside the outdoor table, holding one prepared ripe banana piece; no spoiled fruit nearby. Exactly one recurring child from reference; no other humans or animals.",
+      "motion": "Camera slowly pulls back over the banana plants as child smiles.",
+      "guard": true
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "title": "农场上的小猪珀西 / Percy the Little Farm Pig",
+  "page": "page024",
+  "source_poster": "pages/page024/page024.png",
+  "script": "pages/page024/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片单轴线：食槽 / 谷物堆 / 菜地 / 泥坑 / 低处水塘恒在画面 LEFT，红谷仓 + 木栅栏 + 干草堆 + 农场小路恒在画面 RIGHT。S01–S17 主角与视线统一朝左（朝食槽、菜地、泥坑、水塘），其中 S02 / S16 明确『朝向镜头』；S18 是全片唯一一次反向，用『在水塘边原地转身』明确交代，之后朝右（朝谷仓方向）；S19–S21 承接 S18 的朝右方向，不再反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm golden afternoon sunlight, soft volumetric sunbeams and drifting dust motes, gentle rim light on the soft pink fur.",
+  "character": "Percy, a chubby baby pig: a round plump rosy-pink body with a soft lighter pink belly, a flat round pink snout with two dark nostrils, two big floppy triangular ears, two small round dark eyes with bright white highlights, four short stubby trotters, and a small curly tail coiled in a tight spiral. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.0,
+      "label": "农场全景 · 大远景平视缓推",
+      "sub_en": "Today, let's talk about the fat pig.",
+      "sub_cn": "今天，让我们聊一聊胖胖的猪。",
+      "scene": "Wide landscape shot of a sunny little farm in warm golden light: the wooden trough, the vegetable patch, the muddy puddle and the low pond sit on the LEFT side of the frame, while the red barn, the wooden fence and the stacked hay bales stand on the RIGHT side of the frame. Percy the baby pig stands in the middle of the farmyard grass in the lower-centre of the frame, his chubby pink body FACING LEFT toward the trough, ears relaxed, warm sunbeams and drifting dust motes around him.",
+      "motion": "Percy stands still in the farmyard, then lifts his head and sniffs the warm air with one big ear flick. Dust motes drift in the sunbeam and the grass sways. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot02",
+      "duration": 2.8,
+      "label": "正脸自我介绍 · 中景平视",
+      "sub_en": "This is a pig.",
+      "sub_cn": "这是一只猪。",
+      "scene": "Medium shot at the farmyard in warm golden light: the vegetable patch and the muddy puddle lie on the LEFT side of the frame, the red barn and the wooden fence on the RIGHT side of the frame. Percy the baby pig stands on the grass in the centre of the frame with his round pink body turned toward the camera so his face is full-on to the lens, two big floppy ears perked and a friendly little smile, warm rim light on his soft pink fur.",
+      "motion": "Percy holds still on the grass, blinks once at the camera and gives a small friendly nod of his head. The grass sways gently beside him. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot03",
+      "duration": 2.6,
+      "label": "仰头哼哼 · 中近景",
+      "sub_en": "The pig says oink oink.",
+      "sub_cn": "猪的叫声是哼哼。",
+      "scene": "Medium close-up at the farmyard in warm golden light: the trough and the vegetable patch sit on the LEFT side of the frame, the red barn wall and the hay bales on the RIGHT side of the frame. Percy the baby pig's head fills the centre of the frame with his flat round snout lifted and his mouth open in a happy oink, two big floppy triangular ears standing out, his round pink body FACING LEFT, warm light on his snout.",
+      "motion": "Percy lifts his snout and gives two happy oinks, then his big ears flick outward and settle back down. A few dust motes drift past. Gentle camera follow on the head."
+    },
+    {
+      "id": "shot04",
+      "duration": 2.6,
+      "label": "沿栅栏小跑两步 · 中景跟随",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot at the farmyard in warm golden light: the trough and the low pond sit on the LEFT side of the frame, the red barn and the wooden fence on the RIGHT side of the frame. Percy the baby pig trots along the grass in the centre of the frame with his chubby pink body FACING LEFT, four short trotters mid-step and his curly tail bouncing, warm sunbeams and drifting dust motes behind him.",
+      "motion": "Percy trots two steps toward the LEFT, his curly tail bouncing with every step, then he slows to a stop and lifts his head. Dry grass sways. Slow smooth camera tracking with him."
+    },
+    {
+      "id": "shot05",
+      "duration": 3.0,
+      "label": "粉粉的猪鼻子 · 头部近景",
+      "sub_en": "The fat pig has one snout,",
+      "sub_cn": "这只胖胖猪有一个鼻子，",
+      "scene": "Close-up at the farmyard in warm golden light: the blurred trough and vegetable patch lie on the LEFT side of the frame, blurred sunlit barn bokeh on the RIGHT side of the frame. Percy the baby pig's head fills the frame with his flat round pink snout in the centre, two dark nostrils flaring, his two small round eyes just above and his big floppy ears at the top, his body turned three-quarters toward the camera in soft warm light.",
+      "motion": "Percy's flat round snout twitches twice with the two dark nostrils flaring, then he settles with one small blink. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot06",
+      "duration": 2.6,
+      "label": "两只大耳朵 · 头部近景",
+      "sub_en": "two big ears,",
+      "sub_cn": "两个大耳朵，",
+      "scene": "Close-up at the farmyard in warm golden light: the blurred vegetable patch lies on the LEFT side of the frame, the blurred hay bales and barn wall on the RIGHT side of the frame. Percy the baby pig's head fills the frame with his two big floppy triangular ears standing up at the top, the thin ear tips catching the sunlight, his flat round snout just below and his body angled toward the camera.",
+      "motion": "Percy's two big floppy ears stand up, the left ear flicks outward twice, then both ears settle down over his head. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.8,
+      "label": "胖胖的肚子 · 中近景",
+      "sub_en": "one fat belly,",
+      "sub_cn": "一个胖胖的肚子，",
+      "scene": "Medium close-up at the farmyard in warm golden light: the vegetable patch and the muddy puddle lie on the LEFT side of the frame, the red barn and the hay bales on the RIGHT side of the frame. Percy the baby pig's round fat belly fills the lower centre of the frame as he stands on the grass with his body FACING LEFT, the soft pale-pink belly rising and falling, four short trotters planted below and his curly tail just visible behind.",
+      "motion": "Percy's round belly rises and falls with one slow breath, then he shifts his weight so the belly wobbles gently. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot08",
+      "duration": 2.6,
+      "label": "四只小蹄子 · 低机位近景",
+      "sub_en": "four hooves",
+      "sub_cn": "四个蹄子",
+      "scene": "Low-angle close-up on the farmyard in warm golden light: the muddy puddle and the vegetable patch lie on the LEFT side of the frame, the red barn and the hay bales on the RIGHT side of the frame. Percy the baby pig's four short trotters fill the lower frame as they press into the dry grass, small puffs of dust rising around them, his body FACING LEFT with his round pink belly just above the frame line.",
+      "motion": "Percy plants one front trotter, then the other, pressing into the dry grass so small puffs of dust rise, then he stands still. Very slow low-angle camera push-in."
+    },
+    {
+      "id": "shot09",
+      "duration": 2.8,
+      "label": "卷卷的尾巴 · 侧后方中近景",
+      "sub_en": "and one curly tail.",
+      "sub_cn": "和一条卷卷的尾巴。",
+      "scene": "Medium close-up from a three-quarter rear angle at the farmyard in warm golden light: the trough and the low pond lie on the LEFT side of the frame, the red barn and the wooden fence on the RIGHT side of the frame. Percy the baby pig's round pink rump and small curly tail fill the centre of the frame, the tail coiled in a tight spiral, his body FACING LEFT with four short trotters planted on the grass.",
+      "motion": "Percy's curly tail uncurls a little and wags twice from side to side, then it coils back into a tight spiral. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot10",
+      "duration": 2.6,
+      "label": "低头拱地 · 中景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot at the farmyard in warm golden light: the vegetable patch and the muddy puddle lie on the LEFT side of the frame, the red barn and the hay bales on the RIGHT side of the frame. Percy the baby pig stands on the grass with his body FACING LEFT, his head lowered and his flat round snout pushed down toward the ground, ears flopped forward and his curly tail still, warm light on his pink back.",
+      "motion": "Percy lowers his snout to the ground and sniffs along the grass, then he pushes his nose into the turf and flicks a little soil aside. Gentle camera follow on the head."
+    },
+    {
+      "id": "shot11",
+      "duration": 3.0,
+      "label": "食槽里的谷物蔬菜水果 · 中近景",
+      "sub_en": "They like to eat grains, vegetables, fruits,",
+      "sub_cn": "它们喜欢吃谷物、蔬菜、水果，",
+      "scene": "Medium close-up at the farmyard in warm golden light: the wooden trough filled with golden grains and the green vegetable patch lie on the LEFT side of the frame, the red barn and the hay bales on the RIGHT side of the frame. Percy the baby pig stands at the trough with his body FACING LEFT and his snout down in the grain, a few grains stuck to his snout, warm rim light on his pink fur.",
+      "motion": "Percy lowers his snout into the trough and scoops up a mouthful of grain, chews twice, then lifts his head a little with grains stuck on his snout. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot12",
+      "duration": 2.6,
+      "label": "叼起骨头 · 近景",
+      "sub_en": "even bones.",
+      "sub_cn": "甚至骨头。",
+      "scene": "Close-up at the farmyard in warm golden light: a few round fruits and green leaves lie on the ground on the LEFT side of the frame, the blurred barn wall on the RIGHT side of the frame. Percy the baby pig's head is in the centre of the frame with one small clean white bone held at the corner of his mouth, his flat round snout raised, his body FACING LEFT, soft warm light on his pink fur.",
+      "motion": "Percy nuzzles the ground, picks up one small white bone between his lips, then lifts his head and chews with his big ears flopping. Gentle camera follow on the head."
+    },
+    {
+      "id": "shot13",
+      "duration": 2.8,
+      "label": "泥坑里打滚 · 中景",
+      "sub_en": "Pigs like to roll in the muddy puddle.",
+      "sub_cn": "猪喜欢在泥坑里打滚。",
+      "scene": "Medium shot at the muddy puddle on the farm in warm golden light: the round brown mud puddle with splashes lies on the LEFT side of the frame, the red barn, the wooden fence and the hay bales on the RIGHT side of the frame. Percy the baby pig sits down in the middle of the mud puddle in the centre of the frame, his body FACING LEFT and half sunk in the brown mud, mud dots on his pink fur and small splashes flying up around him.",
+      "motion": "Percy plops down into the mud puddle, rolls onto his side with a happy wiggle, then lies still with mud dots all over his pink fur. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot14",
+      "duration": 2.6,
+      "label": "躺在泥里 · 中近景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close-up at the muddy puddle in warm golden light: the wet brown mud with scattered splashes lies on the LEFT side of the frame, the sunlit fence and hay bales on the RIGHT side of the frame. Percy the baby pig lies on his side in the mud in the centre of the frame with his curly tail flicking, mud dripping from his big ears, his body FACING LEFT and his eyes half closed with delight.",
+      "motion": "Percy lies in the mud and wiggles his back, mud dripping from his ears, then he flops his head down with a contented blink. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot15",
+      "duration": 2.6,
+      "label": "农场大远景 · 大远景缓拉",
+      "sub_en": "They live on farms.",
+      "sub_cn": "它们住在农场里。",
+      "scene": "Wide landscape shot of the whole little farm in warm golden light: the vegetable patch, the low pond and the wooden trough lie on the LEFT side of the frame, the red barn with its wide doors, the wooden fence and the stacked hay bales stand on the RIGHT side of the frame. Percy the baby pig stands small in the middle of the farmyard in the lower-centre of the frame with his body FACING LEFT, warm sunbeams and drifting dust motes across the whole farm.",
+      "motion": "Percy stands still in the middle of the farmyard, looks up toward the LEFT and raises his head with his ears perking, then holds the pose. Grass sways in the warm wind. Very slow smooth camera pull-back."
+    },
+    {
+      "id": "shot16",
+      "duration": 2.8,
+      "label": "猪宝宝正脸 · 中近景",
+      "sub_en": "There is a baby pig, we call it piggy.",
+      "sub_cn": "这里有一只猪宝宝，我们叫它猪仔。",
+      "scene": "Medium close-up at the farmyard in warm golden light: the vegetable patch and the muddy puddle lie on the LEFT side of the frame, the red barn and the hay bales on the RIGHT side of the frame. Percy the baby pig sits on the grass in the centre of the frame with his round pink body turned toward the camera so his face is full-on to the lens, two big floppy ears perked, a friendly blink and his curly tail curled beside him, warm rim light on his soft fur.",
+      "motion": "Percy sits down on the grass, blinks once at the camera and tilts his head to one side, then holds the friendly pose with his tail curled beside him. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot17",
+      "duration": 2.6,
+      "label": "粉白黑三色暗示 · 中景",
+      "sub_en": "Pigs can be pink, white and black.",
+      "sub_cn": "猪可以是粉色的、白色的和黑色的。",
+      "scene": "Medium shot at the farmyard in warm golden light: the dark tilled soil of the vegetable patch lies on the LEFT side of the frame, a whitewashed barn wall and a heap of white hay bales stand on the RIGHT side of the frame. Percy the baby pig stands between them in the centre of the frame with his rosy-pink body FACING LEFT, the white hay and the dark soil framing him on both sides, warm sunbeams overhead.",
+      "motion": "Percy stands between the white hay and the dark soil, turns his snout once toward the white hay and once toward the dark soil, then settles with a small blink. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot18",
+      "duration": 2.6,
+      "label": "水塘边原地转身（唯一反向）· 中景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot at the low pond on the farm in warm golden light: the low pond with muddy banks and floating green leaves lies on the LEFT side of the frame, the red barn and the wooden fence on the RIGHT side of the frame. Percy the baby pig pivots in place on the pond bank, his round pink body swinging from FACING LEFT round to FACE RIGHT toward the barn, the turn caught mid-way with his curly tail swinging outward and little clumps of mud dropping off his trotters.",
+      "motion": "Percy pivots in place on the pond bank, his body swinging from facing LEFT to facing RIGHT, little clumps of mud dropping off his trotters, then he takes two slow steps toward the water. Gentle camera follow."
+    },
+    {
+      "id": "shot19",
+      "duration": 2.8,
+      "label": "在水塘里划水 · 中景",
+      "sub_en": "Do you know that pigs can swim.",
+      "sub_cn": "你知道吗，猪会游泳。",
+      "scene": "Medium shot in the low pond on the farm in warm golden light: the deep green pond water with floating leaves lies on the LEFT side of the frame, the sunlit muddy bank and the wooden fence on the RIGHT side of the frame. Percy the baby pig paddles in the pond in the centre of the frame with only his head, ears and the top of his back above the waterline, his body FACING RIGHT and water rings spreading around his snout, warm rim light on his wet pink skin.",
+      "motion": "Percy paddles forward with his four short trotters, water rings spreading around his snout, then he lifts his chin for a breath and keeps paddling. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot20",
+      "duration": 2.6,
+      "label": "游过水面 · 中景跟随",
+      "sub_en": "And they are good swimmers.",
+      "sub_cn": "并且它们是游泳高手。",
+      "scene": "Medium shot in the low pond on the farm in warm golden light: the green pond water with floating leaves lies on the LEFT side of the frame, the sunlit bank and the red barn on the RIGHT side of the frame. Percy the baby pig swims across the pond in the centre of the frame with his head and his curly tail tip above the water, his body FACING RIGHT, small ripples fanning out behind him and his wet fur shining in the sun.",
+      "motion": "Percy swims two steady strokes across the pond, his curly tail tip wiggling above the water, then he slows down and floats quietly. Very slow smooth camera follow."
+    },
+    {
+      "id": "shot21",
+      "duration": 2.6,
+      "label": "吃饱后圆滚滚的肚子 · 中近景缓拉",
+      "sub_en": "Pigs can eat a lot of food, so they are very fat.",
+      "sub_cn": "猪能吃很多食物，所以它们很胖。",
+      "scene": "Medium close-up at the farmyard in warm golden light: the trough and the vegetable patch lie on the LEFT side of the frame, the red barn and the hay bales on the RIGHT side of the frame. Percy the baby pig stands on the grass with his round fat belly filling the lower centre of the frame, his body FACING RIGHT after his swim, a few water drops still on his fur, his ears relaxed and his eyes half closed in a satisfied blink, warm sunbeams behind him.",
+      "motion": "Percy stands on the grass, pats his round belly with one small trotter, blinks slowly once and settles, water drops drying on his fur. Very slow smooth camera pull-back."
+    }
+  ],
+  "_note": "海报主图为写实成年猪照片（画面后方还有人类腿部），且配图含人类泳者、多只不同颜色的猪、农场成群动物与文字标签 piggy。按决策基线全部卡通幼体化：主角固定为一只卡通幼体小猪 Percy，全片只有他一只，无人、无第二只动物、无文字。raw_text 中『grains，vegetables』的全角逗号统一为半角（与弯引号同处理）。"
+}

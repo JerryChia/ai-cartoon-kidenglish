@@ -1,0 +1,194 @@
+{
+  "title": "小北极熊 Nori / Nori the Little Polar Bear",
+  "page": "page022",
+  "source_poster": "pages/page022/page022.png",
+  "script": "pages/page022/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片单轴线：开阔深蓝海水 / 海冰水道 / 浮冰 / 低角度阳光路径恒在画面 LEFT，雪岸 + 雪坡 + 雪窝 + 远处冰山恒在画面 RIGHT。S01–S18 主角身体与视线统一朝左（朝水面与海冰边缘）；S19 身体仍朝左、头部转向镜头（不改轴线，不计反向）；S20 是全片唯一一次反向，用『雪地上原地转身』明确交代（身体由朝左摆到朝右），随后在右侧雪窝里蜷卧，之后无镜头，不再反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm golden low sunlight of the polar day, soft volumetric sunbeams through drifting ice crystals, gentle rim light on the thick white fur.",
+  "character": "Nori, a fluffy baby polar bear: a small round chubby body covered in thick creamy-white fur, a broad fuzzy head with two small round ears on top, two big round dark eyes with bright white highlights, a black button nose, a short fuzzy muzzle with a soft smile, a small stubby tail, and four large rounded paws with soft grey pads. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.0,
+      "label": "极地雪原全景 / 大远景平视缓推",
+      "sub_en": "Their thick fur keeps them warm.",
+      "sub_cn": "它们厚厚的皮毛使它们保持温暖。",
+      "scene": "Wide landscape shot of the Arctic sea-ice field in the warm low golden light of the polar day: the open dark-blue Arctic Ocean with drifting white floes stretches away on the LEFT side of the frame, while the snow-covered shore with a low rounded snow slope and a distant blue iceberg ridge lies on the RIGHT side of the frame. Nori the baby polar bear stands on the snow in the lower-right third of the frame, his small round body FACING LEFT toward the sea, his thick creamy-white fur fluffed up and glowing in the low sun, warm rim light along his back.",
+      "motion": "Nori stands still on the snow, then fluffs up his thick fur with a small shake and breathes out a soft puff of white mist. Fine ice crystals drift through the sunbeams. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot02",
+      "duration": 2.8,
+      "label": "站在雪地上回头眨眼 / 中景平视",
+      "sub_en": "Today, let's talk about the polar bear.",
+      "sub_cn": "今天，让我们聊一聊北极熊。",
+      "scene": "Medium shot on the snow-covered shore in warm low golden light: the dark-blue Arctic Ocean with floating chunks of ice lies on the LEFT side of the frame, while the snow slope with a drift of powder snow and a shallow rounded snow hollow sits on the RIGHT side of the frame. Nori the baby polar bear stands in the centre of the frame, his small round body angled toward the LEFT, his head turned back toward the camera with a friendly blink, two small round ears perked, warm rim light on his thick white fur.",
+      "motion": "Nori stands on the snow with his body angled to the LEFT, then turns his head toward the camera and blinks once, a small cloud of breath puffing from his muzzle. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot03",
+      "duration": 2.6,
+      "label": "正脸自我介绍 / 中近景平视",
+      "sub_en": "This is a polar bear.",
+      "sub_cn": "这是一只北极熊。",
+      "scene": "Medium close-up on the snow-covered shore in warm low golden light: Nori the baby polar bear stands in the centre of the frame with his broad fuzzy head and two big round dark eyes facing the camera while his round body stays angled toward the LEFT, a friendly small smile on his short muzzle, thick creamy-white fur glowing with warm highlights. The dark-blue ocean with floating ice fills the LEFT side of the frame and the sunlit snow slope fills the RIGHT side of the frame.",
+      "motion": "Nori holds still on the snow, blinks slowly once and gives a small friendly nod of his head, his breath puffing softly. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot04",
+      "duration": 2.8,
+      "label": "两只圆耳朵 / 头部近景",
+      "sub_en": "The polar bear has two round ears,",
+      "sub_cn": "北极熊有两只圆圆的耳朵，",
+      "scene": "Close-up at the snow-covered shore in warm low golden light: Nori the baby polar bear's head fills the frame with his two small round ears standing up at the top of his head, fine snow dust sparkling on the ear edges, his two big round dark eyes just below and his short fuzzy muzzle in the lower part of the frame, his body turned toward the camera. Blurred sunlit ocean with floating ice on the LEFT side of the frame, blurred snow-slope bokeh on the RIGHT side of the frame.",
+      "motion": "The two small round ears prick up, the left ear flicks outward twice, then both settle. Snow dust slides off the ear edges. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot05",
+      "duration": 3.0,
+      "label": "厚厚的白色皮毛 / 侧身近景",
+      "sub_en": "thick white fur,",
+      "sub_cn": "厚厚的白色皮毛，",
+      "scene": "Close-up at the snow-covered shore in warm low golden light: Nori the baby polar bear's shoulder and the side of his head fill the frame, his thick creamy-white fur standing up in soft tufts as a light breeze combs through it, each strand glowing with a warm rim light and tiny ice crystals caught in the coat, his body FACING LEFT. Blurred sunlit ocean with floating ice on the LEFT side of the frame, blurred snow slope on the RIGHT side of the frame.",
+      "motion": "A light breeze lifts the thick white fur along Nori's shoulder, the tufts ripple in soft waves, then the coat settles back with sparkling ice crystals. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot06",
+      "duration": 3.0,
+      "label": "四只大爪子 / 低机位近景",
+      "sub_en": "4 large paws",
+      "sub_cn": "四只大爪子",
+      "scene": "Low-angle close-up on the snow in warm low golden light: Nori the baby polar bear's four large rounded paws fill the lower frame as his front paws press deep into the powder snow, soft grey pads and short white claws visible, small puffs of snow dust rising around his feet, his body FACING LEFT. The dark-blue ocean with floating ice on the LEFT side of the frame, the snow slope and a drift of powder snow on the RIGHT side of the frame.",
+      "motion": "Nori plants one large front paw, then the other, pressing down into the powder snow so small puffs of snow dust rise, then he lifts his head and his paws settle still. Very slow low-angle camera push-in."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.6,
+      "label": "短尾巴 / 侧后方中近景",
+      "sub_en": "and a short tail.",
+      "sub_cn": "和一条短尾巴。",
+      "scene": "Medium close-up from a three-quarter rear angle on the snow in warm low golden light: Nori the baby polar bear's rounded fluffy rump and small stubby tail fill the centre of the frame, the tail flicking up in one small wag, his four large paws planted in the powder snow, his body FACING LEFT. The dark-blue ocean with floating ice on the LEFT side of the frame, the sunlit snow slope and the shallow snow hollow on the RIGHT side of the frame.",
+      "motion": "The small stubby tail flicks up once, wags twice from side to side and settles. Snow dust puffs around his hind paws. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot08",
+      "duration": 3.0,
+      "label": "极地严寒 / 大远景缓拉",
+      "sub_en": "The Arctic is very cold.",
+      "sub_cn": "北极非常寒冷。",
+      "scene": "Wide landscape shot of the frozen Arctic in the pale golden light of the polar day: a vast field of snow and cracked sea ice stretches away on the LEFT side of the frame toward a dark-blue open lead of water, while a long snow ridge and a far blue iceberg wall stand on the RIGHT side of the frame. Nori the baby polar bear stands small in the centre of the frame, his round body FACING LEFT, thick fur fluffed up against the cold, a long puff of white breath streaming from his muzzle.",
+      "motion": "Nori stands still in the wide frozen landscape, breathes out a long stream of white breath and tucks his muzzle down into his chest fur, then holds the pose. Cold mist drifts across the ice. Very slow smooth camera pull-back."
+    },
+    {
+      "id": "shot09",
+      "duration": 2.8,
+      "label": "北冰洋冰缘 / 中景平视",
+      "sub_en": "Polar bears live around the Arctic Ocean.",
+      "sub_cn": "北极熊生活在北冰洋周围。",
+      "scene": "Medium shot at the edge of the sea ice in warm low golden light: the wide dark-blue Arctic Ocean with drifting white floes and a distant iceberg stretches away on the LEFT side of the frame, while the snow-covered ice shelf with a low snow slope lies on the RIGHT side of the frame. Nori the baby polar bear stands on the ice shelf at the water's edge, his round body FACING LEFT toward the open water, one large front paw resting on the ice rim, his small round ears perked.",
+      "motion": "Nori walks to the ice edge and stops with one large front paw on the rim, looks out over the water toward the LEFT and sniffs the cold air, then settles still. Ice floes bob slowly on the water. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot10",
+      "duration": 2.6,
+      "label": "暴风雪掠过冰海（无角色空镜）/ 大远景缓推",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot in the blizzard sweeping across the frozen Arctic sea in pale silver-gold light: Nori the baby polar bear stands in the centre of the frame with his body FACING LEFT, leaning into the wind, his thick white fur ruff and his little ears blown sideways, one front paw planted on the snow. He is the only animal in the frame. Wind-driven snow streams across the frame from the dark-blue ocean and the cracked ice lead on the LEFT side of the frame towards the long snow ridge and the far iceberg wall on the RIGHT side of the frame. Very slow smooth camera push-in.",
+      "motion": "Wind-driven snow sweeps across the ice from the LEFT, a loose floe drifts slowly along the lead, then the gust eases and the blowing snow thins out. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot11",
+      "duration": 3.0,
+      "label": "冰洞口捕食（道具暗示）/ 中景平视",
+      "sub_en": "They eat seals and fish.",
+      "sub_cn": "它们吃海豹和鱼。",
+      "scene": "Medium shot at a breathing hole in the sea ice in warm low golden light: the dark-blue water of the open lead with a bright silver shimmer of ripples just below the surface lies on the LEFT side of the frame, while the snow-covered ice shelf with a line of faint paw prints curving away and a low snow drift sits on the RIGHT side of the frame. Nori the baby polar bear stands over the ice hole, his round body FACING LEFT, his head lowered toward the water, ears perked.",
+      "motion": "Nori lowers his muzzle over the ice hole and sniffs the dark water, his head lifting sharply as silver ripples flash below the surface, then he licks his lips and settles still. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot12",
+      "duration": 2.6,
+      "label": "甩掉雪粉舔鼻 / 中近景跟随",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close-up on the snow-covered ice in warm low golden light: Nori the baby polar bear stands at the ice rim with snow dust clinging to his muzzle, his round body FACING LEFT and his broad fuzzy head turned slightly toward the camera, thick white fur ruffled from the cold wind. The dark-blue water of the lead with floating ice on the LEFT side of the frame, the sunlit snow shelf and a low drift on the RIGHT side of the frame.",
+      "motion": "Nori shakes his head once so snow dust flies off his muzzle, then licks his black button nose and blinks slowly. Ice crystals sparkle in the low sun. Gentle camera follow on the head."
+    },
+    {
+      "id": "shot13",
+      "duration": 3.0,
+      "label": "雪窝里蜷卧（哺乳暗示）/ 中近景缓推",
+      "sub_en": "Polar bears are mammals.",
+      "sub_cn": "北极熊是哺乳动物。",
+      "scene": "Medium close-up at a snow hollow on the ice shelf in warm low golden light: Nori the baby polar bear lies curled in the hollow with his soft pale belly fur showing and his four large paws tucked under his chest, his head lifted and his big round eyes half closed and calm, warm rim light on his thick creamy-white coat. The dark-blue ocean with floating ice on the LEFT side of the frame, the snow slope and the raised rim of the hollow on the RIGHT side of the frame.",
+      "motion": "Nori settles down into the snow hollow, tucks his large front paws under his chest and breathes slowly so his side rises and falls, then lets his eyes half close. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot14",
+      "duration": 2.8,
+      "label": "海中远游 / 水面机位",
+      "sub_en": "They can swim very far.",
+      "sub_cn": "它们可以游很远。",
+      "scene": "Water-level shot in the open Arctic Ocean in warm low golden light: Nori the baby polar bear swims forward with only his head, his shoulders and his two small round ears above the dark-blue water, his large front paws paddling in the centre of the frame and his body FACING LEFT toward the open sea. Drifting white floes and the low sun glitter on the water on the LEFT side of the frame, the distant snow-covered ice shelf on the RIGHT side of the frame.",
+      "motion": "Nori paddles steadily forward toward the LEFT, his head low on the water and his large front paws reaching ahead, water rings trailing behind him, then he keeps the steady rhythm. Very slow smooth camera tracking alongside."
+    },
+    {
+      "id": "shot15",
+      "duration": 3.0,
+      "label": "锋利牙齿 / 近景平视",
+      "sub_en": "They have sharp teeth to help them hunt and eat.",
+      "sub_cn": "它们有锋利的牙齿来帮助它们捕猎和进食。",
+      "scene": "Close-up on the ice shelf in warm low golden light: Nori the baby polar bear's head fills the centre of the frame turned toward the camera with his short fuzzy muzzle lifted and his mouth open, showing a row of small sharp white teeth and two longer pointed canine teeth, pale pink tongue and lips visible, his thick white fur ruff standing up around his face. Blurred dark-blue water with floating ice lies on the LEFT side of the frame, blurred sunlit snow on the RIGHT side of the frame.",
+      "motion": "Nori lifts his muzzle and opens his mouth to show his sharp white teeth, holds the small proud gape for a moment, then closes his jaw into a soft smile. Gentle camera follow on the head."
+    },
+    {
+      "id": "shot16",
+      "duration": 2.8,
+      "label": "水中翻滚甩水 / 水面机位跟随",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Water-level shot in the open Arctic Ocean in warm low golden light: Nori the baby polar bear rolls in the dark-blue water with his head thrown back and water droplets flying off his thick white fur in the centre of the frame, one large front paw splashing, his body FACING LEFT. Drifting white floes and a low glittering sun path on the LEFT side of the frame, the distant snow-covered ice shelf on the RIGHT side of the frame.",
+      "motion": "Nori rolls in the water and shakes his head once from side to side so droplets fly off his fur, then steadies himself and paddles forward again. Very slow smooth camera follow."
+    },
+    {
+      "id": "shot17",
+      "duration": 2.6,
+      "label": "游泳健将 / 中景跟随",
+      "sub_en": "Polar bears are good swimmers.",
+      "sub_cn": "北极熊是游泳健将。",
+      "scene": "Medium shot in the open Arctic Ocean in warm low golden light: Nori the baby polar bear swims with his long round body stretched out and his thick white fur sleeked down by the water, his head steady and his four large paws pulling in the centre of the frame, his body FACING LEFT. The dark-blue water with drifting floes and the low sun glitter on the LEFT side of the frame, the distant snow-covered ice shelf with its low snow ridge on the RIGHT side of the frame.",
+      "motion": "Nori swims a few steady strokes toward the LEFT, his large front paws pulling through the water and his body riding low, then he lifts his head and keeps the smooth rhythm. Very slow smooth camera tracking alongside."
+    },
+    {
+      "id": "shot18",
+      "duration": 3.0,
+      "label": "上岸的北极熊宝宝 / 中景平视",
+      "sub_en": "This is a baby polar bear;",
+      "sub_cn": "这是一只北极熊宝宝，",
+      "scene": "Medium shot on the snow-covered shore in warm low golden light: Nori the baby polar bear climbs out of the water onto the snow in the centre of the frame, water dripping from his thick white fur, his small round chubby body shaking off droplets, his body FACING LEFT toward the shore. The dark-blue ocean with floating ice on the LEFT side of the frame, the sunlit snow slope with a shallow snow hollow on the RIGHT side of the frame.",
+      "motion": "Nori climbs out of the water onto the snow, shakes his whole body once so droplets spray from his fur, then stands up straight and looks toward the LEFT. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot19",
+      "duration": 3.0,
+      "label": "歪头命名 cub / 中近景平视",
+      "sub_en": "we call it cub.",
+      "sub_cn": "我们称它为北极熊幼崽。",
+      "scene": "Medium close-up on the snow-covered shore in warm low golden light: Nori the baby polar bear sits on the snow in the centre of the frame with his broad fuzzy head turned toward the camera and his two small round ears tilted, one large front paw raised slightly, snow dust on his muzzle, warm rim light on his thick creamy-white fur, his round body angled toward the LEFT. Blurred dark-blue water with floating ice on the LEFT side of the frame, blurred sunlit snow slope on the RIGHT side of the frame.",
+      "motion": "Nori tilts his head to one side toward the camera, flicks one small round ear twice, then gives a tiny nod and settles. Fine snow dust drifts down. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot20",
+      "duration": 3.0,
+      "label": "雪窝边原地转身（唯一反向）· 蜷卧收尾 / 中景缓拉",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot at the snow hollow on the shore in warm low golden light: Nori the baby polar bear pivots in place on the snow, his round body swinging from the LEFT round to FACE RIGHT toward the shallow snow hollow on the RIGHT side of the frame, the turn caught mid-way with his small stubby tail swinging outward and snow dust kicking up around his paws. The dark-blue ocean with floating ice and the last low sun glitter on the LEFT side of the frame, the snow slope and the sunlit hollow on the RIGHT side of the frame.",
+      "motion": "Nori pivots in place on the snow, his round body swinging from facing LEFT to facing RIGHT, snow dust kicking up around his paws, then he takes two slow steps into the hollow and curls up with his eyes closed. Very slow smooth camera pull-back."
+    }
+  ],
+  "_note": "海报英文 `thick white fur，4 large paws` 里的逗号为全角逗号（中文标点误用），字幕按英文标点归一为半角 `,`（不改词、不加词）；`Today, let’s` 的弯引号按口径统一为直引号 `'`。海报右侧小图标里的『游泳的人形』『刀叉餐具』『奶瓶』『地球地图』均不入画。"
+}

@@ -1,0 +1,193 @@
+{
+  "title": "小鲨鱼的深海一天 / Finn's Deep Blue Day",
+  "page": "page004",
+  "source_poster": "pages/page004/page004.png",
+  "script": "pages/page004/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "开阔深海 / 水面光束 / 游动与探索方向恒在左；珊瑚礁岩壁 / 海草床 / 洞穴（家）恒在右。S01–S19 主角 Finn 一律朝左（头朝画面左侧、尾鳍在右侧）；正脸镜 S02 / S14 / S16 身体仍略朝左、只是眼睛看镜头，不算反向。S20 是全片唯一一次反向（转身朝右游回珊瑚洞穴），用“转身”动作明确交代，且只此一镜。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm golden sunlight falling from the water surface above, soft volumetric god-rays through the clear blue water, gentle rim light on the scales.",
+  "character": "Finn, a cute baby shark: smooth grey-blue streamlined body, pale cream belly, one tall triangular dorsal fin on the back, two side pectoral fins, a crescent-shaped tail fin, big round friendly dark eyes, a small rounded snout with one row of tiny blunt white teeth, and a friendly happy expression. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.2,
+      "label": "深海黑影游近 / 中远景缓推",
+      "sub_en": "Today, let's talk about the shark.",
+      "sub_cn": "今天，让我们聊一聊鲨鱼。",
+      "scene": "Open ocean water column at mid-depth: a bright shaft of sunlight falls from the water surface in the upper-LEFT of the frame, and a dark coral rock wall with waving green seaweed stands far on the RIGHT. Finn the baby shark is a small grey-blue silhouette in the LEFT third of the frame, seen from the side with the snout pointing LEFT and the crescent tail fin curving towards the RIGHT, the pale cream belly just beginning to show. Tiny bubbles rise in the blue water all around. Medium-wide eye-level shot, the character small and low in the left third, deep blue water filling the frame.",
+      "motion": "The distant silhouette glides forward towards the left, grows slowly larger and clearer as the grey-blue body and pale cream belly resolve out of the deep blue haze, then eases into a slow drift with the tail swaying gently. Smooth slow camera push-in, bubbles drifting up."
+    },
+    {
+      "id": "shot02",
+      "duration": 2.8,
+      "label": "正面悬停打招呼 / 中近景平视",
+      "sub_en": "This is a shark.",
+      "sub_cn": "这是一只鲨鱼。",
+      "scene": "Open ocean water column with sunbeams from the surface in the upper-LEFT of the frame and a dark coral rock wall far on the RIGHT edge. Medium close-up: Finn hovers in the centre of the frame in a three-quarter front view, body angled slightly towards the LEFT, snout towards the LEFT, one pectoral fin out to each side, the crescent tail fin curving behind on the RIGHT, big round friendly dark eyes looking straight at the lens, small rounded snout closed in a happy smile, pale cream belly catching the light. Bubbles drift up past the snout.",
+      "motion": "Finn glides in from the left, stops and hovers facing the camera, gives one small friendly head tilt, then settles still with a soft smile. Only the pectoral fins and the tail keep a slow gentle sway."
+    },
+    {
+      "id": "shot03",
+      "duration": 2.6,
+      "label": "双眼微距 / 极特写浅景深",
+      "sub_en": "The shark has two eyes,",
+      "sub_cn": "鲨鱼有两只眼睛，",
+      "scene": "EXTREME MACRO CLOSE-UP with very shallow depth of field: Finn's head fills the centre of the frame, both big round friendly dark eyes huge in scale and perfectly sharp, each with a glossy specular highlight, the pale cream underside of the snout below them, smooth grey-blue skin with tiny water sparkles on the LEFT of the head, the tall first dorsal fin far above and completely out of focus. Sunbeams come from the upper-LEFT, open blue water blurred behind, the coral rock wall an unreadable smudge on the RIGHT. No full body in frame.",
+      "motion": "Both round dark eyes blink once, the pupils widen slightly, then the eyes track slowly towards the left and settle there. Only the eyes and eyelids move, everything else stays still."
+    },
+    {
+      "id": "shot04",
+      "duration": 2.6,
+      "label": "第一背鳍特写 / 侧面近景",
+      "sub_en": "one first dorsal fin,",
+      "sub_cn": "一个第一背鳍，",
+      "scene": "Close-up side view of the middle of Finn's back in the centre of the frame: one tall triangular first dorsal fin stands straight up from the smooth grey-blue back and is razor sharp in focus, water sparkles running along its leading edge, the pale cream belly just visible at the bottom edge of the frame, the tail out of frame to the RIGHT. Open blue water with a sunbeam shaft in the upper-LEFT behind, the coral rock wall a soft blur far on the RIGHT. Only the back and the tall fin are in frame, no eyes, no snout.",
+      "motion": "The tall triangular fin rises a little as Finn arches its back, sways gently to one side, then settles back upright. Only the back and the fin move."
+    },
+    {
+      "id": "shot05",
+      "duration": 2.6,
+      "label": "第二背鳍特写 / 侧后方近景",
+      "sub_en": "one second dorsal fin,",
+      "sub_cn": "一个第二背鳍，",
+      "scene": "Close-up side view of the rear half of Finn's body in the centre of the frame: the small second dorsal fin, much shorter than the first one and set close to the tail base, stands up on the grey-blue back and is sharp in focus, the crescent tail fin curving away towards the RIGHT of the frame, the pale cream belly below. Open blue water with a sunbeam shaft in the upper-LEFT, the coral rock wall a soft blur far on the RIGHT. The head is completely out of frame to the LEFT.",
+      "motion": "The small second dorsal fin tilts slightly as the tail base flexes in one slow stroke, holds its angle for a beat, then settles back upright. Only the rear half of the body moves."
+    },
+    {
+      "id": "shot06",
+      "duration": 2.6,
+      "label": "两只胸鳍张开 / 正面中近景",
+      "sub_en": "two pectoral fins,",
+      "sub_cn": "两个胸鳍，",
+      "scene": "Front three-quarter view of Finn hovering in the centre of the frame: both side pectoral fins are spread out wide like little wings, one reaching towards the LEFT of the frame and one towards the RIGHT, sharp in focus with smooth grey-blue upper surfaces and pale tips, the pale cream belly directly below them, the round head above with both dark eyes looking at the lens. Sunbeams from the upper-LEFT, open blue water behind, the coral rock wall a soft blur far on the RIGHT.",
+      "motion": "Both pectoral fins lift outward and spread wide like little wings, flutter twice with a small happy wiggle, then settle back into a gentle gliding position. Only the two fins and the belly move."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.6,
+      "label": "月牙尾鳍大摆 / 侧面特写",
+      "sub_en": "a tail",
+      "sub_cn": "一条尾巴",
+      "scene": "Side view of the tail end of Finn in the centre-right of the frame: the big crescent-shaped tail fin fills the right half of the frame, its upper lobe long and pointed and its lower lobe shorter, the muscular tail base and the small second dorsal fin in front of it towards the LEFT of the frame, the pale cream belly below. Open blue water with a sunbeam shaft in the upper-LEFT, the coral rock wall a soft blur far on the RIGHT. The head is completely out of frame to the LEFT.",
+      "motion": "The crescent tail fin sweeps from one side to the other in one wide powerful stroke, then returns to the centre and holds its stretched line. Only the tail moves."
+    },
+    {
+      "id": "shot08",
+      "duration": 2.8,
+      "label": "张嘴露出小牙 / 吻部近景",
+      "sub_en": "and many sharp teeth.",
+      "sub_cn": "和许多锋利的牙齿。",
+      "scene": "Close-up of Finn's snout and open mouth in the centre of the frame: the small rounded snout is tilted up, the mouth open just enough to show one neat row of tiny sharp white teeth along the upper jaw and the matching row along the lower jaw, the soft pink inner mouth visible between them, both big round friendly dark eyes above looking at the lens, smooth grey-blue skin with water sparkles, pale cream chin below. Sunbeams from the upper-LEFT, the coral rock wall a soft blur far on the RIGHT. No full body in frame.",
+      "motion": "Finn opens its mouth a little wider so both rows of tiny teeth separate and catch a bright glint, holds for a beat, then closes the mouth back into a soft happy smile."
+    },
+    {
+      "id": "shot09",
+      "duration": 3.2,
+      "label": "大洋全景缓慢拉远 / 大远景",
+      "sub_en": "The shark is one of the biggest fish on earth.",
+      "sub_cn": "鲨鱼是地球上最大的鱼类之一。",
+      "scene": "Wide open-ocean establishing shot: a long bright shaft of sunlight falls from the water surface in the upper-LEFT of the frame, and a tall dark coral rock wall with green seaweed stands on the RIGHT. Finn is in the centre of the frame in full-body side view, snout pointing LEFT, the long streamlined grey-blue body and pale cream belly fully visible, the tall first dorsal fin up, the crescent tail fin curving away to the RIGHT, small in the vast blue water. Wide low eye-level shot, deep blue water with drifting light rays all around.",
+      "motion": "Finn glides forward towards the left in one long slow stroke with the tail sweeping, then coasts with the whole body stretched out and holds the glide. The camera slowly pulls back so the shark becomes smaller in the big ocean."
+    },
+    {
+      "id": "shot10",
+      "duration": 3.0,
+      "label": "游过珊瑚礁岩壁 / 中景横移跟随",
+      "sub_en": "Sharks live in the ocean.",
+      "sub_cn": "鲨鱼生活在海洋中。",
+      "scene": "Open ocean at mid-depth: a dark coral rock wall with waving green seaweed and a pale sandy seabed are on the RIGHT side of the frame, while the open blue water column stretches away to the LEFT with sunbeams falling from the surface in the upper-LEFT. Finn hovers in the centre of the frame in side view with the snout pointing LEFT, both pectoral fins out and the crescent tail fin curving to the RIGHT, looking relaxed and completely at home in the blue water.",
+      "motion": "Finn glides forward towards the left past the coral rock wall, makes one slow easy lap of the open water column, then settles back into a gentle hover. Steady camera pan following to the left."
+    },
+    {
+      "id": "shot11",
+      "duration": 3.0,
+      "label": "潜进凉水层 / 中景下摇",
+      "sub_en": "They like to swim in cool water.",
+      "sub_cn": "它们喜欢在凉水中游泳。",
+      "scene": "Underwater shot showing two water layers: a warmer bright band with sunbeams from the surface in the upper-LEFT of the frame, and a cooler deeper blue layer with a faint curtain of shimmering cold water in the lower-RIGHT. A dark coral rock wall with green seaweed stands far on the RIGHT. Finn is in the middle of the frame in full-body side view, snout pointing LEFT, body banked slightly, pectoral fins out, tiny bubbles trailing from the fins, a few cold sparkles glittering along the grey-blue back.",
+      "motion": "Finn dives down a little into the cooler blue layer, gives one happy shiver with a quick wiggle of the whole body, then swims forward towards the left with a comfortable slow stroke."
+    },
+    {
+      "id": "shot12",
+      "duration": 3.0,
+      "label": "全速直线冲刺 / 侧面同速跟拍",
+      "sub_en": "Sharks can swim very fast.",
+      "sub_cn": "鲨鱼可以游得非常快。",
+      "scene": "Open blue water with sunbeams from the surface in the upper-LEFT of the frame and a dark coral rock wall far on the RIGHT. Full-body side view of Finn streaking across the centre of the frame towards the LEFT, snout first, the streamlined grey-blue body stretched perfectly straight, the crescent tail fin swept back to the RIGHT, pectoral fins pressed close against the body, pale cream belly below, a short trail of bubbles and faint water streaks behind the tail, slight motion blur on the tail only.",
+      "motion": "Finn pushes off with one strong tail stroke, shoots forward towards the left and picks up speed, then holds the fast straight dash with the tail beating quickly behind it. Side tracking camera moving at the same speed."
+    },
+    {
+      "id": "shot13",
+      "duration": 3.0,
+      "label": "尾巴全力一摆 / 侧面中近景",
+      "sub_en": "Their tails are long and powerful.",
+      "sub_cn": "它们的尾巴又长又有力。",
+      "scene": "Side view of Finn in the centre of the frame, snout pointing LEFT, with the long crescent-shaped tail fin prominent on the RIGHT half of the frame: the tail stretched out long and wide, the upper lobe sweeping a big arc, the muscular tail base flexed, a swirl of water and a curl of bubbles peeling off the tail tip, the small second dorsal fin just in front of the tail. Open blue water with a sunbeam shaft in the upper-LEFT, the coral rock wall a soft blur far on the RIGHT.",
+      "motion": "The long tail fin whips through one wide powerful arc that pushes a swirl of water and bubbles, then returns to the centre and holds its long stretched line. Only the tail and the rear body move."
+    },
+    {
+      "id": "shot14",
+      "duration": 3.0,
+      "label": "张大嘴打哈欠 / 正面中近景",
+      "sub_en": "They can be very dangerous.",
+      "sub_cn": "它们可能非常危险。",
+      "scene": "Medium close-up frontal view of Finn hovering in the centre of the frame, facing the camera with the body angled slightly towards the LEFT, snout towards the LEFT, the mouth open wide in a big friendly yawn that shows both rows of tiny blunt white teeth, both round dark eyes half closed and cute, pectoral fins spread gently out to each side, pale cream belly below. Sunbeams from the upper-LEFT, open blue water behind, the coral rock wall a soft blur far on the RIGHT. Warm friendly mood, absolutely not scary.",
+      "motion": "Finn opens its mouth wide in one big yawn, holds it for a beat with the little teeth showing, then closes the mouth and gives a small friendly head tilt. Only the head and fins move."
+    },
+    {
+      "id": "shot15",
+      "duration": 2.8,
+      "label": "牙齿闪光微距 / 极特写",
+      "sub_en": "Their teeth are very sharp.",
+      "sub_cn": "它们的牙齿非常锋利。",
+      "scene": "EXTREME MACRO CLOSE-UP of Finn's mouth in the centre of the frame: one neat row of tiny sharp white teeth along the upper jaw and the matching row along the lower jaw fill the frame, each tooth catching a bright glossy specular glint, the soft pink inner mouth between the rows, the pale cream snout and chin around them, smooth grey-blue skin at the very edge of the frame. Sunbeams from the upper-LEFT. Very shallow depth of field, no eyes in frame, no full body.",
+      "motion": "Finn opens the mouth slightly so the two rows of tiny teeth separate and catch the light one after another, then the mouth closes and the two rows settle back together."
+    },
+    {
+      "id": "shot16",
+      "duration": 3.0,
+      "label": "笑着露出一排排牙 / 正面近景",
+      "sub_en": "They have about three hundred teeth.",
+      "sub_cn": "它们大约有三百颗牙齿。",
+      "scene": "Frontal close-up of Finn's head in the centre of the frame facing the camera, body angled slightly towards the LEFT: the mouth is open in a wide happy grin that shows row after row of tiny white teeth along both jaws, more little teeth still visible in the soft shadow inside the mouth, both big round friendly dark eyes sparkling above, pectoral fins out to each side, pale cream belly below. Sunbeams from the upper-LEFT, open blue water behind, the coral rock wall a soft blur far on the RIGHT. Cheerful and cute, not scary.",
+      "motion": "Finn opens its mouth into a wide grin and holds it while a small stream of bubbles drifts out, then closes the mouth and smiles. Only the mouth, cheeks and fins move."
+    },
+    {
+      "id": "shot17",
+      "duration": 2.6,
+      "label": "贴着礁石拱门冲刺 / 侧面跟拍",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Open blue water with a dark coral rock arch standing on the RIGHT side of the frame and sunbeams falling from the surface in the upper-LEFT. Full-body side view of Finn dashing through the centre of the frame towards the LEFT, snout first, the body bent in a smooth curve as it passes beside the rock arch, crescent tail fin swinging out to the RIGHT, a long trail of bubbles behind, motion blur on the tail and pectoral fins, pale cream belly catching the light.",
+      "motion": "Finn banks into a fast curve, threads through the water beside the coral rock arch towards the left, then straightens out and holds a quick glide. Camera tracks alongside."
+    },
+    {
+      "id": "shot18",
+      "duration": 3.0,
+      "label": "张口进食（浮游光点）/ 中近景",
+      "sub_en": "They eat fish, sea lions, dolphins and sea turtles.",
+      "sub_cn": "它们吃鱼类、海狮、海豚和海龟。",
+      "scene": "Open ocean at mid-depth: a dark coral rock wall with green seaweed and a pale sandy seabed are on the RIGHT side of the frame, sunbeams fall from the surface in the upper-LEFT. Finn hovers in the centre of the frame in side view with the snout pointing LEFT and the mouth open, and a drifting swirl of tiny silvery plankton sparkles - pure out-of-focus light specks, absolutely no fish and no other animals - flows in towards the open mouth from the LEFT of the frame. EXACTLY ONE character in the entire frame.",
+      "motion": "Finn opens its mouth wide and the swirl of tiny silvery sparkles drifts in towards the mouth, then the mouth closes and Finn swallows with a satisfied little wiggle of the tail. Only the mouth, the sparkles and the tail move."
+    },
+    {
+      "id": "shot19",
+      "duration": 2.6,
+      "label": "慢慢安静下来 / 中景缓移",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Quiet open water beside a dark coral rock wall on the RIGHT with soft green seaweed swaying, sunbeams falling from the surface in the upper-LEFT. Finn hovers almost still in the centre of the frame in side view with the snout pointing LEFT, pectoral fins spread wide and barely moving, crescent tail fin relaxed and hanging down towards the RIGHT, eyes calm and half closed, tiny bubbles rising slowly past the pale cream belly.",
+      "motion": "Finn slows right down, spreads its pectoral fins wide and hovers nearly still, the tail fin relaxing and drifting down, then it holds the calm hover with only a tiny sway. Very slow camera drift."
+    },
+    {
+      "id": "shot20",
+      "duration": 3.0,
+      "label": "转身游回珊瑚洞穴（唯一反向镜）/ 缓慢拉远",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Warm shallow water beside the coral reef: a dark coral rock wall with a cosy cave opening and waving green seaweed stands on the RIGHT side of the frame, and warm golden sunbeams fall from the water surface in the upper-LEFT. Finn is in the centre of the frame in side view with the snout pointing RIGHT towards the cosy coral cave, the body already turned around, crescent tail fin to the LEFT, pectoral fins out, pale cream belly glowing in the warm light, eyes soft and content.",
+      "motion": "Finn turns around from facing left to facing right, swims slowly back towards the cosy coral cave on the right, then eases to a gentle stop inside the warm sunbeam and hovers there quietly. Slow camera pull-back to reveal the whole reef. No other movement."
+    }
+  ]
+}

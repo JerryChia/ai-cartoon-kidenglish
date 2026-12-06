@@ -1,0 +1,194 @@
+{
+  "title": "小河马的沼泽一天 / Hugo the Little Hippo",
+  "page": "page011",
+  "source_poster": "pages/page011/page011.png",
+  "script": "pages/page011/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片单轴线：水面（沼泽 / 湖 / 河道 / 远处河面）恒在画面 LEFT，岸与草地（沙岸 + 青草 + 枯木 + 金合欢树 + 远山）恒在画面 RIGHT。S01–S18 主角与视线统一朝左（朝水面）；S19 是全片唯一一次反向，用『原地转身』明确交代，之后朝右游回浅滩；S20 承接 S19 的朝右方向，不再反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm golden afternoon sunlight, soft volumetric sunbeams and sparkling water reflections, gentle rim light on the wet skin.",
+  "character": "Hugo, a chubby baby hippo: a big rounded slate-grey body with a soft pinkish-grey belly, a huge wide muzzle with two small round nostrils, two small rounded ears on top of his head, two big round dark eyes with bright white highlights, a wide mouth with two small white tusks at the corners of the lower jaw, a short stubby tail, and four short sturdy legs that end in plain smooth rounded grey feet - no fingers, no toes, no claws, no paws, no hands and no arms anywhere on his body. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.0,
+      "label": "沼泽水边全景 / 大远景平视缓推",
+      "sub_en": "They stay near swamps, lakes and rivers.",
+      "sub_cn": "它们待在沼泽、湖泊和河流附近。",
+      "scene": "Wide landscape shot of a shallow African marsh in warm golden light: dark green water with lily pads, reeds and drifting mist stretches away on the LEFT side of the frame, while the dry sandy bank with tufts of green grass and a fallen log lies on the RIGHT side of the frame. Hugo the baby hippo stands at the water's edge in the lower-right third of the frame, his heavy body FACING LEFT toward the water, head lifted and ears relaxed. Far behind him on the LEFT the marsh opens into a wide lake and a winding river.",
+      "motion": "Hugo stands still at the water's edge, then lifts his head slightly and sniffs the warm air with one small ear flick. Mist drifts slowly over the marsh and the reeds sway. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot02",
+      "duration": 2.8,
+      "label": "站在浅水里回头眨眼 / 中景平视",
+      "sub_en": "Today, let's talk about the hippo.",
+      "sub_cn": "今天，让我们聊一聊河马。",
+      "scene": "Medium shot at the shallow marsh in warm golden light: dark green water with lily pads and tall reeds on the LEFT side of the frame, the sandy bank with green grass and a fallen log on the RIGHT side of the frame. Hugo the baby hippo stands knee-deep in the shallow water on the left-centre of the frame, his chubby body angled toward the LEFT, head turned back toward the camera with a friendly blink, tiny ears perked, warm rim light on his wet skin and water rings spreading around his legs.",
+      "motion": "Hugo stands knee-deep and still in the shallow water, then turns his head slightly toward the camera and blinks once, water rings spreading around his legs. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot03",
+      "duration": 2.6,
+      "label": "正脸自我介绍 / 中近景平视",
+      "sub_en": "This is a hippo.",
+      "sub_cn": "这是一头河马。",
+      "scene": "Medium close-up at the marsh in warm golden light: Hugo the baby hippo stands half out of the shallow water in the centre of the frame, his wide muzzle and two big round eyes facing the camera while his body stays angled to the LEFT, a friendly half-smile, wet slate-grey skin glinting. The water with lily pads fills the LEFT side of the frame and the grassy bank the RIGHT side.",
+      "motion": "Hugo holds still in the shallow water, blinks slowly once and gives a small friendly nod of his head. Water rings spread gently around him. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot04",
+      "duration": 2.6,
+      "label": "两只小耳朵 / 头部近景",
+      "sub_en": "The hippo has two small ears,",
+      "sub_cn": "河马有两只小耳朵，",
+      "scene": "Close-up at the marsh in warm golden light: Hugo the baby hippo's head fills the frame with his two small rounded ears standing up at the top of his head, water drops shining on the ear edges, his two big round dark eyes just below and his huge wide muzzle filling the lower part of the frame, his body turned toward the camera. Blurred sunlit water with lily pads on the LEFT side of the frame, blurred sunlit bank bokeh on the RIGHT side.",
+      "motion": "The two small ears prick up, the left ear flicks outward twice, then both settle. Water drops slide off the ear edges. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot05",
+      "duration": 3.0,
+      "label": "两只圆眼睛 / 近景正脸偏左",
+      "sub_en": "two eyes,",
+      "sub_cn": "两只眼睛，",
+      "scene": "Close-up at the marsh in warm golden light: Hugo the baby hippo's face is turned three-quarters toward the LEFT so both of his big round dark eyes with bright white highlights sit in the centre of the frame, two small round nostrils just below, fine wrinkles in the wet slate-grey skin. Blurred water and reeds on the LEFT side of the frame, warm sunlit bank bokeh on the RIGHT side.",
+      "motion": "Hugo's eyes blink slowly once, then his pupils widen in the warm light as he looks toward the LEFT. Gentle camera follow on the face."
+    },
+    {
+      "id": "shot06",
+      "duration": 3.0,
+      "label": "一张大嘴巴 / 中近景",
+      "sub_en": "one big mouth",
+      "sub_cn": "一张大嘴巴",
+      "scene": "Medium close-up at the marsh in warm golden light: Hugo the baby hippo's head fills the centre of the frame with his huge wide muzzle closed in a small contented smile, the broad pale-pink mouth line curving across his face and two small white tusks peeking out at the corners of the lower jaw, his body angled toward the LEFT. Blurred water and lily pads on the LEFT side of the frame, sunlit grass bokeh on the RIGHT side.",
+      "motion": "Hugo's wide muzzle stretches into a small contented smile, his nostrils flare once, then he licks the corner of his mouth. Gentle camera follow on the head."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.6,
+      "label": "短尾巴 / 侧后方中近景",
+      "sub_en": "and a short tail,",
+      "sub_cn": "和一条短尾巴，",
+      "scene": "Medium close-up from a three-quarter rear angle at the marsh in warm golden light: Hugo the baby hippo's rounded grey rump and short stubby tail fill the centre of the frame, the tail flicking up in one small wag, his hind legs planted in the shallow water, the body FACING LEFT. Water with lily pads on the LEFT side of the frame, the grassy bank and fallen log on the RIGHT side.",
+      "motion": "The short tail flicks up once, wags twice from side to side and settles. Water rings spread around his hind legs. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot08",
+      "duration": 3.0,
+      "label": "站直显大 / 低机位仰拍中景",
+      "sub_en": "but it is a big guy.",
+      "sub_cn": "但它是个大家伙。",
+      "scene": "Low-angle shot at the marsh in warm golden light: Hugo the baby hippo stands on the sandy bank with all four short sturdy legs planted, seen from below so his chubby body looks tall and solid against the bright sky, head raised and ears perked, his body FACING LEFT toward the water. The marsh water with reeds stretches away on the LEFT side of the frame, the sunlit grass and the fallen log on the RIGHT side, warm sunbeams and drifting dust motes behind him.",
+      "motion": "Hugo straightens his four legs and lifts his head higher, then holds the tall proud pose with one slow blink. Dust motes drift in the sunbeam. Very slow low-angle camera push-in."
+    },
+    {
+      "id": "shot09",
+      "duration": 3.0,
+      "label": "非洲草原行走 / 大远景",
+      "sub_en": "They live in Africa.",
+      "sub_cn": "它们生活在非洲。",
+      "scene": "Wide landscape shot on a sunny African savanna in warm golden light: flat green grassland with a few flat-topped acacia trees, tall dry grass and a distant low hill on the LEFT side of the frame, a broad shallow river glinting in the far distance on the RIGHT side of the frame. Hugo the baby hippo walks across the grass in the lower-centre of the frame, his body FACING LEFT, short legs mid-step, ears perked.",
+      "motion": "Hugo walks slowly across the grass toward the LEFT, his short legs stepping one after another, ears perked, then he keeps the steady pace. Dry grass sways and dust drifts. Slow smooth camera push-in."
+    },
+    {
+      "id": "shot10",
+      "duration": 2.8,
+      "label": "脚掌踏地扬尘 / 低机位近景",
+      "sub_en": "They are so heavy.",
+      "sub_cn": "它们非常重。",
+      "scene": "Low-angle close-up on the sunny savanna in warm golden light: Hugo the baby hippo's four short sturdy legs and round belly fill the lower frame as his front feet press down onto the dry grass, small puffs of dust rising around his hooves, his body FACING LEFT. The savanna grass and a flat-topped acacia tree on the LEFT side of the frame, the distant river glint on the RIGHT side.",
+      "motion": "Hugo plants one front foot, then the other, pressing down onto the dry grass so small puffs of dust rise around his hooves. His belly sways once with the weight. Very slow low-angle push-in."
+    },
+    {
+      "id": "shot11",
+      "duration": 3.0,
+      "label": "低头吃青草 / 中景",
+      "sub_en": "Hippos eat grass and fruits.",
+      "sub_cn": "河马吃草和水果。",
+      "scene": "Medium shot on the sunny savanna in warm golden light: Hugo the baby hippo stands on the grass with his head lowered and his wide muzzle deep in a patch of green grass, chewing, a few blades of grass sticking out of the side of his mouth, his body FACING LEFT. A flat-topped acacia tree and the low hill on the LEFT side of the frame, the distant river glint on the RIGHT side.",
+      "motion": "Hugo lowers his muzzle into the grass and chews twice, then lifts his head slightly while still chewing, a few blades of grass sticking out of his mouth. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot12",
+      "duration": 2.8,
+      "label": "叼起果子 / 近景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up on the sunny savanna in warm golden light: Hugo the baby hippo's head in the centre of the frame, muzzle lifted with one round red fruit held between his lips and juice shining on his skin, two small white tusks visible at the corners of the lower jaw, his body angled toward the LEFT. A small cluster of fallen fruit and green grass on the ground on the LEFT side of the frame, savanna grass on the RIGHT side.",
+      "motion": "Hugo lowers his muzzle to the fallen fruit, picks up one round fruit between his lips, then lifts his head and chews with one eye half closed. Gentle camera follow on the head."
+    },
+    {
+      "id": "shot13",
+      "duration": 3.0,
+      "label": "体型对比草原 / 大远景",
+      "sub_en": "Hippos are very big land mammals.",
+      "sub_cn": "河马是非常大的陆地哺乳动物。",
+      "scene": "Wide shot on the sunny savanna in warm golden light: Hugo the baby hippo stands small in the centre of the frame on the open grassland, dwarfed by the wide landscape around him, his chubby body FACING LEFT and his head raised. A tall flat-topped acacia tree and the low hill stand on the LEFT side of the frame, the distant river glint and a line of low bushes on the RIGHT side.",
+      "motion": "Hugo stands still in the wide landscape, raises his head slowly and looks toward the LEFT, his ears perking up, then holds the pose. Grass sways in the warm wind. Very slow smooth camera pull-back."
+    },
+    {
+      "id": "shot14",
+      "duration": 3.0,
+      "label": "走进浅水 / 中景",
+      "sub_en": "They like water, the water keeps hippos cool.",
+      "sub_cn": "它们喜欢水，水使河马保持凉爽。",
+      "scene": "Medium shot at the marsh in warm golden light: Hugo the baby hippo wades into the shallow water, his front legs already in the dark green water, water rings spreading and small splashes rising around his belly, his body FACING LEFT toward the deeper water. Lily pads and tall reeds on the LEFT side of the frame, the sandy bank with green grass on the RIGHT side.",
+      "motion": "Hugo steps forward into the shallow water, water rings spreading and small splashes rising around his belly, then he stops knee-deep and settles. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot15",
+      "duration": 2.8,
+      "label": "只露头顶在水面 / 水面机位",
+      "sub_en": "They spend almost all time in the water.",
+      "sub_cn": "它们几乎所有时间都在水中。",
+      "scene": "Water-level shot at the marsh in warm golden light: only the top of Hugo the baby hippo's head floats above the surface of the dark green water in the centre of the frame - two small round ears, two round eyes and two nostrils above the waterline with the rest of his body hidden below, ripples spreading outward. Lily pads and reeds on the LEFT side of the frame, the sunlit bank blurred on the RIGHT side.",
+      "motion": "The top of Hugo's head floats gently on the surface, his eyes blinking once and his ears flicking, ripples spreading outward across the water. Very slow smooth camera push-in. No other movement."
+    },
+    {
+      "id": "shot16",
+      "duration": 3.0,
+      "label": "下颚张到最大 / 低机位中近景",
+      "sub_en": "Their jaws can open very wide.",
+      "sub_cn": "它们的下颚可以张得很大。",
+      "scene": "Low-angle medium close-up at the marsh in warm golden light: Hugo the baby hippo rears his head up and opens his jaws as wide as they can go, the huge pale-pink mouth gaping in the centre of the frame with two small white tusks at the corners of the lower jaw, his body angled toward the LEFT. Water and reeds bokeh on the LEFT side of the frame, sunlit bank bokeh on the RIGHT side, warm sunbeams behind his head.",
+      "motion": "Hugo rears his head back and stretches his jaws open as wide as they can go, holds the wide gape for a moment, then lets his jaw relax halfway. Very slow low-angle push-in."
+    },
+    {
+      "id": "shot17",
+      "duration": 2.6,
+      "label": "长而锋利的牙 / 近景",
+      "sub_en": "Their teeth are long and sharp.",
+      "sub_cn": "它们的牙齿又长又锋利。",
+      "scene": "Close-up at the marsh in warm golden light: Hugo the baby hippo's head in the centre of the frame with his mouth open, showing two long white tusks curving up from the lower jaw and a row of short pale front teeth, wet slate-grey skin around the muzzle, his body angled toward the LEFT. Blurred water and reeds on the LEFT side of the frame, sunlit bank bokeh on the RIGHT side.",
+      "motion": "With his mouth open, Hugo turns his head slightly toward the camera so the two long tusks catch the light, then closes his jaw halfway. Gentle camera follow on the head."
+    },
+    {
+      "id": "shot18",
+      "duration": 2.6,
+      "label": "合嘴甩头 / 中近景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close-up at the marsh in warm golden light: Hugo the baby hippo snaps his mouth shut and shakes his heavy head once from side to side, his little ears flapping and water droplets flying off his wet skin, his body angled toward the LEFT. Water with lily pads on the LEFT side of the frame, the grassy bank and fallen log on the RIGHT side.",
+      "motion": "Hugo snaps his jaw shut, then shakes his head once from side to side so his ears flap and water droplets fly off, then settles still. Gentle camera follow."
+    },
+    {
+      "id": "shot19",
+      "duration": 2.8,
+      "label": "水中原地转身（唯一反向）/ 中景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot at the marsh in warm golden light: Hugo the baby hippo pivots in place in the shallow water, his heavy body swinging from the LEFT round to FACE RIGHT toward the sandy bank, the turn caught mid-way with his short tail swinging outward and water rings and small splashes spreading around his legs. The dark green water with lily pads on the LEFT side of the frame, the sunlit sandy bank on the RIGHT side.",
+      "motion": "Hugo pivots in place in the shallow water, his heavy body swinging from facing LEFT to facing RIGHT, water rings and small splashes spreading around his legs, then he takes two slow steps toward the bank. Gentle camera follow."
+    },
+    {
+      "id": "shot20",
+      "duration": 3.0,
+      "label": "靠岸安静收尾 / 中近景缓拉",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close-up at the water's edge in warm golden light: Hugo the baby hippo stands half in the shallow water beside the sandy bank, his body FACING RIGHT toward the shore, head lowered, eyes half closed and calm, warm rim light on his wet skin and water rings settling around his legs. The dark green water with reeds on the LEFT side of the frame, the sunlit bank and green grass on the RIGHT side.",
+      "motion": "Hugo stands half in the water, lowers his head and lets his eyes half close, his breathing slow and calm, the water rings settling around his legs. Very slow smooth camera pull-back."
+    }
+  ],
+  "_note": "S04 首版按「极特写：仅头顶与两只耳朵入画」出图，视觉模型实际给出「头部近景（耳朵在头顶最显眼）」，无法再收紧（pitfalls.md 极特写边界）；重出请求排队 13 分钟未返回，遂保留现有已出图并把 scene/motion 对齐实际画面（未改字幕）。"
+}

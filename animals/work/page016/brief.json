@@ -1,0 +1,193 @@
+{
+  "title": "小兔子的草地一天 / Milo the Little Rabbit",
+  "page": "page016",
+  "source_poster": "pages/page016/page016.png",
+  "script": "pages/page016/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片单轴线：家的一侧（老树粗树干 + 根部深色树洞 + 灰岩与岩下洞穴口）恒在画面 LEFT，开阔草坡（阳光下的青草与白雏菊 + 零散灰石 + 远处低矮小丘）恒在画面 RIGHT。S01–S17 主角与视线统一朝左（朝树洞 / 洞穴方向）；S18 是全片唯一一次反向，用『原地转身』明确交代，之后朝右奔向开阔草坡；S19–S20 承接 S18 的朝右方向，不再反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm golden afternoon sunlight, soft volumetric sunbeams, gentle rim light on the fluffy fur.",
+  "character": "Milo, a chubby baby rabbit: a small rounded body covered in soft fluffy cream-white fur with a warm light-brown patch across his back, two long upright ears with pale pink inner sides, two big round dark eyes with bright white highlights, a tiny pink nose with fine whiskers, a small round fluffy white cotton tail, and four short springy legs. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.2,
+      "label": "林缘草地全景 / 大远景平视缓推",
+      "sub_en": "Today, let's talk about the rabbit.",
+      "sub_cn": "今天，让我们聊一聊兔子。",
+      "scene": "Wide landscape shot of a sunny meadow edge in warm golden light: on the LEFT side of the frame a thick old tree trunk rises with a dark round hollow at its base and a heap of dry fallen leaves beside it, on the RIGHT side of the frame the open grass slope stretches away dotted with white daisies and a low distant hill. Milo the baby rabbit sits on the grass in the lower-right third of the frame, his small fluffy body FACING LEFT toward the tree hollow, two long ears standing up and his head lifted. Warm sunbeams and floating pollen motes fill the air.",
+      "motion": "Milo sits still on the grass, then lifts his head and twitches his tiny pink nose twice, his long ears tilting. White daisies and tall grass sway gently in the warm wind. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot02",
+      "duration": 2.6,
+      "label": "坐直自我介绍 / 中景平视",
+      "sub_en": "This is a Rabbit.",
+      "sub_cn": "这是一只兔子。",
+      "scene": "Medium shot at the sunny meadow edge in warm golden light: on the LEFT side of the frame the thick old tree trunk with its dark round hollow and grey rocks at the roots, on the RIGHT side of the frame the open sunlit grass slope dotted with white daisies and a low distant hill. Milo the baby rabbit sits up on his hind legs in the centre of the frame, his fluffy body angled toward the LEFT while his head turns toward the camera, two long ears upright, two big round dark eyes bright and his tiny pink nose twitching.",
+      "motion": "Milo sits up on his hind legs, turns his head toward the camera and blinks once, his long ears tilting slightly forward. Grass sways in the warm breeze. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot03",
+      "duration": 3.2,
+      "label": "吱吱叫 / 头部近景",
+      "sub_en": "The rabbit says squeak squeak.",
+      "sub_cn": "兔子说吱吱吱。",
+      "scene": "Close-up at the sunny meadow edge in warm golden light: Milo the baby rabbit's head fills the centre of the frame with his small pink mouth just open in a tiny squeak, fine whiskers spread wide, two long upright ears with pale pink inner sides and the near ear tipped forward, soft fluffy cream-white fur rimmed with warm light. Blurred green grass and the dark tree hollow on the LEFT side of the frame, blurred sunlit white daisies on the RIGHT side, his body angled toward the LEFT.",
+      "motion": "Milo's tiny pink mouth opens and closes twice as he squeaks, his whiskers quivering and his long ears swivelling, then he holds still and blinks. Gentle camera follow on the head."
+    },
+    {
+      "id": "shot04",
+      "duration": 2.6,
+      "label": "竖起耳朵听 / 中近景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close-up at the sunny meadow edge in warm golden light: Milo the baby rabbit sits upright in the centre of the frame with both long ears standing tall and swivelling, his fluffy body angled toward the LEFT, two big round dark eyes scanning the meadow and his tiny pink nose twitching. The thick old tree trunk with its dark round hollow is blurred on the LEFT side of the frame, the daisy-dotted grass is blurred on the RIGHT side.",
+      "motion": "Milo's two long ears swivel and his nose twitches as he listens, then both ears snap forward and he holds still. A few pollen motes drift slowly past. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot05",
+      "duration": 3.2,
+      "label": "两只长耳朵 / 头部近景",
+      "sub_en": "The rabbit has two long ears,",
+      "sub_cn": "兔子有两只长耳朵，",
+      "scene": "Close-up at the sunny meadow edge in warm golden light: Milo the baby rabbit's head fills the frame with his two long upright ears standing tall at the top of the frame, pale pink inner sides catching the sun and fine fur along the edges, his two big round dark eyes and tiny pink nose just below. Blurred green grass and the dark tree hollow on the LEFT side of the frame, blurred sunlit white daisies on the RIGHT side, his body angled toward the LEFT.",
+      "motion": "Milo's two long ears stand straight up, the near ear tips forward and back twice, then both settle upright with a small flick. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot06",
+      "duration": 2.6,
+      "label": "两只大眼睛 / 近景正脸偏左",
+      "sub_en": "two big eyes,",
+      "sub_cn": "两只大眼睛，",
+      "scene": "Close-up at the sunny meadow edge in warm golden light: Milo the baby rabbit's face is turned three-quarters toward the LEFT so both of his big round dark eyes with bright white highlights sit in the centre of the frame, his tiny pink nose and long whiskers just below and soft fluffy cream-white fur around them. Blurred grass and the dark tree hollow on the LEFT side of the frame, warm sunlit daisy bokeh on the RIGHT side.",
+      "motion": "Milo's big round eyes blink slowly once, then his pupils widen in the warm light as he looks toward the LEFT, his long ears tilting. Gentle camera follow on the face."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.8,
+      "label": "一条短尾巴 / 侧后方中近景",
+      "sub_en": "and one short tail.",
+      "sub_cn": "和一条短尾巴。",
+      "scene": "Medium close-up at the sunny meadow edge in warm golden light: Milo the baby rabbit stands in the centre of the frame with his rounded rump and his small round fluffy white cotton tail clearly in view, the tail flicking up in one small wag, his head turned to the side so one long ear and his cheek are visible, his short hind legs planted on the grass. Blurred grass and the dark tree hollow on the LEFT side of the frame, the sunlit daisy slope on the RIGHT side.",
+      "motion": "The small round cotton tail flicks up once, wags twice from side to side and settles against his rump. Grass sways gently around his paws. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot08",
+      "duration": 2.8,
+      "label": "坐直卖萌 / 中景",
+      "sub_en": "They are very cute.",
+      "sub_cn": "它们非常可爱。",
+      "scene": "Medium shot at the sunny meadow edge in warm golden light: Milo the baby rabbit sits up on his hind legs in the centre of the frame with his front paws tucked in and his head tilted to one side, two long ears up, big round dark eyes wide and whiskers spread, his fluffy body angled toward the LEFT. The thick old tree trunk with its dark round hollow on the LEFT side of the frame, the sunlit grass slope with white daisies on the RIGHT side.",
+      "motion": "Milo sits up tall, tilts his head to one side and blinks twice, his long ears tipping forward, then he holds the cute pose. Grass sways in the warm breeze. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot09",
+      "duration": 2.8,
+      "label": "走进树洞 / 中景",
+      "sub_en": "They live in a hollow tree",
+      "sub_cn": "它们生活在树洞里",
+      "scene": "Medium shot at the foot of an old tree in warm golden light: on the LEFT side of the frame the thick mossy tree trunk rises with a dark round hollow at its base and a heap of dry fallen leaves, on the RIGHT side of the frame the open sunlit grass slope with white daisies falls away toward a low distant hill. Milo the baby rabbit hops across the grass in the centre-right of the frame, his fluffy body FACING LEFT toward the hollow, long ears up.",
+      "motion": "Milo hops twice toward the dark hollow in the tree trunk, his long ears bobbing with each hop, then he stops and peeks at the opening. Dry leaves rustle in the warm wind. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot10",
+      "duration": 2.6,
+      "label": "探头看洞穴 / 中近景",
+      "sub_en": "or a cave.",
+      "sub_cn": "或洞穴里。",
+      "scene": "Medium close-up at a rocky bank in warm golden light: on the LEFT side of the frame a cluster of grey rocks with a small dark cave opening between them and dry ferns at their feet, on the RIGHT side of the frame the open sunlit grass slope with white daisies and a low distant hill. Milo the baby rabbit stands half inside the dark cave opening on the left-centre of the frame, his fluffy body FACING LEFT into the opening while his head turns back toward the camera, long ears forward.",
+      "motion": "Milo steps into the dark cave opening, then peeks back out with his head turned toward the camera, ears forward and nose twitching, then he holds the pose. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot11",
+      "duration": 2.8,
+      "label": "啃胡萝卜 / 中景",
+      "sub_en": "They like to eat carrots,",
+      "sub_cn": "它们喜欢吃胡萝卜，",
+      "scene": "Medium shot on the sunny meadow in warm golden light: on the LEFT side of the frame the thick old tree trunk with its dark round hollow, on the RIGHT side of the frame the open sunlit grass slope with white daisies and a low distant hill. Milo the baby rabbit sits on the grass in the centre of the frame holding a bright orange carrot between his front paws, his fluffy body FACING LEFT, long ears up, and two more orange carrots lying on the grass in front of him.",
+      "motion": "Milo nibbles the tip of the bright orange carrot with quick small bites, his nose twitching, then he turns the carrot in his paws and keeps chewing. Grass sways gently. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot12",
+      "duration": 2.8,
+      "label": "吃草和蔬菜 / 中近景",
+      "sub_en": "grass and vegetables.",
+      "sub_cn": "草和蔬菜。",
+      "scene": "Medium close-up on the sunny meadow in warm golden light: Milo the baby rabbit's head and front paws fill the centre of the frame as he nibbles a crisp green leaf of a leafy vegetable and a few blades of grass, his long ears up and whiskers spread, his fluffy body angled toward the LEFT. Blurred grass and the dark tree hollow on the LEFT side of the frame, blurred sunlit white daisies on the RIGHT side.",
+      "motion": "Milo nibbles a green leaf and a few blades of grass with quick small bites, then lifts his head slightly and keeps chewing. Gentle camera follow on the head."
+    },
+    {
+      "id": "shot13",
+      "duration": 2.6,
+      "label": "鼓着腮帮子咀嚼 / 中近景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close-up on the sunny meadow in warm golden light: Milo the baby rabbit sits on the grass in the centre of the frame with his cheeks puffed out and a last green leaf sticking out of the side of his small pink mouth, whiskers spread and long ears relaxed, his fluffy body angled toward the LEFT. Blurred grass and the dark tree hollow on the LEFT side of the frame, blurred white daisies on the RIGHT side.",
+      "motion": "Milo chews with his cheeks puffed out, swallows, then wipes his small pink mouth with one front paw and gives a happy half-closed blink. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot14",
+      "duration": 3.2,
+      "label": "瞧，一只兔宝宝 / 大远景缓推",
+      "sub_en": "Look, there is a baby rabbit;",
+      "sub_cn": "看，那里有一只小兔宝宝，",
+      "scene": "Wide landscape shot on the sunny meadow in warm golden light: on the LEFT side of the frame the thick old tree trunk with its dark round hollow at the base, on the RIGHT side of the frame the open grass slope dotted with white daisies and a low distant hill. Milo the baby rabbit sits very small in the centre of the wide frame on the grass, his tiny fluffy body FACING LEFT, long ears up, dwarfed by the big meadow around him.",
+      "motion": "Milo sits small and still in the wide meadow, lifts his head and twitches his nose, then his long ears perk up as he looks toward the LEFT. Grass and daisies sway in the warm wind. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot15",
+      "duration": 2.8,
+      "label": "叫它小兔子 / 中近景",
+      "sub_en": "we call it bunny.",
+      "sub_cn": "我们称它为小兔子。",
+      "scene": "Medium close-up on the sunny meadow in warm golden light: Milo the baby rabbit sits up on his hind legs in the centre of the frame with his front paws held together and his head tilted toward the camera, two long ears standing tall, big round dark eyes bright and whiskers spread, his fluffy cream-white body angled toward the LEFT. Blurred grass and the dark tree hollow on the LEFT side of the frame, blurred sunlit white daisies on the RIGHT side.",
+      "motion": "Milo sits up on his hind legs, tilts his head toward the camera and blinks once, his long ears standing tall, then he holds the pose. Grass sways gently. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot16",
+      "duration": 2.8,
+      "label": "白色的、黑色的 / 中景",
+      "sub_en": "Rabbits can be white, black,",
+      "sub_cn": "兔子可以是白色的、黑色的，",
+      "scene": "Medium shot on the sunny meadow in warm golden light: on the LEFT side of the frame the thick brown tree trunk with its dark round hollow and a patch of damp dark soil at its roots, on the RIGHT side of the frame the sunlit grass with a cluster of bright white daisies and a few smooth grey stones. Milo the baby rabbit sits in the centre of the frame, his fluffy body FACING LEFT and his head turned slightly so he looks toward the white daisies, long ears up.",
+      "motion": "Milo sits still and turns his head from the bright white daisies toward the patch of damp dark soil, his nose twitching, then he holds still. Daisies sway gently. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot17",
+      "duration": 2.8,
+      "label": "灰色的和棕色的 / 中景",
+      "sub_en": "grey and brown.",
+      "sub_cn": "灰色的和棕色的。",
+      "scene": "Medium shot on the sunny meadow in warm golden light: on the LEFT side of the frame the thick brown tree trunk with its dark round hollow and a rough brown fallen branch at its roots, on the RIGHT side of the frame the sunlit grass with several smooth grey stones beside the white daisies. Milo the baby rabbit sits on the grass in the centre of the frame beside the grey stones, his fluffy cream-white body FACING LEFT, long ears up and nose twitching.",
+      "motion": "Milo sits beside the smooth grey stones, then turns his head toward the rough brown branch and sniffs it, his long ears tipping forward, then he holds still. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot18",
+      "duration": 2.8,
+      "label": "原地转身（唯一反向）后奔跑 / 中景跟随",
+      "sub_en": "They can run fast",
+      "sub_cn": "它们能跑得快、",
+      "scene": "Medium shot on the sunny meadow in warm golden light: on the LEFT side of the frame the thick old tree trunk with its dark round hollow, on the RIGHT side of the frame the open sunlit grass slope with white daisies and a low distant hill. Milo the baby rabbit pivots in place on the grass, his fluffy body swinging from FACING LEFT round to FACE RIGHT, caught mid-turn with his long ears swinging outward and small puffs of dust rising around his hind paws.",
+      "motion": "Milo pivots in place on the grass, his fluffy body swinging from facing LEFT round to face RIGHT, then he dashes away toward the RIGHT with his long ears streaming back and small puffs of dust behind him. Gentle camera follow."
+    },
+    {
+      "id": "shot19",
+      "duration": 3.2,
+      "label": "高高跳起 / 低机位中景",
+      "sub_en": "and jump high.",
+      "sub_cn": "跳得高。",
+      "scene": "Low-angle medium shot on the sunny meadow in warm golden light: Milo the baby rabbit leaps high into the air in the centre of the frame with his four short legs tucked and his long ears streaming up, seen from below against the bright sky, his fluffy body FACING RIGHT. On the LEFT side of the frame the blurred tree trunk and its dark hollow below the skyline, on the RIGHT side of the frame the blurred sunlit grass slope with white daisies far below.",
+      "motion": "Milo springs off the grass and sails high into the air with his legs tucked and his long ears streaming up, holds the top of the leap for a moment, then starts down toward the RIGHT. Very slow low-angle camera push-in."
+    },
+    {
+      "id": "shot20",
+      "duration": 2.8,
+      "label": "落地抖动收尾 / 中近景缓拉",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close-up on the sunny meadow in warm golden light: Milo the baby rabbit lands on the grass and sits still in the centre of the frame, his fluffy body FACING RIGHT, long ears settling back and his small round cotton tail relaxed, warm rim light on his cream-white fur. On the LEFT side of the frame the blurred tree trunk with its dark hollow, on the RIGHT side of the frame the sunlit grass slope with white daisies and a low distant hill.",
+      "motion": "Milo lands lightly on the grass, shakes his whole fluffy body once so his long ears flap, then sits still and lets his eyes half close as his breathing slows. Very slow smooth camera pull-back."
+    }
+  ]
+}

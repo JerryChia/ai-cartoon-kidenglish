@@ -1,0 +1,190 @@
+{
+  "title": "土豆 / Potato",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "potato field and growing plants on LEFT; outdoor preparation table on RIGHT; child stays RIGHT and faces LEFT.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural sunlight, natural child-friendly colors, cinematic 16:9 frame. No text, no subtitles, no watermark.",
+  "character": "Exactly one recurring child from the reference image: about six years old, short dark brown bob haircut, round brown eyes, light yellow short-sleeve shirt, blue denim overalls, red canvas shoes. Consistent face, clothing and proportions. Fruit is realistic and never anthropomorphic.",
+  "shots": [
+    {
+      "id": "shot01",
+      "label": "开场",
+      "sub_en": "Today, let me tell you something about the potato.",
+      "sub_cn": "今天让我来给你们讲讲土豆。",
+      "scene": "Wide view of potato plants above a patch of soil in the same field; the edible tubers are underground, not hanging on branches. No people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot02",
+      "label": "出场",
+      "sub_en": "This is a potato.",
+      "sub_cn": "这是一个土豆。",
+      "scene": "Close-up of one clean brown potato on a field-side wooden table, potato plants in background. No people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot03",
+      "label": "圆形椭圆形",
+      "sub_en": "They are round or oval.",
+      "sub_cn": "它们是圆形或椭圆形的。",
+      "scene": "Macro shot in the SAME potato field, near the same outdoor wooden table when fruit is prepared. 土豆田。画面主体：特写土豆圆圆的或椭圆的轮廓。 No people, hands, faces or animals visible.",
+      "motion": "特写土豆圆圆的或椭圆的轮廓。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot04",
+      "label": "多种颜色",
+      "sub_en": "Potatoes can be in different colors like brown, yellow and even purple.",
+      "sub_cn": "土豆可以有不同的颜色，比如棕色、黄色甚至紫色。",
+      "scene": "Close-up of three potatoes on the table, one brown, one yellow-skinned and one purple-skinned. No people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot05",
+      "label": "长在地下",
+      "sub_en": "Potatoes grow underground.",
+      "sub_cn": "土豆生长在地下。",
+      "scene": "Simple soil cross-section showing tan potato tubers attached to roots UNDERGROUND beneath green potato leaves. No people or text.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot06",
+      "label": "挖出来",
+      "sub_en": "We can dig them out.",
+      "sub_cn": "我们可以把它们挖出来。",
+      "scene": "Medium shot of the same child wearing garden gloves, gently digging beside a potato plant with a small trowel; tubers visible UNDERGROUND.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": true,
+      "duration": 3
+    },
+    {
+      "id": "shot07",
+      "label": "收获一篮",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot of the same child placing harvested potatoes into a basket on the field-side table, wearing garden gloves.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": true,
+      "duration": 2
+    },
+    {
+      "id": "shot08",
+      "label": "煮土豆",
+      "sub_en": "We can boil potatoes.",
+      "sub_cn": "我们可以煮土豆。",
+      "scene": "Close-up of fully boiled potatoes in a bowl on the SAME field-side table; no hot pot or people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot09",
+      "label": "烤土豆",
+      "sub_en": "We can bake potatoes.",
+      "sub_cn": "我们可以烤土豆。",
+      "scene": "Close-up of finished baked potatoes on the SAME table, no oven or people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot10",
+      "label": "土豆泥",
+      "sub_en": "We can mash potatoes.",
+      "sub_cn": "我们可以把土豆捣成泥。",
+      "scene": "Close-up of a finished bowl of soft mashed potato on the SAME table. No people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot11",
+      "label": "多种吃法",
+      "sub_en": "We can also make fries and chips.",
+      "sub_cn": "我们还可以制作薯条和薯片。",
+      "scene": "Close-up of four finished potato dishes on the SAME table: boiled potato, baked potato, mashed potato, fries. No people or icons.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 4
+    },
+    {
+      "id": "shot12",
+      "label": "做薯条",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up of raw potato strips already cut by an offscreen adult on the SAME table; no knives, hot oil, hands or people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot13",
+      "label": "炸薯条",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up of finished golden French fries on a plate at the SAME table. No people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot14",
+      "label": "孩子最爱",
+      "sub_en": "French fries are very popular among children.",
+      "sub_cn": "炸薯条在孩子们中间非常受欢迎。",
+      "scene": "Medium shot of the same child smiling at a small plate of cooked French fries at the field-side table; no other children.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": true,
+      "duration": 3
+    },
+    {
+      "id": "shot15",
+      "label": "薯条蘸酱",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close shot of the same child dipping one cooked French fry into ketchup at the SAME table.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": true,
+      "duration": 2
+    },
+    {
+      "id": "shot16",
+      "label": "土豆泥",
+      "sub_en": "This is mashed potato.",
+      "sub_cn": "这是土豆泥。",
+      "scene": "Close-up of a finished bowl of mashed potato on the SAME table. No people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot17",
+      "label": "受欢迎蔬菜",
+      "sub_en": "Potatoes are a popular vegetable all over the world.",
+      "sub_cn": "土豆是全世界一种受欢迎的蔬菜。",
+      "scene": "Medium shot of the same child smiling beside a basket of freshly harvested potatoes in the field; no globe or cartoon icons.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": true,
+      "duration": 5
+    },
+    {
+      "id": "shot18",
+      "label": "温馨结尾",
+      "sub_en": "Where do potatoes grow?",
+      "sub_cn": "土豆生长在哪里？",
+      "scene": "Wide golden-hour shot in the SAME potato field, the same child at RIGHT facing LEFT, fruit plants at LEFT. No other people or animals.",
+      "motion": "镜头拉远，夕阳下的土豆田，绿绿的叶子。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 3
+    }
+  ]
+}

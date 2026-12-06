@@ -1,0 +1,122 @@
+{
+  "title": "字母N的鸟巢小屋 / Nora's Nosey Nest",
+  "page": "page013",
+  "source_poster": "work/page013/page013.png",
+  "script": "work/page013/script.md",
+  "target_duration": 49.0,
+  "max_duration": 60.0,
+  "screen_direction": "统一梦幻字母舞台：Nest（鸟巢）与词1 恒在左，Nose（鼻子）与词2 恒在右，Nut（坚果）与词3 居中偏前；角色 Nora 始终居中偏右面向镜头，S5 向左指、S6 向右指、S7 向前指均用转头交代（不超过90°）；S9 沿左→中→右依次指认（全片唯一横移段）；结尾回中央挥手。",
+  "style": "Stylised 2.5D cartoon animation frame. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Dreamy pastel letter world tinted in nut brown, soft rounded stage, fluffy white clouds, gentle sparkles, warm cheerful lighting.",
+  "character": "Nora, a personified uppercase letter N: a chubby rounded capital letter N in nut brown (#8D6E63), two big round sparkling dark eyes with large white highlights, rosy pink cheeks, a small cheerful smiling mouth, two stubby little arms with round mitten hands, two short stubby legs with round feet, a tiny tail nub. Bouncy, friendly, always cheerful. No accessories, no clothes.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.8,
+      "label": "角色登场 · 中景，平视，轻微推近",
+      "sub_en": "Hi! I'm letter N! I'm Nora!",
+      "sub_cn": "嗨！我是字母 N！我叫 Nora！",
+      "scene": "A dreamy letter world: one soft rounded pastel ground curve, a few fluffy white clouds, gentle floating sparkles, everything softly tinted in nut-brown tones, warm cheerful soft light, clean simple background, cinematic 16:9. Nora, a chubby personified letter N, bounces in from the centre of the frame, one mitten hand raised in a big friendly wave, bright sparkling eyes and rosy cheeks, standing slightly right of centre facing the camera.",
+      "motion": "Nora pops up in the centre of the frame with a springy little bounce, lands with both round feet planted, and raises one mitten hand in a big cheerful wave. No other movement."
+    },
+    {
+      "id": "shot02",
+      "duration": 3.8,
+      "label": "喊字母音 · 中景，正面，缓推",
+      "sub_en": "N says /n/! /n/!",
+      "sub_cn": "字母 N 发 /n/ 的音！/n/！",
+      "scene": "The same dreamy letter world in nut-brown tones. Nora still slightly right of centre facing the camera, leaning forward toward the lens, mouth slightly open with the tongue tip behind the upper teeth in an exaggerated /n/ mouth shape, two tiny golden sound-sparkles popping out from the mouth. Soft warm light, clean background.",
+      "motion": "Nora leans toward the camera, shapes the nasal /n/ mouth shape (lips slightly open, tongue tip behind the upper teeth), two little sparkles pop out of the mouth, then she giggles and bounces once in place."
+    },
+    {
+      "id": "shot03",
+      "duration": 4.2,
+      "label": "口型特写 · 极近特写，慢速",
+      "sub_en": "Watch my mouth! /n/ —",
+      "sub_cn": "看我的嘴巴！/n/——",
+      "scene": "Extreme close-up on Nora's face in the dreamy letter world: only her big sparkling eyes and her mouth fill the frame, nut-brown tones softly blurred in the background with gentle sparkles. Shallow depth of field, warm soft key light on the face.",
+      "motion": "Extreme close-up: Nora's mouth opens slightly very slowly with the tongue tip behind the upper teeth for the nasal /n/ sound, held briefly with a patient smile in the eyes, then closes slightly."
+    },
+    {
+      "id": "shot04",
+      "duration": 4.2,
+      "label": "音素重复 · 中近景，弹跳",
+      "sub_en": "/n/ /n/ /n/! N-n-n-Nest!",
+      "sub_cn": "/n/ /n/ /n/！N-n-n-Nest!",
+      "scene": "Medium close-up in the same nut-brown dreamy letter world. Nora bounces on the soft rounded ground, one bounce per sound, body springing up each time, rosy cheeks puffed, mouth shaping /n/ each bounce, a few sparkles flying up with each jump.",
+      "motion": "Nora bounces three times in place, one springy bounce for each /n/ sound, then lands and giggles, shaking her head happily as she says her catchphrase."
+    },
+    {
+      "id": "shot05",
+      "duration": 3.8,
+      "label": "词1 Nest · 中景，角色指向左",
+      "sub_en": "N is for Nest!",
+      "sub_cn": "N 是 Nest（鸟巢）！",
+      "scene": "The same dreamy letter world. On the LEFT side of the frame a twig nest with two speckled eggs pops up on a small round pastel pedestal with a soft sparkle - a simple non-personified prop. Nora stands slightly right of centre, head turned LEFT pointing at the nest with one mitten hand, delighted smile.",
+      "motion": "The twig nest pops in on the left with a sparkle; Nora turns her head to the left and points at it with her mitten hand, eyes wide with delight, bouncing once."
+    },
+    {
+      "id": "shot06",
+      "duration": 3.8,
+      "label": "词2 Nose · 中景，角色指向右",
+      "sub_en": "N is for Nose!",
+      "sub_cn": "N 是 Nose（鼻子）！",
+      "scene": "The same dreamy letter world. On the RIGHT side of the frame a simple soft rounded nose-shaped object sits on a small round pastel pedestal, plain and smooth - a non-personified prop, no face. Nora stands slightly right of centre, head turned RIGHT pointing at the nose object with her other mitten hand, curious smile.",
+      "motion": "The plain nose-shaped object pops in on the right with a soft sparkle; Nora turns her head to the right and points at it, tilting her head curiously, one bounce of excitement."
+    },
+    {
+      "id": "shot07",
+      "duration": 3.8,
+      "label": "词3 Nut · 中景，角色指向前",
+      "sub_en": "N is for Nut!",
+      "sub_cn": "N 是 Nut（坚果）！",
+      "scene": "The same dreamy letter world. In the CENTRE-front of the frame a big acorn in its shell pops up on a small round pastel pedestal with a sparkle - a simple non-personified prop. Nora stands slightly right of centre, steps one bounce forward and points ahead at the acorn with both mitten hands, surprised happy expression.",
+      "motion": "The big acorn pops in at the centre-front; Nora jumps one step forward and points at it with both hands, eyes sparkling."
+    },
+    {
+      "id": "shot08",
+      "duration": 4.2,
+      "label": "chant 词1 · 中景，角色与词1并排",
+      "sub_en": "Nest! /n/ /n/ Nest!",
+      "sub_cn": "Nest！/n/ /n/ Nest！",
+      "scene": "The same dreamy letter world. The Nest prop on its pedestal is on the LEFT; Nora stands beside it on the right, turned slightly toward the Nest, clapping her mitten hands in a chant rhythm, mouth shaping /n/ twice then mouthing 'Nest', sparkles dancing around them.",
+      "motion": "Nora claps twice in chant rhythm with the two /n/ sounds, then points at the Nest saying 'Nest', doing one little dance step, the prop slightly wobbling on its pedestal."
+    },
+    {
+      "id": "shot09",
+      "duration": 4.4,
+      "label": "chant 三词 · 全景，三道具一字排开",
+      "sub_en": "N is for Nest! N is for Nose! N is for Nut! /n/ /n/ /n/!",
+      "sub_cn": "N 是 Nest！N 是 Nose！N 是 Nut！/n/ /n/ /n/！",
+      "scene": "Wide shot of the whole dreamy letter world: the Nest prop on its pedestal on the LEFT, the Nose in the CENTRE, the Nut on the RIGHT - all three word props lined up in one row. Nora runs along the row in front of them, pointing at each in turn.",
+      "motion": "Nora skips along the row from left to centre to right, pointing at the Nest, then the Nose, then the Nut as she chants each name, ending with three springy bounces in the middle."
+    },
+    {
+      "id": "shot10",
+      "duration": 4.4,
+      "label": "首音拼读 · 中近景，角色指词1",
+      "sub_en": "N says /n/, and Nest starts with /n/!",
+      "sub_cn": "N 发 /n/ 的音，Nest 以 /n/ 开头！",
+      "scene": "Medium close-up in the same dreamy letter world. Nora stands slightly right of centre; on the LEFT the Nest prop on its pedestal is softly in focus. Nora points first at her own mouth, then at the Nest, connecting the sound to the word, a small glowing arc linking her mouth to the Nest.",
+      "motion": "Nora points at her own mouth saying /n/, then turns to point at the Nest, a little glowing arc appearing between her mouth and the Nest, then she nods proudly."
+    },
+    {
+      "id": "shot11",
+      "duration": 4.2,
+      "label": "跟读预演 · 中景，对镜头",
+      "sub_en": "Now you! /n/ ... /n/ ... Nest! Yay!",
+      "sub_cn": "轮到你了！/n/ …… /n/ …… Nest！耶！",
+      "scene": "The same dreamy letter world, medium shot. Nora faces the camera directly, one mitten hand gesturing invitingly toward the lens, mouth shaping /n/ twice slowly, then mouthing 'Nest' with a big encouraging smile, the Nest softly visible on the left.",
+      "motion": "Nora makes an inviting gesture to the camera, mouths /n/ slowly twice, then mouths 'Nest', and claps her mitten hands together on 'Yay!' with a big happy jump."
+    },
+    {
+      "id": "shot12",
+      "duration": 4.4,
+      "label": "结尾口号 · 全景，角色居中，彩带烟花",
+      "sub_en": "See it, Say it, Sound it out! Bye-bye!",
+      "sub_cn": "看一看，说一说，拼出来！拜拜！",
+      "scene": "Wide shot of the whole dreamy letter world: the three word props (Nest left, Nose centre, Nut right) softly present in the background row. Nora stands in the CENTRE of the frame facing the camera, jumping joyfully, colourful confetti ribbons and golden sparkles bursting around her.",
+      "motion": "Nora jumps up joyfully in the centre while confetti ribbons and sparkles burst around her, then lands and waves both mitten hands goodbye to the camera with a huge smile."
+    }
+  ],
+  "_note": "G1 简报：字母系列 6 拍结构（开场钩子/音素强化/代表词/押韵chant/拼读预演/结尾口号），page000=A … page025=Z；统一开场「Hi! I'm letter {X}!」、统一结尾「See it, Say it, Sound it out! Bye-bye!」；每页仅一个拟人字母角色。"
+}

@@ -1,0 +1,190 @@
+{
+  "title": "草莓 / Strawberry",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "Orchard/plant LEFT, outdoor table RIGHT; child stays RIGHT and faces LEFT.",
+  "style": "Hand-painted 2D storybook animation with soft watercolor textures, gentle pencil outlines, warm natural sunlight, lush fruit garden foliage, natural child-friendly colors. Cinematic 16:9 frame. No text, no subtitles, no watermark.",
+  "character": "One cheerful young child, about six years old, short dark brown bob haircut, round brown eyes, light yellow short-sleeve shirt, blue denim overalls, red canvas shoes; consistent face, clothing and proportions in every shot. Only this child is the recurring character. Fruit is realistic, never anthropomorphic.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 4,
+      "label": "草莓田开场",
+      "sub_en": "Today, let me tell you something about the strawberry.",
+      "sub_cn": "今天让我来给你们讲讲草莓。",
+      "scene": "Wide shot of a sunny strawberry patch. One ripe red strawberry hangs under broad leaves near center. No people or animals.",
+      "motion": "Slow push toward the central berry.",
+      "guard": false
+    },
+    {
+      "id": "shot02",
+      "duration": 3,
+      "label": "一颗草莓",
+      "sub_en": "This is a strawberry.",
+      "sub_cn": "这是一个草莓。",
+      "scene": "Close-up of the same red strawberry on its low plant with green leafy calyx, centered. No people or animals.",
+      "motion": "Camera moves gently closer.",
+      "guard": false
+    },
+    {
+      "id": "shot03",
+      "duration": 4,
+      "label": "爱心形状",
+      "sub_en": "The strawberry looks like a little heart, very cute.",
+      "sub_cn": "草莓看起来像一个小爱心，非常可爱。",
+      "scene": "Macro shot of the whole red strawberry, heart-like outline clear, green calyx on top, attached to its plant. No people or animals.",
+      "motion": "Berry sways very lightly in a breeze.",
+      "guard": false
+    },
+    {
+      "id": "shot04",
+      "duration": 3,
+      "label": "绿色未熟",
+      "sub_en": "When it is not ripe, it is green.",
+      "sub_cn": "当它没成熟时，是绿色的。",
+      "scene": "Close-up of an UNRIPE GREEN strawberry hanging from the same low plant, tiny surface seeds visible. No people or animals.",
+      "motion": "Gentle rack focus to the green berry.",
+      "guard": false
+    },
+    {
+      "id": "shot05",
+      "duration": 3,
+      "label": "成熟红色",
+      "sub_en": "It is red when ripe.",
+      "sub_cn": "它成熟时是红色的。",
+      "scene": "Close-up of a RIPE RED strawberry immediately beside the green one on the same plant; red berry dominates the frame. No people or animals.",
+      "motion": "Camera glides from green berry to red berry.",
+      "guard": false
+    },
+    {
+      "id": "shot06",
+      "duration": 4,
+      "label": "春夏成熟",
+      "sub_en": "They usually ripen in spring and summer.",
+      "sub_cn": "它们通常在春天和夏天成熟。",
+      "scene": "Wide summer strawberry patch under bright sun, green low plants and scattered ripe red berries. No people or animals.",
+      "motion": "Slow pan across the warm field.",
+      "guard": false
+    },
+    {
+      "id": "shot07",
+      "duration": 3,
+      "label": "矮植株",
+      "sub_en": "Strawberries grow on plants.",
+      "sub_cn": "草莓长在植物上。",
+      "scene": "Medium close shot of one LOW strawberry plant rooted in soil, leaves above and several berries hanging near the ground. No people or animals.",
+      "motion": "Camera tilts gently from leaves to berries.",
+      "guard": false
+    },
+    {
+      "id": "shot08",
+      "duration": 2,
+      "label": "采摘草莓",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close shot of the SAME child on the RIGHT side of the strawberry patch, facing LEFT, reaching toward one ripe red berry on a low plant. One wicker basket beside the child.",
+      "motion": "Child picks one berry and places it in the basket.",
+      "guard": true
+    },
+    {
+      "id": "shot09",
+      "duration": 2,
+      "label": "闻草莓",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close shot of the SAME child, facing LEFT, holding the picked red strawberry near the nose, smiling softly. Basket remains nearby.",
+      "motion": "Child smells the berry and smiles.",
+      "guard": true
+    },
+    {
+      "id": "shot10",
+      "duration": 3,
+      "label": "品尝草莓",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close shot of the SAME child facing LEFT, holding the strawberry near the mouth in the patch.",
+      "motion": "Child takes one small bite.",
+      "guard": true
+    },
+    {
+      "id": "shot11",
+      "duration": 3,
+      "label": "多汁甜美",
+      "sub_en": "It tastes juicy and sweet.",
+      "sub_cn": "它尝起来多汁又甜美。",
+      "scene": "Close-up of the SAME child smiling with the bitten strawberry visible, juicy red flesh glinting in sunlight.",
+      "motion": "Child smiles with delight.",
+      "guard": true
+    },
+    {
+      "id": "shot12",
+      "duration": 4,
+      "label": "孩子喜欢",
+      "sub_en": "Many children like strawberries very much.",
+      "sub_cn": "许多孩子非常喜欢草莓。",
+      "scene": "Wide shot in the same strawberry garden: ONLY the SAME child at RIGHT smiles beside a basket full of ripe berries. No other people or animals anywhere, including the background.",
+      "motion": "Main child looks happily toward the basket.",
+      "guard": true
+    },
+    {
+      "id": "shot13",
+      "duration": 3,
+      "label": "受欢迎",
+      "sub_en": "They are one of the most popular fruits.",
+      "sub_cn": "它们是最受欢迎的水果之一。",
+      "scene": "Medium shot of several neat baskets full of ripe strawberries on an outdoor wooden picnic table at the edge of the SAME garden. No people or animals.",
+      "motion": "Camera glides past the abundant baskets.",
+      "guard": false
+    },
+    {
+      "id": "shot14",
+      "duration": 4,
+      "label": "装饰蛋糕",
+      "sub_en": "You can make a cake with strawberries.",
+      "sub_cn": "你可以用草莓做蛋糕。",
+      "scene": "Medium close shot of a plain white cream cake on the SAME outdoor picnic table, clean red strawberries arranged beside it. The SAME child stands to the RIGHT, facing LEFT, gently placing one strawberry on top. No knife.",
+      "motion": "Child adds the final strawberry decoration.",
+      "guard": true
+    },
+    {
+      "id": "shot15",
+      "duration": 3,
+      "label": "蛋糕完成",
+      "sub_en": "It must be extremely delicious.",
+      "sub_cn": "它一定极其美味。",
+      "scene": "Close-up of the finished white cream cake topped with red strawberries on the SAME outdoor table. No people or animals.",
+      "motion": "Slow orbit around the finished cake.",
+      "guard": false
+    },
+    {
+      "id": "shot16",
+      "duration": 3,
+      "label": "制作草莓汁",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close shot of ripe strawberries in a clear blender jar on the SAME outdoor table; an adult-operated blender base is safely away from the child. No people, hands or animals visible.",
+      "motion": "Fruit blends into bright red juice; no child touches the machine.",
+      "guard": false
+    },
+    {
+      "id": "shot17",
+      "duration": 3,
+      "label": "一杯草莓汁",
+      "sub_en": "This is a cup of strawberry juice.",
+      "sub_cn": "这是一杯草莓汁。",
+      "scene": "Close-up of one clear glass of red strawberry juice with a paper straw on the SAME outdoor table, ripe berries beside it. No people or animals.",
+      "motion": "Juice surface settles in sunlight.",
+      "guard": false
+    },
+    {
+      "id": "shot18",
+      "duration": 3,
+      "label": "夕阳提问",
+      "sub_en": "What does a strawberry look like?",
+      "sub_cn": "草莓看起来像什么？",
+      "scene": "Wide golden-hour shot of the SAME strawberry patch and picnic table. The SAME child stands on the RIGHT, facing LEFT, holding the basket; a heart-shaped red strawberry is clearly visible in the foreground.",
+      "motion": "Camera slowly pulls back as light warms.",
+      "guard": true
+    }
+  ]
+}

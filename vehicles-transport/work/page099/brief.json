@@ -1,0 +1,197 @@
+{
+  "title": "汽车 (car)",
+  "target_duration": 57.0,
+  "max_duration": 90.0,
+  "screen_direction": "One compact red sedan LEFT; sidewalk and boy RIGHT. Boy rides in rear seat with seat belt and closed window.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural light, child-friendly colors, cinematic 16:9. No generated text, subtitles, labels or watermark in the image.",
+  "character": "Exactly one recurring six-year-old boy with short dark brown hair, round brown eyes, light yellow T-shirt, blue denim overalls and red canvas shoes. Keep his face, clothing and proportions consistent. He observes from a safe visitor or pedestrian area, never drives or operates equipment. Adults perform all professional work. No little girl.",
+  "character_refs": [
+    "character/ref.png"
+  ],
+  "refs": [
+    "vehicle/ref.png"
+  ],
+  "shots": [
+    {
+      "id": "shot01",
+      "label": "开场",
+      "sub_en": "Today, let's get to know the car",
+      "sub_cn": "今天，让我们来认识汽车。",
+      "scene": "Wide shot of a quiet city street. ONE compact red four-door passenger SEDAN with a short hood, enclosed cabin, rear trunk, exactly FOUR wheels and TWO axles. No bus, no minibus, no van, no tram. It is parked on LEFT. Exactly one six-year-old boy in yellow shirt, blue overalls and red shoes stands on RIGHT sidewalk in three-quarter front view, looking toward the car. No other child.",
+      "motion": "A little red car drives slowly along the road. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": true,
+      "duration": 3.0
+    },
+    {
+      "id": "shot02",
+      "label": "出场",
+      "sub_en": "This is a car",
+      "sub_cn": "这是一辆汽车。",
+      "scene": "Medium three-quarter exterior view of ONE compact red four-door passenger SEDAN with a short hood, enclosed cabin, rear trunk, exactly FOUR wheels and TWO axles. No bus, no minibus, no van, no tram. Parked at curb. Dark reflective windows and blank body panels.",
+      "motion": "The camera moves closer: one little red car is clearly visible. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot03",
+      "label": "快速轻松",
+      "sub_en": "A car can take us to different places quickly and easily",
+      "sub_cn": "汽车能够快速且轻松地带我们去不同地方。",
+      "scene": "Medium-wide side view of ONE compact red four-door passenger SEDAN with a short hood, enclosed cabin, rear trunk, exactly FOUR wheels and TWO axles. No bus, no minibus, no van, no tram. Driving on a clear city road. A full-size ADULT man is clearly seated behind the steering wheel with both hands on the wheel, plainly visible through the windscreen and the side glass; the car is never shown empty and never looks driverless. No pedestrians near the car. One single continuous exterior view, no interior view.",
+      "motion": "In a cute cartoon way, the car drives fast and easily along the road, with the adult driver clearly visible behind the wheel. One single steady exterior camera move, keeping the car and its driver clearly in frame; the whole shot stays in ONE continuous exterior angle, with no cut and no second view.",
+      "guard": false,
+      "duration": 5.93
+    },
+    {
+      "id": "shot04",
+      "label": "去不同地方",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Wide shot of ONE compact red four-door passenger SEDAN with a short hood, enclosed cabin, rear trunk, exactly FOUR wheels and TWO axles. No bus, no minibus, no van, no tram. Traveling along a city street toward a park, with buildings receding in the background. No child visible in or near the car.",
+      "motion": "In a cute cartoon way, the car takes everyone to the park and to the seaside. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot05",
+      "label": "认识部件",
+      "sub_en": "Let's get to know the main parts of a car today!",
+      "sub_cn": "今天让我们来了解一下汽车的主要部件！",
+      "scene": "Medium shot of ONE compact red four-door passenger SEDAN with a short hood, enclosed cabin, rear trunk, exactly FOUR wheels and TWO axles. No bus, no minibus, no van, no tram. Parked at curb. Full silhouette clearly displays hood, cabin, trunk and four wheels. No people.",
+      "motion": "In a cute cartoon way, the parts all over the car light up one by one. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 4.38
+    },
+    {
+      "id": "shot06",
+      "label": "车轮wheel",
+      "sub_en": "wheel",
+      "sub_cn": "车轮",
+      "scene": "Close-up of one front wheel and tire on ONE compact red four-door passenger SEDAN with a short hood, enclosed cabin, rear trunk, exactly FOUR wheels and TWO axles. No bus, no minibus, no van, no tram. Red fender fills upper frame. No people.",
+      "motion": "Close-up on a wheel of the car, highlighting the part. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot07",
+      "label": "像脚",
+      "sub_en": "The wheels help the car move forward and turn. They are like the feet of the car",
+      "sub_cn": "车轮帮助汽车向前移动和转弯。它们就像汽车的脚。",
+      "scene": "Medium side view of ONE compact red four-door passenger SEDAN with a short hood, enclosed cabin, rear trunk, exactly FOUR wheels and TWO axles. No bus, no minibus, no van, no tram. Clearly show exactly two visible wheels on this side, front and rear. The car is stationary.",
+      "motion": "In a cute cartoon way, the wheels are like the car's little feet that help it walk. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 8.17
+    },
+    {
+      "id": "shot08",
+      "label": "方向盘",
+      "sub_en": "The steering wheel is what the driver uses to control where the car goes",
+      "sub_cn": "方向盘是司机用来控制汽车行驶方向的。",
+      "scene": "Close-up inside ONE compact red four-door passenger SEDAN with a short hood, enclosed cabin, rear trunk, exactly FOUR wheels and TWO axles. No bus, no minibus, no van, no tram. One ADULT driver’s hands hold the steering wheel; face and child seats are outside the frame.",
+      "motion": "The driver is shown holding the steering wheel and controlling the direction. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 6.95
+    },
+    {
+      "id": "shot09",
+      "label": "发动机engine",
+      "sub_en": "engine",
+      "sub_cn": "发动机",
+      "scene": "Close-up of ONE compact red four-door passenger SEDAN with a short hood, enclosed cabin, rear trunk, exactly FOUR wheels and TWO axles. No bus, no minibus, no van, no tram. parked with hood safely open by an ADULT mechanic outside frame. Engine compartment visible, no child.",
+      "motion": "The engine of the car is shown, highlighting the part. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot10",
+      "label": "像心脏",
+      "sub_en": "The engine is like the heart of the car. It gives the power to make the car go",
+      "sub_cn": "发动机就像汽车的心脏。它提供让汽车行驶的动力。",
+      "scene": "Macro detail, frame filled entirely by the realistic metal engine, hoses, and belts inside the open hood of a parked red sedan. The red hood rim appears only at top. No full vehicle exterior, no people, no faces, no text.",
+      "motion": "In a cute cartoon way, the engine is like the car's heart, beating to give it power. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 7.95
+    },
+    {
+      "id": "shot11",
+      "label": "座椅seat",
+      "sub_en": "seat",
+      "sub_cn": "座椅",
+      "scene": "Macro close-up of one plain beige upholstered passenger seat cushion and backrest INSIDE a compact sedan. A plain seat belt lies beside it. Frame contains only the seat fabric, headrest, seat belt and warm cabin light. Absolutely no car exterior, no open hatch, no faces, no people.",
+      "motion": "The car seat is shown, highlighting the part. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot12",
+      "label": "保持舒适",
+      "sub_en": "Seats keep us comfortable during the ride",
+      "sub_cn": "座椅让我们在行程中保持舒适。",
+      "scene": "Close-up of the two plain beige upholstered front seats inside the parked compact sedan, with conventional rectangular headrests and clean seat belts. View from the open side door into the interior. The seats are completely EMPTY and clean: no person sits there, no legs, no feet and no body part is in the frame. No seat decorations, no faces, no car exterior, no open hatch.",
+      "motion": "The camera moves very slowly across the two clean, empty, comfortable seats; the seats stay completely empty and nothing else moves. Very slow camera push-in or slight pan, keeping the seats clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot13",
+      "label": "刹车brake",
+      "sub_en": "brake",
+      "sub_cn": "刹车",
+      "scene": "Extreme close-up INSIDE a modern sedan driver footwell. Two normal pedals attached to the firewall: wider rectangular brake pedal on LEFT and narrow accelerator on RIGHT. Dark floor mat below. No steering wheel, no car exterior, no people.",
+      "motion": "The brake pedal is shown, highlighting the part. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot14",
+      "label": "帮停车",
+      "sub_en": "The brakes help the car stop when we need it to",
+      "sub_cn": "刹车在我们需要时帮助汽车停下来。",
+      "scene": "Extreme close-up of WIDE rectangular BRAKE pedal in a parked sedan front footwell. One ADULT driver shoe presses this LEFT wide pedal; the narrower accelerator is to its RIGHT and untouched. Footwell and pedals only. No people, no car exterior.",
+      "motion": "In a cute cartoon way, something appears ahead and the car comes to a smooth stop. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.04
+    },
+    {
+      "id": "shot15",
+      "label": "车牌",
+      "sub_en": "The license plate is like its special name that helps us know which car it is",
+      "sub_cn": "车牌就像它的特殊名字，帮助我们知道是哪辆车。",
+      "scene": "Close-up of the rear of ONE compact red four-door passenger SEDAN with a short hood, enclosed cabin, rear trunk, exactly FOUR wheels and TWO axles. No bus, no minibus, no van, no tram. Centered between the taillights is a plain white rectangular license plate with a thin blue border; the plate is smooth, blank and evenly lit.",
+      "motion": "Close-up on the car's plain white license plate, like a special name. Very slow camera push-in or slight pan, keeping the plate and the rear of the car clearly in frame.",
+      "guard": false,
+      "duration": 8.36
+    },
+    {
+      "id": "shot16",
+      "label": "出发",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Wide shot of ONE compact red four-door passenger SEDAN with a short hood, enclosed cabin, rear trunk, exactly FOUR wheels and TWO axles. No bus, no minibus, no van, no tram. Driving slowly on an empty, clear city street. Windows closed and reflective, occupants not visible. No child near roadway.",
+      "motion": "The car starts up and drives off into the distance. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot17",
+      "label": "小朋友坐",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Exterior view of the parked red sedan from the rear-left, looking through the CLOSED rear side window: exactly ONE six-year-old boy in blue overalls and yellow shirt sits inside the REAR passenger seat, clearly visible through the glass, with the seat belt across his shoulder and lap. The car door is CLOSED. There is only one child in the frame. The car body is plain glossy red. Vehicle, equipment and environment are the focus. No letters, labels or captions in image.",
+      "motion": "The boy sits inside the rear passenger seat and looks out of the closed window; the car stays parked. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the boy clearly in frame.",
+      "guard": true,
+      "duration": 2.0
+    },
+    {
+      "id": "shot18",
+      "label": "温馨结尾",
+      "sub_en": "What helps the car stop when we need it?",
+      "sub_cn": "我们需要时，什么帮助汽车停下来？",
+      "scene": "Wide golden-hour shot. ONE compact red four-door passenger SEDAN with a short hood, enclosed cabin, rear trunk, exactly FOUR wheels and TWO axles. No bus, no minibus, no van, no tram. Parked on LEFT curb. Exactly one six-year-old boy matching reference stands on RIGHT sidewalk in three-quarter front view, safely away from road. Normal human face, yellow shirt, blue overalls and red shoes.",
+      "motion": "The camera pulls back on the road at sunset as the car drives off into the distance. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": true,
+      "duration": 3.0
+    }
+  ],
+  "qa_mode": "vehicle_storyboard"
+}

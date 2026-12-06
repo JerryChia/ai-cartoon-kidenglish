@@ -1,0 +1,197 @@
+{
+  "title": "翻斗车 (dump truck)",
+  "target_duration": 57.0,
+  "max_duration": 90.0,
+  "screen_direction": "翻斗车 and work area LEFT; safe observer area RIGHT; boy stays RIGHT and faces LEFT.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural light, child-friendly colors, cinematic 16:9. No generated text, subtitles, labels or watermark in the image.",
+  "character": "Exactly one recurring six-year-old boy with short dark brown hair, round brown eyes, light yellow T-shirt, blue denim overalls and red canvas shoes. Keep his face, clothing and proportions consistent. He observes from a safe visitor or pedestrian area, never drives or operates equipment. Adults perform all professional work. No little girl.",
+  "character_refs": [
+    "character/ref.png"
+  ],
+  "refs": [
+    "vehicle/ref.png"
+  ],
+  "shots": [
+    {
+      "id": "shot01",
+      "label": "开场",
+      "sub_en": "Today, let's talk about the dump truck",
+      "sub_cn": "今天，让我们来谈谈翻斗车。",
+      "scene": "Wide shot. SAME A yellow dump truck with a boxy cab and a clean EMPTY rear dump bed, featuring black fenders, side mirrors, a roof-mounted amber warning light, rectangular red taillights at the rear, orange turn signals on the front fenders, six rugged tires (two front, four rear duals), and no visible stripes or logos. The dump bed is completely empty unless this shot says it is loaded. Visual subject: Opening scene. Visible action or detail: A yellow dump truck parked at a construction site. Exactly one six-year-old HUMAN boy in yellow shirt, blue overalls and red shoes, on the RIGHT in a safe visitor area; three-quarter front view, head turned LEFT toward the vehicle. Normal human nose and mouth, no beak. No other child. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "A yellow dump truck is parked at the construction site. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": true,
+      "duration": 3.04
+    },
+    {
+      "id": "shot02",
+      "label": "出场",
+      "sub_en": "This is a dump truck",
+      "sub_cn": "这是一辆翻斗车。",
+      "scene": "Medium shot. SAME A yellow dump truck with a boxy cab and a clean EMPTY rear dump bed, featuring black fenders, side mirrors, a roof-mounted amber warning light, rectangular red taillights at the rear, orange turn signals on the front fenders, six rugged tires (two front, four rear duals), and no visible stripes or logos. The dump bed is completely empty unless this shot says it is loaded. Visual subject: Entering the scene. Visible action or detail: Camera zooms in on a yellow dump truck with a rear truck bed. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. All doors stay fully closed while the vehicle is moving and no person climbs on board.",
+      "motion": "The camera moves closer: one yellow dump truck is clearly visible with its bed at the back. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot03",
+      "label": "运载重物",
+      "sub_en": "It is used to carry very heavy loads and then dump them out",
+      "sub_cn": "它被用于运载非常重的货物然后将它们倾倒出去。",
+      "scene": "Medium shot. SAME A yellow dump truck with a boxy cab and a clean EMPTY rear dump bed, featuring black fenders, side mirrors, a roof-mounted amber warning light, rectangular red taillights at the rear, orange turn signals on the front fenders, six rugged tires (two front, four rear duals), and no visible stripes or logos. The dump bed is completely empty unless this shot says it is loaded. Visual subject: Carrying heavy loads. Visible action or detail: Chibi style, a dump truck loaded with heavy cargo driving away steadily. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. All doors stay fully closed while the vehicle is moving and no person climbs on board. The dump bed is loaded ONLY with rocks and soil; there are no planks, no tools and no other debris inside the bed.",
+      "motion": "In a cute cartoon way, the dump truck drives off steadily, loaded with heavy material. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": false,
+      "duration": 5.53
+    },
+    {
+      "id": "shot04",
+      "label": "倾倒出来",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "CLOSE-UP from the REAR of the dump truck: the open yellow tailgate is LOW in the foreground near the ground, and a load of dirt pours out of the tailgate toward the ground in front of the camera. Only the rear edge of the raised yellow bed is visible above the tailgate; the cab is hidden behind the bed. SAME yellow dump truck. Vehicle, equipment and environment are the focus. No letters, labels or captions in image.",
+      "motion": "The open tailgate stays low in the foreground while the dirt pours out of it and falls onto the ground toward the camera; the raised bed slopes up and away from the camera. One continuous shot. Very slow camera push-in.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot05",
+      "label": "运石头",
+      "sub_en": "It can carry anything, like rocks",
+      "sub_cn": "它可以运载任何东西，比如石头。",
+      "scene": "Medium shot of the SAME yellow dump truck at a protected construction site. Its truck bed is LOWERED and filled with large rocks. No people near the truck, no climbing, no one under the bed. Cab windows dark and reflective. The dump bed is loaded ONLY with large rocks; there are no planks, no tools and no other debris inside the bed.",
+      "motion": "In a cute cartoon way, the dump truck is filled with rocks. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.01
+    },
+    {
+      "id": "shot06",
+      "label": "运沙子",
+      "sub_en": "It can carry anything, like sand",
+      "sub_cn": "它可以运载任何东西，比如沙子。",
+      "scene": "Medium shot. SAME A yellow dump truck with a boxy cab and a clean EMPTY rear dump bed, featuring black fenders, side mirrors, a roof-mounted amber warning light, rectangular red taillights at the rear, orange turn signals on the front fenders, six rugged tires (two front, four rear duals), and no visible stripes or logos. The dump bed is completely empty unless this shot says it is loaded. Visual subject: Carrying sand. Visible action or detail: Chibi style, a dump truck loaded with sand. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The dump bed is loaded ONLY with sand; there are no planks, no tools and no other debris inside the bed.",
+      "motion": "In a cute cartoon way, the dump truck is filled with sand. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot07",
+      "label": "运泥土",
+      "sub_en": "It can carry anything, like dirt",
+      "sub_cn": "它可以运载任何东西，比如泥土。",
+      "scene": "Medium shot. SAME A yellow dump truck with a boxy cab and a clean EMPTY rear dump bed, featuring black fenders, side mirrors, a roof-mounted amber warning light, rectangular red taillights at the rear, orange turn signals on the front fenders, six rugged tires (two front, four rear duals), and no visible stripes or logos. The dump bed is completely empty unless this shot says it is loaded. Visual subject: Carrying dirt. Visible action or detail: Chibi style, a dump truck loaded with dirt. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The dump bed is loaded ONLY with dirt; there are no planks, no tools and no other debris inside the bed.",
+      "motion": "In a cute cartoon way, the dump truck is filled with soil. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot08",
+      "label": "轮子wheel",
+      "sub_en": "wheel",
+      "sub_cn": "轮子",
+      "scene": "EXTREME CLOSE-UP filling the frame with one rear dual wheel: the black tyre and the yellow hub dominate the image, a small part of the yellow fender is visible above, and the bed and the cab are outside the frame. SAME yellow dump truck. Vehicle, equipment and environment are the focus. No letters, labels or captions in image.",
+      "motion": "The camera holds on the rear dual wheel filling the frame; the tyre stays clean and evenly lit. Very slow camera push-in or slight pan, keeping the wheel clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot09",
+      "label": "驾驶室cab",
+      "sub_en": "This is the cab where the driver sits",
+      "sub_cn": "这是驾驶员所坐的驾驶室。cab 驾驶室",
+      "scene": "MEDIUM CLOSE-UP filling the frame with the cab: the black-framed cab windows and the driver seated inside are the main subject, with a small part of the yellow bed visible behind. SAME yellow dump truck. Vehicle, equipment and environment are the focus. No letters, labels or captions in image.",
+      "motion": "The driver sits in the cab; the cab fills most of the frame. Very slow camera push-in or slight pan, keeping the cab clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot10",
+      "label": "液压柱塞",
+      "sub_en": "This is the hydraulic ram",
+      "sub_cn": "这是液压柱塞。",
+      "scene": "EXTREME CLOSE-UP of the EXTENDED hydraulic ram under the partly raised dump bed: the thick polished steel cylinder stands at a DIAGONAL angle between the yellow chassis and the underside of the bed, with the chrome piston rod extended upward and clearly pushing the bed up. The mounting bracket is visible at the base of the cylinder. The ram fills the frame; the wheels and the cab are outside the frame. SAME yellow dump truck. Vehicle, equipment and environment are the focus. No letters, labels or captions in image.",
+      "motion": "The chrome piston rod extends slowly out of the steel cylinder, lifting the yellow bed edge above it; the ram fills the frame. One continuous shot. Very slow camera push-in.",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot11",
+      "label": "液压柱塞hydraulic ram",
+      "sub_en": "hydraulic ram",
+      "sub_cn": "液压柱塞",
+      "scene": "EXTREME CLOSE-UP of the EXTENDED hydraulic ram under the partly raised dump bed: the thick polished steel cylinder stands at a DIAGONAL angle between the yellow chassis and the underside of the bed, with the chrome piston rod extended upward and clearly pushing the bed up. The mounting bracket is visible at the base of the cylinder. The ram fills the frame; the wheels and the cab are outside the frame. SAME yellow dump truck. Vehicle, equipment and environment are the focus. No letters, labels or captions in image.",
+      "motion": "The chrome piston rod extends slowly out of the steel cylinder, lifting the yellow bed edge above it; the ram fills the frame. One continuous shot. Very slow camera push-in.",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot12",
+      "label": "车斗truck bed",
+      "sub_en": "truck bed",
+      "sub_cn": "车斗",
+      "scene": "CLOSE-UP filling the frame with the empty yellow dump bed: the tall yellow steel side panel with vertical ribs dominates the image, a small part of the cab is visible at the right edge. SAME yellow dump truck. The dump bed is completely empty and clean. Vehicle, equipment and environment are the focus. No letters, labels or captions in image.",
+      "motion": "The camera holds on the empty yellow dump bed filling the frame; the bed stays clean and empty. Very slow camera push-in or slight pan, keeping the bed clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot13",
+      "label": "抬起车斗",
+      "sub_en": "When the hydraulic ram lifts the truck bed, the dirt will be dumped out",
+      "sub_cn": "当液压柱塞抬起卡车车斗时，泥土将会被倾卸出去。",
+      "scene": "EXTREME CLOSE-UP of the extended hydraulic ram under the raised dump bed: a thick polished steel cylinder with a chrome piston rod stands at an angle between the yellow chassis and the underside of the yellow bed; the bed edge above the ram is rising. The ram fills the frame; the wheels and the cab are outside the frame. SAME yellow dump truck. Vehicle, equipment and environment are the focus. No letters, labels or captions in image.",
+      "motion": "The chrome piston rod extends slowly out of the steel cylinder, lifting the yellow bed edge above it; the ram fills the frame. One continuous shot. Very slow camera push-in.",
+      "guard": false,
+      "duration": 7.33
+    },
+    {
+      "id": "shot14",
+      "label": "倒出泥土",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "CLOSE-UP from the REAR of the dump truck: the open yellow tailgate is LOW in the foreground and a stream of dirt pours out of it onto a growing pile on the ground. Only the rear edge of the raised yellow bed is visible above the tailgate; the cab is hidden behind the bed. SAME yellow dump truck. Vehicle, equipment and environment are the focus. No letters, labels or captions in image.",
+      "motion": "The dirt pours out of the low open tailgate and piles up on the ground behind the truck; the raised bed slopes up and away from the camera. One continuous shot. Very slow camera push-in.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot15",
+      "label": "清理工地",
+      "sub_en": "The dump truck is good for cleaning up a construction site",
+      "sub_cn": "翻斗车有利于清理一个建筑工地。",
+      "scene": "Medium shot of the SAME yellow dump truck driving forward away from a clean construction site. The dump bed is completely EMPTY and clean: no rocks, no planks, no tools and no debris inside. The whole truck is clearly visible in one continuous view. Cab windows dark and reflective. No letters, labels or captions in image. The road behind the truck is empty; the background contains only trees, dirt piles and a wooden fence.",
+      "motion": "The empty dump truck drives forward away from the camera in one continuous shot; the bed stays completely empty and clean; the camera stays on the whole truck with no zoom and no cut. Very slow camera push-in or slight pan.",
+      "guard": false,
+      "duration": 5.64
+    },
+    {
+      "id": "shot16",
+      "label": "搬运材料",
+      "sub_en": "It is also helpful in moving materials",
+      "sub_cn": "它在搬运材料方面也很有帮助。",
+      "scene": "Medium-wide shot of the SAME yellow dump truck carrying construction materials in its LOWERED truck bed. Truck moves slowly on a clear site road. Bed stays down; no worker standing in or near the bed, no one behind the truck. Cab windows reflective. The load is a neat pile of sand and bricks; no loose planks and no random debris.",
+      "motion": "In a cute cartoon way, the dump truck carries all kinds of materials. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot17",
+      "label": "小朋友看",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot. SAME A yellow dump truck with a boxy cab and a clean EMPTY rear dump bed, featuring black fenders, side mirrors, a roof-mounted amber warning light, rectangular red taillights at the rear, orange turn signals on the front fenders, six rugged tires (two front, four rear duals), and no visible stripes or logos. The dump bed is completely empty unless this shot says it is loaded. Visual subject: Child watching. Visible action or detail: A little boy standing by a construction site, curiously watching a dump truck. Exactly one six-year-old HUMAN boy in yellow shirt, blue overalls and red shoes, on the RIGHT in a safe visitor area; three-quarter front view, head turned LEFT toward the vehicle. Normal human nose and mouth, no beak. No other child. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The dump bed is completely empty and clean.",
+      "motion": "The little boy stands beside the site, watching the dump truck with curiosity. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": true,
+      "duration": 2.0
+    },
+    {
+      "id": "shot18",
+      "label": "温馨结尾",
+      "sub_en": "What does a dump truck dump out?",
+      "sub_cn": "翻斗车会倾倒出什么？",
+      "scene": "Wide shot. SAME A yellow dump truck with a boxy cab and a clean EMPTY rear dump bed, featuring black fenders, side mirrors, a roof-mounted amber warning light, rectangular red taillights at the rear, orange turn signals on the front fenders, six rugged tires (two front, four rear duals), and no visible stripes or logos. The dump bed is completely empty unless this shot says it is loaded. Visual subject: Warm ending. Visible action or detail: Camera pulls back to reveal a construction site at sunset with a dump truck parked quietly. Exactly one six-year-old HUMAN boy in yellow shirt, blue overalls and red shoes, on the RIGHT in a safe visitor area; three-quarter front view, head turned LEFT toward the vehicle. Normal human nose and mouth, no beak. No other child. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. All doors stay fully closed while the vehicle is moving and no person climbs on board. The dump bed is completely empty and clean.",
+      "motion": "The camera pulls back on the site at sunset, the dump truck standing quietly. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": true,
+      "duration": 3.0
+    }
+  ],
+  "qa_mode": "vehicle_storyboard"
+}

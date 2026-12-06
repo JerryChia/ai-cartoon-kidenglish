@@ -1,0 +1,194 @@
+{
+  "title": "树袋熊 Kobi / Kobi the Koala",
+  "page": "page045",
+  "source_poster": "pages/page045/page045.png",
+  "script": "pages/page045/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片轴线：澳洲桉树林深处（灰绿桉叶帘 · 柔和晨雾 · 晨光来向）恒在画面 LEFT，Kobi 栖息的分叉树干与树杈（它的家）恒在画面 RIGHT。S01–S16 全片朝左（出场 → 它是特殊的动物 → 生活在澳大利亚 → 软毛茸茸的身体 → 体型不大 → 胖乎乎很可爱 → 厚厚的灰色皮毛 → 保暖 → 大大的耳朵 → 圆圆的眼睛 → 善于爬树 → 锋利的爪子 → 在树上睡觉和进食 → 喜欢吃桉树叶 → 咽下 → 打哈欠）；S17 是全片唯一一次反向，用『在树杈里原地转身』明确交代（头从左摆到右、双爪换向抱住树干），之后朝右；S18–S20 承接 S17 的朝右方向（头靠树杈闭眼 → 睡熟 → 晨雾拉远），不再反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Soft golden morning sunlight filtered through the grey-green eucalyptus leaves, gentle mist drifting between the pale trunks, warm rim light on the thick grey fur.",
+  "character": "Kobi, a young koala: a round chubby body covered in thick soft grey fur, a big round head with two big round furry ears lined with white inner-ear fluff, a large round black nose, two big round black eyes with bright highlights, and sharp black claws on his paws. He has no tail. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.2,
+      "label": "晨雾桉树林出场 / 大远景平视缓慢推近",
+      "sub_en": "Today, let's talk about the koala.",
+      "sub_cn": "今天，让我们聊一聊考拉。",
+      "scene": "WIDE LANDSCAPE SHOT of an Australian eucalyptus forest in soft morning mist: the misty forest depth with curtains of hanging grey-green eucalyptus leaves and a band of pale golden morning light fills the LEFT side of the frame, and a tall pale forked tree trunk with a leafy fork stands on the RIGHT side of the frame. Kobi the little koala clings small to the fork of the tree in the centre of the frame in profile with his body FACING LEFT, his round chubby body wrapped around the pale bark, thick grey fur and two big round fluffy ears catching the misty light. He is the only animal in the frame. Soft golden morning light from the LEFT, mist drifting slowly between the trunks, leaves hanging still.",
+      "motion": "Mist drifts slowly through the grey-green eucalyptus leaves, Kobi shifts his grip on the fork once and settles, then the whole forest goes quiet. Very slow camera push-in. No other animal enters the frame at any moment."
+    },
+    {
+      "id": "shot02",
+      "duration": 2.8,
+      "label": "出场自我介绍 / 中景平视",
+      "sub_en": "The koala is a special kind of animal,",
+      "sub_cn": "考拉是一种特殊的动物，",
+      "scene": "MEDIUM SHOT of Kobi clinging to the pale forked trunk in the centre of the frame with his body FACING LEFT and his head turned towards the camera: his round chubby body wrapped around the fork, thick soft grey fur, a big round head with two big round furry ears lined with white inner-ear fluff, a large round black nose, and two big round black eyes with bright highlights. The misty eucalyptus forest depth with grey-green leaves is on the LEFT side of the frame, the rest of the forked trunk on the RIGHT. He is the only animal in the frame. Soft golden morning light from the LEFT, warm rim light on his grey fur.",
+      "motion": "Kobi lifts his head off the trunk and turns his round face towards the camera, one big fluffy ear flicking, then he blinks once and holds still. Only Kobi moves."
+    },
+    {
+      "id": "shot03",
+      "duration": 3.0,
+      "label": "主要生活在澳大利亚（桉树林大远景 + 抱树）/ 大远景平视",
+      "sub_en": "that lives mainly in Australia.",
+      "sub_cn": "主要生活在澳大利亚。",
+      "scene": "WIDE LANDSCAPE SHOT of a whole Australian eucalyptus forest in the morning: rows of pale forked trunks and curtains of grey-green eucalyptus leaves recede into soft mist on the LEFT side of the frame, and the big forked tree where Kobi lives stands on the RIGHT side of the frame. Kobi hugs the fork of that tree in the middle distance with his body FACING LEFT, his round grey body pressed against the pale bark, both front paws locked around the trunk. He is the only animal in the frame, and there is no map, no sign and no text anywhere in the frame. Soft golden morning light from the LEFT, mist between the trunks, a few leaves drifting down.",
+      "motion": "Kobi presses himself against the trunk and hugs it tighter, mist drifting across the whole forest behind him, then he settles still. Very slow camera drift to the left. No other animal and no human appears anywhere."
+    },
+    {
+      "id": "shot04",
+      "duration": 2.8,
+      "label": "柔软毛茸茸的身体 / 中近景",
+      "sub_en": "It has a soft and fluffy body.",
+      "sub_cn": "它有着柔软且毛茸茸的身体。",
+      "scene": "MEDIUM CLOSE of Kobi's round chubby body in the centre of the frame with his body FACING LEFT as he hugs the forked trunk: thick soft grey fur fluffing out over his round belly, the fur on his back and shoulders lifting softly in the light, both front paws wrapped around the pale bark below his chest, and the tip of one big fluffy ear just inside the frame at the top. The misty eucalyptus leaves are a soft blur on the LEFT side of the frame, the pale trunk on the RIGHT. He is the only animal in the frame. Soft golden morning light from the LEFT, warm rim light on the fluffy fur.",
+      "motion": "Kobi's soft grey fur fluffs out once as he breathes in, a few loose grey hairs drifting free, then his round body settles against the trunk. Only the fur and his body move."
+    },
+    {
+      "id": "shot05",
+      "duration": 2.6,
+      "label": "体型不大 / 中景平视",
+      "sub_en": "Koalas are not very big,",
+      "sub_cn": "考拉体型不大，",
+      "scene": "MEDIUM SHOT of Kobi clinging low on the tall pale forked trunk in the centre of the frame with his body FACING LEFT: his small round grey body is only a little wider than the thick trunk he is holding, so the tall trunk and the wide curtain of grey-green eucalyptus leaves above him make him look tiny, both front paws gripping the bark, two big round fluffy ears up. The misty forest depth with grey-green leaves is on the LEFT side of the frame, the tall trunk on the RIGHT. He is the only animal in the frame. Soft golden morning light from the LEFT, mist drifting low between the trunks.",
+      "motion": "Kobi climbs one small step up the trunk and pauses, his round head tipping back to look up at the huge leaves above him, then he holds on and freezes. Only Kobi moves."
+    },
+    {
+      "id": "shot06",
+      "duration": 2.8,
+      "label": "胖乎乎很可爱 / 中近景",
+      "sub_en": "and they look quite chubby and cute.",
+      "sub_cn": "看起来胖乎乎的，十分可爱。",
+      "scene": "MEDIUM CLOSE of Kobi sitting in the leafy fork of the eucalyptus tree in the centre of the frame with his body FACING LEFT and his round head tilted towards the camera: his round chubby body bunched up into a soft grey ball, thick grey fur bulging softly over his arms, a large round black nose, two big round black eyes with bright highlights, and two big round furry ears lined with white inner-ear fluff. The misty eucalyptus leaves are on the LEFT side of the frame, the pale fork of the trunk on the RIGHT. He is the only animal in the frame. Soft golden morning light from the LEFT, soft rim light around his round head.",
+      "motion": "Kobi tilts his round head to one side, both big fluffy ears swivelling with it, then he blinks slowly and holds the cute pose. Only Kobi moves."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.8,
+      "label": "厚厚的灰色皮毛 / 极微距（其余部位全部出画）",
+      "sub_en": "They have thick, grey fur,",
+      "sub_cn": "它们有着厚厚的灰色皮毛，",
+      "scene": "MACRO CLOSE-UP of dense soft grey fur filling the frame: thick grey strands overlapping in every direction, paler grey tips catching the morning light, tiny flecks of mist resting on the surface, and one loose grey tuft lifted by the breeze. The frame holds only this fur, nothing else at all. Soft golden morning light from the LEFT, very shallow depth of field.",
+      "motion": "The thick grey fur ripples once as he breathes, the loose grey tuft drifts away, then the fur lies smooth and still. Only the fur moves."
+    },
+    {
+      "id": "shot08",
+      "duration": 2.8,
+      "label": "保暖（晨雾里蜷成一团）/ 中近景",
+      "sub_en": "that keeps them warm.",
+      "sub_cn": "来保暖。",
+      "scene": "MEDIUM CLOSE of Kobi curled up into a warm ball in the fork of the eucalyptus tree in the centre of the frame with his body FACING LEFT: his thick grey fur puffed up all over so that he looks twice as round, his chin tucked down into the fur, both front paws pulled in, two big fluffy ears half buried in the fluffed coat, and a thin layer of morning mist drifting across the pale bark below him. The misty eucalyptus forest depth is on the LEFT side of the frame, the pale fork of the trunk on the RIGHT. He is the only animal in the frame. Soft golden morning light from the LEFT, mist glowing in the light.",
+      "motion": "Kobi puffs his thick fur up all over, tucks his chin down into the warm grey coat, then he holds the round warm ball and goes still. Only Kobi moves."
+    },
+    {
+      "id": "shot09",
+      "duration": 2.6,
+      "label": "大大的耳朵 / 近景（仅两只大耳朵入画）",
+      "sub_en": "Koalas have big ears,",
+      "sub_cn": "考拉有大大的耳朵，",
+      "scene": "CLOSE-UP of two big round fluffy grey ears standing up side by side, filling the upper half of the frame: each ear is a round grey furry disc with a thick fringe of long white inner-ear fluff all around the rim, fine grey hairs on the outer edges catching the morning light. Only the two ears are in the frame - no eyes, no nose, no head, no paws. Soft golden morning light from the LEFT, warm rim light along the white fluff.",
+      "motion": "Kobi's two big ears swivel forward and back once, the long white inner-ear fluff waving with them, then both ears stand perfectly still. Only the ears move."
+    },
+    {
+      "id": "shot10",
+      "duration": 3.0,
+      "label": "圆圆的眼睛很甜美 / 中近景",
+      "sub_en": "and round eyes that make them look very sweet.",
+      "sub_cn": "和圆圆的眼睛，这让它们看起来非常甜美。",
+      "scene": "MEDIUM CLOSE of Kobi's round face in the centre of the frame with his body FACING LEFT and his head turned towards the camera: two big round black eyes with bright highlights and soft grey fur rings around them, a large round black nose shining in the light, two big round furry ears lined with white inner-ear fluff, and a small soft smile on his muzzle. The misty eucalyptus leaves are a soft blur on the LEFT side of the frame, the pale fork of the trunk on the RIGHT. He is the only animal in the frame. Soft golden morning light from the LEFT, gentle rim light around his round face.",
+      "motion": "Kobi opens his two big round eyes wide, blinks once very slowly, then tilts his head and holds the sweet look. Only his face moves."
+    },
+    {
+      "id": "shot11",
+      "duration": 3.2,
+      "label": "善于用爪子爬树 / 全身侧面跟移",
+      "sub_en": "They are very good at climbing trees with their sharp claws.",
+      "sub_cn": "它们非常善于用锋利的爪子爬树。",
+      "scene": "FULL-BODY SIDE VIEW of Kobi climbing up the pale forked trunk in the centre of the frame with his body FACING LEFT: all four limbs wrapped around the bark, both front paws reaching up with the long curved black claws dug into the ridged eucalyptus bark, both hind paws pushing below, his round grey body stretched up along the trunk, two big fluffy ears up, and his round black nose lifted towards the leaves above. The misty eucalyptus forest depth with grey-green leaves is on the LEFT side of the frame, the trunk running up the RIGHT side. He is the only animal in the frame. Soft golden morning light from the LEFT, warm rim light along his back.",
+      "motion": "Kobi grips the bark and hauls himself up one steady step, his round body rippling with the effort, then he locks both front paws in place and pauses. Camera tilts slowly up with him. Only Kobi moves."
+    },
+    {
+      "id": "shot12",
+      "duration": 2.8,
+      "label": "锋利的爪子（claw 标签落点）/ 极微距（其余部位全部出画）",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "EXTREME MACRO CLOSE-UP of two long curved sharp black claws dug deep into ridged pale eucalyptus bark, filling the frame: a few small flakes of bark pushed out around them and a soft grey furry edge of paw pressed against the wood. Only the claws, the paw and the bark are in the frame - no eyes, no ears, no head, no body. Soft golden morning light from the LEFT, very shallow depth of field.",
+      "motion": "Kobi's two black claws bite deeper into the bark as he pulls himself up, one small flake of bark breaking loose, then the grip locks and holds rock still. Only the claws move."
+    },
+    {
+      "id": "shot13",
+      "duration": 2.8,
+      "label": "在树上睡觉和进食 / 中景平视",
+      "sub_en": "Koalas sleep and eat in the tree.",
+      "sub_cn": "考拉在树上睡觉和进食。",
+      "scene": "MEDIUM SHOT of Kobi settled in the leafy fork of the eucalyptus tree in the centre of the frame with his body FACING LEFT: his round grey body wedged comfortably into the fork with his back against the pale trunk, one front paw resting on a small sprig of grey-green eucalyptus leaves beside him, his head laid low and his two big round black eyes half closed, two big fluffy ears relaxed. The misty eucalyptus forest depth with hanging grey-green leaves is on the LEFT side of the frame, the pale fork and the trunk on the RIGHT. He is the only animal in the frame. Soft golden morning light from the LEFT, mist drifting through the leaves.",
+      "motion": "Kobi settles deeper into the fork with one paw on the leafy sprig, his two big eyes blinking down to half closed, then he lies still in the tree. Only Kobi moves."
+    },
+    {
+      "id": "shot14",
+      "duration": 3.0,
+      "label": "喜欢吃桉树叶 / 中近景",
+      "sub_en": "They love to eat leaves from eucalyptus trees.",
+      "sub_cn": "它们喜欢吃桉树叶。",
+      "scene": "MEDIUM CLOSE of Kobi in the fork of the eucalyptus tree in the centre of the frame with his body FACING LEFT: both front paws holding a small branch of grey-green eucalyptus leaves up to his muzzle, his large round black nose right against the leaves, his mouth open as he bites one leaf, two big round black eyes bright and happy, and thick grey fur fluffed around his shoulders. The misty eucalyptus forest depth is on the LEFT side of the frame, the pale trunk on the RIGHT. He is the only animal in the frame. Soft golden morning light from the LEFT, warm rim light on the leaves.",
+      "motion": "Kobi pulls the leafy branch closer, bites off one eucalyptus leaf and chews it happily, then he reaches for the next leaf and holds it. Only Kobi moves."
+    },
+    {
+      "id": "shot15",
+      "duration": 2.8,
+      "label": "咽下最后一口 / 中近景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM CLOSE of Kobi's round head and shoulders in the fork of the eucalyptus tree in the centre of the frame with his body FACING LEFT: his head tipped up as he swallows the last of the leaf, his muzzle closed, one grey paw still holding the bare eucalyptus twig, two big round black eyes blinking slowly and contentedly, and two big fluffy ears relaxed. The misty eucalyptus leaves are a soft blur on the LEFT side of the frame, the pale trunk on the RIGHT. He is the only animal in the frame. Soft golden morning light from the LEFT, warm rim light around his head.",
+      "motion": "Kobi tips his head back and swallows the last mouthful, blinks slowly once, then lowers the bare twig and holds still. Only his head moves."
+    },
+    {
+      "id": "shot16",
+      "duration": 2.8,
+      "label": "吃饱打哈欠 / 中近景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM CLOSE of Kobi yawning in the fork of the eucalyptus tree in the centre of the frame with his body FACING LEFT: his mouth wide open in one big sleepy yawn, his large round black nose lifted, two big round black eyes squeezed half shut, his thick grey fur puffed up round, and one grey paw still resting on the leafy sprig. The misty eucalyptus forest depth is a soft blur on the LEFT side of the frame, the pale fork of the trunk on the RIGHT. He is the only animal in the frame. Soft golden morning light from the LEFT, gentle rim light on his fur.",
+      "motion": "Kobi opens his mouth wide in one long yawn, his whole round body stretching with it, then he closes his mouth and blinks sleepily. Only Kobi moves."
+    },
+    {
+      "id": "shot17",
+      "duration": 2.8,
+      "label": "在树杈里原地转身（唯一反向）/ 中景，机位固定",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT of Kobi in the fork of the eucalyptus tree in the centre of the frame just after he has turned around on the spot, his body now turned and FACING RIGHT with his round grey bottom towards the LEFT: both front paws hugging the pale trunk in front of him, his head low against the bark, two big fluffy ears up, his thick grey fur pressed against the wood, and a few eucalyptus leaves knocked loose and falling. The misty eucalyptus forest depth with grey-green leaves is on the LEFT side of the frame, the pale trunk on the RIGHT. He is the only animal in the frame. Soft golden morning light from the LEFT, his soft shadow falling to the left.",
+      "motion": "Kobi shifts his grip in the fork and swivels on the spot so his head swings from left to right, then he hugs the trunk in front of him and faces right. Camera holds steady. Only Kobi moves."
+    },
+    {
+      "id": "shot18",
+      "duration": 2.8,
+      "label": "头靠在树杈上闭眼 / 中近景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM CLOSE of Kobi resting in the fork of the eucalyptus tree in the centre of the frame with his body FACING RIGHT: his round head laid down sideways on the leafy fork, both big fluffy ears drooping softly, two big round black eyes closed to two thin lines, his large round black nose resting on the grey-green eucalyptus leaves, and both front paws tucked around the branch below his chin. The misty eucalyptus forest depth is on the LEFT side of the frame, the pale trunk on the RIGHT. He is the only animal in the frame. Soft golden morning light from the LEFT, mist glowing softly around him.",
+      "motion": "Kobi lays his round head down on the fork, his two big ears drooping slowly, then his eyes close to two thin lines and he holds still. Only his head and ears move."
+    },
+    {
+      "id": "shot19",
+      "duration": 2.8,
+      "label": "睡熟（呼吸起伏）/ 中近景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM CLOSE of Kobi fast asleep in the fork of the eucalyptus tree in the centre of the frame with his body FACING RIGHT: his round grey body curled into a soft ball against the pale trunk, thick grey fur rising and falling slowly as he breathes, two big fluffy ears relaxed and low, his large round black nose tucked into his own fur, and one grey paw hanging loosely over the leafy branch. The misty eucalyptus leaves are a soft blur on the LEFT side of the frame, the trunk on the RIGHT. He is the only animal in the frame. Soft golden morning light from the LEFT, mist drifting slowly past.",
+      "motion": "Kobi sleeps without moving except for the slow rise and fall of his thick grey fur, one big ear twitching once, then he settles deeper and stays perfectly still. No other movement."
+    },
+    {
+      "id": "shot20",
+      "duration": 2.8,
+      "label": "晨雾桉树林拉远收束 / 大远景拉远",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "WIDE LANDSCAPE SHOT of the whole misty eucalyptus forest at dawn as the morning light grows: rows of pale forked trunks and curtains of grey-green eucalyptus leaves recede into golden mist on the LEFT side of the frame, and one single big forked tree stands alone on the RIGHT side of the frame, its wide fork empty and pale in the mist. There is no animal and no person anywhere in this wide landscape - the forest is completely empty and quiet. No text and no sign. Soft golden morning light from the LEFT, mist drifting between the trunks, a few leaves falling slowly.",
+      "motion": "The mist drifts slowly between the trunks, a few leaves fall, and the camera pulls back and up to show the whole empty forest in the growing light, then everything settles still. No animal ever enters the frame.",
+      "guard": false
+    }
+  ]
+}

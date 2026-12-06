@@ -1,0 +1,194 @@
+{
+  "title": "小斑马 Ziggy / Ziggy the Zebra",
+  "page": "page039",
+  "source_poster": "pages/page039/page039.png",
+  "script": "pages/page039/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片轴线：非洲草原深处（金合欢树 · 水洼 · 远山）恒在画面 LEFT，Ziggy 出发的草坡与白蚁丘恒在画面 RIGHT。S01–S16 全片朝左（出场 → 条纹 → 全身条纹 → 独立酷姿态 → 高个子 → 长腿奔跑 → 尾巴 → 大耳朵 → 群体足迹 → 警觉守护 → 低头吃草 → 站着睡觉 → 醒来 → 甩身 → 抬头远望 → 小跑）；S17 是全片唯一一次反向，用『原地转身』明确交代，之后朝右走向金合欢树荫；S18–S20 承接 S17 的朝右方向（走进树荫 → 树荫下站定 → 夕阳拉远），不再反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm golden savanna sunlight, soft dust haze in the air, gentle rim light on the short fur.",
+  "character": "Ziggy, a young zebra: crisp narrow black and white stripes all over his body, neck and rump, a short upright black-and-white mane along his neck, two big rounded ears with pale inner fur and black rims, two large dark eyes with bright highlights, one soft grey muzzle with a small black nose, four long slim legs with black hooves, a white belly, and one short tufted tail with a black tip. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.2,
+      "label": "草原日出出场 / 大远景平视缓慢推近",
+      "sub_en": "Today, let's talk about the zebra.",
+      "sub_cn": "今天，让我们聊一聊斑马。",
+      "scene": "WIDE LANDSCAPE SHOT of an African savanna at golden sunrise: a line of flat-topped acacia trees with a small round waterhole and distant blue hills fill the LEFT side of the frame, and a low grassy slope with a pale termite mound sits on the RIGHT side of the frame. Ziggy the little zebra stands small in the centre of the frame in profile with his body FACING LEFT, his black and white stripes and short upright mane catching the first light. He is the only animal in the frame. Warm golden sunrise light from the LEFT, soft dust haze in the air, long shadows across the grass.",
+      "motion": "Dry grass tufts sway in the warm breeze, dust drifts across the open plain in the golden light, Ziggy stands still with only his tufted tail flicking, then the plain settles. Very slow camera push-in. No other animal enters the frame at any moment."
+    },
+    {
+      "id": "shot02",
+      "duration": 2.8,
+      "label": "条纹微距 / 微距侧光",
+      "sub_en": "Zebras have black and white stripes,",
+      "sub_cn": "斑马全身都有黑白相间的条纹，",
+      "scene": "MACRO CLOSE-UP of the black and white stripes on Ziggy's shoulder and flank filling the centre of the frame: crisp narrow stripes running down over soft short fur, the black bands deep and the white bands bright, and a few fine hairs catching the light along the edge of each stripe. Only the striped fur on his shoulder and flank is inside the frame; no head, no eyes, no ears, no legs, no tail. His body is FACING LEFT. The blurred golden grass on the LEFT of the frame is warm, the pale termite mound on the RIGHT. Warm golden morning light from the LEFT, very shallow depth of field.",
+      "motion": "The short fur lifts and settles once in the warm breeze and a few loose hairs drift free, then the stripes lie flat and still. Only the fur moves."
+    },
+    {
+      "id": "shot03",
+      "duration": 3.0,
+      "label": "全身条纹 / 全身侧面",
+      "sub_en": "all over their bodies.",
+      "sub_cn": "斑马全身都有黑白相间的条纹。",
+      "scene": "FULL-BODY SIDE VIEW of Ziggy the little zebra standing on the open grass in the centre of the frame with his body FACING LEFT and his whole body in view: crisp black and white stripes all over his body, neck and rump, a short upright black-and-white mane, two big rounded ears, four long slim legs with black hooves, a white belly, and one short tufted tail with a black tip hanging down behind him towards the RIGHT. The acacia trees and the waterhole are on the LEFT side of the frame, the grassy slope on the RIGHT. Warm golden morning light from the LEFT, soft rim light along his back.",
+      "motion": "Ziggy turns his body a little so the stripes run edge to edge across the frame, flicks his tufted tail once, then stands square and still. Only Ziggy moves."
+    },
+    {
+      "id": "shot04",
+      "duration": 8.53,
+      "label": "独自站定的酷姿态 / 中景平视",
+      "sub_en": "These stripes make them look really cool and different from other animals.",
+      "sub_cn": "这些条纹使它们看起来非常酷，与其他动物不同。",
+      "scene": "MEDIUM SHOT of Ziggy the little zebra standing alone on the open grass in the centre of the frame with his body FACING LEFT and his head turned towards the camera: his head is high and his chest pushed out, both big ears up, his two dark eyes bright with highlights, his short upright mane catching the light, his crisp black and white stripes glossy in the sun, and his tufted tail lifted a little behind him towards the RIGHT. He is the only animal in the frame - no other zebra and no other animal appears anywhere. The acacia trees are on the LEFT side of the frame, the open slope on the RIGHT. Warm golden morning light from the LEFT, strong rim light along his neck.",
+      "motion": "Ziggy lifts his head high, turns it towards the camera, plants all four hooves square and flicks his tail up, then holds the proud pose. Only Ziggy moves."
+    },
+    {
+      "id": "shot05",
+      "duration": 3.0,
+      "label": "高高的个子 / 全身侧面",
+      "sub_en": "Zebras are quite tall,",
+      "sub_cn": "斑马相当高，",
+      "scene": "FULL-BODY SIDE VIEW of Ziggy the little zebra standing very tall on the open grass in the centre of the frame with his body FACING LEFT: his long slim legs fully extended and his head carried high so his whole upright frame fills the height of the frame, his short upright mane along the neck, two big ears up, four black hooves planted flat, and his tufted tail hanging behind him towards the RIGHT. The acacia trees and the waterhole are on the LEFT side of the frame, the grassy slope on the RIGHT. Warm golden morning light from the LEFT, soft dust haze in the air.",
+      "motion": "Ziggy stretches up as tall as he can, straightens all four legs and raises his head, then holds the tall pose without moving. Only Ziggy moves."
+    },
+    {
+      "id": "shot06",
+      "duration": 3.82,
+      "label": "长腿奔跑 / 全身侧面",
+      "sub_en": "and have long legs, which help them run fast.",
+      "sub_cn": "有长腿，这有助于它们跑得很快。",
+      "scene": "FULL-BODY SIDE VIEW of Ziggy the little zebra galloping flat out in the centre of the frame, his body stretched long and FACING LEFT: both front legs reaching forward and both back legs kicked out behind, all four hooves clear of the grass, his tufted tail streaming straight out behind him towards the RIGHT, both big ears swept back, and a spray of dust kicked up under his hooves. The acacia trees are on the LEFT side of the frame, the grassy slope on the RIGHT. Warm golden morning light from the LEFT, motion blur on his tail and the dust.",
+      "motion": "Ziggy drives off his back legs and stretches out at full gallop towards the LEFT, his long legs reaching far forward, then he runs out of the bottom of the frame. Camera pans with him."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.4,
+      "label": "尾巴 / 中近景",
+      "sub_en": "They have a tail",
+      "sub_cn": "它们也有一条尾巴，",
+      "scene": "MEDIUM CLOSE of Ziggy's hindquarters and tail in the centre of the frame as he stands on the open grass with his body FACING LEFT: the short tufted tail with its black tip swings out towards the RIGHT side of the frame, the crisp black and white stripes running down his rump, his two back legs with black hooves below, and the tip of his upright mane at the top of the frame. The acacia trees are on the LEFT side of the frame, the grassy slope on the RIGHT. Warm golden morning light from the LEFT, shallow depth of field.",
+      "motion": "Ziggy swings his tufted tail out to the right and back again twice, the black tip flicking, then the tail hangs still. Only the tail moves."
+    },
+    {
+      "id": "shot08",
+      "duration": 2.8,
+      "label": "大耳朵 / 中近景正面",
+      "sub_en": "and big ears too.",
+      "sub_cn": "和大耳朵。",
+      "scene": "MEDIUM CLOSE of Ziggy's head and big ears in the centre of the frame with his body FACING LEFT and his head turned towards the camera: two big rounded ears standing up with pale inner fur and black rims, one ear swivelled forward and one back, his two large dark eyes with bright highlights, the soft grey muzzle with a small black nose below, and his short upright mane along the neck. The acacia trees are on the LEFT side of the frame, the open slope on the RIGHT. Warm golden morning light from the LEFT, soft rim light on the ear rims.",
+      "motion": "Ziggy swivels both big ears forward one after the other, flicks them back once together, then holds them up and still. Only his ears and head move."
+    },
+    {
+      "id": "shot09",
+      "duration": 2.67,
+      "label": "水洼边的斑马群足迹（空镜）/ 微距俯视",
+      "sub_en": "Zebras live in groups called herds.",
+      "sub_cn": "斑马群居，被称为马群。",
+      "scene": "MACRO CLOSE-UP of dry savanna dust at the edge of a waterhole: countless zebra hoof prints of different sizes are pressed deep into the pale dust in long converging trails that lead down to the water, thin cracks running between the prints, a few broken grass stems and one fallen striped hair caught in the dust. No animal of any kind is in the frame - no zebra, no other animal, no human. The acacia trees and the waterhole are on the LEFT side of the frame, the open slope on the RIGHT. Warm golden morning light from the LEFT, low raking shadows inside every hoof print, very shallow depth of field.",
+      "guard": false,
+      "motion": "Dust drifts across the hoof prints and settles in the grooves, one dry grass stem rocks in the breeze, then the trail lies still. Very slow camera drift to the right. No animal enters the frame at any moment."
+    },
+    {
+      "id": "shot10",
+      "duration": 7.79,
+      "label": "警觉守护 / 中景平视",
+      "sub_en": "They stay together to protect themselves from dangerous animals like lions.",
+      "sub_cn": "它们待在一起以保护自己免受像狮子这样的危险动物的伤害。",
+      "scene": "MEDIUM SHOT of Ziggy the little zebra standing stock still in the centre of the frame with his body FACING LEFT and his head up, turned a little towards the camera: both big ears pricked hard forward, his two dark eyes wide and fixed on the distance to the LEFT, his short upright mane standing up along his neck, the stripes on his shoulders bunched as he holds himself tense, four long legs planted, and his tufted tail stiff behind him towards the RIGHT. He stands in the middle of a wide circle of trampled grass. He is the only animal in the frame - no lion, no other zebra and no other animal appears anywhere. The acacia trees and the distant hills are on the LEFT side of the frame, the grassy slope on the RIGHT. Warm golden morning light from the LEFT, dust hanging in the air.",
+      "motion": "Ziggy snaps his head up and both ears forward, stands absolutely still for a moment with the trampled grass around him, then lets out one short breath and holds the alert pose. Only Ziggy moves."
+    },
+    {
+      "id": "shot11",
+      "duration": 3.0,
+      "label": "低头吃草 / 中景平视",
+      "sub_en": "Zebras are grass-eating animals.",
+      "sub_cn": "斑马是食草动物。",
+      "scene": "MEDIUM SHOT of Ziggy the little zebra grazing in the centre of the frame with his body FACING LEFT: his neck bent down and his grey muzzle buried in a tuft of green grass, chewing with his jaw working, both big ears tilted out to the sides, his short upright mane along his neck, four long legs planted in the grass, and his tufted tail hanging behind him towards the RIGHT. The acacia trees and the waterhole are on the LEFT side of the frame, the grassy slope on the RIGHT. Warm golden morning light from the LEFT, soft rim light along his back.",
+      "motion": "Ziggy nibbles two quick mouthfuls of grass, lifts his muzzle a little to chew with his jaw working, then dips his head down for another mouthful. Only his head and jaw move."
+    },
+    {
+      "id": "shot12",
+      "duration": 4.46,
+      "label": "站着睡觉 / 全身侧面",
+      "sub_en": "One interesting thing about zebras is that they sleep standing up.",
+      "sub_cn": "关于斑马的一件有趣的事情是它们站着睡觉。",
+      "scene": "FULL-BODY SIDE VIEW of Ziggy the little zebra asleep on his feet in the centre of the frame with his body FACING LEFT: both eyes fully closed, his head drooping a little and his neck slack, both big ears flopped out sideways, his four long legs locked straight and still, and his tufted tail hanging limp behind him towards the RIGHT. He is the only animal in the frame. The acacia trees are on the LEFT side of the frame, the grassy slope on the RIGHT. Warm golden late-morning light from the LEFT, soft shadows under his belly.",
+      "motion": "Ziggy stands perfectly still with both eyes closed and only a tiny sway of his body, one ear twitching once, then he settles and stays asleep on his feet. No stepping, no lying down."
+    },
+    {
+      "id": "shot13",
+      "duration": 1.49,
+      "label": "醒来 · 睁眼竖耳 / 中近景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM CLOSE of Ziggy's head in the centre of the frame with his body FACING LEFT as he wakes: both eyes just open with bright highlights, both big ears swinging up and forward one after the other, his grey muzzle still low, his short upright mane along his neck, and his chest in view below. The acacia trees and the waterhole are on the LEFT side of the frame, the grassy slope on the RIGHT. Warm golden light from the LEFT, shallow depth of field.",
+      "motion": "Ziggy opens both eyes, swings both big ears up and forward one after the other, lifts his head a little and blinks once. Only his head and ears move."
+    },
+    {
+      "id": "shot14",
+      "duration": 1.49,
+      "label": "甩身抖尘 / 全身侧面",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "FULL-BODY SIDE VIEW of Ziggy the little zebra in the centre of the frame with his body FACING LEFT mid shake: his head down and his whole body twisted as he shakes, the crisp stripes blurring along his back, his short upright mane flared, both big ears flung sideways, his tufted tail whipping out towards the RIGHT, and a spray of dust flying off his coat. The acacia trees are on the LEFT side of the frame, the grassy slope on the RIGHT. Warm golden light from the LEFT, the flying dust catching the light.",
+      "motion": "Ziggy shakes his whole body twice from nose to tail, dust flying off his coat, then his mane and tail settle and he stands still. Only Ziggy and the flying dust move."
+    },
+    {
+      "id": "shot15",
+      "duration": 1.49,
+      "label": "抬头远望 / 中景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT of Ziggy the little zebra standing on the open grass in the centre of the frame with his body FACING LEFT, his head lifted and turned to look far away towards the LEFT: both big ears pricked forward, his two dark eyes bright, his grey muzzle lifted, his chest out, and his tufted tail relaxed behind him towards the RIGHT. The acacia trees and the distant hills are on the LEFT side of the frame, the grassy slope on the RIGHT. Warm golden afternoon light from the LEFT, soft rim light along his neck.",
+      "motion": "Ziggy lifts his head as high as he can, pricks both big ears forward, looks out over the plain to the LEFT and breathes out slowly, then holds the pose. No walking."
+    },
+    {
+      "id": "shot16",
+      "duration": 1.49,
+      "label": "朝左小跑 / 全身侧面跟移",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "FULL-BODY SIDE VIEW of Ziggy the little zebra trotting towards the LEFT in the centre of the frame with his body FACING LEFT: both front legs lifted in mid-trot, both big ears up, his tufted tail swinging out behind him towards the RIGHT, a small puff of dust under each hoof, and the acacia trees on the LEFT side of the frame growing a little nearer. Warm golden afternoon light from the LEFT, dust drifting in the beam.",
+      "motion": "Ziggy trots four light steps towards the LEFT, slowing as he reaches the shade of the acacia trees, then stops on all four hooves. Camera tracks alongside him."
+    },
+    {
+      "id": "shot17",
+      "duration": 1.49,
+      "label": "原地转身往回走（唯一反向）/ 全身侧面",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "FULL-BODY SIDE VIEW of Ziggy the little zebra in the centre of the frame just after turning around on the spot, his body now FACING RIGHT with his tufted tail pointing towards the LEFT: one front leg lifted mid-step towards the acacia trees on the RIGHT side of the frame, both big ears up, his dark eyes looking ahead to the RIGHT, and his own hoof prints curving round in a half circle in the dust behind him. The open grass and the waterhole are on the LEFT side of the frame. Warm golden afternoon light from the LEFT, his long shadow stretching away to the left.",
+      "motion": "Ziggy turns on the spot so his head swings from left to right, then takes two steps towards the acacia trees on the right. Camera holds steady as the trees grow nearer."
+    },
+    {
+      "id": "shot18",
+      "duration": 1.49,
+      "label": "朝右走进树荫 / 全身侧面",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "FULL-BODY SIDE VIEW of Ziggy the little zebra walking towards the RIGHT in the centre of the frame with his body FACING RIGHT: the flat-topped acacia trees and their deep shade fill the RIGHT side of the frame and grow larger, his head carried level, both big ears up, his tufted tail hanging behind him towards the LEFT, and his four hooves sinking a little into the dry grass. The open savanna and the distant hills are far on the LEFT side of the frame. Warm golden afternoon light from the LEFT, long shadows across the grass.",
+      "motion": "Ziggy walks four steady steps towards the RIGHT into the shade of the acacia trees, slowing under the branches, then stops still. Camera tracks alongside him."
+    },
+    {
+      "id": "shot19",
+      "duration": 1.49,
+      "label": "树荫下站定 / 中景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT of Ziggy the little zebra standing still in the shade under the acacia trees on the RIGHT side of the frame, his body FACING RIGHT and his head lowered to a tuft of grass: both big ears relaxed out to the sides, his two dark eyes half closed, his short upright mane along his neck, and his tufted tail hanging quietly behind him towards the LEFT. The open savanna and the waterhole are on the LEFT side of the frame. Warm golden late-afternoon light from the LEFT, dappled shade falling across his stripes.",
+      "motion": "Ziggy lowers his head to the grass, lets out one long breath, relaxes both big ears out to the sides, then stands quietly without moving. Only his head and ears move."
+    },
+    {
+      "id": "shot20",
+      "duration": 1.49,
+      "label": "夕阳拉远收束 / 大远景拉远",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "WIDE LANDSCAPE SHOT of the whole savanna at sunset: the line of acacia trees with the small round waterhole sits on the LEFT side of the frame, and the grassy slope with the pale termite mound, with Ziggy standing small in the shade, FACING RIGHT, is on the RIGHT side of the frame. Warm orange sunset light from the LEFT, long shadows across the grass, soft dust haze in the air, the sky turning gold.",
+      "motion": "Ziggy stands quietly in the shade without moving while the camera slowly pulls back and up to show the whole golden savanna, then everything settles still. No other movement."
+    }
+  ]
+}

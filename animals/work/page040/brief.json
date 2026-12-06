@@ -1,0 +1,193 @@
+{
+  "title": "小猫头鹰 Hoot / Hoot the Owl",
+  "page": "page040",
+  "source_poster": "pages/page040/page040.png",
+  "script": "pages/page040/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片轴线：雪夜松林深处（月亮 · 远处的雪松线）恒在画面 LEFT，Hoot 栖息的木桩与树洞恒在画面 RIGHT。S01–S15 全片朝左（出场 → 大眼睛 → 圆脸扁头 → 软羽毛 → 无声滑翔 → 夜间活动 → 捕猎 → 利爪 → 转头 → 看身后 → 低掠雪地 → 爬升）；S16 是全片唯一一次反向，用『落回木桩后原地转身』明确交代，之后朝右；S17–S20 承接 S16 的朝右方向（站定收翅 → 眼睛半闭安顿 → 头缩进肩膀 → 天光转淡拉远），不再反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Cool blue moonlight with a warm amber glow in the owl's eyes, soft volumetric moonbeams through the pine branches, gentle rim light on the feathers.",
+  "character": "Hoot, a young great horned owl: soft fluffy mottled brown and cream feathers barred with darker brown, a white throat bib, a round flat head with two tall dark feather ear tufts, two huge round amber-yellow eyes with black pupils and bright highlights, a small hooked grey-black beak, two rounded wings with finely barred flight feathers, two short feathered legs ending in pale grey toes with long curved sharp black claws, and a short soft barred tail. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.2,
+      "label": "雪夜松林出场 / 大远景平视缓慢推近",
+      "sub_en": "Today, let's talk about the owl.",
+      "sub_cn": "今天，让我们聊一聊猫头鹰。",
+      "scene": "WIDE LANDSCAPE SHOT of a snowy pine forest at night: the full moon and a line of dark snowy pine tops fill the LEFT side of the frame, and a tall wooden post with a dark hollow in the trunk behind it sits on the RIGHT side of the frame. Hoot the little owl stands small in the centre of the frame on the post in profile with his body FACING LEFT, his mottled brown and cream feathers and two tall ear tufts catching the moonlight. He is the only animal in the frame. Cold blue moonlight from the LEFT, soft moonbeams between the branches, snow falling slowly.",
+      "motion": "Snow drifts down through the moonbeams, Hoot stands still with only his ear tufts turning in the cold air, then the forest settles. Very slow camera push-in. No other animal enters the frame at any moment."
+    },
+    {
+      "id": "shot02",
+      "duration": 2.8,
+      "label": "巨大的眼睛 / 极微距",
+      "sub_en": "Owls have big eyes,",
+      "sub_cn": "猫头鹰有大眼睛，",
+      "scene": "EXTREME MACRO CLOSE-UP of Hoot's two huge round eyes filling the centre of the frame, FACING LEFT: wide amber-yellow irises with big black pupils, thick rings of fine cream feathers around each eye, small bright white catch-lights, and a dark eyelid edge above. Only the eyes are inside the frame; the ear tufts, beak, wings, talons and tail are all out of frame and must not appear. The blurred snowy branch on the LEFT of the frame is pale, the dark trunk on the RIGHT. Cold blue moonlight from the LEFT, very shallow depth of field.",
+      "motion": "Hoot's pupils widen in the dark, both eyes shift slowly towards the LEFT, then he blinks once and holds the wide stare. Only the eyes move."
+    },
+    {
+      "id": "shot03",
+      "duration": 3.0,
+      "label": "黑暗中看得清楚 / 大远景夜景",
+      "sub_en": "that help them see well in the dark.",
+      "sub_cn": "这有助于它们在黑暗中看得清楚。",
+      "scene": "WIDE LANDSCAPE SHOT of the snowy pine forest in deep night: the moon and the snowy ridge line are on the LEFT side of the frame, the tall wooden post on the RIGHT, and Hoot sits on the post in the middle distance with his body FACING LEFT, both huge round eyes open and glowing bright amber in the dark, the black pines rising behind him. He is the only animal in the frame. Cold blue moonlight from the LEFT, deep blue shadows everywhere, snow falling slowly.",
+      "motion": "Hoot turns his head slowly towards the LEFT and both eyes shine brighter in the dark, snow falling past him, then he holds perfectly still. Very slow camera drift to the left. No other movement."
+    },
+    {
+      "id": "shot04",
+      "duration": 3.0,
+      "label": "圆圆的脸 / 中近景正面",
+      "sub_en": "Owls have a round face,",
+      "sub_cn": "猫头鹰有圆圆的脸，",
+      "scene": "MEDIUM CLOSE of Hoot's face straight on in the centre of the frame with his body FACING LEFT and his head turned towards the camera: a perfectly round face made of a disc of fine cream and brown feathers around two huge round amber eyes, two tall dark feather ear tufts standing up on top, a small hooked grey-black beak in the middle, and soft mottled brown feathers on the cheeks. The snowy branch on the LEFT of the frame is blurred, the dark trunk on the RIGHT. Cold blue moonlight from the LEFT, soft rim light around the facial disc.",
+      "motion": "Hoot turns his round face straight towards the camera, feathers on the facial disc fluffing out, then he blinks once and holds still. Only his head and facial feathers move."
+    },
+    {
+      "id": "shot05",
+      "duration": 2.4,
+      "label": "扁平的头 / 高机位俯视",
+      "sub_en": "and a flat head.",
+      "sub_cn": "和扁平的头。",
+      "scene": "HIGH-ANGLE SHOT looking down at the top of Hoot's head in the centre of the frame, his body FACING LEFT: the crown of his head is broad and flat between the two tall dark feather ear tufts, the fine mottled brown feathers lie smooth and even, and his two round eyes look up and out to the LEFT just at the edges of the frame. The snowy post below him on the RIGHT of the frame is pale, the moonlit snow on the LEFT. Cold blue moonlight from the LEFT, soft shadows between the feather tufts.",
+      "motion": "Hoot tilts his flat crown a little to one side, both ear tufts swaying together, then he lifts his eyes up towards the LEFT and holds still. Only his head and ear tufts move."
+    },
+    {
+      "id": "shot06",
+      "duration": 2.8,
+      "label": "柔软的羽毛 / 微距",
+      "sub_en": "They also have soft feathers,",
+      "sub_cn": "它们还有柔软的羽毛，",
+      "scene": "MACRO CLOSE-UP of the soft feathers on Hoot's chest and wing filling the centre of the frame: fine downy cream and brown feathers so soft that their edges blur together, faint darker barring across the wing coverts, and a few loose downy filaments catching the light. Only the feathers on his chest and wing are inside the frame; no eyes, no beak, no ear tufts, no talons. His body is FACING LEFT. The blurred moonlit snow on the LEFT of the frame is pale, the dark trunk on the RIGHT. Cold blue moonlight from the LEFT, very shallow depth of field.",
+      "motion": "The downy feathers lift and settle once in the cold air, two loose filaments drift free, then the plumage lies smooth and still. Only the feathers move."
+    },
+    {
+      "id": "shot07",
+      "duration": 3.2,
+      "label": "无声滑翔 / 全身侧面",
+      "sub_en": "that make almost no sound when they fly.",
+      "sub_cn": "飞行时几乎不发出声音。",
+      "scene": "FULL-BODY SIDE VIEW of Hoot gliding low through the night air in the centre of the frame with his body FACING LEFT: both rounded wings spread wide and curved with the finely barred flight feathers fanned out, his body level and streamlined, both legs tucked back, his head forward with two huge round eyes open, and the two tall ear tufts swept back. The snowy pines are on the LEFT side of the frame, the tall post on the RIGHT. Cold blue moonlight from the LEFT, soft rim light along the leading edge of both wings, a few snow flakes drifting.",
+      "motion": "Hoot glides forward towards the LEFT without a single wingbeat, his wings holding a soft curve, then he tilts and slips out of the frame on the left. Camera tracks alongside him."
+    },
+    {
+      "id": "shot08",
+      "duration": 3.0,
+      "label": "夜间活动 / 大远景夜景",
+      "sub_en": "Most owls are active at night.",
+      "sub_cn": "大多数猫头鹰在夜间活动。",
+      "scene": "WIDE LANDSCAPE SHOT of the snowy pine forest at night: the moon and the snowy ridge line are on the LEFT side of the frame, the tall post with the dark hollow in the trunk behind it on the RIGHT, and Hoot stands awake on the post with his body FACING LEFT, his head turning, both huge round eyes open and bright, his wings folded neatly, snow falling around him. He is the only animal in the frame. Cold blue moonlight from the LEFT, deep blue shadows, soft moonbeams between the trunks.",
+      "motion": "Hoot turns his head from left to right and back, both huge round eyes wide open, fluffs up his feathers against the cold, then stands alert and still. Very slow camera drift. Only Hoot moves."
+    },
+    {
+      "id": "shot09",
+      "duration": 3.0,
+      "label": "捕猎姿态 / 中景平视",
+      "sub_en": "They hunt for food",
+      "sub_cn": "它们捕食，",
+      "scene": "MEDIUM SHOT of Hoot perched on the snowy branch in the centre of the frame with his body FACING LEFT, leaning forward in a hunting posture: his head tipped down and forward, his round facial disc aimed at the ground, both huge round eyes fixed downward, his talons gripping the branch and flexing, his wings folded tight and his body low. He is the only animal in the frame - no mouse, no insect and no other animal appears anywhere. The moonlit snow far below is on the LEFT side of the frame, the dark trunk on the RIGHT. Cold blue moonlight from the LEFT, shallow depth of field.",
+      "motion": "Hoot leans forward and down over the branch, his talons opening and closing on the bark, his whole body sinking into the hunting crouch, then he freezes. Only Hoot moves."
+    },
+    {
+      "id": "shot10",
+      "duration": 4.28,
+      "label": "视线锁定下方 / 中近景俯视",
+      "sub_en": "like mice, insects, and other small animals.",
+      "sub_cn": "像老鼠、昆虫和其他小动物这样的食物。",
+      "scene": "MEDIUM CLOSE of Hoot's head in the centre of the frame with his body FACING LEFT, tipped down and forward: his two huge round amber eyes locked hard on the ground below and to the LEFT, his facial disc narrowed into a keen shape, the small hooked beak just visible, the two tall ear tufts standing straight up, and the soft mottled feathers on his crown flat and still. The moonlit snow and grass far below are on the LEFT side of the frame, the dark trunk on the RIGHT. Cold blue moonlight from the LEFT, shallow depth of field.",
+      "motion": "Hoot tips his head down and to the LEFT, his pupils narrowing as they lock on one spot below, one ear tuft twitching once, then he holds the stare. Only his head moves."
+    },
+    {
+      "id": "shot11",
+      "duration": 3.2,
+      "label": "锋利的爪子 / 极微距",
+      "sub_en": "They have sharp claws to catch their prey.",
+      "sub_cn": "它们有锋利的爪子来捕捉猎物。",
+      "scene": "EXTREME MACRO CLOSE-UP of Hoot's talons gripping the snowy branch filling the centre of the frame: four pale grey feathered toes on each foot wrapped tight around the wood, each toe ending in a long curved sharp black claw dug into the bark, fine downy feathers at the ankle, and a scatter of snow on the branch. Only the talons and the branch are inside the frame; no eyes, no beak, no wings, no tail. His body is FACING LEFT. The moonlit snow on the LEFT of the frame is pale, the dark trunk on the RIGHT. Cold blue moonlight from the LEFT, very shallow depth of field.",
+      "motion": "Hoot's toes clench hard around the branch so the black claws bite into the bark, the snow on the wood crumbling away, then the grip holds rock still. Only the talons move."
+    },
+    {
+      "id": "shot12",
+      "duration": 3.02,
+      "label": "头几乎转一圈 / 中近景",
+      "sub_en": "Owls can turn their heads almost all the way around.",
+      "sub_cn": "猫头鹰几乎可以将头旋转一圈。",
+      "scene": "MEDIUM CLOSE of Hoot perched in the centre of the frame with his body FACING LEFT while his head is turned almost all the way round towards the RIGHT: his round facial disc now points to the RIGHT side of the frame with both huge round amber eyes looking that way, the feathers on his neck twisted in a tight roll, his folded wings and chest still squarely FACING LEFT, and his talons gripping the branch. The moonlit snow is on the LEFT side of the frame, the dark trunk on the RIGHT. Cold blue moonlight from the LEFT, soft rim light around the facial disc.",
+      "motion": "Hoot turns his head slowly and steadily towards the RIGHT until his face looks almost back along his own back, his neck feathers twisting, then he stops and holds. Only his head and neck move."
+    },
+    {
+      "id": "shot13",
+      "duration": 9.16,
+      "label": "不用移动身体就能看到身后 / 中近景",
+      "sub_en": "This is very useful because they can look behind them without moving their bodies.",
+      "sub_cn": "这非常有用，因为它们不用移动身体就能看到身后。",
+      "scene": "MEDIUM CLOSE of Hoot in the centre of the frame, his body still squarely FACING LEFT on the branch while his head looks straight back over his shoulder towards the RIGHT side of the frame: both huge round amber eyes open and calm looking behind him, the round facial disc turned fully away from his chest, his folded wings, back and tail completely motionless and still FACING LEFT, and snow settled on his shoulders. The moonlit snow is on the LEFT side of the frame, the dark trunk on the RIGHT. Cold blue moonlight from the LEFT, shallow depth of field.",
+      "motion": "Hoot blinks once while looking behind him, keeps his body absolutely still with only the snow on his shoulders shifting, then holds the pose. Only his eyes and the snow move."
+    },
+    {
+      "id": "shot14",
+      "duration": 1.9,
+      "label": "头转回正面 / 中近景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM CLOSE of Hoot's head and shoulders in the centre of the frame with his body FACING LEFT as his head swings back round to the front: both huge round amber eyes just blinking once, the round facial disc settling straight, the two tall ear tufts flicking forward, and a small drift of snow sliding off his shoulder. The moonlit snow is on the LEFT side of the frame, the dark trunk on the RIGHT. Cold blue moonlight from the LEFT, soft rim light around his head.",
+      "motion": "Hoot swings his head back round to the front, blinks once and flicks both ear tufts forward, then holds still and looks ahead to the LEFT. Only his head and ears move."
+    },
+    {
+      "id": "shot15",
+      "duration": 1.9,
+      "label": "低掠雪地 / 全身侧面跟移",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "FULL-BODY SIDE VIEW of Hoot flying low over the snow in the centre of the frame with his body FACING LEFT: both rounded wings spread wide and cupped, his body skimming just above the snow, both legs trailing back, his head forward with two huge round eyes open, and a shallow trail of disturbed snow below him. The snowy pines are on the LEFT side of the frame, the tall post on the RIGHT. Cold blue moonlight from the LEFT, soft rim light on both wings, snow crystals in the air.",
+      "motion": "Hoot skims low over the snow towards the LEFT, then beats his wings twice and climbs away out of the frame on the left. Camera tracks alongside him."
+    },
+    {
+      "id": "shot16",
+      "duration": 1.9,
+      "label": "落回木桩并原地转身（唯一反向）/ 全身侧面",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "FULL-BODY SIDE VIEW of Hoot in the centre of the frame just after landing back on the tall wooden post, his body turned and now FACING RIGHT with his short barred tail pointing towards the LEFT: both wings still half open above his back, his talons locked on the top of the post, both huge round eyes looking ahead to the RIGHT, the two tall ear tufts up, and a puff of snow knocked off the post. The snowy pines are on the LEFT side of the frame. Cold blue moonlight from the LEFT, his long shadow falling across the snow to the left.",
+      "motion": "Hoot drops onto the post, grips with both feet and swivels on the spot so his head swings from left to right, then folds his wings halfway and faces right. Camera holds steady."
+    },
+    {
+      "id": "shot17",
+      "duration": 1.9,
+      "label": "朝右站定收翅 / 中景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT of Hoot standing on the tall wooden post on the RIGHT side of the frame with his body FACING RIGHT: both wings folding neatly down against his sides, his head carried level, both huge round amber eyes calm, the two tall ear tufts standing up, snow settled on his shoulders, and his short barred tail hanging down behind him towards the LEFT. The snowy pines and the moonlit ridge are on the LEFT side of the frame. Cold blue moonlight from the LEFT, soft rim light along his back.",
+      "motion": "Hoot folds both wings down tight against his body, shuffles his feet once on the post, then stands tall and still. Only Hoot moves."
+    },
+    {
+      "id": "shot18",
+      "duration": 1.9,
+      "label": "眼睛半闭安顿下来 / 中近景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM CLOSE of Hoot perched on the post on the RIGHT side of the frame with his body FACING RIGHT: both huge round amber eyes half closed and calm, his feathers fluffed up round and soft against the cold, his chest rising and falling slowly, and the two tall ear tufts relaxed and tipped back. The snowy pines are on the LEFT side of the frame and softly blurred. Cold blue moonlight from the LEFT, gentle rim light along his head.",
+      "motion": "Hoot fluffs his feathers up round, breathes slowly with one soft blink, then his eyes close halfway and he holds still. No other movement."
+    },
+    {
+      "id": "shot19",
+      "duration": 1.9,
+      "label": "头缩进肩膀 / 中景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT of Hoot settled on the post on the RIGHT side of the frame with his body FACING RIGHT, his head sunk down into his shoulders: both eyes closed to slits, his feathers puffed out into a round ball, the two tall ear tufts tipped back and low, his talons locked on the post, and snow settling in a thin line along his back. The snowy pines are on the LEFT side of the frame. Cold blue moonlight from the LEFT, soft shadows under the post.",
+      "motion": "Hoot sinks his head down into his shoulders, settles his feathers into a round ball, one ear tuft twitching once, then he goes completely still. No other movement."
+    },
+    {
+      "id": "shot20",
+      "duration": 1.9,
+      "label": "天光转淡拉远收束 / 大远景拉远",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "WIDE LANDSCAPE SHOT of the whole snowy pine forest as the night sky turns pale: the moon low on the horizon and the snowy ridge line sit on the LEFT side of the frame, and the tall wooden post with Hoot settled on it, FACING RIGHT, is a small round shape on the RIGHT side of the frame, the black pines standing around him. Pale grey-blue dawn light coming from the LEFT, the last moonbeams fading between the trunks, snow still drifting down.",
+      "motion": "Hoot sleeps on the post without moving while the camera slowly pulls back and up to show the whole forest in the fading night, then everything settles still. No other movement."
+    }
+  ]
+}

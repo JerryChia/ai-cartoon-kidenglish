@@ -1,0 +1,18 @@
+{
+ "subject": "cement mixer",
+ "sampled": [
+  "shot01",
+  "shot04",
+  "shot07",
+  "shot09",
+  "shot12",
+  "shot15",
+  "shot18"
+ ],
+ "same_vehicle": true,
+ "score": 9,
+ "issues": [
+  "图4为特写镜头，车身侧面底盘处多出了一个银色圆柱形储罐，而其他图中该位置为空或仅有深色部件，存在局部细节不一致。"
+ ],
+ "ok": true
+}

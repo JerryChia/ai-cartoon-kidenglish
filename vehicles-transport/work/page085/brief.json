@@ -1,0 +1,197 @@
+{
+  "title": "警车 (police car)",
+  "target_duration": 57.0,
+  "max_duration": 90.0,
+  "screen_direction": "警车 and work area LEFT; safe observer area RIGHT; boy stays RIGHT and faces LEFT.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural light, child-friendly colors, cinematic 16:9. No generated text, subtitles, labels or watermark in the image.",
+  "character": "Exactly one recurring six-year-old boy with short dark brown hair, round brown eyes, light yellow T-shirt, blue denim overalls and red canvas shoes. Keep his face, clothing and proportions consistent. He observes from a safe visitor or pedestrian area, never drives or operates equipment. Adults perform all professional work. No little girl.",
+  "character_refs": [
+    "character/ref.png"
+  ],
+  "refs": [
+    "vehicle/ref.png"
+  ],
+  "shots": [
+    {
+      "id": "shot01",
+      "label": "开场",
+      "sub_en": "Today, let's talk about the police car",
+      "sub_cn": "今天，让我们来谈谈警车。",
+      "scene": "Wide shot. SAME a black-and-white police car (white doors and roof, black hood, trunk and fenders, one gold-and-blue shield emblem on the front door) with blue and red roof lights at the same city setting. Visual subject: Opening scene. Visible action or detail: A black and white police car drives in from the distance. Exactly one six-year-old HUMAN boy in yellow shirt, blue overalls and red shoes, on the RIGHT in a safe visitor area; three-quarter front view, head turned LEFT toward the vehicle. Normal human nose and mouth, no beak. No other child. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "A black-and-white police car drives up from the distance. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": true,
+      "duration": 3.04
+    },
+    {
+      "id": "shot02",
+      "label": "出场",
+      "sub_en": "This is a police car",
+      "sub_cn": "这是一辆警车。",
+      "scene": "Medium shot. SAME a black-and-white police car (white doors and roof, black hood, trunk and fenders, one gold-and-blue shield emblem on the front door) with blue and red roof lights at the same city setting. Visual subject: Entering the scene. Visible action or detail: Camera zooms in, a black and white police car is clearly visible with a police badge on the body. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The camera moves closer: one black-and-white police car is clearly visible with a badge on the door. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot03",
+      "label": "警察使用",
+      "sub_en": "The police car is a motor vehicle used by police",
+      "sub_cn": "警车是警察使用的一种机动车。",
+      "scene": "Medium side shot of a plain white police sedan with red and blue roof lights, parked on a city street. ALL body panels are BLANK white, with NO letters, NO words, NO badges, NO numbers. Dark reflective cab windows with interior concealed. Empty sidewalks.",
+      "motion": "In a cute cartoon way, a police officer gets into the police car. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 4.49
+    },
+    {
+      "id": "shot04",
+      "label": "巡逻街道",
+      "sub_en": "The police will drive the police cars to patrol the streets to keep us safe",
+      "sub_cn": "警察将驾驶警车在街道上巡逻以保障我们的安全。",
+      "scene": "Medium shot. SAME a black-and-white police car (white doors and roof, black hood, trunk and fenders, one gold-and-blue shield emblem on the front door) with blue and red roof lights at the same city setting. Visual subject: Patrolling the streets. Visible action or detail: A police car patrols slowly down the street. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. Exactly two wheels are visible on this side of the car, and the car has all four wheels.",
+      "motion": "The police car patrols slowly along the street. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 8.42
+    },
+    {
+      "id": "shot05",
+      "label": "保障安全",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot. SAME a black-and-white police car (white doors and roof, black hood, trunk and fenders, one gold-and-blue shield emblem on the front door) with blue and red roof lights at the same city setting. Visual subject: Safety ensured. Visible action or detail: Chibi style, the police car drives slowly along the quiet street; only the car and the street are in frame. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The police car drives slowly along the quiet street; the camera holds steady and no people appear.",
+      "guard": false,
+      "duration": 2.0
+    },
+    {
+      "id": "shot06",
+      "label": "轮子wheel",
+      "sub_en": "wheel",
+      "sub_cn": "轮子",
+      "scene": "Close-up. SAME a black-and-white police car (white doors and roof, black hood, trunk and fenders, one gold-and-blue shield emblem on the front door) with blue and red roof lights at the same city setting. Visual subject: Wheel. Visible action or detail: Close-up of police car wheel, highlighting the component. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. Exactly ONE wheel fills the centre of the frame and only that single wheel is visible.",
+      "motion": "The camera holds perfectly still on the single wheel; nothing else in the frame moves and there is no ghosting.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot07",
+      "label": "倒车镜side mirror",
+      "sub_en": "side mirror",
+      "sub_cn": "倒车镜",
+      "scene": "Close-up. SAME a black-and-white police car (white doors and roof, black hood, trunk and fenders, one gold-and-blue shield emblem on the front door) with blue and red roof lights at the same city setting. Visual subject: Side mirror. Visible action or detail: The police car's side mirror with highlighted components. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The side mirror is mounted the right way round on the door frame and shows the road behind the car.",
+      "motion": "The camera holds still on the side mirror; nothing else in the frame moves.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot08",
+      "label": "主灯head light",
+      "sub_en": "head light",
+      "sub_cn": "主灯",
+      "scene": "Close-up. SAME a black-and-white police car (white doors and roof, black hood, trunk and fenders, one gold-and-blue shield emblem on the front door) with blue and red roof lights at the same city setting. Visual subject: Main head light. Visible action or detail: The police car's headlights with highlighted components. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "Static camera. The two front headlights of the police car are shown as one steady close-up; nothing else moves and no other part of the car enters the frame. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot09",
+      "label": "尾灯taillight",
+      "sub_en": "taillight",
+      "sub_cn": "尾灯",
+      "scene": "Close-up. SAME a black-and-white police car (white doors and roof, black hood, trunk and fenders, one gold-and-blue shield emblem on the front door) with blue and red roof lights at the same city setting. Visual subject: taillight. Visible action or detail: The police car's rear taillights with highlighted components. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The taillights at the back of the police car are shown, highlighting the parts. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot10",
+      "label": "闪烁警灯",
+      "sub_en": "The police car has flashing lights that blink very brightly",
+      "sub_cn": "警车有非常明亮闪烁的闪光灯。",
+      "scene": "Close-up. SAME a black-and-white police car (white doors and roof, black hood, trunk and fenders, one gold-and-blue shield emblem on the front door) with blue and red roof lights at the same city setting. Visual subject: Flashing police lights. Visible action or detail: Red and blue lights flash alternately on the roof. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The light bar on the roof starts flashing, alternating red and blue. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 5.17
+    },
+    {
+      "id": "shot11",
+      "label": "警笛警灯",
+      "sub_en": "siren and flashing light",
+      "sub_cn": "警笛和警灯",
+      "scene": "Close-up. SAME a black-and-white police car (white doors and roof, black hood, trunk and fenders, one gold-and-blue shield emblem on the front door) with blue and red roof lights at the same city setting. Visual subject: Siren and flashing lights. Visible action or detail: Police lights and siren with highlighted components. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The light bar and the siren are shown, highlighting the parts. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot12",
+      "label": "响亮警报",
+      "sub_en": "It also has a loud siren that can be heard from far away",
+      "sub_cn": "它也有一个响亮的警报器，从很远的地方都能听到。",
+      "scene": "Medium shot of the same black-and-white police car (white doors and roof, black hood, trunk and fenders, one gold-and-blue shield emblem on the front door) with roof siren lights on, driving along a clear street. The body keeps only the shield emblem: no letters, no numbers, no words. No pedestrians close to car. Cab windows dark and reflective. All doors are fully closed while the car is moving and the door panels stay blank with no emblem.",
+      "motion": "In a cute cartoon way, the sound of the siren spreads far. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 5.2
+    },
+    {
+      "id": "shot13",
+      "label": "去帮助人",
+      "sub_en": "It might be on its way to help someone or to keep the peace",
+      "sub_cn": "它可能正在去帮助某人或维护和平的路上。",
+      "scene": "Medium shot. SAME a black-and-white police car (white doors and roof, black hood, trunk and fenders, one gold-and-blue shield emblem on the front door) with blue and red roof lights at the same city setting. Visual subject: Going to help people. Visible action or detail: A police car with flashing lights speeds away into the distance. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The police car races off into the distance with its lights flashing. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 5.74
+    },
+    {
+      "id": "shot14",
+      "label": "维护和平",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium side view of the SAME white police car with blue and red roof lights, parked on a quiet city street. Blue stripe along the body and simple blank shield emblem on the front door. Door panels stay completely blank: no letters, no numbers, no words.",
+      "motion": "In a cute cartoon way, the city is quiet and peaceful as the police car passes. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot15",
+      "label": "努力工作",
+      "sub_en": "The police officers inside are working hard to protect us all",
+      "sub_cn": "里面的警察们正在努力工作以保护我们所有人。",
+      "scene": "Medium side shot of the same black-and-white police car (white doors and roof, black hood, trunk and fenders, one gold-and-blue shield emblem on the front door) with red and blue roof lights, stopped on the quiet street with ALL doors fully closed. One clearly ADULT police officer in blue uniform sits inside behind the wheel and is seen through the closed side window. The body keeps only the shield emblem: no letters, no words.",
+      "motion": "The police officer works inside the car with the doors fully closed; the camera holds steady and the doors never open.",
+      "guard": false,
+      "duration": 6.31
+    },
+    {
+      "id": "shot16",
+      "label": "街上看过",
+      "sub_en": "Sometimes you might see a police car driving by on the street",
+      "sub_cn": "有时你可能会看到一辆警车在街上驶过。",
+      "scene": "Wide shot of the same black-and-white police car (white doors and roof, black hood, trunk and fenders, one gold-and-blue shield emblem on the front door) passing through a clear city street with NO pedestrian near the vehicle. Vehicle has blank panels, red and blue roof lights, dark reflective windows. Buildings and trees only in background.",
+      "motion": "The police car drives slowly past the quiet street; the camera holds steady and no pedestrians appear beside the car.",
+      "guard": false,
+      "duration": 6.46
+    },
+    {
+      "id": "shot17",
+      "label": "我们的朋友",
+      "sub_en": "Remember, the police car is our friend. It helps to make our world a safer place",
+      "sub_cn": "记住，警车是我们的朋友。它有助于让我们的世界成为一个更安全的地方。",
+      "scene": "Wide shot: same six-year-old boy in yellow shirt and blue overalls stands safely on sidewalk looking toward a parked generic black-and-white police patrol sedan at curb, with roof red-blue lightbar and plain blank blue side stripe. Door panels have NO letters, numbers, badges or writing. Exactly one boy, no other children.",
+      "motion": "In a cute cartoon way, the police car and the little boy greet each other warmly. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": true,
+      "duration": 6.98
+    },
+    {
+      "id": "shot18",
+      "label": "温馨结尾",
+      "sub_en": "What sound does a police car make?",
+      "sub_cn": "警车会发出什么声音？",
+      "scene": "Wide shot. SAME a black-and-white police car (white doors and roof, black hood, trunk and fenders, one gold-and-blue shield emblem on the front door) with blue and red roof lights at the same city setting. Visual subject: Warm ending. Visible action or detail: Camera pulls back to reveal a street at sunset as a police car drives by slowly. Exactly one six-year-old HUMAN boy in yellow shirt, blue overalls and red shoes, on the RIGHT in a safe visitor area; three-quarter front view, head turned LEFT toward the vehicle. Normal human nose and mouth, no beak. No other child. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The camera pulls back on the street at sunset as the police car glides past. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": true,
+      "duration": 3.0
+    }
+  ],
+  "qa_mode": "vehicle_storyboard"
+}

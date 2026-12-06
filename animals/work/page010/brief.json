@@ -1,0 +1,198 @@
+{
+  "title": "小鸡破壳记 / Peep Hatches Out",
+  "page": "page010",
+  "source_poster": "pages/page010/page010.png",
+  "script": "pages/page010/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片单轴线：院子深处（草地 · 大树 · 栅栏远景）恒在画面 LEFT，家（草窝 + 木栅栏）恒在画面 RIGHT。S01–S09：蛋、草窝、碎蛋壳恒在右，院子远景恒在左。S10–S16：Peep 统一朝左（走出草窝 → 发现小虫 → 啄虫 → 刨土 → 站高望远方）。S17 是全片唯一一次反向，用『原地转身』明确交代，之后朝右走回草窝；S18–S20 承接 S17 的朝右方向，不再反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm golden afternoon sunlight, soft volumetric sunbeams, gentle rim light on the down.",
+  "character": "Peep, a tiny fluffy yellow chick: a round ball of soft bright-yellow down, two small black bead eyes, a tiny pointed orange beak, two tiny orange legs, and a small perky tail. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.0,
+      "guard": false,
+      "label": "草窝 + 三只蛋（无角色）/ 全景缓慢推近",
+      "sub_en": "Today, let's talk about the chick.",
+      "sub_cn": "今天，让我们聊一聊小鸡。",
+      "scene": "Wide shot of a corner of a sunny farmyard in warm golden light: the open yard with green grass, a big tree and the distant fence stretch away on the LEFT side of the frame, while a dry hay nest with a soft pale lining sits on the RIGHT side of the frame. NO animal is in the frame. Three smooth white eggs lie in the nest on the RIGHT side of the frame.",
+      "motion": "The eggs lie still in the nest, then the left-most egg wobbles once and settles again. Dry grass and down drift slowly in the warm air. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot02",
+      "duration": 2.6,
+      "guard": false,
+      "label": "一只鸡蛋（无角色）/ 微距极特写",
+      "sub_en": "Look, this is an egg.",
+      "sub_cn": "看，这是一个鸡蛋。",
+      "scene": "Extreme close-up of a single white egg in warm golden light: the egg rests on dry straw in the centre of the frame, its smooth shell filling most of the frame, soft straw and a blurred yard on the LEFT side of the frame and a blurred wooden fence on the RIGHT side. NO animal is in the frame.",
+      "motion": "The egg lies still, then rocks once on the straw and settles back. Shallow depth of field with the straw swaying slightly. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot03",
+      "duration": 6.1,
+      "guard": false,
+      "label": "母鸡坐在暖窝的蛋上 / 高角度三分之四俯视缓慢下摇",
+      "sub_en": "A hen sits on her eggs in the nest to keep them nice and warm.",
+      "sub_cn": "一只母鸡坐在巢中的蛋上，使它们保持良好且温暖。",
+      "scene": "High three-quarter overhead shot of the hay nest in warm golden light: the nest with its soft pale down lining and the dry straw around it fills the centre of the frame, the open yard with grass and a big tree on the LEFT side of the frame and the wooden fence on the RIGHT side. A mother hen with soft brown and white feathers sits settled low on top of the nest, her round warm body spread over the nest and hiding the three white eggs underneath her, her head tucked down and her wing feathers draped over the rim of the nest. She is the only animal in the frame.",
+      "motion": "The mother hen sits still on the nest and settles her warm body a little deeper over the eggs, her feathers lifting once in the warm air, then she blinks slowly and stays still. Dry straw and down drift slowly in the warm air. Slow smooth camera tilt down."
+    },
+    {
+      "id": "shot04",
+      "duration": 2.4,
+      "guard": false,
+      "label": "蛋壳裂缝（无角色）/ 微距特写暖光侧逆",
+      "sub_en": "The egg cracks.",
+      "sub_cn": "鸡蛋裂开了。",
+      "scene": "Extreme close-up of a white egg in warm golden light: the egg fills the centre of the frame with a hair-thin crack opening across its shell, warm side light and a soft shadow falling over the straw, blurred straw on the LEFT side of the frame and a blurred fence on the RIGHT side. NO animal is in the frame.",
+      "motion": "A hair-thin crack opens on the shell, lengthens a little along the curve, then the egg tilts once and stops. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot05",
+      "duration": 3.0,
+      "label": "破壳而出 / 中近景平视",
+      "sub_en": "The chick hatches from the egg.",
+      "sub_cn": "小鸡从蛋中孵化出来。",
+      "scene": "Medium close-up in a sunny farmyard in warm golden light: Peep the little chick pushes up out of a broken eggshell in the centre of the frame, half the shell still on his head, his fluffy bright-yellow down damp and ruffled, the open yard with grass and a big tree on the LEFT side of the frame, the hay nest and wooden fence on the RIGHT side.",
+      "motion": "Peep pushes the last half of the shell away with his shoulder, wobbles once, then stands up shakily and blinks with the shell cap still on his head. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot06",
+      "duration": 2.8,
+      "label": "迈出第一步 / 中景平视",
+      "sub_en": "This is a chick.",
+      "sub_cn": "这是一只小鸡。",
+      "scene": "Medium shot in the sunny farmyard in warm golden light: Peep the little chick takes his first steps in the centre of the frame, his round fluffy bright-yellow body FACING LEFT, his tiny orange legs stepping on the grass, the shell cap fallen behind him. The open yard with grass and a big tree on the LEFT side of the frame, the hay nest with the wooden fence on the RIGHT side.",
+      "motion": "Peep takes two small steps toward the LEFT, stops, lifts his head and blinks once. Fine dust and straw drift in the warm light. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.6,
+      "label": "叽叽叫 / 面部特写正脸",
+      "sub_en": "The chick says cheep cheep.",
+      "sub_cn": "小鸡叫起来叽叽。",
+      "scene": "Close-up of Peep the little chick's face in the sunny farmyard in warm golden light: his round head fills the centre of the frame with his tiny pointed orange beak open, two small black bead eyes with bright highlights, soft bright-yellow down fluffed out. Blurred grass and a big tree on the LEFT side of the frame, blurred hay nest on the RIGHT side.",
+      "motion": "Peep opens his beak and cheeps twice so his down trembles, then closes his beak and tilts his head. Gentle camera follow on the head."
+    },
+    {
+      "id": "shot08",
+      "duration": 3.03,
+      "label": "伸懒腰 / 中景平视",
+      "sub_en": "Look at that little chick, it is stretching its body.",
+      "sub_cn": "看那只小鸡，它正在伸展它的身体（伸懒腰）。",
+      "scene": "Medium shot in the sunny farmyard in warm golden light: Peep the little chick stretches in the centre of the frame with his two tiny wings pushed out to the sides and his tiny legs straightened, his body pulled long, his fluffy bright-yellow down catching the light, his body FACING LEFT. The open yard with grass and a big tree on the LEFT side of the frame, the hay nest and fence on the RIGHT side.",
+      "motion": "Peep pushes his tiny wings out to the sides, straightens his legs and opens his beak in a big yawn, then folds his wings back and stands up straight. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot09",
+      "duration": 2.4,
+      "label": "抖动绒毛 / 中近景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close-up in the sunny farmyard in warm golden light: Peep the little chick shakes his down in the centre of the frame so his fluffy bright-yellow feathers puff out into a ball, bits of straw flying off him, his body FACING LEFT. The open yard with grass and a big tree on the LEFT side of the frame, the hay nest and wooden fence on the RIGHT side.",
+      "motion": "Peep shakes from head to tail so his down puffs out into a ball and bits of straw fly off, then he folds his wings and stands still. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot10",
+      "duration": 2.74,
+      "label": "跨出草窝 / 全身侧面机位固定",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium full shot in the sunny farmyard in warm golden light: Peep the little chick steps off the edge of the hay nest onto the grass in the centre of the frame, one tiny foot still on the nest edge, his body FACING LEFT, the nest and wooden fence behind him on the RIGHT side of the frame, the open yard with grass and a big tree on the LEFT side.",
+      "motion": "Peep steps off the nest edge onto the grass, then runs a few quick steps toward the LEFT and slows to a stop with his head lowered to the grass. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot11",
+      "duration": 2.74,
+      "label": "发现小虫 / 低机位近景贴地",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Low ground-level close-up in the sunny farmyard in warm golden light: Peep the little chick's head is lowered in the centre of the frame with his black bead eyes fixed on a small worm on the ground on the LEFT side of the frame, blades of grass and a grey stone around him, his body FACING LEFT. The open yard with grass and a big tree on the LEFT side of the frame, the hay nest on the RIGHT side.",
+      "motion": "Peep lowers his head, fixes his eyes on the small worm on the LEFT, takes one step closer and drops his beak low. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot12",
+      "duration": 2.4,
+      "label": "啄起小虫 / 贴地微距",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Ground-level extreme close-up in the sunny farmyard in warm golden light: Peep the little chick's tiny pointed orange beak fills the centre of the frame as it dips down toward a small worm on the ground, blades of grass around them, his fluffy down behind the beak, his body FACING LEFT. Blurred grass on the LEFT side of the frame, blurred nest straw on the RIGHT side.",
+      "motion": "The tiny beak dips down and pecks up the small worm in one quick bite, then lifts out of frame. Grass blades sway back into place. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot13",
+      "duration": 2.74,
+      "label": "叼虫小跑 / 侧面低机位轻微跟移",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Low side shot in the sunny farmyard in warm golden light: Peep the little chick runs with the small worm held in his beak in the centre of the frame, his tiny legs mid-stride and his down bouncing, his body FACING LEFT. The open yard with grass and a big tree on the LEFT side of the frame, the hay nest and fence on the RIGHT side.",
+      "motion": "Peep runs two quick steps toward the LEFT, swallows with a bob of his throat, then stops and shakes his head once. Gentle camera tracking at the same speed."
+    },
+    {
+      "id": "shot14",
+      "duration": 2.74,
+      "label": "刨土 / 贴地近景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Low ground-level close-up in the sunny farmyard in warm golden light: Peep the little chick lifts one tiny orange foot in the centre of the frame and scratches at the soil, small seeds and crumbs turning up in the dirt on the LEFT side of the frame, blades of grass and a grey stone around him, his body FACING LEFT. The open yard with grass and a big tree on the LEFT side of the frame, the hay nest on the RIGHT side.",
+      "motion": "Peep lifts one tiny foot and scratches twice at the soil so small seeds turn up, then lowers his head toward the seeds. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot15",
+      "duration": 2.74,
+      "label": "吃到种子 / 低机位近景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Low close-up in the sunny farmyard in warm golden light: Peep the little chick's head is lifted in the centre of the frame with his beak closed after eating, his black bead eyes narrowed in a contented squint and his small perky tail tipped up, his body FACING LEFT. The open yard with grass and a big tree on the LEFT side of the frame, the hay nest and fence on the RIGHT side.",
+      "motion": "Peep lifts his head away from the soil, moves his beak twice to swallow the seeds, then narrows his eyes in a contented squint and tips his tail up. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot16",
+      "duration": 3.2,
+      "label": "站高望远方 / 低机位仰拍",
+      "sub_en": "The chick will grow into a rooster or a hen.",
+      "sub_cn": "小鸡将会长成公鸡或母鸡。",
+      "scene": "Low-angle shot in the sunny farmyard in warm golden light: Peep the little chick stands at his tallest in the centre of the frame with his tiny legs straight and his chest out, head lifted and looking toward the far LEFT, seen from below so his round fluffy body stands against the bright sky, his body FACING LEFT. The open yard with grass, a big tree and the distant fence on the LEFT side of the frame, the hay nest on the RIGHT side.",
+      "motion": "Peep straightens his legs and stands at his tallest, lifts his head to look toward the far LEFT, holds the proud pose and blinks once. Very slow low-angle camera push-in."
+    },
+    {
+      "id": "shot17",
+      "duration": 2.74,
+      "label": "原地转身回窝（唯一反向）/ 全身侧面机位固定",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium full shot in the sunny farmyard in warm golden light: Peep the little chick pivots in place on the grass so his body swings from the LEFT round to FACE RIGHT toward the hay nest, the turn caught mid-way with his small tail swinging outward and his tiny legs stepping, the hay nest and wooden fence on the RIGHT side of the frame and the open yard with grass and a big tree on the LEFT side.",
+      "motion": "Peep pivots in place, his body swinging from facing LEFT round to facing RIGHT, then he walks a few quick steps toward the nest on the RIGHT. Gentle camera follow."
+    },
+    {
+      "id": "shot18",
+      "duration": 3.2,
+      "label": "窝里的新蛋 / 中近景平视",
+      "sub_en": "The hen will lay eggs again.",
+      "sub_cn": "母鸡将再生蛋。",
+      "scene": "Medium close-up in the sunny farmyard in warm golden light: Peep the little chick stands at the edge of the hay nest in the centre of the frame and lowers his head to look at a single smooth white egg lying in the nest, one tiny foot lifted onto the nest edge, his body FACING RIGHT toward the nest. The hay nest and wooden fence on the RIGHT side of the frame, the open yard with grass and a big tree on the LEFT side.",
+      "motion": "Peep walks to the nest edge and stops, lowers his head to look at the new white egg, then lifts one tiny foot onto the nest edge. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot19",
+      "duration": 2.74,
+      "label": "蜷进窝里 / 中近景平视",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up of the hay nest in a sunny farmyard in warm golden light: Peep the little chick lies curled up in the nest among the dry straw and the soft down lining, his fluffy round bright-yellow body FACING LEFT with his head tucked low and his eyes closed, a smooth white egg resting in the nest beside him on the RIGHT side of the frame, the green grass of the yard on the LEFT side of the frame and the wooden fence on the RIGHT side.",
+      "motion": "Peep lies curled up in the nest, sinks a little deeper into the straw and closes his eyes while the down around him barely stirs. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot20",
+      "duration": 2.74,
+      "label": "夕阳里打盹 / 缓慢拉远全景收尾",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Wide shot of the sunny farmyard in warm golden light: Peep the little chick lies curled up asleep in the hay nest in the centre of the frame with the white egg beside him, his fluffy body rising and falling with slow breaths, the hay nest and wooden fence on the RIGHT side of the frame and the open yard with green grass, a big tree and the distant fence on the LEFT side.",
+      "motion": "Peep sleeps curled up with his body rising and falling slowly, snuggling a little deeper into the straw, while the camera pulls slowly back and up to reveal the golden farmyard. Very slow smooth camera pull-back."
+    }
+  ],
+  "_note": "本文件的 scene/motion 于 2026-10-15 13:22 被误覆盖后，依 pages/page010/script_v2.md 的分镜表逐镜重建（时长、字幕、无字幕镜、屏幕方向均与剧本逐条对齐）。shot19 的 scene/motion 按**实际已出图并已通过 C6 人工复核的画面**改写（原意图为「跳进窝里、转一圈、蜷成球」，实际出图为「已蜷在窝里、闭眼」）；分镜图未重出，qa.json 已用 `--force` 复验。"
+}

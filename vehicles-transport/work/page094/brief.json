@@ -1,0 +1,197 @@
+{
+  "title": "扫地车 (sweeper truck)",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "扫地车 and work area LEFT; safe observer area RIGHT; boy stays RIGHT and faces LEFT.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural light, child-friendly colors, cinematic 16:9. No generated text, subtitles, labels or watermark in the image.",
+  "character": "Exactly one recurring six-year-old boy with short dark brown hair, round brown eyes, light yellow T-shirt, blue denim overalls and red canvas shoes. Keep his face, clothing and proportions consistent. He observes from a safe visitor or pedestrian area, never drives or operates equipment. Adults perform all professional work. No little girl.",
+  "character_refs": [
+    "character/ref.png"
+  ],
+  "refs": [
+    "vehicle/ref.png"
+  ],
+  "shots": [
+    {
+      "id": "shot01",
+      "label": "开场",
+      "sub_en": "Today, let's talk about the sweeper truck",
+      "sub_cn": "今天，让我们来谈谈扫地车。",
+      "scene": "Wide shot. SAME A white and yellow street sweeper truck with a gray front bumper, two large rotating brushes mounted beneath the front chassis, four wheels, an amber warning light on the roof, side mirrors, and a rear-mounted storage compartment with a ladder rack on top. Visual subject: Opening scene. Visible action or detail: A street sweeper driving slowly towards the camera. Exactly one six-year-old HUMAN boy in yellow shirt, blue overalls and red shoes, on the RIGHT in a safe visitor area; three-quarter front view, head turned LEFT toward the vehicle. Normal human nose and mouth, no beak. No other child. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. All doors stay fully closed while the vehicle is moving and no person climbs on board.",
+      "motion": "A street sweeper truck drives slowly along the road. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": true,
+      "duration": 3.0
+    },
+    {
+      "id": "shot02",
+      "label": "出场",
+      "sub_en": "This is a sweeper truck",
+      "sub_cn": "这是一辆扫地车。",
+      "scene": "Medium shot. SAME A white and yellow street sweeper truck with a gray front bumper, two large rotating brushes mounted beneath the front chassis, four wheels, an amber warning light on the roof, side mirrors, and a rear-mounted storage compartment with a ladder rack on top. Visual subject: Entering the scene. Visible action or detail: Camera zooms in on a street sweeper with brushes visible underneath. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. All doors stay fully closed while the vehicle is moving and no person climbs on board.",
+      "motion": "The camera moves closer: one sweeper truck is clearly visible with brushes underneath. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot03",
+      "label": "清扫道路",
+      "sub_en": "It is designed to clean the roads",
+      "sub_cn": "它被设计用于清扫道路。",
+      "scene": "Medium shot. SAME A white and yellow street sweeper truck with a gray front bumper, two large rotating brushes mounted beneath the front chassis, four wheels, an amber warning light on the roof, side mirrors, and a rear-mounted storage compartment with a ladder rack on top. Visual subject: Cleaning the road. Visible action or detail: Chibi style, a street sweeper cleans the road until it is spotless. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "In a cute cartoon way, the sweeper truck sweeps the road perfectly clean. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 2.55
+    },
+    {
+      "id": "shot04",
+      "label": "带轮子清洁机器",
+      "sub_en": "It's like a big cleaning machine on wheels!",
+      "sub_cn": "它就像一个带轮子的大型清洁机器！",
+      "scene": "Close-up. SAME A white and yellow street sweeper truck with a gray front bumper, two large rotating brushes mounted beneath the front chassis, four wheels, an amber warning light on the roof, side mirrors, and a rear-mounted storage compartment with a ladder rack on top. Visual subject: Wheeled cleaning machine. Visible action or detail: Chibi style scene showing a street sweeper as a large cleaning machine with wheels. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "In a cute cartoon way, the sweeper truck looks like a big cleaning machine on wheels. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.04
+    },
+    {
+      "id": "shot05",
+      "label": "底部大刷子",
+      "sub_en": "It has big brushes on the bottom",
+      "sub_cn": "它底部有很大的刷子。",
+      "scene": "Close-up. SAME A white and yellow street sweeper truck with a gray front bumper, two large rotating brushes mounted beneath the front chassis, four wheels, an amber warning light on the roof, side mirrors, and a rear-mounted storage compartment with a ladder rack on top. Visual subject: Large brush at the bottom. Visible action or detail: The street sweeper's large bottom brushes. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The big brushes under the sweeper truck are shown. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 2.29
+    },
+    {
+      "id": "shot06",
+      "label": "刷子brush",
+      "sub_en": "brush",
+      "sub_cn": "刷子",
+      "scene": "Close-up. SAME A white and yellow street sweeper truck with a gray front bumper, two large rotating brushes mounted beneath the front chassis, four wheels, an amber warning light on the roof, side mirrors, and a rear-mounted storage compartment with a ladder rack on top. Visual subject: Brush. Visible action or detail: Close-up of a large brush, highlighting components. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "Close-up on the big brush, highlighting the part. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot07",
+      "label": "快速旋转",
+      "sub_en": "They spin very fast",
+      "sub_cn": "它们能快速旋转。",
+      "scene": "Medium shot. SAME A white and yellow street sweeper truck with a gray front bumper, two large rotating brushes mounted beneath the front chassis, four wheels, an amber warning light on the roof, side mirrors, and a rear-mounted storage compartment with a ladder rack on top. Visual subject: Spinning fast. Visible action or detail: Large brushes spinning rapidly. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The big brush spins fast. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot08",
+      "label": "轮子wheel",
+      "sub_en": "wheel",
+      "sub_cn": "轮子",
+      "scene": "Close-up. SAME A white and yellow street sweeper truck with a gray front bumper, two large rotating brushes mounted beneath the front chassis, four wheels, an amber warning light on the roof, side mirrors, and a rear-mounted storage compartment with a ladder rack on top. Visual subject: Wheel. Visible action or detail: Close-up of a street sweeper wheel, highlighting components. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "Close-up on a wheel of the sweeper truck, highlighting the part. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot09",
+      "label": "驾驶室cab",
+      "sub_en": "cab",
+      "sub_cn": "驾驶室",
+      "scene": "Close-up. SAME A white and yellow street sweeper truck with a gray front bumper, two large rotating brushes mounted beneath the front chassis, four wheels, an amber warning light on the roof, side mirrors, and a rear-mounted storage compartment with a ladder rack on top. Visual subject: Cabcab. Visible action or detail: The street sweeper cab with highlighted components. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The cab of the sweeper truck is shown, highlighting its parts. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot10",
+      "label": "扫起灰尘",
+      "sub_en": "The brushes move and sweep up dirt",
+      "sub_cn": "那些刷子转动并清扫灰尘。",
+      "scene": "Medium shot. SAME A white and yellow street sweeper truck with a gray front bumper, two large rotating brushes mounted beneath the front chassis, four wheels, an amber warning light on the roof, side mirrors, and a rear-mounted storage compartment with a ladder rack on top. Visual subject: Sweeping up dust. Visible action or detail: Brushes rotating to sweep up dust from the road. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The sweeper keeps exactly the same closed body and the same shape as in the other shots: no panel, no flap, no door and no cover is open or swinging. The two round brushes stay under the front chassis and the rear storage compartment stays closed.",
+      "motion": "The spinning brush sweeps up dust from the road. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The sweeper body stays fully closed and keeps exactly the same shape; no panel or flap opens.",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot11",
+      "label": "扫起树叶",
+      "sub_en": "The brushes sweep up leaves",
+      "sub_cn": "刷子清扫树叶。",
+      "scene": "Medium shot. SAME A white and yellow street sweeper truck with a gray front bumper, two large rotating brushes mounted beneath the front chassis, four wheels, an amber warning light on the roof, side mirrors, and a rear-mounted storage compartment with a ladder rack on top. Visual subject: Sweeping up leaves. Visible action or detail: Brushes sweeping up leaves from the ground. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. All doors stay fully closed while the vehicle is moving and no person climbs on board.",
+      "motion": "The brush sweeps up the fallen leaves. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot12",
+      "label": "扫起垃圾",
+      "sub_en": "The brushes sweep up trash",
+      "sub_cn": "刷子清扫垃圾。",
+      "scene": "Medium shot. SAME A white and yellow street sweeper truck with a gray front bumper, two large rotating brushes mounted beneath the front chassis, four wheels, an amber warning light on the roof, side mirrors, and a rear-mounted storage compartment with a ladder rack on top. Visual subject: Sweeping up trash. Visible action or detail: Brushes sweeping trash into the vehicle. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "The brush sweeps the litter into the truck as well. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot13",
+      "label": "有趣噪音",
+      "sub_en": "They make a funny noise as they work",
+      "sub_cn": "它们工作时会发出一种有趣的噪音。",
+      "scene": "Medium shot. SAME A white and yellow street sweeper truck with a gray front bumper, two large rotating brushes mounted beneath the front chassis, four wheels, an amber warning light on the roof, side mirrors, and a rear-mounted storage compartment with a ladder rack on top. Visual subject: Funny noises. Visible action or detail: Chibi style scene showing the street sweeper making interesting 'woo-woo' sounds while working. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "In a cute cartoon way, the sweeper truck makes a funny whirring sound while it works. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot14",
+      "label": "保持街道清洁",
+      "sub_en": "It helps keep our streets clean",
+      "sub_cn": "它有助于保持我们的街道清洁。",
+      "scene": "Medium shot. SAME A white and yellow street sweeper truck with a gray front bumper, two large rotating brushes mounted beneath the front chassis, four wheels, an amber warning light on the roof, side mirrors, and a rear-mounted storage compartment with a ladder rack on top. Visual subject: Clean streets. Visible action or detail: Chibi style, the street swept by the vehicle is clean and tidy. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "In a cute cartoon way, the street is spotless after it has been swept. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot15",
+      "label": "非常重要",
+      "sub_en": "The sweeper truck is very important",
+      "sub_cn": "扫地车非常重要。",
+      "scene": "Medium shot. SAME A white and yellow street sweeper truck with a gray front bumper, two large rotating brushes mounted beneath the front chassis, four wheels, an amber warning light on the roof, side mirrors, and a rear-mounted storage compartment with a ladder rack on top. Visual subject: Very important. Visible action or detail: Chibi style, a street sweeper sparkles, looking very important. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image.",
+      "motion": "In a cute cartoon way, the sweeper truck gleams and looks very important. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot16",
+      "label": "向它挥手",
+      "sub_en": "If you see a sweeper truck next time, give it a little wave!",
+      "sub_cn": "如果你下次看到一辆扫地车，就向它挥挥手！",
+      "scene": "Medium-wide shot on the same city street. The street sweeper truck is PARKED on LEFT with brushes raised and NOT rotating. EXACTLY ONE six-year-old HUMAN boy matching reference, yellow shirt, blue denim overalls and red shoes, stands on RIGHT sidewalk in three-quarter front view, waves from a safe distance. Normal human nose and mouth; no other child. Clear space separates him from truck.",
+      "motion": "The little boy waves at the sweeper truck from the roadside. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": true,
+      "duration": 5.32
+    },
+    {
+      "id": "shot17",
+      "label": "小朋友看",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot. SAME A white and yellow street sweeper truck with a gray front bumper, two large rotating brushes mounted beneath the front chassis, four wheels, an amber warning light on the roof, side mirrors, and a rear-mounted storage compartment with a ladder rack on top. Visual subject: Child watching. Visible action or detail: A little boy watching the street sweeper drive away, smiling happily. Exactly one six-year-old HUMAN boy in yellow shirt, blue overalls and red shoes, on the RIGHT in a safe visitor area; three-quarter front view, head turned LEFT toward the vehicle. Normal human nose and mouth, no beak. No other child. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. All doors stay fully closed while the vehicle is moving and no person climbs on board.",
+      "motion": "The little boy watches the sweeper truck drive away, smiling happily. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": true,
+      "duration": 1.2
+    },
+    {
+      "id": "shot18",
+      "label": "温馨结尾",
+      "sub_en": "What does the sweeper truck sweep up?",
+      "sub_cn": "扫地车把什么扫得干干净净？",
+      "scene": "Wide shot. SAME A white and yellow street sweeper truck with a gray front bumper, two large rotating brushes mounted beneath the front chassis, four wheels, an amber warning light on the roof, side mirrors, and a rear-mounted storage compartment with a ladder rack on top. Visual subject: Warm ending. Visible action or detail: Camera pulls back to reveal a street at sunset as a street sweeper drives away. Exactly one six-year-old HUMAN boy in yellow shirt, blue overalls and red shoes, on the RIGHT in a safe visitor area; three-quarter front view, head turned LEFT toward the vehicle. Normal human nose and mouth, no beak. No other child. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. All doors stay fully closed while the vehicle is moving and no person climbs on board.",
+      "motion": "The camera pulls back on the street at sunset as the sweeper truck drives off. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": true,
+      "duration": 3.0
+    }
+  ],
+  "qa_mode": "vehicle_storyboard"
+}

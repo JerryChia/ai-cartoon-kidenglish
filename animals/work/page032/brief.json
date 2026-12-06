@@ -1,0 +1,224 @@
+{
+  "title": "小帝王蝶 Bella 的生命周期 / Bella the Little Monarch Butterfly",
+  "page": "page032",
+  "source_poster": "pages/page032/page032.png",
+  "script": "pages/page032/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片轴线：阳光花园里的花丛与宽叶巢叶（红花 · 白色小雏菊 · 宽叶植物）恒在画面 LEFT，绿草地小径恒在画面 RIGHT。S01–S17 全片朝左（出场停在红花上 → 卵 → 毛毛虫 → 蜕皮长大 → 爬枝结茧 → 破茧 → 展翅 → 飞到红花吸蜜 → 回望空蛹壳），其中 S02 / S03 / S11 / S12 / S13 为无角色空镜（卵与蛹特写，无朝向）；S18 是全片唯一一次反向，用『原地转身』明确交代，之后朝右走向草地小径；S19–S20 承接 S18 的朝右方向（沿小径走到雏菊上 → 低头看自己的身体 → 镜头拉远），不再反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Bright warm morning sunlight in a sunny garden, soft shadows across the grass and glossy highlights on the wings.",
+  "character": "Bella, a young cartoon monarch butterfly: bright orange wings with bold black veins and a wide black outer margin dotted with small white spots, both wing pairs rounded and soft-edged; a slim black fuzzy thorax and a striped black-and-white abdomen; two thin black antennae with tiny round clubs at the tips; six thin black legs; a small round head with two big friendly dark eyes. No accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 2.46,
+      "label": "花园晨光出场 / 大远景平视缓推",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "WIDE LANDSCAPE SHOT of a sunny garden in bright morning light: the flower bed with bright red flowers, white daisies and tall broad-leaved plants stands on the LEFT side of the frame, and the green grass path with scattered white daisies runs away on the RIGHT side of the frame. Bella the little monarch butterfly rests on a red flower in the centre of the frame with her body FACING LEFT, her bright orange wings with bold black veins and white-spotted black margins open flat and catching the light. She is the only animal in the frame. Bright warm sunlight from the LEFT, soft shadows across the grass.",
+      "motion": "A few petals drift down through the light while Bella slowly opens and closes her wings once, then settles. Very slow camera push-in. No other animal enters the frame at any moment."
+    },
+    {
+      "id": "shot02",
+      "duration": 3.04,
+      "label": "叶子背面的小卵（无角色空镜） / 微距",
+      "sub_en": "A butterfly starts its life as a very tiny egg.",
+      "sub_cn": "蝴蝶的生命始于一个非常小的卵。",
+      "guard": false,
+      "scene": "EXTREME MACRO CLOSE-UP of the underside of one broad green leaf in bright morning light: a single tiny round pale-yellow butterfly egg sits alone in the centre of the frame, no bigger than a pinhead, its smooth shell glowing in the sun with one fine leaf vein running past it, the blurred flower bed on the LEFT side of the frame and the blurred grass path on the RIGHT side of the frame. NO animal is anywhere in the frame - no insect, no caterpillar and no butterfly. Bright warm sunlight from the LEFT, very shallow depth of field. This is a still-life nature shot: the frame contains ONLY plant matter, the egg or the chrysalis, and light - there is no person, no child, no fairy, no human, no animal and no creature of any kind in the image.",
+      "motion": "The tiny egg sits still on the leaf while the leaf sways very gently in the warm breeze, then a soft shadow slides over it and it holds still. Very slow camera push-in. No animal enters the frame at any moment."
+    },
+    {
+      "id": "shot03",
+      "duration": 2.46,
+      "label": "卵壳裂开一道细缝（无角色空镜） / 微距",
+      "sub_en": null,
+      "sub_cn": null,
+      "guard": false,
+      "scene": "EXTREME MACRO CLOSE-UP of the same tiny pale-yellow egg on the underside of the broad green leaf in bright morning light: the egg sits alone in the centre of the frame with a hair-thin crack opening across its smooth shell, a tiny dark shadow showing inside the crack, the leaf surface and the blurred flower bed on the LEFT side of the frame, the blurred grass path on the RIGHT side of the frame. NO animal is anywhere in the frame - no insect, no caterpillar and no butterfly. Bright warm sunlight from the LEFT, very shallow depth of field. This is a still-life nature shot: the frame contains ONLY plant matter, the egg or the chrysalis, and light - there is no person, no child, no fairy, no human, no animal and no creature of any kind in the image.",
+      "motion": "The hair-thin crack creeps a little wider across the shell while the leaf sways gently, then the shell holds still. Very slow camera push-in. No animal enters the frame at any moment."
+    },
+    {
+      "id": "shot04",
+      "duration": 3.0,
+      "label": "毛毛虫从卵里钻出 / 中近景",
+      "sub_en": "Then, from the egg comes a caterpillar.",
+      "sub_cn": "然后，从卵里孵化出一条毛毛虫。",
+      "scene": "MEDIUM CLOSE of the broad green leaf in bright morning light: Bella appears here in her caterpillar stage, a plump monarch caterpillar with bold black, white and yellow bands along her body and two tiny black front legs, her head and body FACING LEFT as she pushes out of the cracked pale-yellow egg in the centre of the frame, the empty shell still on the leaf beside her; she has no wings at all and no butterfly is anywhere in the frame. The flower bed with red flowers and broad-leaved plants is on the LEFT side of the frame, the blurred grass path on the RIGHT side of the frame. Bright warm sunlight from the LEFT, soft shadow of the leaf on her striped back.",
+      "motion": "The little caterpillar wriggles her head and shoulders out of the cracked egg, drags the rest of her striped body free, then rests on the leaf. Only the caterpillar moves.",
+      "guard": false
+    },
+    {
+      "id": "shot05",
+      "duration": 2.46,
+      "label": "毛毛虫抬头张望 / 中景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT on the broad green leaf in bright morning light: Bella in her caterpillar stage, a plump monarch caterpillar with bold black, white and yellow bands and two tiny black front legs, lifts her round head in the centre of the frame with her body FACING LEFT, her soft body arched in a shallow loop, the broad-leaved plants and red flowers on the LEFT side of the frame, the blurred grass path on the RIGHT side of the frame. Bright warm sunlight from the LEFT, glossy highlights along her striped back. The only living creature in the frame is this single caterpillar - no butterfly, no other animal, no human.",
+      "motion": "The caterpillar lifts her head, swings it slowly from side to side to look around, then lowers it again and holds still. Only her head and body move.",
+      "guard": false
+    },
+    {
+      "id": "shot06",
+      "duration": 2.46,
+      "label": "大口啃叶子 / 近景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "CLOSE-UP on the broad green leaf in bright morning light: Bella in her caterpillar stage, a plump monarch caterpillar with bold black, white and yellow bands, has her mouth down on the leaf edge in the centre of the frame with her body FACING LEFT, a row of small round holes already bitten through the leaf beside her and her striped body arched over the edge. The flower bed with red flowers is on the LEFT side of the frame, the blurred grass path on the RIGHT side of the frame. Bright warm sunlight from the LEFT, shallow depth of field. The only living creature in the frame is this single caterpillar - no butterfly, no other animal, no human.",
+      "motion": "The caterpillar nibbles two quick mouthfuls of leaf, chews with her head bobbing, then bites down again and holds. Only her head and jaw move.",
+      "guard": false
+    },
+    {
+      "id": "shot07",
+      "duration": 3.0,
+      "label": "蜕皮：旧皮脱落 / 近景",
+      "sub_en": "As it grows, it molts.",
+      "sub_cn": "随着它的生长，它会蜕皮。",
+      "scene": "EXACTLY ONE creature in the entire frame: a single cartoon striped monarch caterpillar. No second creature, no bird, no duck, no chick, no butterfly, no human anywhere in the image. CLOSE-UP on the broad green leaf in bright morning light: the caterpillar fills the centre of the frame, her body FACING LEFT and curved in a shallow S, her skin smooth and shiny with bold black, white and yellow bands, two tiny black front legs on the leaf, and her own thin pale old skin crumpled in a small flat heap on the leaf right beside her. The flower bed with red flowers is on the LEFT side of the frame, the blurred grass path on the RIGHT side of the frame. Bright warm sunlight from the LEFT, soft highlights along her bands.",
+      "motion": "The caterpillar arches her body in a shallow loop and pushes her old skin back along her body until it slips off her tail onto the leaf, then she straightens up and holds. Only the caterpillar and the loose skin move.",
+      "guard": false
+    },
+    {
+      "id": "shot08",
+      "duration": 2.46,
+      "label": "蜕皮后长大 · 条纹鲜亮 / 中景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT on the broad green leaf in bright morning light: Bella in her caterpillar stage, now plumper and longer after her molt, a bold black, white and yellow striped monarch caterpillar, rests in the centre of the frame with her body FACING LEFT, her new skin glossy in the sun and the crumpled old skin lying on the leaf just behind her. The flower bed with red flowers and broad-leaved plants is on the LEFT side of the frame, the blurred grass path on the RIGHT side of the frame. Bright warm sunlight from the LEFT, glossy highlights along her stripes. The only living creature in the frame is this single caterpillar - no butterfly, no other animal, no human.",
+      "motion": "The bigger caterpillar stretches her body out long, lifts her head and swings it once, then settles with her body arched. Only the caterpillar moves.",
+      "guard": false
+    },
+    {
+      "id": "shot09",
+      "duration": 2.46,
+      "label": "沿茎爬向枝条 / 中景跟随",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT in the sunny garden in bright morning light: Bella in her caterpillar stage, a plump black, white and yellow striped monarch caterpillar, climbs up a green stem in the centre of the frame with her body FACING LEFT, her tiny black legs gripping the stem and her body curved over it, the broad-leaved plants and red flowers below her on the LEFT side of the frame, the blurred grass path on the RIGHT side of the frame. Bright warm sunlight from the LEFT, dust motes drifting in the beam. The only living creature in the frame is this single caterpillar - no butterfly, no other animal, no human.",
+      "motion": "The caterpillar climbs up the stem leg over leg with her body rippling, reaches a thin bare twig and stops there. Gentle camera follow up the stem.",
+      "guard": false
+    },
+    {
+      "id": "shot10",
+      "duration": 8.39,
+      "label": "吐丝做茧 / 蛹（cocoon or chrysalis） / 中近景",
+      "sub_en": "After some time, the caterpillar makes a special cocoon or chrysalis around itself.",
+      "sub_cn": "过了一段时间，毛毛虫会在自己周围做一个特殊的茧或蛹。",
+      "scene": "MEDIUM CLOSE in the sunny garden in bright morning light: Bella in her caterpillar stage, a plump black, white and yellow striped monarch caterpillar, hangs upside down from a thin bare twig in the centre of the frame with her body FACING LEFT, her head tipped down and fine silk threads already spun from her mouth around her body, the first pale-green silk cocoon or chrysalis taking shape over her back. The broad-leaved plants and red flowers are on the LEFT side of the frame, the blurred grass path on the RIGHT side of the frame. Bright warm sunlight from the LEFT, fine silk threads glinting. The only living creature in the frame is this single caterpillar - no butterfly, no other animal, no human.",
+      "motion": "The caterpillar tips her head from side to side and spins fine silk threads around herself, drawing the pale cocoon or chrysalis over her body, then the silk cover closes and holds. Only the caterpillar and the silk move.",
+      "guard": false
+    },
+    {
+      "id": "shot11",
+      "duration": 2.46,
+      "label": "挂在枝上的蛹（无角色空镜） / 中景",
+      "sub_en": null,
+      "sub_cn": null,
+      "guard": false,
+      "scene": "MEDIUM SHOT in the sunny garden in bright morning light: a smooth jade-green chrysalis marked by a single thin golden line down its side and a ring of tiny gold dots hangs from a thin bare twig and sits alone in the centre of the frame, its ridged shell glossy in the sun, the broad green leaves and red flowers blurred behind it on the LEFT side of the frame, the blurred grass path on the RIGHT side of the frame. NO animal is anywhere in the frame - no caterpillar and no butterfly is visible. Bright warm sunlight from the LEFT, soft shadow of the twig across the shell. This is a still-life nature shot: the frame contains ONLY plant matter, the egg or the chrysalis, and light - there is no person, no child, no fairy, no human, no animal and no creature of any kind in the image.",
+      "motion": "The chrysalis hangs still on the twig while a light breeze swings it gently to and fro, then it settles. Very slow camera push-in. No animal enters the frame at any moment."
+    },
+    {
+      "id": "shot12",
+      "duration": 2.46,
+      "label": "蛹内透光轻晃（无角色空镜） / 微距",
+      "sub_en": null,
+      "sub_cn": null,
+      "guard": false,
+      "scene": "EXTREME MACRO CLOSE-UP in the sunny garden in bright morning light: the jade-green chrysalis hangs from the thin twig and sits alone in the centre of the frame, its ridged shell faintly translucent so a soft warm glow shows through the case, a single thin golden line down its side and a ring of tiny gold dots around it, the blurred broad leaves on the LEFT side of the frame and the blurred grass path on the RIGHT side of the frame. NO animal is anywhere in the frame - nothing is crawling and nothing is flying. Bright warm sunlight from the LEFT, very shallow depth of field. This is a still-life nature shot: the frame contains ONLY plant matter, the egg or the chrysalis, and light - there is no person, no child, no fairy, no human, no animal and no creature of any kind in the image.",
+      "motion": "The chrysalis rocks very gently on the twig and the soft glow inside it pulses once, then everything holds still. Very slow camera push-in. No animal enters the frame at any moment."
+    },
+    {
+      "id": "shot13",
+      "duration": 2.46,
+      "label": "蛹壳裂开一道缝（无角色空镜） / 微距",
+      "sub_en": null,
+      "sub_cn": null,
+      "guard": false,
+      "scene": "EXTREME MACRO CLOSE-UP in the sunny garden in bright morning light: the jade-green chrysalis hanging from the thin twig sits alone in the centre of the frame with a fine split opening along its side, the case turning thin and papery and warm golden light spilling out through the split, the blurred broad leaves on the LEFT side of the frame and the blurred grass path on the RIGHT side of the frame. NO animal is anywhere in the frame - no butterfly has come out yet and nothing else is in the frame. Bright warm sunlight from the LEFT, very shallow depth of field. This is a still-life nature shot: the frame contains ONLY plant matter, the egg or the chrysalis, and light - there is no person, no child, no fairy, no human, no animal and no creature of any kind in the image.",
+      "motion": "The split in the chrysalis case widens a little and the papery shell cracks open along its side, then it holds still. Very slow camera push-in. No animal enters the frame at any moment."
+    },
+    {
+      "id": "shot14",
+      "duration": 4.46,
+      "label": "蝴蝶破茧而出（emerges） / 中近景",
+      "sub_en": "Finally, a beautiful butterfly emerges from the cocoon.",
+      "sub_cn": "最后，一只美丽的蝴蝶从茧中破茧而出。",
+      "scene": "MEDIUM CLOSE in the sunny garden in bright morning light: Bella the little monarch butterfly has just come out of the chrysalis and clings to the empty brown shell case hanging from the thin bare twig in the centre of the frame, her body FACING LEFT, her bright orange wings with bold black veins and white-spotted black margins still soft, damp and crumpled against her back, her striped black-and-white abdomen and two thin black antennae catching the light. She is the only animal in the frame. The broad-leaved plants and red flowers are on the LEFT side of the frame, the blurred grass path on the RIGHT side of the frame. Bright warm sunlight from the LEFT, glossy highlights on her damp wings.",
+      "motion": "Bella pulls her body clear of the chrysalis case, grips the empty shell with her six thin legs, then lifts her head and holds still. Only Bella moves."
+    },
+    {
+      "id": "shot15",
+      "duration": 2.46,
+      "label": "展开翅膀晾干 / 中景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT in the sunny garden in bright morning light: Bella the little monarch butterfly stands on the broad green leaf in the centre of the frame with her body FACING LEFT, both pairs of her rounded orange wings with bold black veins and white-spotted black margins spread open and drying in the sun, her slim black fuzzy thorax, striped black-and-white abdomen, two thin black antennae with tiny round clubs and six thin black legs all in view, the empty brown chrysalis shell hanging on the twig just behind her on the LEFT side of the frame, the blurred grass path on the RIGHT side of the frame. She is the only animal in the frame. Bright warm sunlight from the LEFT, glossy specular highlights on her wings.",
+      "motion": "Bella spreads both pairs of wings wide, lets them shiver once to dry, then folds them and opens them again slowly. Only Bella moves."
+    },
+    {
+      "id": "shot16",
+      "duration": 2.46,
+      "label": "飞到红花上吸蜜 / 中景跟随",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT in the sunny garden in bright morning light: Bella the little monarch butterfly sits on a bright red flower in the centre of the frame with her body FACING LEFT, both orange wings folded up above her back showing the bold black veins and the white-spotted black margins, her proboscis curled down into the flower. The flower bed with red flowers, white daisies and broad-leaved plants is on the LEFT side of the frame, the blurred grass path on the RIGHT side of the frame. She is the only animal in the frame. Bright warm sunlight from the LEFT, soft rim light along her wings.",
+      "motion": "Bella flutters the last little way down onto the red flower, dips her head and drinks, then lifts her head and holds. Only Bella moves."
+    },
+    {
+      "id": "shot17",
+      "duration": 2.46,
+      "label": "回望空蛹壳 / 中近景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM CLOSE in the sunny garden in bright morning light: Bella the little monarch butterfly stands on the broad green leaf in the centre of the frame with her body FACING LEFT and her head lifted, her two thin black antennae angled forward and her big friendly dark eyes looking towards the empty brown chrysalis shell that hangs on the twig on the LEFT side of the frame, her orange wings with white-spotted black margins folded up above her back, the blurred grass path on the RIGHT side of the frame. She is the only animal in the frame. Bright warm sunlight from the LEFT, soft rim light along her wings.",
+      "motion": "Bella lifts her head, turns it slowly towards the empty chrysalis shell, blinks once and holds the pose. Only her head and antennae move."
+    },
+    {
+      "id": "shot18",
+      "duration": 2.46,
+      "label": "原地转身（全片唯一反向） / 中近景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM CLOSE in the sunny garden in bright morning light: Bella the little monarch butterfly is caught just after turning on the spot on the broad green leaf in the centre of the frame, her body now FACING RIGHT with her head, her two thin black antennae and her six thin black legs all pointing towards the grass path, her orange wings with white-spotted black margins lifted a little mid-turn. The flower bed with red flowers and broad-leaved plants is on the LEFT side of the frame, the sunlit grass path with white daisies on the RIGHT side of the frame. She is the only animal in the frame. Bright warm sunlight from the LEFT, her small shadow turning on the leaf.",
+      "motion": "Bella turns on the spot so her head swings from left to right and her wings lift a little, then she takes two quick steps towards the grass path on the right. Camera holds steady."
+    },
+    {
+      "id": "shot19",
+      "duration": 2.46,
+      "label": "沿草地小径走到雏菊上 / 中景跟随",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "MEDIUM SHOT in the sunny garden in bright morning light: Bella the little monarch butterfly walks on the green grass path in the centre of the frame with her body FACING RIGHT, her orange wings with white-spotted black margins folded up above her back, her six thin black legs stepping over the blades of grass, white daisies nodding beside her on the RIGHT side of the frame, the flower bed with red flowers and broad-leaved plants far on the LEFT side of the frame. She is the only animal in the frame. Bright warm sunlight from the LEFT, her small shadow falling to the right.",
+      "motion": "Bella takes three small steps to the RIGHT along the grass path, stops beside a white daisy and settles her wings. Gentle camera follow."
+    },
+    {
+      "id": "shot20",
+      "duration": 3.04,
+      "label": "低头看自己的身体 · 大远景拉远 + 钩子指向 p033",
+      "sub_en": "But wait — what is Bella's body made of?",
+      "sub_cn": "等等，Bella 的身体是由什么组成的呢？",
+      "scene": "WIDE SHOT of the whole sunny garden in bright morning light: the flower bed with bright red flowers, white daisies and broad-leaved plants stands on the LEFT side of the frame, and the green grass path runs away to the RIGHT side of the frame where Bella the little monarch butterfly stands on a white daisy in the middle distance with her body FACING RIGHT and her head tipped down, looking at her own orange wings with bold black veins and white-spotted black margins, only a small bright orange shape in the wide green garden. She is the only animal in the frame. Bright warm sunlight from the LEFT, long soft shadows and drifting petals in the air.",
+      "motion": "Bella stands on the daisy and slowly opens and closes both wings once while her head stays tipped down over her own body, then she holds still as the camera pulls back and up to reveal the whole sunlit garden. No other movement."
+    }
+  ],
+  "group": {
+    "id": "butterfly",
+    "name": "蝴蝶",
+    "pages": [
+      "page032",
+      "page033",
+      "page034"
+    ],
+    "kind": "same-character-multi-page",
+    "schedule": "adjacent",
+    "note": "p032 生命周期主图 + p033 身体部位 + p034 拓展阅读，三页作为一个整体处理：共用同一只角色 Bella（帝王蝶：橙底黑脉 + 白斑黑边）、同一花园轴线（花丛 / 宽叶巢叶恒在画面 LEFT，草地小径恒在画面 RIGHT）与同一套术语（egg / caterpillar / molts / cocoon or chrysalis / emerges）。p032 末镜留钩子指向 p033 的身体部位。",
+    "rule": [
+      "G1：写剧本时先读同组所有页的 raw_text，统一角色名、术语与句式口径；同组页之间要有承接句（p032 末镜的钩子句 → p033 首镜接住）。",
+      "G2：三页共用同一套造型语言（帝王蝶：橙底黑脉 + 白斑黑边；同一眼型与体型）。p032 另有毛毛虫与蛹两个阶段形态，需在同一角色的造型语言下补阶段参考图，否则分镜阶段可能把毛毛虫画成成蝶。",
+      "G3：分镜的场景、光线方向、色调与同组页连续；同一场景在三页出现时构图与道具保持一致（花丛 / 巢叶在左、草地小径在右）。",
+      "G4/G5：镜头衔接与旁白节奏对齐同组页，末镜钩子句与 p033 首句配音时长一并核算。"
+    ]
+  },
+  "_note": "海报为『关于蝴蝶可以教的英语』轮盘版面：四段文字块（EGG / CATERPILLAR / PUPA·CHRYSSALIS / BUTTERFLY）环绕一圈箭头。按组口径全部卡通化：主角固定为一只帝王蝶 Bella，卵 / 毛毛虫 / 蛹用空镜与同一角色的幼体形态承载，全片只有她一只，无第二只动物、无人类、无文字招牌。字幕逐字照抄海报四段文字（第二段含两句，拆为 S04 / S07 两镜，用词与标点不改；海报单词卡片 EGG / CATERPILLAR / PUPA / CHRYSSALIS / BUTTERFLY 不作台词）；末镜 S20 的钩子句为新增承接句，不在海报原文内，见 script_v2.md 矛盾清单第 4 条。"
+}

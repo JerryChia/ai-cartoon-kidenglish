@@ -1,0 +1,190 @@
+{
+  "title": "西兰花 / Broccoli",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "vegetable garden and growing plants on LEFT; outdoor preparation table on RIGHT; child stays RIGHT and faces LEFT.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural sunlight, natural child-friendly colors, cinematic 16:9 frame. No text, no subtitles, no watermark.",
+  "character": "Exactly one recurring child from the reference image: about six years old, short dark brown bob haircut, round brown eyes, light yellow short-sleeve shirt, blue denim overalls, red canvas shoes. Consistent face, clothing and proportions. Fruit is realistic and never anthropomorphic.",
+  "shots": [
+    {
+      "id": "shot01",
+      "label": "开场",
+      "sub_en": "Today, let me tell you something about the broccoli.",
+      "sub_cn": "今天让我来给你们讲讲西兰花。",
+      "scene": "Wide view of green broccoli heads growing close to the ground in the same vegetable garden. No people or animals.",
+      "motion": "Slow push-in on a row of green broccoli heads growing close to the ground in the vegetable garden, their leaves trembling in the breeze. The plants stay in place; finish on a clear view of the broccoli.",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot02",
+      "label": "出场",
+      "sub_en": "This is a head of broccoli.",
+      "sub_cn": "这是一个西兰花。",
+      "scene": "Close-up in the SAME vegetable garden, near the same outdoor wooden table when fruit is prepared. 菜园。画面主体：镜头靠近，一颗绿色的西兰花清晰可见。 No people, hands, faces or animals visible.",
+      "motion": "镜头靠近，一颗绿色的西兰花清晰可见。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot03",
+      "label": "绿色",
+      "sub_en": "It is green.",
+      "sub_cn": "它是绿色的。",
+      "scene": "Macro shot in the SAME vegetable garden, near the same outdoor wooden table when fruit is prepared. 菜园。画面主体：特写西兰花鲜绿的颜色。 No people, hands, faces or animals visible.",
+      "motion": "特写西兰花鲜绿的颜色。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot04",
+      "label": "像小树",
+      "sub_en": "Broccoli looks like a small tree.",
+      "sub_cn": "西兰花看起来像一棵小树。",
+      "scene": "Close-up in the SAME vegetable garden, near the same outdoor wooden table when fruit is prepared. 菜园。画面主体：镜头拉远，展示西兰花像一棵小树的样子。 No people, hands, faces or animals visible.",
+      "motion": "镜头拉远，展示西兰花像一棵小树的样子。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot05",
+      "label": "花冠",
+      "sub_en": "The top part is called the broccoli crown.",
+      "sub_cn": "顶部部分是西兰花的花冠。",
+      "scene": "Macro shot of the bumpy dark-green CROWN of one broccoli head on the garden table; no people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot06",
+      "label": "茎",
+      "sub_en": "The lower part is the broccoli stalk.",
+      "sub_cn": "下面的部分是西兰花的茎。",
+      "scene": "Close-up of the thick pale-green STALK beneath the broccoli crown on the same table; no people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot07",
+      "label": "摘下来",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up of a freshly harvested head of broccoli resting in a basket beside its garden bed; no hands or people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot08",
+      "label": "煮一煮",
+      "sub_en": "We can cook broccoli and enjoy it.",
+      "sub_cn": "我们可以把西兰花煮熟后享用。",
+      "scene": "Close-up of cooked broccoli florets in a bowl on the garden-side table, gently steaming; hot pot and children absent.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot09",
+      "label": "很美味",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close shot of the same child tasting one cooled cooked broccoli floret at the garden-side table.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": true,
+      "duration": 2
+    },
+    {
+      "id": "shot10",
+      "label": "做沙拉",
+      "sub_en": "We can add cooked broccoli to a salad.",
+      "sub_cn": "我们可以把煮熟的西兰花加入沙拉。",
+      "scene": "Close-up of cooked and cooled broccoli florets beside tomatoes and cucumber in a salad bowl on the SAME table. No people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot11",
+      "label": "混合蔬菜",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up of a finished mixed salad of cooked broccoli, cucumber and tomato on the SAME table. No people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot12",
+      "label": "沙拉完成",
+      "sub_en": "This is a plate of broccoli salad.",
+      "sub_cn": "这是一盘西兰花沙拉。",
+      "scene": "Close-up of a colorful finished plate of broccoli salad on the SAME table. No people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot13",
+      "label": "健康",
+      "sub_en": "Broccoli is a nutritious vegetable.",
+      "sub_cn": "西兰花是一种营养丰富的蔬菜。",
+      "scene": "Close-up of fresh broccoli beside a finished salad on the SAME table; no cartoon health icons, text or people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot14",
+      "label": "营养",
+      "sub_en": "It gives us important nutrients.",
+      "sub_cn": "它给我们提供重要的营养。",
+      "scene": "Close-up of green broccoli crown and stalk on the SAME table, plain natural food image, no vitamin lettering or people.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot15",
+      "label": "吃沙拉",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close shot of the same child eating cooled broccoli salad at the garden-side table.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": true,
+      "duration": 2
+    },
+    {
+      "id": "shot16",
+      "label": "很棒蔬菜",
+      "sub_en": "It's a great vegetable that you can enjoy.",
+      "sub_cn": "它是一种很棒的蔬菜，你可以享用。",
+      "scene": "Medium shot of the same child smiling and giving a thumbs-up beside a plate of broccoli salad.",
+      "motion": "The same child smiles and gives a thumbs-up beside a plate of broccoli salad, holding the pose. Slow push-in; she stays in place; finish on a clear happy pose.",
+      "guard": true,
+      "duration": 5
+    },
+    {
+      "id": "shot17",
+      "label": "小朋友喜欢",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close shot of the same child tasting a cooked broccoli floret with a fork, seated at the SAME table.",
+      "motion": "镜头轻推，主体保持同一姿态与位置，最后停在清晰可辨的画面。",
+      "guard": true,
+      "duration": 2
+    },
+    {
+      "id": "shot18",
+      "label": "温馨结尾",
+      "sub_en": "What does broccoli look like?",
+      "sub_cn": "西兰花看起来像什么？",
+      "scene": "Wide golden-hour shot in the SAME vegetable garden, the same child at RIGHT facing LEFT, fruit plants at LEFT. No other people or animals.",
+      "motion": "镜头拉远，夕阳下的菜园，一片绿油油。动作保持简单，最后停在清晰可辨的姿态。",
+      "guard": true,
+      "duration": 3
+    }
+  ]
+}

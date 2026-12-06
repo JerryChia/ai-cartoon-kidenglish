@@ -1,0 +1,123 @@
+{
+ "title": "小蝴蝶 Bella · 蝴蝶的生命周期（二）从蛹到蝴蝶 / The life cycle of a butterfly (Part 2: From Cocoon to Butterfly)",
+ "page": "page034b",
+ "source_poster": "pages/page034/page034.png",
+ "script": "pages/page034b/script_v3.md",
+ "target_duration": 44.74,
+ "max_duration": 60.0,
+ "screen_direction": "下篇（page034b）：同一株宽叶植物（叶片与蛹恒在画面 LEFT，草径在画面 RIGHT），开场空镜承接上篇末镜『蛹已成形、悬在枝下』；S01–S09 朝左（蛹 → 破茧 → 展翅 → 吸蜜 → 小仙女 → 回望巢叶）；S10 是全片唯一一次反向，用『原地转身』明确交代，之后朝右飞过草地小径飞向阳光、镜头拉远。",
+ "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Bright midday sunlight in a sunny garden, translucent green light through the broad leaves, crisp soft shadows on the grass, gentle rim light along the wings.",
+ "character": "Bella, a young cartoon monarch butterfly: bright orange wings with bold black veins and a wide black outer margin dotted with small white spots, both wing pairs rounded and soft-edged; a slim black fuzzy thorax and a striped black-and-white abdomen; two thin black antennae with tiny round clubs at the tips; six thin black legs; a small round head with two big friendly dark eyes. No accessories.",
+ "shots": [
+  {
+   "id": "shot01",
+   "duration": 2.6,
+   "label": "翡翠绿蛹静悬枝下（无字幕） / 特写缓慢推近",
+   "sub_en": null,
+   "sub_cn": null,
+   "guard": false,
+   "scene": "This is a still-life nature shot of a plant only: no character, no child, no fairy, no person, no animal, no creature of any kind anywhere in the image. CLOSE-UP of a single jade-green chrysalis hanging under a slim green branch on the LEFT side of the frame: the casing is smooth and softly ridged with one thin golden line running down its side and a small ring of golden dots near the top, hanging from a little tuft of white silk, the broad green leaves spreading behind it on the LEFT, the grass path with the sunlit lawn on the RIGHT. Bright midday sunlight from the upper LEFT, gentle rim light along the golden line.",
+   "motion": "The chrysalis sways a very little in the breeze, a soft highlight travels down the golden line and the leaves stir behind it, then everything holds still. Very slow camera push-in. No animal enters the frame at any moment.",
+   "prev_id": "shot11"
+  },
+  {
+   "id": "shot02",
+   "duration": 5.01,
+   "label": "蛹内透光 · 惊人变化（无角色） / 特写",
+   "sub_en": "Inside this cocoon, amazing changes happen.",
+   "sub_cn": "在这个茧里面，惊人的变化发生了。",
+   "guard": false,
+   "scene": "This is a still-life nature shot of a plant only: no character, no child, no fairy, no person, no animal, no creature of any kind anywhere in the image. CLOSE-UP of the jade-green chrysalis hanging under the branch on the LEFT side of the frame, lit from within: a warm amber glow pulses through the thin casing while tiny motes of light swirl inside it and the golden line down its side shines; the broad green leaves are a soft blur on the LEFT, the grass path and sunlit lawn on the RIGHT. Bright midday sunlight from the upper LEFT, shallow depth of field.",
+   "motion": "The amber glow inside the chrysalis swells and fades twice, the tiny motes of light swirl upward within the casing, a warm pulse of light travels down the golden line, and the chrysalis hangs still again. No animal enters the frame at any moment.",
+   "prev_id": "shot12"
+  },
+  {
+   "id": "shot03",
+   "duration": 4.02,
+   "label": "魔法转变 · 金线闪亮 / 微距极特写",
+   "sub_en": "It's like a magic transformation.",
+   "sub_cn": "这就像一个神奇的转变。",
+   "guard": false,
+   "scene": "EXTREME MACRO CLOSE-UP of the side of the jade-green chrysalis filling the centre of the frame: the smooth casing shows fine ridges and one thin golden line that flashes bright as the whole chrysalis quivers, a hairline of light opening along the golden line. The blurred green leaves are on the LEFT side of the frame, the blurred grass path on the RIGHT. Bright midday sunlight from the upper LEFT, very shallow depth of field. No animal is in the frame at all - no butterfly, no caterpillar, no bird, no insect. This is a still-life nature shot: the frame contains ONLY plant matter, the egg or the chrysalis, and light - there is no person, no child, no fairy, no human, no animal and no creature of any kind in the image.",
+   "motion": "The chrysalis quivers once, the thin golden line flashes and a hairline of light opens along it, then the casing settles still. No animal enters the frame at any moment.",
+   "prev_id": "shot13"
+  },
+  {
+   "id": "shot04",
+   "duration": 5.51,
+   "label": "破茧而出 / 中景平视缓慢推近",
+   "sub_en": "Finally, a beautiful butterfly emerges from the cocoon.",
+   "sub_cn": "最后，一只美丽的蝴蝶从茧里出来。",
+   "guard": true,
+   "scene": "MEDIUM SHOT of Bella the little monarch butterfly just emerged from the split chrysalis on the LEFT side of the frame, her body FACING LEFT and half out of the jade-green shell: her two rounded orange-and-black wing pairs are still crumpled and small against her back, her slim fuzzy black thorax and striped black-and-white abdomen glisten with damp, two thin black antennae are curled forward and six thin black legs grip the empty shell below her. The white daisies, red blossoms and broad leaves are on the LEFT, the grass path and sunlit lawn on the RIGHT. Bright midday sunlight from the upper LEFT, golden rim light along her damp wings. She is the only animal in the frame.",
+   "motion": "Bella pushes her body clear of the shell, steadies herself on the empty chrysalis case, rests there for a moment, then lifts her head while her crumpled wings slowly begin to open. Only Bella moves; no second butterfly is in the frame.",
+   "prev_id": "shot14"
+  },
+  {
+   "id": "shot05",
+   "duration": 4.58,
+   "label": "展开两对翅膀 / 中近景平视",
+   "sub_en": "It spreads its wings and is ready to fly.",
+   "sub_cn": "它展开翅膀，准备飞翔。",
+   "guard": true,
+   "scene": "MEDIUM CLOSE of Bella the little monarch butterfly resting on the branch beside the empty jade-green chrysalis case on the LEFT side of the frame, her body FACING LEFT with both rounded wing pairs spread wide open and flat: bright orange panels crossed by bold black veins, a wide black outer margin dotted with small white spots, a slim black fuzzy thorax and striped black-and-white abdomen below, two thin black antennae tilted forward. The broad green leaves and the flower bed are on the LEFT, the grass path and sunlit lawn on the RIGHT. Bright midday sunlight from the upper LEFT, glossy highlights sliding over the wing surfaces. She is the only animal in the frame.",
+   "motion": "Bella opens both wing pairs all the way out, shivers them once to dry them and holds them flat and still. Only Bella moves; no second butterfly is in the frame.",
+   "prev_id": "shot15"
+  },
+  {
+   "id": "shot06",
+   "duration": 5.65,
+   "label": "翅膀上的颜色与图案 / 微距极特写",
+   "sub_en": "The butterfly has bright colors and patterns on its wings.",
+   "sub_cn": "蝴蝶的翅膀上有鲜艳的颜色和图案。",
+   "guard": true,
+   "scene": "EXTREME MACRO CLOSE-UP of one open monarch wing filling the centre of the frame: only the wing surface is in frame, no head, no eyes, no body, no legs; bright orange panels are crossed by bold black veins and the wide black outer margin is dotted with small crisp white spots, the surface faintly dusted with tiny scales. The blurred flower bed of white daisies and red blossoms is on the LEFT side of the frame, the blurred grass path on the RIGHT. Bright midday sunlight from the upper LEFT, glossy specular highlights across the scales, very shallow depth of field. The rest of the butterfly is out of frame and no second butterfly is in the frame.",
+   "motion": "The wing tilts slowly so the white spots and orange panels catch the light one after another, holds for a moment, tilts a little further so the light runs back along the other wing, then the wing holds still. Only the wing moves.",
+   "prev_id": "shot16"
+  },
+  {
+   "id": "shot07",
+   "duration": 5.59,
+   "label": "从一朵花飞到另一朵花吸蜜 / 中景平视",
+   "sub_en": "It can fly from flower to flower, drinking nectar.",
+   "sub_cn": "它可以从一朵花飞到另一朵花，吸食花蜜。",
+   "guard": true,
+   "scene": "MEDIUM SHOT of Bella the little monarch butterfly hovering at a white daisy on the LEFT side of the frame, her body FACING LEFT with both rounded wing pairs beating in a soft blur above her back: her long thin proboscis is unrolled down into the yellow flower centre, her slim black fuzzy thorax and striped black-and-white abdomen are tilted forward, two thin black antennae reaching ahead, and a red blossom with a second daisy waits a short way behind her on the LEFT. The green grass path with the sunlit lawn runs away on the RIGHT side of the frame. Bright midday sunlight from the upper LEFT, pollen dust in the air, gentle rim light along her wings. She is the only animal in the frame.",
+   "motion": "Bella sips once, lifts off the daisy and drifts leftwards to the red blossom, settles there, unrolls her proboscis and sips again, then lifts her head. Only Bella moves; no second butterfly is in the frame.",
+   "prev_id": "shot17"
+  },
+  {
+   "id": "shot08",
+   "duration": 4.01,
+   "label": "像花园里的小仙女 / 低机位中景",
+   "sub_en": "Just like a little fairy in the garden.",
+   "sub_cn": "就像花园里的一个小仙女。",
+   "guard": true,
+   "scene": "LOW-ANGLE SHOT of Bella the little monarch butterfly gliding over the flower bed on the LEFT side of the frame, her body FACING LEFT with both rounded wing pairs spread wide in mid-beat, two thin antennae swept back and a trail of tiny golden light motes drifting behind her: the white daisies, red blossoms and broad green leaves fill the LEFT side of the frame while the green grass path and the sunlit lawn lie below and to the RIGHT. Bright midday sunlight from the upper LEFT, warm glow shining through her orange wings, motes sparkling in the air. She is the only animal in the frame.",
+   "motion": "Bella floats upward and leftwards over the daisies with slow deep wing beats, the trail of light motes scattering behind her, then she holds her height. Only Bella moves; no second butterfly is in the frame.",
+   "prev_id": "shot18"
+  },
+  {
+   "id": "shot09",
+   "duration": 4.75,
+   "label": "回望巢叶 · 空蛹壳与卵痕 / 中景平视",
+   "sub_en": "So, that's the life cycle of a butterfly.",
+   "sub_cn": "所以，这就是蝴蝶的生命周期。",
+   "guard": true,
+   "scene": "MEDIUM SHOT of Bella the little monarch butterfly resting on the edge of a broad green leaf on the LEFT side of the frame, her body FACING LEFT and her head turned back over her shoulder: both rounded orange-and-black wing pairs held open, two thin black antennae angled back, six thin black legs on the leaf edge, and behind her on the same plant hang the empty jade-green chrysalis case and the leaf that once carried the small cluster of pale green eggs. The white daisies and red blossoms are on the LEFT, the green grass path and sunlit lawn on the RIGHT. Bright midday sunlight from the upper LEFT, soft rim light along her wings. She is the only animal in the frame.",
+   "motion": "Bella turns her head slowly back towards the empty chrysalis case and the leaf, holds the look for a moment, then faces forward again and stays still. Only Bella moves; no second butterfly is in the frame.",
+   "prev_id": "shot19"
+  },
+  {
+   "id": "shot10",
+   "duration": 3.02,
+   "label": "原地转身飞向阳光（全片唯一反向） / 大远景拉远",
+   "sub_en": "Isn't it amazing?",
+   "sub_cn": "是不是很神奇？",
+   "guard": true,
+   "scene": "WIDE SHOT of the sunny garden: the broad-leafed plant with the empty jade-green chrysalis case and the flower bed of white daisies and red blossoms stand on the LEFT side of the frame, and the green grass path runs away towards the sunlit lawn on the RIGHT side of the frame. Bella the little monarch butterfly hovers just above the broad leaves just after turning around, her body now FACING RIGHT with both rounded orange-and-black wing pairs spread wide in mid-beat and her two thin black antennae reaching forward. She is the only animal in the frame. Bright midday sunlight from the upper LEFT, long soft shadows across the grass, gentle rim light along her wings.",
+   "motion": "Bella finishes her turn on the spot, swinging her head and body from left to right, then beats her wings and flies away rightwards over the grass path towards the sunlit lawn while the camera slowly pulls back and up over the whole garden. Only Bella moves; no second butterfly is in the frame.",
+   "prev_id": "shot20"
+  }
+ ]
+}

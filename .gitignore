@@ -1,0 +1,25 @@
+# 环境与产物（本仓库只放「不可再生」的入库件）
+_env/
+tmp/
+*.log
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# 各系列看板（make_progress.py 生成）
+*/index.html
+
+# 兜底：work/ 下不该出现的产物目录
+*/work/page*/clips/
+*/work/page*/parts/
+*/work/page*/voice/
+*/work/page*/music/
+*/work/page*/subs/
+*/work/page*/review/
+*/work/page*/final/
+*/work/page*/_prev*/
+*/work/page*/storyboard/*
+!*/work/page*/storyboard/qa.json
+!*/work/page*/storyboard/qa_vehicle.json
+*/work/page*/character/turnaround.png
+*/work/page*/character/expressions.png

@@ -1,0 +1,184 @@
+{
+  "title": "小鹅 Gus 的水塘一天 / Gus the Little Goose",
+  "page": "page018",
+  "source_poster": "pages/page018/page018.png",
+  "script": "pages/page018/script_v2.md",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "全片单轴线：水塘 / 湖面 / 河流 / 深水恒在画面 LEFT，农场岸（草地 + 木栅栏 + 红色谷仓墙 + 木水桶）恒在画面 RIGHT。S01–S17 主角与视线统一朝左（朝水面）；S18 是全片唯一一次反向，用『水中原地转身』明确交代，之后朝右游回岸边；S19 承接 S18 的朝右方向，不再反向。",
+  "style": "Stylised 2.5D cartoon animation. Character designed like 2D anime: clean uniform outlines, exaggerated cute chibi proportions, big expressive eyes - rendered with 3D lighting and materials: glossy specular highlights, soft 3D shadows, high saturation, bright punchy colours. Looks like 2D anime but lit like 3D. Family-friendly children's animation, cinematic 16:9 frame, no text, no subtitles, no watermark. Warm golden afternoon sunlight, soft volumetric sunbeams and sparkling water reflections, gentle rim light on the soft down.",
+  "character": "Gus, a fluffy baby goose: a small round body covered in soft pale-white down with light grey shading, a long slim neck, a short orange bill with a tiny pale tip, two small round dark eyes with bright white highlights, two small folded wings, two orange webbed feet, and a short stubby tail. No collar, no accessories.",
+  "shots": [
+    {
+      "id": "shot01",
+      "duration": 3.0,
+      "label": "水塘岸边全景 · 大远景缓推",
+      "sub_en": "Today, let's talk about the goose.",
+      "sub_cn": "今天，让我们聊一聊鹅。",
+      "scene": "Wide landscape shot of a sunny farm pond in warm golden light: the still pond with lily pads, tall reeds and the edge of a small wooden jetty on the LEFT side of the frame, the water opening beyond into a wide lake and a narrow winding river in the far distance also on the LEFT side; the grassy farm bank with a wooden fence, a red barn wall and a wooden bucket on the RIGHT side of the frame. Gus the baby goose stands at the water's edge in the lower-right third of the frame, his fluffy body FACING LEFT toward the water, head lifted and long neck curved.",
+      "motion": "Gus stands still at the water's edge, then turns his head slightly toward the camera and blinks once while the reeds sway in the warm breeze. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot02",
+      "duration": 3.0,
+      "label": "自我介绍 · 中景",
+      "sub_en": "This is a goose.",
+      "sub_cn": "这是一只鹅。",
+      "scene": "Medium shot at the sunny farm pond in warm golden light: Gus the baby goose stands on the grassy bank in the centre of the frame, his fluffy pale-white body angled toward the LEFT while his head and short orange bill turn three-quarters toward the camera, two big round dark eyes blinking. The pond water with lily pads and tall reeds fills the LEFT side of the frame, the wooden fence and red barn wall the RIGHT side.",
+      "motion": "Gus holds still on the bank, blinks slowly once and gives a small friendly nod of his head while water rings spread on the pond. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot03",
+      "duration": 2.8,
+      "label": "短喙 · 近景",
+      "sub_en": "The goose has a bill,",
+      "sub_cn": "鹅有喙，",
+      "scene": "Close-up at the sunny farm pond in warm golden light: Gus the baby goose's short orange bill with a tiny pale tip fills the centre of the frame, slightly open, tiny water droplets beading on its smooth surface, his fluffy white cheeks just visible around it. Blurred pond water with lily pads on the LEFT side of the frame, blurred sunlit fence and grass bokeh on the RIGHT side.",
+      "motion": "Gus's short orange bill opens slightly, water droplets beading on it and rolling off, then it closes again. Gentle camera follow on the bill."
+    },
+    {
+      "id": "shot04",
+      "duration": 2.8,
+      "label": "长脖子 · 近景",
+      "sub_en": "a long neck,",
+      "sub_cn": "长脖子，",
+      "scene": "Close-up at the sunny farm pond in warm golden light: Gus the baby goose's long slim neck curves up through the centre of the frame, soft pale-white down catching the warm sun, the feathered nape ruffling gently, his short bill just out of frame at the top. Blurred pond water and reeds on the LEFT side of the frame, sunlit fence bokeh on the RIGHT side.",
+      "motion": "Gus stretches his long slim neck upward and then curves it slowly forward, the soft down on his nape ruffling in the warm breeze. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot05",
+      "duration": 3.0,
+      "label": "两个翅膀 · 中近景",
+      "sub_en": "two wings,",
+      "sub_cn": "两个翅膀，",
+      "scene": "Medium close-up at the sunny farm pond in warm golden light: Gus the baby goose's two small folded wings on his fluffy back fill the centre of the frame, one wing lifting away from his body in a small stretch with soft pale-white down feathers lifting with it, his body angled toward the LEFT. Blurred pond water on the LEFT side of the frame, sunlit grass and fence bokeh on the RIGHT side.",
+      "motion": "Gus's left wing lifts away from his body in a small stretch and settles again, soft down feathers drifting down. Gentle camera follow on the wing."
+    },
+    {
+      "id": "shot06",
+      "duration": 3.0,
+      "label": "防水的羽毛 · 近景",
+      "sub_en": "waterproof feathers,",
+      "sub_cn": "防水的羽毛，",
+      "scene": "Close-up at the sunny farm pond in warm golden light: Gus the baby goose's layered feathers fill the frame, glossy pale-white outer feathers shedding round water droplets that roll off in beads, soft grey down fluffing up underneath, his body angled toward the LEFT. Blurred pond water on the LEFT side of the frame, warm sunlit bokeh on the RIGHT side.",
+      "motion": "Water droplets bead up on Gus's glossy feathers and roll off in round beads while the soft down underneath fluffs up, then the feathers settle smooth. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot07",
+      "duration": 2.06,
+      "label": "抖水（无字幕） · 中景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot at the sunny farm pond in warm golden light: Gus the baby goose stands on the grassy bank in the centre of the frame and shakes his whole fluffy body, water droplets flying off his feathers in a bright arc and his down puffing up, his body FACING LEFT. The pond water with reeds on the LEFT side of the frame, the wooden fence and red barn wall on the RIGHT side.",
+      "motion": "Gus shakes his whole fluffy body once so water droplets fly off in a bright arc, then his down settles back down and he blinks. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot08",
+      "duration": 3.0,
+      "label": "两只蹼脚 · 低机位近景",
+      "sub_en": "two webbed feet",
+      "sub_cn": "两个有蹼的脚",
+      "scene": "Low-angle close-up at the sunny farm pond in warm golden light: Gus the baby goose's two orange webbed feet paddle in the shallow water, the broad webbing opening and closing with each stroke, ripples and small splashes around them, his fluffy body angled toward the LEFT. The pond water and reeds fill the LEFT side of the frame, the sunlit bank edge the RIGHT side.",
+      "motion": "Gus's two orange webbed feet paddle slowly in the shallow water, the broad webbing opening and closing with each stroke while ripples spread outward. Very slow low-angle push-in."
+    },
+    {
+      "id": "shot09",
+      "duration": 3.0,
+      "label": "短尾巴 · 侧后方中近景",
+      "sub_en": "and a tail.",
+      "sub_cn": "和一个尾巴。",
+      "scene": "Medium close-up from a three-quarter rear angle at the sunny farm pond in warm golden light: Gus the baby goose's rounded fluffy rump and short stubby tail fill the centre of the frame, the tail flicking up in one small wag, his webbed feet planted in the shallow water and his body FACING LEFT. Pond water with lily pads on the LEFT side of the frame, the grassy bank and wooden fence on the RIGHT side.",
+      "motion": "Gus's short stubby tail flicks up once, wags twice from side to side and settles while water rings spread around his webbed feet. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot10",
+      "duration": 3.0,
+      "label": "白与灰的绒毛 · 中近景",
+      "sub_en": "Most geese are white or grey.",
+      "sub_cn": "大多数鹅是白色或灰色的。",
+      "scene": "Medium close-up at the sunny farm pond in warm golden light: Gus the baby goose's fluffy body fills the centre of the frame, the pale-white down across his chest and back shading into soft grey along his neck and shoulders, sunlit fluff glowing at the edges, his body angled toward the LEFT. Blurred pond water on the LEFT side of the frame, sunlit grass and fence bokeh on the RIGHT side.",
+      "motion": "Gus turns his body slightly so the pale-white down and the soft grey shading catch the warm light, then holds still with one slow blink. Gentle camera follow on his body."
+    },
+    {
+      "id": "shot11",
+      "duration": 3.0,
+      "label": "农场里的鹅 · 中景",
+      "sub_en": "Geese are usually kept on farms.",
+      "sub_cn": "鹅通常被养在农场里。",
+      "scene": "Medium shot at the sunny farm pond in warm golden light: Gus the baby goose stands in front of a low wooden fence and the red plank wall of a barn on the RIGHT side of the frame, dry grass and a wooden bucket beside him, his fluffy body FACING LEFT toward the pond. The pond water with lily pads and tall reeds stretches away on the LEFT side of the frame, warm sunbeams behind the fence.",
+      "motion": "Gus stands in front of the wooden fence, looks up at the barn wall and then turns his head back toward the pond while a few dry grass blades sway. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot12",
+      "duration": 3.2,
+      "label": "浮在水上 · 中景",
+      "sub_en": "They are waterfowls.",
+      "sub_cn": "它们是水禽。",
+      "scene": "Medium shot at the sunny farm pond in warm golden light: Gus the baby goose floats on the calm pond in the centre of the frame, his fluffy body sitting low in the water with his webbed feet paddling just under the surface and ripples spreading outward, his body FACING LEFT. The pond water with lily pads fills the LEFT side of the frame, the grassy bank and wooden fence on the RIGHT side.",
+      "motion": "Gus floats low on the calm water with his webbed feet paddling just under the surface, ripples spreading outward, then he settles and blinks once. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot13",
+      "duration": 3.0,
+      "label": "向前游 · 中景跟拍",
+      "sub_en": "They love swimming.",
+      "sub_cn": "它们喜欢游泳。",
+      "scene": "Medium shot at the sunny farm pond in warm golden light: Gus the baby goose paddles forward across the open pond, a small V-shaped wake trailing behind him and his long neck stretched happily forward, his fluffy body FACING LEFT toward the far water. The open pond water with lily pads on the LEFT side of the frame, the grassy bank with the wooden fence on the RIGHT side.",
+      "motion": "Gus paddles forward across the pond with a small V-shaped wake trailing behind him, then he keeps the steady rhythm and blinks. Slow smooth camera tracking alongside him."
+    },
+    {
+      "id": "shot14",
+      "duration": 3.2,
+      "label": "池塘、湖泊与河流 · 大远景",
+      "sub_en": "They like ponds, lakes and rivers.",
+      "sub_cn": "它们喜欢池塘、湖泊和河流。",
+      "scene": "Wide landscape shot of a sunny farm pond in warm golden light: the shallow pond with lily pads and reeds in the foreground on the LEFT side of the frame, the water opening into a wide glinting lake and then a narrow winding river far in the distance also on the LEFT side; the grassy farm bank with a wooden fence and a red barn wall on the RIGHT side of the frame. Gus the baby goose floats small in the lower-centre of the frame, his fluffy body FACING LEFT.",
+      "motion": "Gus floats small on the wide water, his head turning slowly to look along the lake and the winding river while ripples spread from his body. Very slow smooth camera pull-back."
+    },
+    {
+      "id": "shot15",
+      "duration": 4.86,
+      "label": "整天待在水里 · 水面机位",
+      "sub_en": "They spend most of their time in the water every day.",
+      "sub_cn": "它们每天大部分时间都在水中度过。",
+      "scene": "Water-level shot at the sunny farm pond in warm golden light: Gus the baby goose floats calmly on the surface with only his fluffy body, curved neck and head above the waterline, his webbed feet gently paddling below and long ripples circling outward. The open pond water with lily pads on the LEFT side of the frame, the sunlit grassy bank blurred on the RIGHT side.",
+      "motion": "Gus floats calmly on the surface, his body rising and falling with the gentle ripples, his eyes blinking once and his long neck relaxing. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot16",
+      "duration": 6.3,
+      "label": "吃谷物与蔬菜 · 中近景",
+      "sub_en": "They like to eat grains, vegetables, worms, shrimps and insects.",
+      "sub_cn": "它们喜欢吃谷物、蔬菜、蠕虫、虾和昆虫。",
+      "scene": "Medium close-up at the sunny farm pond in warm golden light: Gus the baby goose dips his short orange bill into a shallow wooden dish on the muddy bank, the dish filled with golden grain and chopped green vegetable leaves, loose seeds and crumbs scattered around it, his fluffy body angled toward the LEFT. The pond water and reeds on the LEFT side of the frame, the sunlit bank with the wooden fence on the RIGHT side.",
+      "motion": "Gus dips his bill into the dish of grain and green leaves, dabbling and swallowing twice, then lifts his head with a few loose seeds stuck to his bill. Very slow smooth camera push-in."
+    },
+    {
+      "id": "shot17",
+      "duration": 3.04,
+      "label": "可爱的鹅宝宝 · 近景",
+      "sub_en": "Look, what a cute baby goose, we can call it gosling.",
+      "sub_cn": "看，多么可爱的一只小鹅宝宝！我们可以称它为小鹅崽。",
+      "scene": "Close-up at the sunny farm pond in warm golden light: Gus the baby goose's fluffy face fills the centre of the frame, his head tilted to one side, two big round dark eyes with bright white highlights blinking, his short orange bill slightly open in a tiny happy honk, soft pale-white down glowing in the sun. Blurred pond water with lily pads on the LEFT side of the frame, sunlit bank bokeh on the RIGHT side.",
+      "motion": "Gus tilts his fluffy head to one side, blinks and opens his short orange bill in a tiny happy honk, then holds the pose. Gentle camera follow on his face."
+    },
+    {
+      "id": "shot18",
+      "duration": 2.06,
+      "label": "水中原地转身（唯一反向） · 中景",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot at the sunny farm pond in warm golden light: Gus the baby goose pivots in place on the calm water, his fluffy body swinging from the LEFT round to FACE RIGHT toward the grassy bank, the turn caught mid-way with his short tail swinging outward and water rings and small splashes spreading around him. The open pond water with lily pads on the LEFT side of the frame, the sunlit grassy bank and wooden fence on the RIGHT side.",
+      "motion": "Gus pivots in place on the water, his fluffy body swinging from facing LEFT to facing RIGHT, water rings and small splashes spreading around him, then he paddles two slow strokes toward the bank. Gentle camera follow."
+    },
+    {
+      "id": "shot19",
+      "duration": 2.06,
+      "label": "上岸安静收尾 · 中近景缓拉",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium close-up at the water's edge in warm golden light: Gus the baby goose stands half out of the shallow water beside the grassy bank, his fluffy body FACING RIGHT toward the shore, head lowered with his eyes half closed and calm, warm rim light on his damp down and water rings settling around his webbed feet. The pond water with reeds on the LEFT side of the frame, the sunlit bank with the wooden fence on the RIGHT side.",
+      "motion": "Gus stands half in the water, lowers his head and lets his eyes half close, his breathing slow and calm while the water rings settle around his webbed feet. Very slow smooth camera pull-back."
+    }
+  ]
+}

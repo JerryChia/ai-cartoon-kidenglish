@@ -1,0 +1,197 @@
+{
+  "title": "冰激凌车 (ice cream truck)",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "冰激凌车 and work area LEFT; safe observer area RIGHT; boy stays RIGHT and faces LEFT.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural light, child-friendly colors, cinematic 16:9. No generated text, subtitles, labels or watermark in the image.",
+  "character": "Exactly one recurring six-year-old boy with short dark brown hair, round brown eyes, light yellow T-shirt, blue denim overalls and red canvas shoes. Keep his face, clothing and proportions consistent. He observes from a safe visitor or pedestrian area, never drives or operates equipment. Adults perform all professional work. No little girl.",
+  "character_refs": [
+    "character/ref.png"
+  ],
+  "refs": [
+    "vehicle/ref.png"
+  ],
+  "shots": [
+    {
+      "id": "shot01",
+      "label": "开场",
+      "sub_en": "Today, let's talk about the ice cream truck",
+      "sub_cn": "今天，让我们来谈谈冰激凌车。",
+      "scene": "Wide shot. SAME A pastel-colored ice cream truck with a rainbow-striped front hood, yellow roof, and side panels decorated with large ice cream cone graphics and colorful dots, featuring a black grille and round headlights at the front, a service window on the passenger side, and four black wheels with silver hubcaps. Visual subject: Opening scene. Visible action or detail: A colorful ice cream truck drives in from the distance. Exactly one six-year-old HUMAN boy in yellow shirt, blue overalls and red shoes, on the RIGHT in a safe visitor area; three-quarter front view, head turned LEFT toward the vehicle. Normal human nose and mouth, no beak. No other child. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. All doors stay fully closed while the vehicle is moving and no person climbs on board. The side graphics are only large painted ice-cream-cone pictures and plain coloured dots drawn as pictures: there is no writing, no lettering, no numbers, no logos and no floating labels anywhere on the truck or in the sky.",
+      "motion": "A brightly coloured ice-cream truck drives into view from the distance. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": true,
+      "duration": 3.0
+    },
+    {
+      "id": "shot02",
+      "label": "出场",
+      "sub_en": "This is an ice cream truck",
+      "sub_cn": "这是一辆冰激凌车。",
+      "scene": "Medium shot. SAME A pastel-colored ice cream truck with a rainbow-striped front hood, yellow roof, and side panels decorated with large ice cream cone graphics and colorful dots, featuring a black grille and round headlights at the front, a service window on the passenger side, and four black wheels with silver hubcaps. Visual subject: Entering the scene. Visible action or detail: Camera zooms in on a colorful ice cream truck. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. All doors stay fully closed while the vehicle is moving and no person climbs on board. The side graphics are only large painted ice-cream-cone pictures and plain coloured dots drawn as pictures: there is no writing, no lettering, no numbers, no logos and no floating labels anywhere on the truck or in the sky.",
+      "motion": "The camera moves closer: one brightly coloured ice-cream truck is clearly visible. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot03",
+      "label": "不是普通车辆",
+      "sub_en": "The ice cream truck is not a normal vehicle",
+      "sub_cn": "冰淇淋车不是一辆普通的车辆。",
+      "scene": "Medium shot. SAME A pastel-colored ice cream truck with a rainbow-striped front hood, yellow roof, and side panels decorated with large ice cream cone graphics and colorful dots, featuring a black grille and round headlights at the front, a service window on the passenger side, and four black wheels with silver hubcaps. Visual subject: Not an ordinary vehicle. Visible action or detail: Chibi style scene showing the ice cream truck sparkling, different from other cars. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The side graphics are only large painted ice-cream-cone pictures and plain coloured dots drawn as pictures: there is no writing, no lettering, no numbers, no logos and no floating labels anywhere on the truck or in the sky.",
+      "motion": "In a cute cartoon way, the ice-cream truck gleams and looks different from ordinary vehicles. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 2.34
+    },
+    {
+      "id": "shot04",
+      "label": "美味冰激凌",
+      "sub_en": "It is a special vehicle with delicious ice creams",
+      "sub_cn": "它是一辆装有美味冰淇淋的特殊车辆。",
+      "scene": "Medium shot. SAME A pastel-colored ice cream truck with a rainbow-striped front hood, yellow roof, and side panels decorated with large ice cream cone graphics and colorful dots, featuring a black grille and round headlights at the front, a service window on the passenger side, and four black wheels with silver hubcaps. Visual subject: Delicious ice cream. Visible action or detail: Chibi style scene showing an ice cream truck filled with delicious ice cream. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The side graphics are only large painted ice-cream-cone pictures and plain coloured dots drawn as pictures: there is no writing, no lettering, no numbers, no logos and no floating labels anywhere on the truck or in the sky.",
+      "motion": "In a cute cartoon way, the ice-cream truck is packed full of delicious ice cream. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.65
+    },
+    {
+      "id": "shot05",
+      "label": "色彩鲜艳",
+      "sub_en": "It's usually colorful",
+      "sub_cn": "它通常色彩鲜艳。",
+      "scene": "Medium shot. SAME A pastel-colored ice cream truck with a rainbow-striped front hood, yellow roof, and side panels decorated with large ice cream cone graphics and colorful dots, featuring a black grille and round headlights at the front, a service window on the passenger side, and four black wheels with silver hubcaps. Visual subject: Bright colors. Visible action or detail: The ice cream truck's colorful body. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The side graphics are only large painted ice-cream-cone pictures and plain coloured dots drawn as pictures: there is no writing, no lettering, no numbers, no logos and no floating labels anywhere on the truck or in the sky.",
+      "motion": "The brightly coloured body of the ice-cream truck is shown. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 2.0
+    },
+    {
+      "id": "shot06",
+      "label": "冰激凌图片",
+      "sub_en": "It has pictures of delicious ice creams on it",
+      "sub_cn": "上面有美味冰淇淋的图片。",
+      "scene": "Medium shot. SAME A pastel-colored ice cream truck with a rainbow-striped front hood, yellow roof, and side panels decorated with large ice cream cone graphics and colorful dots, featuring a black grille and round headlights at the front, a service window on the passenger side, and four black wheels with silver hubcaps. Visual subject: Ice cream image. Visible action or detail: Show delicious ice cream illustrations painted on the vehicle body. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The side graphics are only large painted ice-cream-cone pictures and plain coloured dots drawn as pictures: there is no writing, no lettering, no numbers, no logos and no floating labels anywhere on the truck or in the sky.",
+      "motion": "Pictures of delicious ice cream are painted on the side of the truck. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot07",
+      "label": "停下车",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot. SAME A pastel-colored ice cream truck with a rainbow-striped front hood, yellow roof, and side panels decorated with large ice cream cone graphics and colorful dots, featuring a black grille and round headlights at the front, a service window on the passenger side, and four black wheels with silver hubcaps. Visual subject: Stopping the vehicle. Visible action or detail: An ice cream truck slowly pulling over to the roadside. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. All doors stay fully closed while the vehicle is moving and no person climbs on board. The side graphics are only large painted ice-cream-cone pictures and plain coloured dots drawn as pictures: there is no writing, no lettering, no numbers, no logos and no floating labels anywhere on the truck or in the sky.",
+      "motion": "The ice-cream truck slowly pulls over to the roadside. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": false,
+      "duration": 1.2
+    },
+    {
+      "id": "shot08",
+      "label": "巧克力味",
+      "sub_en": "The ice cream truck has many kinds of ice creams, such as chocolate",
+      "sub_cn": "这辆冰淇淋车有很多种冰淇淋，比如巧克力味的。",
+      "scene": "Medium shot. SAME A pastel-colored ice cream truck with a rainbow-striped front hood, yellow roof, and side panels decorated with large ice cream cone graphics and colorful dots, featuring a black grille and round headlights at the front, a service window on the passenger side, and four black wheels with silver hubcaps. Visual subject: Chocolate flavor. Visible action or detail: Displaying a chocolate-flavored ice cream. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The side graphics are only large painted ice-cream-cone pictures and plain coloured dots drawn as pictures: there is no writing, no lettering, no numbers, no logos and no floating labels anywhere on the truck or in the sky.",
+      "motion": "One chocolate ice cream is shown. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 5.78
+    },
+    {
+      "id": "shot09",
+      "label": "香草味",
+      "sub_en": "The ice cream truck has vanilla",
+      "sub_cn": "这辆冰淇淋车有香草味的。",
+      "scene": "Medium shot. SAME A pastel-colored ice cream truck with a rainbow-striped front hood, yellow roof, and side panels decorated with large ice cream cone graphics and colorful dots, featuring a black grille and round headlights at the front, a service window on the passenger side, and four black wheels with silver hubcaps. Visual subject: Vanilla flavor. Visible action or detail: Displaying a vanilla-flavored ice cream. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The side graphics are only large painted ice-cream-cone pictures and plain coloured dots drawn as pictures: there is no writing, no lettering, no numbers, no logos and no floating labels anywhere on the truck or in the sky.",
+      "motion": "One vanilla ice cream is shown. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot10",
+      "label": "草莓味",
+      "sub_en": "The ice cream truck has strawberry",
+      "sub_cn": "这辆冰淇淋车有草莓味的。",
+      "scene": "Medium shot. SAME A pastel-colored ice cream truck with a rainbow-striped front hood, yellow roof, and side panels decorated with large ice cream cone graphics and colorful dots, featuring a black grille and round headlights at the front, a service window on the passenger side, and four black wheels with silver hubcaps. Visual subject: Strawberry flavor. Visible action or detail: The painted ice cream cone picture on the truck's side panel is tinted soft strawberry pink. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The side graphics are only large painted ice-cream-cone pictures and plain coloured dots drawn as pictures: there is no writing, no lettering, no numbers, no logos and no floating labels anywhere on the truck or in the sky. The cab is empty and clean: nothing is placed inside the cab and no ice cream appears behind the windscreen or anywhere inside the vehicle. All the ice cream pictures stay painted flat on the outside panels; nothing floats in the air.",
+      "motion": "The painted strawberry-pink ice cream cone on the truck's side panel is shown. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. Nothing appears inside the cab and no ice cream floats in the air.",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot11",
+      "label": "芒果味",
+      "sub_en": "The ice cream truck has mango",
+      "sub_cn": "这辆冰淇淋车有芒果味的。",
+      "scene": "Medium shot. SAME A pastel-colored ice cream truck with a rainbow-striped front hood, yellow roof, and side panels decorated with large ice cream cone graphics and colorful dots, featuring a black grille and round headlights at the front, a service window on the passenger side, and four black wheels with silver hubcaps. Visual subject: Mango flavor. Visible action or detail: Displaying a mango-flavored ice cream, bright yellow. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The side graphics are only large painted ice-cream-cone pictures and plain coloured dots drawn as pictures: there is no writing, no lettering, no numbers, no logos and no floating labels anywhere on the truck or in the sky.",
+      "motion": "One mango ice cream is shown, bright yellow. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot12",
+      "label": "很多口味",
+      "sub_en": "The ice cream truck has many kinds of ice creams, and so on",
+      "sub_cn": "这辆冰淇淋车有很多种冰淇淋，等等。",
+      "scene": "Medium shot. SAME A pastel-colored ice cream truck with a rainbow-striped front hood, yellow roof, and side panels decorated with large ice cream cone graphics and colorful dots, featuring a black grille and round headlights at the front, a service window on the passenger side, and four black wheels with silver hubcaps. Visual subject: Many flavors. Visible action or detail: Chibi style scene showing various ice cream flavors lined up inside the ice cream truck. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The side graphics are only large painted ice-cream-cone pictures and plain coloured dots drawn as pictures: there is no writing, no lettering, no numbers, no logos and no floating labels anywhere on the truck or in the sky.",
+      "motion": "In a cute cartoon way, all the flavours are lined up in a row inside the ice-cream truck. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 5.45
+    },
+    {
+      "id": "shot13",
+      "label": "选择喜欢的",
+      "sub_en": "Choose your favorite flavor",
+      "sub_cn": "选择你最喜欢的口味。",
+      "scene": "Medium shot. SAME A pastel-colored ice cream truck with a rainbow-striped front hood, yellow roof, and side panels decorated with large ice cream cone graphics and colorful dots, featuring a black grille and round headlights at the front, a service window on the passenger side, and four black wheels with silver hubcaps. Visual subject: Choosing favorites. Visible action or detail: A little boy standing at the window, happily choosing his favorite flavor. Exactly one six-year-old HUMAN boy in yellow shirt, blue overalls and red shoes, on the RIGHT in a safe visitor area; three-quarter front view, head turned LEFT toward the vehicle. Normal human nose and mouth, no beak. No other child. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The side graphics are only large painted ice-cream-cone pictures and plain coloured dots drawn as pictures: there is no writing, no lettering, no numbers, no logos and no floating labels anywhere on the truck or in the sky.",
+      "motion": "The little boy stands at the serving window, happily choosing his favourite flavour. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": true,
+      "duration": 3.0
+    },
+    {
+      "id": "shot14",
+      "label": "和妈妈分享",
+      "sub_en": "Share with your mum",
+      "sub_cn": "和你的妈妈分享。",
+      "scene": "Medium shot beside the SAME PARKED colorful ice cream truck at the curb. One six-year-old boy with short brown hair, yellow T-shirt, blue denim overalls and red shoes stands safely on the sidewalk next to his ADULT MOTHER in a simple cream cardigan. He offers her one small ice cream cone to share; both smile. Truck is stationary. No other children, no traffic nearby. The side graphics are only large painted ice-cream-cone pictures and plain coloured dots drawn as pictures: there is no writing, no lettering, no numbers, no logos and no floating labels anywhere on the truck or in the sky.",
+      "motion": "The little boy shares his ice cream with his mother and they eat happily together. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": true,
+      "duration": 3.0
+    },
+    {
+      "id": "shot15",
+      "label": "炎热天",
+      "sub_en": "In the hot day, it makes you feel cool and happy",
+      "sub_cn": "在炎热的日子里，它会让你感到凉爽和快乐。",
+      "scene": "Medium shot. SAME A pastel-colored ice cream truck with a rainbow-striped front hood, yellow roof, and side panels decorated with large ice cream cone graphics and colorful dots, featuring a black grille and round headlights at the front, a service window on the passenger side, and four black wheels with silver hubcaps. Visual subject: Hot sunny day. Visible action or detail: Chibi style, a hot sun with everyone sweating from the heat. Vehicle, equipment and environment are the focus. Cab windows are dark reflective glass and conceal any occupants. If a worker is essential, show only a full-size ADULT professional from behind. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The side graphics are only large painted ice-cream-cone pictures and plain coloured dots drawn as pictures: there is no writing, no lettering, no numbers, no logos and no floating labels anywhere on the truck or in the sky.",
+      "motion": "In a cute cartoon way, the sun blazes and everyone is sweating in the heat. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.58
+    },
+    {
+      "id": "shot16",
+      "label": "凉爽快乐",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot. SAME A pastel-colored ice cream truck with a rainbow-striped front hood, yellow roof, and side panels decorated with large ice cream cone graphics and colorful dots, featuring a black grille and round headlights at the front, a service window on the passenger side, and four black wheels with silver hubcaps. Visual subject: Cool and happy. Visible action or detail: Taking a bite of ice cream, feeling cool and happy. Exactly one six-year-old HUMAN boy in yellow shirt, blue overalls and red shoes, on the RIGHT in a safe visitor area; three-quarter front view, head turned LEFT toward the vehicle. Normal human nose and mouth, no beak. No other child. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The side graphics are only large painted ice-cream-cone pictures and plain coloured dots drawn as pictures: there is no writing, no lettering, no numbers, no logos and no floating labels anywhere on the truck or in the sky.",
+      "motion": "One bite of ice cream is cool and refreshing and feels wonderful. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": true,
+      "duration": 1.2
+    },
+    {
+      "id": "shot17",
+      "label": "小朋友吃",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot. SAME A pastel-colored ice cream truck with a rainbow-striped front hood, yellow roof, and side panels decorated with large ice cream cone graphics and colorful dots, featuring a black grille and round headlights at the front, a service window on the passenger side, and four black wheels with silver hubcaps. Visual subject: Child eating. Visible action or detail: A little boy holding an ice cream, licking it happily. Exactly one six-year-old HUMAN boy in yellow shirt, blue overalls and red shoes, on the RIGHT in a safe visitor area; three-quarter front view, head turned LEFT toward the vehicle. Normal human nose and mouth, no beak. No other child. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. The side graphics are only large painted ice-cream-cone pictures and plain coloured dots drawn as pictures: there is no writing, no lettering, no numbers, no logos and no floating labels anywhere on the truck or in the sky.",
+      "motion": "The little boy holds his ice cream and licks it happily. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": true,
+      "duration": 1.2
+    },
+    {
+      "id": "shot18",
+      "label": "温馨结尾",
+      "sub_en": "What is your favorite ice cream flavor?",
+      "sub_cn": "你最喜欢什么口味的冰激凌？",
+      "scene": "Wide shot. SAME A pastel-colored ice cream truck with a rainbow-striped front hood, yellow roof, and side panels decorated with large ice cream cone graphics and colorful dots, featuring a black grille and round headlights at the front, a service window on the passenger side, and four black wheels with silver hubcaps. Visual subject: Warm ending. Visible action or detail: Camera pulls back to reveal a street at sunset as an ice cream truck drives away with music playing. Exactly one six-year-old HUMAN boy in yellow shirt, blue overalls and red shoes, on the RIGHT in a safe visitor area; three-quarter front view, head turned LEFT toward the vehicle. Normal human nose and mouth, no beak. No other child. Consistent vehicle color and body shape across shots. No letters, labels or captions in image. All doors stay fully closed while the vehicle is moving and no person climbs on board. The side graphics are only large painted ice-cream-cone pictures and plain coloured dots drawn as pictures: there is no writing, no lettering, no numbers, no logos and no floating labels anywhere on the truck or in the sky.",
+      "motion": "The camera pulls back on the street at sunset as the ice-cream truck drives off, its music still playing. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame. The vehicle keeps exactly the same shape, colours and proportions throughout the move. The picture stays sharp and steady, with no ghosting, no motion blur and no cut or transition.",
+      "guard": true,
+      "duration": 3.0
+    }
+  ],
+  "qa_mode": "vehicle_storyboard"
+}

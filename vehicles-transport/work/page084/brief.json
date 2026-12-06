@@ -1,0 +1,197 @@
+{
+  "title": "救护车 (ambulance)",
+  "target_duration": 57.0,
+  "max_duration": 90.0,
+  "screen_direction": "Ambulance LEFT, safe sidewalk and boy RIGHT; boy FACING LEFT. Same white ambulance with one red horizontal stripe throughout.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural light, child-friendly colors, cinematic 16:9. No generated text, subtitles, labels or watermark in the image.",
+  "character": "Exactly one recurring six-year-old boy with short dark brown hair, round brown eyes, light yellow T-shirt, blue denim overalls and red canvas shoes. Keep his face, clothing and proportions consistent. He observes from a safe visitor or pedestrian area, never drives or operates equipment. Adults perform all professional work. No little girl.",
+  "character_refs": [
+    "character/ref.png"
+  ],
+  "refs": [
+    "vehicle/ref.png"
+  ],
+  "shots": [
+    {
+      "id": "shot01",
+      "label": "开场",
+      "sub_en": "Today, let's talk about the ambulance",
+      "sub_cn": "今天，让我们来谈谈救护车。",
+      "scene": "Wide shot at a quiet city street. ONE white ambulance with one red horizontal stripe and rooftop warning lights stands on the LEFT. The road behind it is empty, with only trees and a low wall in the background. On the RIGHT sidewalk, exactly one six-year-old HUMAN boy in yellow shirt and blue overalls is shown in three-quarter front view, his head gently turned LEFT toward the ambulance. Normal small human nose, natural mouth, no beak. The ambulance is the SAME white CAB-OVER ambulance as the reference: boxy medical treatment cabin behind the driver cab, one red horizontal stripe running along the body, a RED roof light bar, and exactly one BLUE Star of Life emblem on the side panel.",
+      "motion": "The white ambulance stands on the quiet street with its roof lights glowing; the boy stays on the RIGHT sidewalk. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": true,
+      "duration": 3.01
+    },
+    {
+      "id": "shot02",
+      "label": "出场",
+      "sub_en": "This is an ambulance",
+      "sub_cn": "这是一辆救护车。",
+      "scene": "Medium three-quarter view of the SAME white AMBULANCE, with a boxy medical treatment cabin behind the driver cab, red horizontal stripe, red roof warning lights, ambulance-style emergency body. Reflective empty cab windows. Parked at curb. No van or ordinary passenger car.",
+      "motion": "The camera moves closer: one white ambulance with red stripes is clearly visible. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 5.0
+    },
+    {
+      "id": "shot03",
+      "label": "特别车辆",
+      "sub_en": "An ambulance is a very special vehicle",
+      "sub_cn": "救护车是一种非常特别的车辆。",
+      "scene": "Medium shot of the SAME white cab-over ambulance with red horizontal stripe, red roof light bar and boxy medical treatment cabin, parked at the curb. Its side panel has exactly one BLUE Star of Life emblem on an otherwise BLANK white surface.",
+      "motion": "In a cute cartoon way, the ambulance gleams and looks special. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.04
+    },
+    {
+      "id": "shot04",
+      "label": "帮助病人",
+      "sub_en": "It is designed to help people who are sick or injured",
+      "sub_cn": "它被设计用来帮助生病或受伤的人。",
+      "scene": "Medium shot of one ADULT paramedic in blue uniform helping one ADULT patient toward the parked ambulance. The same white and red ambulance remains in background. Calm, non-graphic scene. The ambulance is the SAME white CAB-OVER ambulance as the reference: boxy medical treatment cabin behind the driver cab, one red horizontal stripe running along the body, a RED roof light bar, and exactly one BLUE Star of Life emblem on the side panel.",
+      "motion": "In a cute cartoon way, the ambulance waits calmly at the curb with its rear doors closed while the two paramedics steady the patient beside it; the whole frame stays clean, smooth and stable.",
+      "guard": false,
+      "duration": 4.94
+    },
+    {
+      "id": "shot05",
+      "label": "白色红条纹",
+      "sub_en": "The ambulance is usually white with red stripes",
+      "sub_cn": "救护车通常是白色带有红色条纹。",
+      "scene": "Medium side shot of the same ambulance showing its white body and one red horizontal stripe. All doors closed; empty reflective cab windows. Clean vehicle exterior.",
+      "motion": "The white body and the red stripes of the ambulance are shown. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.04
+    },
+    {
+      "id": "shot06",
+      "label": "轮子wheel",
+      "sub_en": "wheel",
+      "sub_cn": "轮子",
+      "scene": "Close-up of ONE single wheel of the same white and red ambulance filling the centre of the frame, with the wheel arch and the red stripe above it; exactly one wheel is visible in the frame and the ground around it is clean and empty.",
+      "motion": "The camera holds perfectly still on the single wheel; only one wheel stays in frame and nothing else in the frame moves or changes.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot07",
+      "label": "红条纹red stripes",
+      "sub_en": "red stripes",
+      "sub_cn": "红色条纹",
+      "scene": "Close-up of the red horizontal stripe on the same white ambulance side panel; body remains white. Vehicle part only.",
+      "motion": "The red stripes along the body are shown, highlighting the part. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot08",
+      "label": "顶部警灯",
+      "sub_en": "It has big flashing lights on top",
+      "sub_cn": "顶部有大大的闪烁灯。",
+      "scene": "Close-up of red roof warning lights on the same ambulance. Lower cab is cropped out; lights and white roof fill the frame.",
+      "motion": "The big light bar on the roof starts flashing. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot09",
+      "label": "警笛警灯",
+      "sub_en": "siren and flashing light",
+      "sub_cn": "警笛和警灯",
+      "scene": "Close-up of the same ambulance roof lights flashing. Only red light bars, white roof and blue sky in frame.",
+      "motion": "The light bar and the siren are shown, highlighting the parts. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot10",
+      "label": "响亮声音",
+      "sub_en": "The noise let everyone know it is coming through in a hurry",
+      "sub_cn": "响亮的声音让每个人都知道它正在驶来。",
+      "scene": "Medium side shot of the same ambulance with roof lights on; sound-wave graphic is NOT shown. Reflective opaque cab windows, empty sidewalk.",
+      "motion": "In a cute cartoon way, the ambulance rolls forward slowly past the camera with its roof light bar flashing on and off; the siren is implied by the flashing bar alone.",
+      "guard": false,
+      "duration": 5.17
+    },
+    {
+      "id": "shot11",
+      "label": "迅速赶到",
+      "sub_en": "Ambulances rush to the scene of accidents or where people are sick very quickly",
+      "sub_cn": "救护车会非常迅速地赶到事故现场或病人所在的地方。",
+      "scene": "Medium-wide shot of the same white and red ambulance driving on a clear road with no pedestrians nearby. Cab windows reflective; occupants not visible.",
+      "motion": "The ambulance races along the road with its lights flashing. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 8.75
+    },
+    {
+      "id": "shot12",
+      "label": "事故现场",
+      "sub_en": "When it is on an emergency call, the lights flash and the siren makes a loud noise",
+      "sub_cn": "当它接到紧急呼叫时，灯光闪烁且警笛发出响亮的声音。",
+      "scene": "Wide shot at a calm medical response scene. Two ADULT paramedics in blue uniforms stand beside the stopped white and red ambulance. An ADULT patient is safely seated on a stretcher; no injury detail.",
+      "motion": "The ambulance stops and the paramedics run out. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 8.32
+    },
+    {
+      "id": "shot13",
+      "label": "担架",
+      "sub_en": "Inside the ambulance, there are many important things, like stretchers",
+      "sub_cn": "在救护车内部，有许多重要的东西，比如担架。",
+      "scene": "Close-up inside the same ambulance rear compartment: one clearly visible narrow medical STRETCHER with metal wheeled frame, folded legs, white mattress, side rails and fastening straps. Stretcher fills most of the frame. No people.",
+      "motion": "The stretcher inside the ambulance is shown. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 6.79
+    },
+    {
+      "id": "shot14",
+      "label": "绷带",
+      "sub_en": "There are bandages",
+      "sub_cn": "有绷带。",
+      "scene": "Macro close-up INSIDE an ambulance of a compact FIRST AID DRAWER containing neatly packed REAL MEDICAL GAUZE BANDAGE ROLLS: thin white woven fabric wrapped around small flat cardboard cores, with a few folded gauze pads and adhesive dressings. Clearly medical supplies, no toilet paper, no bathroom tissue, no huge paper rolls, no printed words, no people.",
+      "motion": "A compact box of gauze bandage rolls is shown. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot15",
+      "label": "急救箱",
+      "sub_en": "And first aid kits",
+      "sub_cn": "还有急救箱。",
+      "scene": "Close-up of a closed first-aid kit in the same ambulance medical compartment. No people or faces.",
+      "motion": "A red first-aid kit is shown. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 3.0
+    },
+    {
+      "id": "shot16",
+      "label": "轮子英雄",
+      "sub_en": "They are like heroes on wheels, racing to help those in need",
+      "sub_cn": "它们就像轮子上的英雄，竞相去帮助那些有需要的人。",
+      "scene": "Medium side shot of the same ambulance ready to depart after helping the patient. Closed doors, reflective cab windows, no visible occupants. The red stripe and the body panels are smooth, clean and evenly lit; the paint is plain and glossy.",
+      "motion": "The ambulance stands clean and shiny in the soft sunlight; the camera slowly pushes in on the whole vehicle. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": false,
+      "duration": 5.69
+    },
+    {
+      "id": "shot17",
+      "label": "帮助有需要的人",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium-wide shot of the same ambulance parked at curb. The same six-year-old boy in yellow shirt and blue overalls stands on RIGHT sidewalk, FACING LEFT; one ADULT paramedic waves from beside the rear door.",
+      "motion": "The ambulance waits at the curb with its rear door open as the paramedics lift the patient inside. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame. Very slow camera push-in or slight pan, keeping the vehicle and its parts clearly in frame.",
+      "guard": true,
+      "duration": 2.0
+    },
+    {
+      "id": "shot18",
+      "label": "温馨结尾",
+      "sub_en": "What color is an ambulance?",
+      "sub_cn": "救护车是什么颜色的？",
+      "scene": "Wide golden-hour shot of the same city street. The same white ambulance with red stripe is farther away on LEFT. Exactly one six-year-old HUMAN boy in yellow shirt and blue overalls stands on RIGHT sidewalk in THREE-QUARTER FRONT VIEW, face visible toward camera and eyes looking LEFT at the ambulance. His nose is small and human, his mouth normal, and his face matches the character reference. No profile silhouette or beak.",
+      "motion": "The camera pulls back on the city at sunset as the ambulance drives off into the distance, its body staying plain and blank with no lettering appearing. The six-year-old boy in the yellow shirt and blue overalls stays fully visible on the RIGHT side of the frame.",
+      "guard": true,
+      "duration": 3.0
+    }
+  ],
+  "qa_mode": "vehicle_storyboard"
+}

@@ -1,0 +1,190 @@
+{
+  "title": "火龙果 / Dragon Fruit",
+  "target_duration": 57.0,
+  "max_duration": 60.0,
+  "screen_direction": "dragon-fruit cactus garden and growing plants on LEFT; outdoor preparation table on RIGHT; child stays RIGHT and faces LEFT.",
+  "style": "Hand-painted 2D watercolor storybook animation, gentle pencil outlines, warm natural sunlight, natural child-friendly colors, cinematic 16:9 frame. No text, no subtitles, no watermark.",
+  "character": "Exactly one recurring child from the reference image: about six years old, short dark brown bob haircut, round brown eyes, light yellow short-sleeve shirt, blue denim overalls, red canvas shoes. Consistent face, clothing and proportions. Fruit is realistic and never anthropomorphic.",
+  "shots": [
+    {
+      "id": "shot01",
+      "label": "开场",
+      "sub_en": "Today, let's talk about dragon fruit.",
+      "sub_cn": "今天，让我们谈谈火龙果。",
+      "scene": "Wide shot in the SAME dragon-fruit cactus garden: red dragon fruits growing on climbing cactus stems, not a tree. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot02",
+      "label": "出场",
+      "sub_en": "This is a red-skinned dragon fruit.",
+      "sub_cn": "这是一个红皮火龙果。",
+      "scene": "Close-up in the SAME dragon-fruit cactus garden: one red-skinned dragon fruit on a cactus stem. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot03",
+      "label": "明亮多彩",
+      "sub_en": "The dragon fruit has a bright and colorful appearance.",
+      "sub_cn": "火龙果有着明亮且多彩的外观。",
+      "scene": "Close-up in the SAME dragon-fruit cactus garden at the same outdoor wooden table: red dragon fruit with green bracts in sunlight. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot04",
+      "label": "红皮最常见",
+      "sub_en": "Many dragon fruits have red skin.",
+      "sub_cn": "许多火龙果有红色的皮。",
+      "scene": "Macro shot in the SAME dragon-fruit cactus garden at the same outdoor wooden table: red-skinned pitayas on cactus stems. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot05",
+      "label": "红皮火龙果",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up in the SAME dragon-fruit cactus garden: macro detail of red skin and green bracts. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot06",
+      "label": "黄皮火龙果",
+      "sub_en": "Some dragon fruits have bright yellow skin and white flesh.",
+      "sub_cn": "有些火龙果有亮黄色的皮和白色果肉。",
+      "scene": "Macro shot in the SAME dragon-fruit cactus garden: yellow-skinned dragon fruit beside red-skinned one. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot07",
+      "label": "pitaya",
+      "sub_en": "Dragon fruit, we also call it pitaya.",
+      "sub_cn": "火龙果，我们也叫它\"pitaya\"。",
+      "scene": "Macro shot in the SAME dragon-fruit cactus garden at the same outdoor wooden table: red and yellow dragon fruits on the same table. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot08",
+      "label": "摘火龙果",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up in the SAME dragon-fruit cactus garden at the same outdoor wooden table: one harvested red dragon fruit in a basket below cactus. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot09",
+      "label": "切开",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Macro shot in the SAME dragon-fruit cactus garden at the same outdoor wooden table: dragon fruit already cut in half, no knife or people. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot10",
+      "label": "白果肉",
+      "sub_en": "The inside of the red-skinned dragon fruit usually has white or red flesh.",
+      "sub_cn": "红皮火龙果的内部通常有白色或红色的果肉。",
+      "scene": "Macro shot in the SAME dragon-fruit cactus garden at the same outdoor wooden table: white flesh with tiny black edible seeds in red skin. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in on the halved dragon fruit and the whole red fruit resting on the wooden table, white flesh with tiny black seeds. The fruit stays in place; finish on a clear readable view.",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot11",
+      "label": "红果肉",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up in the SAME dragon-fruit cactus garden at the same outdoor wooden table: red flesh with tiny black edible seeds in red skin. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot12",
+      "label": "鲜嫩多汁",
+      "sub_en": "The white flesh is tender and juicy.",
+      "sub_cn": "白色的果肉鲜嫩多汁。",
+      "scene": "Close-up in the SAME dragon-fruit cactus garden at the same outdoor wooden table: spoonful of white dragon-fruit flesh on a dish. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 3
+    },
+    {
+      "id": "shot13",
+      "label": "更甜",
+      "sub_en": "Red flesh is bright and can taste sweet.",
+      "sub_cn": "红色果肉颜色鲜艳，也可能很甜。",
+      "scene": "Close-up in the SAME dragon-fruit cactus garden at the same outdoor wooden table: spoonful of red dragon-fruit flesh on a dish. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot14",
+      "label": "直接吃",
+      "sub_en": "We can eat dragon fruits directly or make them into juice.",
+      "sub_cn": "我们可以直接吃火龙果，也可以把它们做成果汁。",
+      "scene": "Close-up in the SAME dragon-fruit cactus garden at the same outdoor wooden table: prepared white and red dragon-fruit pieces on a plate. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 5
+    },
+    {
+      "id": "shot15",
+      "label": "做果汁",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up in the SAME dragon-fruit cactus garden at the same outdoor wooden table: pink dragon-fruit juice in a cup, no blender. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot16",
+      "label": "果汁完成",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Close-up in the SAME dragon-fruit cactus garden at the same outdoor wooden table: finished pink dragon-fruit juice on the table. No people, hands, faces or animals visible.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": false,
+      "duration": 2
+    },
+    {
+      "id": "shot17",
+      "label": "小朋友喝",
+      "sub_en": null,
+      "sub_cn": null,
+      "scene": "Medium shot in the SAME dragon-fruit cactus garden at the same outdoor wooden table: child sipping prepared dragon-fruit juice. Exactly one recurring child from the reference, on RIGHT facing LEFT; no other people or animals.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": true,
+      "duration": 2
+    },
+    {
+      "id": "shot18",
+      "label": "温馨结尾",
+      "sub_en": "What colors can dragon fruit flesh be?",
+      "sub_cn": "火龙果的果肉可能是什么颜色？",
+      "scene": "Wide shot in the SAME dragon-fruit cactus garden: sunset view of cactus stems bearing dragon fruits and child. Exactly one recurring child from the reference, on RIGHT facing LEFT; no other people or animals.",
+      "motion": "Gentle slow push-in; subject stays in place; finish on a clear readable pose.",
+      "guard": true,
+      "duration": 3
+    }
+  ]
+}
