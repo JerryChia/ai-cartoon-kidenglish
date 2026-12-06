@@ -55,8 +55,8 @@
 </div>
 <div class="note">
   成片在 <code>tmp/&lt;系列&gt;/pageNNN/final/movie.mp4</code>，看板用相对路径 <code>../tmp/…</code> 引用，
-  所以静态服务根必须是 <code>kid-english/</code>（不是各系列目录）。
-  本机命令：<code>python3 -m http.server 8124 --bind 127.0.0.1 --directory kid-english</code>
+  所以静态服务根必须是本仓库根目录（不是各系列目录）。
+  本机命令：<code>python3 -m http.server 8124 --bind 127.0.0.1 --directory .</code>
 </div>
 </body>
 </html>

@@ -19,6 +19,16 @@
 每个系列：`work/pageNNN/` 是**入库件**（brief.json、剧本、海报 pageNNN.png、角色锚点 character/ref.png、
 分镜体检 qa.json）；产物（分镜图、片段、配音、成片）在 `tmp/<系列>/pageNNN/`，不入库。
 
+## 界面预览
+
+**系列看板索引**（每个系列一张卡，点进去是逐页 G1–G5 详情 + 成片播放）
+
+![看板索引](docs/images/series-index.png)
+
+**车辆页修复审查**（逐镜「改前 / 改后」对比，带用户反馈时间点与车辆一致性评分）
+
+![修复审查](docs/images/review.png)
+
 ## 快速上手
 
 ```bash
