@@ -25,6 +25,10 @@
 
 ![看板索引](docs/images/series-index.png)
 
+**逐页详情看板**（左侧页码列表 + 分页条，右侧 G1–G5 分阶段详情：剧本/角色/分镜/片段/成片）
+
+![逐页看板](docs/images/page-board.png)
+
 **车辆页修复审查**（逐镜「改前 / 改后」对比，带用户反馈时间点与车辆一致性评分）
 
 ![修复审查](docs/images/review.png)
